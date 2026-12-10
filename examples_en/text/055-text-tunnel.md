@@ -1,26 +1,26 @@
 # 055 · Text Tunnel — 文字隧道
 
-Pass through the middle of the text
+Fly through the middle of the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Opening·Sci-Fi
-- Example text: "Pass Through" (stage background: dark)
+- Uses: Transition, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Opening · Sci-fi
+- Example text: "WARP" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Tunnel (文字隧道)" motion effect: Multiple layered copies of the same word continuously scale up from tiny at the center, growing larger until they rush out of the frame and fade, one layer after another, like passing through a text tunnel, adjacent layers alternating between two color tones. About 3.6 seconds per layer.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Tunnel" motion effect: Many copies of the same word keep growing from a tiny point at the center, bigger and bigger until they rush past the screen edge and fade, layer after layer, like flying through a tunnel of text; neighboring layers alternate between two tones. About 3.6 s per layer.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx55">`, preview text "Pass Through". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Tunnel".
+Preview stage: `<div class="stage dark fx55">`, preview text "WARP". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Tunnel".
 
 ### JavaScript — `FX[55]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes tun{0%{transform:scale(.04);opacity:0}25%{opacity:1}100%{transform:scale(9);opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #55
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #55

@@ -1,26 +1,26 @@
 # 061 · Extrude Text — 立體字
 
-The thickness of 3D letters rotates a full turn
+Extruded 3D text turns a full circle
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Title
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Headline
 - Example text: "3D" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Extrude Text (立體字)" motion effect: Thick 3D extruded text, its front brighter and its sides built from multiple layers of shading from dark to light to form the thickness; the whole set of letters slowly rotates a full turn around a vertical axis, letting the side thickness be seen. About 5 seconds per revolution.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Extrude Text" motion effect: Extruded 3D text with a brighter front face and sides built from layered steps going from dark to light; the whole word slowly rotates a full turn on the vertical axis so you can see its depth. About 5 s per rotation.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx61">`, preview text "3D". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Extrude Text".
+Preview stage: `<div class="stage dark fx61">`, preview text "3D". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Extrude Text".
 
 ### JavaScript — `FX[61]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes exr{from{transform:rotateX(12deg) rotateY(0)}to{transform:rotateX(12deg) rotateY(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #61
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #61

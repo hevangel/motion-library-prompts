@@ -1,26 +1,26 @@
 # 085 · Magnetic Letters — 磁力文字
 
-Letters are pushed away as the cursor approaches
+Letters are pushed away as the cursor nears
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Logo · Brand
+- Uses: UI interaction, Logo & brand
 - Style / keywords: 
 - Tag: quickTo
-- Example text: "Come Closer" (stage background: cream)
+- Example text: "COME CLOSER" (stage background: cream)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnetic Letters (磁力文字)" motion effect: When the cursor comes near the text, nearby letters are pushed outward and switch to the accent color — the closer the cursor, the farther they are pushed — and when the cursor leaves, they smoothly return to their original positions. (GSAP: SplitText chars, each letter's x/y controlled with gsap.quickTo, with the push force calculated from the cursor distance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnetic Letters" motion effect: When the cursor approaches the text, nearby letters are pushed outward and switch to the accent color, the closer the cursor the farther they move; when the cursor leaves they glide smoothly back. (GSAP: SplitText chars, each letter's x/y driven by gsap.quickTo, push force based on cursor distance)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx85">`, preview text "Come Closer". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Magnetic Letters".
+Preview stage: `<div class="stage cream fx85">`, preview text "COME CLOSER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Magnetic Letters".
 
 ### JavaScript — `FX[85]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx85` rules from `site/fx.css`
 
-_No dedicated `.fx85` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx85` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #85
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #85

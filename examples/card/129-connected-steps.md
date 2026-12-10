@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx129">`, preview text 「選擇方案 填寫資料 完成付款」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「步驟依序連接」.
+Preview stage: `<div class="stage dark fx129">`, preview text 「選擇方案 填寫資料 完成付款」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「步驟依序連接」。
 
 ### JavaScript — `FX[129]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx129` rules from `site/fx.css`
 
-_No dedicated `.fx129` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx129` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #129

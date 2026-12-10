@@ -1,26 +1,26 @@
 # 070 · Glitch Slices — 故障切片
 
-Large text is cut into several offset slices
+Big text sliced into offset strips
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Emphasis, Transitions
-- Style / keywords: Dissipating Exit
-- Tag: Impact·MV
-- Example text: "Glitch" (stage background: acc)
+- Uses: Emphasis, Transition
+- Style / keywords: 消散退場
+- Tag: Impact · MV
+- Example text: "GLITCH" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Glitch Slices (故障切片)" motion effect: The large text is normally still, but occasionally it suddenly cuts into 6 horizontal slices, each slice offset randomly left or right with chromatic aberration (RGB split), flashing once before recovering, at an irregular frequency. The glitch flickers about every 0.1 seconds, with an impactful MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Glitch Slices" motion effect: Big text stays still most of the time, but occasionally gets sliced into 6 horizontal strips that shift randomly left and right with an RGB-split offset, flash, and snap back, at irregular intervals. Glitches flicker about every 0.1 s, a punchy music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx70">`, preview text "Glitch". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Glitch Slices".
+Preview stage: `<div class="stage acc fx70">`, preview text "GLITCH". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Glitch Slices".
 
 ### JavaScript — `FX[70]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx70 .sl{position:absolute;left:0;top:0;transition:none}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #70
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #70

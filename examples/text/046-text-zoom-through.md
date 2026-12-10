@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx46">`, preview text 「衝進 字裡 下一個」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「穿越放大」.
+Preview stage: `<div class="stage cream fx46">`, preview text 「衝進 字裡 下一個」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「穿越放大」。
 
 ### JavaScript — `FX[46]` from `site/fx.js`
 

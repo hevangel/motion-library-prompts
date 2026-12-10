@@ -1,26 +1,26 @@
 # 132 · Zigzag Cascade — 左右交錯淡入
 
-Figure-and-text rows appear alternating left and right, the gaze moving down in a Z pattern
+Image-and-text rows alternate sides, leading the eye in a zigzag
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Image and Text List Left and Right Alternating Z Shape Downward Intro Features Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction
+- Style / keywords: 圖文 列表 左右 交錯 Z 字 往下 介紹 特色 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Zigzag
-- Example text: "About Work Services Contact" (stage background: dark)
+- Example text: "ABOUT WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Zigzag Cascade (左右交錯淡入)" motion effect: Figure-and-text rows stacked vertically, alternating left and right (first row image left / text right, second row image right / text left, and so on). On entry they appear top to bottom in sequence, each row gently sliding in about 20px inward from its own side and fading in, spaced about 0.35 seconds apart, about 0.9 seconds per row, easing out smoothly, so the gaze reads downward in a Z pattern. (GSAP: fromTo x alternating ±20 by index / opacity:0, stagger 0.35, ease power2.out; on a real site, ScrollTrigger.batch can be used so each row appears only when scrolled to)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Zigzag Cascade" motion effect: Rows of image and text stacked vertically, alternating sides (first row image left / text right, second row image right / text left, and so on). On entrance they appear top to bottom, each row sliding gently inward about 20px from its own side and fading in, about 0.35 s apart and 0.9 s each with a smooth ease-out, so the eye reads down in a Z pattern. (GSAP: fromTo x alternating ±20 by index / opacity:0, stagger 0.35, ease power2.out; on a real site use ScrollTrigger.batch so each row appears as it scrolls in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx132">`, preview text "About Work Services Contact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Zigzag Cascade".
+Preview stage: `<div class="stage dark fx132">`, preview text "ABOUT WORK SERVICES CONTACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Zigzag Cascade".
 
 ### JavaScript — `FX[132]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx132` rules from `site/fx.css`
 
-_No dedicated `.fx132` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx132` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #132
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #132

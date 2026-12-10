@@ -1,33 +1,33 @@
 # 179 · Water Ripple — 水波漣漪
 
-Wherever the cursor glides or clicks, the screen ripples like a water surface
+Where the cursor passes or clicks, the surface ripples like water
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: water ripples water surface ripples refraction Water Ripple Wave Refraction Liquid Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 水波 漣漪 水面 波紋 折射 Water Ripple Wave Refraction Liquid Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas pixels
-- Example text: "Water Surface" (stage background: dark)
+- Example text: "WATER" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Water Ripple (水波漣漪)" motion effect: The whole section is like a sheet of water. As the cursor glides over it, it creates small ripples along its path; clicking creates larger ripples. The ripples spread outward, interfere with each other and gradually calm down, and the graphics and text beneath the water surface are refractively distorted along with the ripples; when there is no interaction, a drop of water occasionally falls automatically. (Canvas: on a low resolution, use two height buffers to run the classic water ripple algorithm next = (average of the four neighbors × 2 − prev) × damping; when drawing, offset the sampling of the base image's pixels according to the height gradient, then scale up to the canvas)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Water Ripple" motion effect: The whole area acts like a water surface: moving the cursor leaves small ripples along its path and clicking makes a bigger one; the ripples spread outward, interfere with each other and gradually settle, and the text and images under the water refract and distort with them; when idle, an occasional drop falls on its own. (Canvas: the classic water algorithm on two low-resolution height buffers, next = (average of four neighbors × 2 − prev) × damping; when drawing, offset the sampling of the base image by the height gradient, then scale up to the canvas)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx179">`, preview text "Water Surface". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Water Ripple".
+Preview stage: `<div class="stage dark fx179">`, preview text "WATER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Water Ripple".
 
 ### JavaScript — `FX[179]` from `site/fx.js`
 
 ```js
 179(s,x,card){cfx(s,card,{init:(c,W,H,m)=>{const g=2,gw=Math.ceil(W/g),gh=Math.ceil(H/g),base=document.createElement('canvas');base.width=gw;base.height=gh;const b=base.getContext('2d');
     const gr=b.createLinearGradient(0,0,gw,gh);gr.addColorStop(0,'#0f3d4c');gr.addColorStop(1,'#1d8a8a');b.fillStyle=gr;b.fillRect(0,0,gw,gh);b.strokeStyle='rgba(255,255,255,.08)';for(let i=0;i<gw;i+=8){b.beginPath();b.moveTo(i,0);b.lineTo(i,gh);b.stroke()}
-    b.fillStyle='#fff';b.font=`900 ${Math.min(gh*.4,gw*1.4/Math.max(2,chars(x).length))}px "Noto Sans JP",sans-serif`;b.textAlign='center';b.textBaseline='middle';b.fillText(x,gw/2,gh/2);
+    b.fillStyle='#fff';b.font=`900 ${Math.min(gh*.4,gw*1.4/Math.max(2,chars(x).length))}px "Noto Sans TC",sans-serif`;b.textAlign='center';b.textBaseline='middle';b.fillText(x,gw/2,gh/2);
     const out=document.createElement('canvas');out.width=gw;out.height=gh;const ocx=out.getContext('2d');
     const o={g,gw,gh,src:b.getImageData(0,0,gw,gh).data,out,ocx,img:ocx.createImageData(gw,gh),a:new Float32Array(gw*gh),b:new Float32Array(gw*gh),drop:0};
     m.click=(px,py)=>drop(o,px/g,py/g,90);return o},
@@ -42,6 +42,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx179` rules from `site/fx.css`
 
-_No dedicated `.fx179` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx179` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #179
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #179

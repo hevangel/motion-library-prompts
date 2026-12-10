@@ -8,7 +8,7 @@
 - 情境 Uses: 標題・Hero、Logo・品牌
 - 風格／關鍵字 Style: 衝擊登場
 - 標籤 Tag: 標題・導入
-- 範例文字 Example text: 「あつまる」（預覽底色：dark）
+- 範例文字 Example text: 「聚集」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx37">`, preview text 「あつまる」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字聚集」.
+Preview stage: `<div class="stage dark fx37">`, preview text 「聚集」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字聚集」。
 
 ### JavaScript — `FX[37]` from `site/fx.js`
 

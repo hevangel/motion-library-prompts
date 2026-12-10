@@ -1,26 +1,26 @@
 # 093 · Horizontal Scroll — 橫向捲動
 
-Scroll down, and the content slides left
+Scroll down and the content slides left
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects
+- Uses: Scroll effect
 - Style / keywords: 
 - Tag: ScrollTrigger scrub
-- Example text: "Horizontal Scroll Showcase Works" (stage background: dark)
+- Example text: "SIDEWAYS SCROLL SHOW WORK" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Horizontal Scroll (橫向捲動)" motion effect: When scrolling down, a whole row of work cards instead slides horizontally to the left, so that scrolling to the very bottom lands exactly on the last card, like a horizontal portfolio showcase. (GSAP: ScrollTrigger pin (or sticky) + scrub, the x travel distance = track width − viewport width)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Horizontal Scroll" motion effect: Scrolling down moves a row of portfolio cards sideways to the left, reaching the last card exactly at the end, like a horizontal portfolio showcase. (GSAP: ScrollTrigger pin (or sticky) + scrub, x distance = track width − viewport width)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx93">`, preview text "Horizontal Scroll Showcase Works". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Horizontal Scroll".
+Preview stage: `<div class="stage dark fx93">`, preview text "SIDEWAYS SCROLL SHOW WORK". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Horizontal Scroll".
 
 ### JavaScript — `FX[93]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx93` rules from `site/fx.css`
 
-_No dedicated `.fx93` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx93` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #93
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #93

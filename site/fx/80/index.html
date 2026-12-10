@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>3D 翻字（3D Char Flip）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="每個字沿 X 軸翻轉登場。GSAP 製作，適合轉場切換、標題・Hero；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/80/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/80/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/80/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/80/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="3D 翻字（3D Char Flip）｜網頁動態效果">
+<meta property="og:description" content="每個字沿 X 軸翻轉登場。GSAP 製作，適合轉場切換、標題・Hero；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/80/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/80/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D 翻字（3D Char Flip）｜網頁動態效果">
+<meta name="twitter:description" content="每個字沿 X 軸翻轉登場。GSAP 製作，適合轉場切換、標題・Hero；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/80/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"3D 翻字 3D Char Flip","description":"每個字沿 X 軸翻轉登場","url":"https://motion.kittenjam.com/fx/80/","image":"https://motion.kittenjam.com/fx/80/og.jpg","inLanguage":"zh-Hant","keywords":"3D 翻字, 3D Char Flip, GSAP, 文字, 進場, 轉場切換, 標題・Hero","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#e0a63c">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">文字</span><span>/</span><span>080</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/80/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">080</span><h1>3D 翻字<small>3D Char Flip</small></h1></div>
+  <p class="desc">每個字沿 X 軸翻轉登場</p>
+  <div class="tags"><span class="w">文字</span><span class="w">進場</span><span>轉場切換</span><span>標題・Hero</span><span>GSAP</span><span>SplitText・3D</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx80" role="img" aria-label="3D 翻字 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>每個字以 X 軸 3D 翻轉登場（從背面翻到正面、略帶回彈），依序間隔 0.07 秒，停留後再往前翻走消失。（GSAP：SplitText chars，rotationX、transformOrigin 帶 Z 深度，ease back.out）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多文字效果</h2>
+    <div class="rel"><a href="../../fx/79/"><div class="stage acc fx79" data-fx="79" aria-hidden="true"></div><b><em>079</em>彈性落下</b></a><a href="../../fx/81/"><div class="stage cream fx81" data-fx="81" aria-hidden="true"></div><b><em>081</em>隨機散聚</b></a><a href="../../fx/78/"><div class="stage cream fx78" data-fx="78" aria-hidden="true"></div><b><em>078</em>打字換句</b></a><a href="../../fx/77/"><div class="stage dark fx77" data-fx="77" aria-hidden="true"></div><b><em>077</em>亂碼揭示</b></a><a href="../../fx/83/"><div class="stage dark fx83" data-fx="83" aria-hidden="true"></div><b><em>083</em>遮罩換詞</b></a><a href="../../fx/76/"><div class="stage dark fx76" data-fx="76" aria-hidden="true"></div><b><em>076</em>逐字升起</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#80">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":80,"tech":"GSAP","tag":"SplitText・3D","txt":"翻轉登場","fixed":false,"zh":"3D 翻字","en":"3D Char Flip","desc":"每個字沿 X 軸翻轉登場","prompt":"每個字以 X 軸 3D 翻轉登場（從背面翻到正面、略帶回彈），依序間隔 0.07 秒，停留後再往前翻走消失。（GSAP：SplitText chars，rotationX、transformOrigin 帶 Z 深度，ease back.out）","rel":[{"id":79,"tech":"GSAP","tag":"Stagger・Elastic","txt":"彈跳落下","fixed":false},{"id":81,"tech":"GSAP","tag":"Stagger random","txt":"四散再聚合","fixed":false},{"id":78,"tech":"GSAP","tag":"TextPlugin","txt":"用 GSAP 打字","fixed":false},{"id":77,"tech":"GSAP","tag":"ScrambleText","txt":"解碼完成","fixed":false},{"id":83,"tech":"GSAP","tag":"SplitText mask","txt":"設計 動畫 互動 體驗","fixed":false},{"id":76,"tech":"GSAP","tag":"SplitText","txt":"一字一字升起","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

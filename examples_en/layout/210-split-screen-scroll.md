@@ -1,26 +1,26 @@
 # 210 · Split Screen Scroll — 左右分割捲動
 
-The text on the right scrolls down, while the fixed image on the left switches to match the corresponding section
+As text scrolls on the right, the pinned image on the left switches to match
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Split Screen Left Right Two Columns Fixed Image Switch Storytelling Split Screen Sticky Image Scrollytelling Layout Page Web Structure
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 分割畫面 左右 雙欄 固定 圖片切換 說故事 Split Screen Sticky Image Scrollytelling 版面 頁面 網頁結構
 - Tag: Sticky · ScrollTrigger
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Screen Scroll (左右分割捲動)" motion effect: The screen is split into left and right columns: the left column is a fixed (sticky) large-image area, and the right column is text chapters that can be scrolled section by section; whenever a chapter on the right scrolls to the middle of the screen, the image on the left cross-fades into the image for the corresponding chapter and shrinks back from a slightly enlarged state to its original size, creating a synchronized image-and-text storytelling experience. (CSS position:sticky + GSAP ScrollTrigger: each chapter has start "top 55%" and end "bottom 55%", and onToggle switches the active class of the corresponding image on the left; images use transitions on opacity and scale)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Screen Scroll" motion effect: The screen is split into two columns: the left is a pinned (sticky) large image area and the right holds scrolling text chapters; whenever a chapter on the right reaches the middle of the screen, the left image cross-fades to that chapter's image and eases from slightly enlarged back to normal size, creating a synchronized image-and-text storytelling experience. (CSS position:sticky + GSAP ScrollTrigger: each chapter start "top 55%", end "bottom 55%", onToggle switching the active class of its image on the left; images transition opacity and scale)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx210">`, preview text "Morning Afternoon Night". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Split Screen Scroll".
+Preview stage: `<div class="stage dark fx210">`, preview text "DAWN AFTERNOON NIGHT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Split Screen Scroll".
 
 ### JavaScript — `FX[210]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx210` rules from `site/fx.css`
 
-_No dedicated `.fx210` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx210` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #210
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #210

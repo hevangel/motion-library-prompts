@@ -1,26 +1,26 @@
 # 087 · Squash Bounce — 壓扁彈跳
 
-Squashes flat on landing, stretches on rebound
+Squashes on landing, stretches on the rebound
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: CustomBounce
-- Example text: "Bounce Bounce Bounce" (stage background: acc)
+- Example text: "BOING" (stage background: acc)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Squash Bounce (壓扁彈跳)" motion effect: The text drops from above, squashing flat like rubber when it lands and stretching out as it rebounds, bouncing a few times before coming to rest, while the ground shadow scales with its height. (GSAP: CustomBounce.create generates two eases, bounce and squash, applied to y and to scaleX/scaleY respectively)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Squash Bounce" motion effect: The text drops from above, squashing like rubber when it lands and stretching as it rebounds, bouncing a few times before settling, while a shadow on the ground scales with its height. (GSAP: CustomBounce.create generates bounce and squash eases, applied to y and scaleX/scaleY respectively)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx87">`, preview text "Bounce Bounce Bounce". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Squash Bounce".
+Preview stage: `<div class="stage acc fx87">`, preview text "BOING". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Squash Bounce".
 
 ### JavaScript — `FX[87]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx87` rules from `site/fx.css`
 
-_No dedicated `.fx87` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx87` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #87
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #87

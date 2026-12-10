@@ -1,26 +1,26 @@
 # 190 · Skate — 滑行
 
-Text skates in at a tilt like ice skating, then straightens after braking
+Text skates in at an angle, brakes and straightens up
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: Headline · Hero, Transitions
-- Style / keywords: skate ice skating tilt brake sense of speed Skate Skew Slide Brake Canva style Canva Skate skate presentation social post animation
+- Uses: Headline & hero, Transition
+- Style / keywords: 滑行 溜冰 傾斜 煞車 速度感 Skate Skew Slide Brake Canva 風格 Canva Skate 滑行 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Skating In" (stage background: acc)
+- Example text: "SKATE IN" (stage background: acc)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Skate (滑行)" motion effect: As the text slides in at high speed from the left, the whole leans forward (skewX about -28 degrees); on arrival it slides slightly too far and tilts in the opposite direction (like a body leaning back while braking), then straightens and stops; on exit it accelerates out to the right and leans forward again. A sense of speed and weight. (CSS: keyframes in sequence translateX(-70%) skewX(-28deg) to translateX(4%) skewX(14deg) to skewX(-4deg) to none, with an accelerating curve for the exit segment)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Skate" motion effect: The text slides in fast from the left, leaning forward as a whole (skewX about -28°); on arrival it slides slightly too far and leans the other way (like leaning back when braking), then straightens and stops; on exit it accelerates out to the right, leaning forward again. A sense of speed and weight. (CSS: keyframes translateX(-70%) skewX(-28deg) → translateX(4%) skewX(14deg) → skewX(-4deg) → none, with an accelerating curve for the exit)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx190">`, preview text "Skating In". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Skate".
+Preview stage: `<div class="stage acc fx190">`, preview text "SKATE IN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Skate".
 
 ### JavaScript — `FX[190]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx190` rules from `site/fx.css`
 
-_No dedicated `.fx190` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx190` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #190
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #190

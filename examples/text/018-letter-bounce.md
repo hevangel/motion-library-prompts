@@ -8,7 +8,7 @@
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動 Canva 風格 Canva Bounce 彈跳
 - 標籤 Tag: 可愛・MV
-- 範例文字 Example text: 「はずむ文字」（預覽底色：acc）
+- 範例文字 Example text: 「彈跳文字」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx18">`, preview text 「はずむ文字」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「逐字彈跳」.
+Preview stage: `<div class="stage acc fx18">`, preview text 「彈跳文字」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「逐字彈跳」。
 
 ### JavaScript — `FX[18]` from `site/fx.js`
 

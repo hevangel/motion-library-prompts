@@ -1,26 +1,26 @@
 # 167 · Sliding Nav Highlight — 選單滑塊跟隨
 
-When you hover over a menu item, a background pill slider follows to that item
+Hovering menu items slides a pill highlight to that item
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: menu navigation slider pill highlight follow nav pill hover indicator tabs hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: 選單 導覽 滑塊 膠囊 highlight 跟隨 nav pill hover indicator tabs hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS + JS
-- Example text: "Home Work Services Articles Contact" (stage background: dark)
+- Example text: "HOME WORK SERVICES BLOG CONTACT" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sliding Nav Highlight (選單滑塊跟隨)" motion effect: A pill-shaped navigation bar. When the mouse moves over an item, a pill background slider smoothly slides over from its original position and changes width to fit that item, and the text simultaneously switches to a color that contrasts with the slider; when the mouse leaves the whole menu, the slider returns to the item for the current page. About 0.4 seconds, with a slight overshoot. (How to: on pointerenter, read the item's offsetLeft and offsetWidth, set the slider's translateX and width, transition cubic-bezier(.2,.9,.3,1.1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sliding Nav Highlight" motion effect: A pill-shaped nav bar; when the mouse moves onto an item, a pill-shaped background slider glides over from its current position and resizes to fit that item, while the text switches to a color that contrasts with the slider; when the mouse leaves the whole menu, the slider returns to the current page's item. About 0.4 s with a tiny overshoot. (How: on pointerenter read the item's offsetLeft and offsetWidth and set the slider's translateX and width, transition cubic-bezier(.2,.9,.3,1.1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx167">`, preview text "Home Work Services Articles Contact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Sliding Nav Highlight".
+Preview stage: `<div class="stage dark fx167">`, preview text "HOME WORK SERVICES BLOG CONTACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Sliding Nav Highlight".
 
 ### JavaScript — `FX[167]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx167` rules from `site/fx.css`
 
-_No dedicated `.fx167` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx167` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #167
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #167

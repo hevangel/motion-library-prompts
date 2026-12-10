@@ -1,26 +1,26 @@
 # 103 · Direction-aware Fill Button — 游標擴散填滿按鈕
 
-Spreads to fill from the point where the mouse entered, and retracts toward the exit point on leave
+Fills from where the mouse enters and retracts toward where it leaves
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button hover Direction-aware Spread Fill Ripple From Mouse Position Direction Aware Hover Fill Ripple Button CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 hover 方向感知 擴散 填色 漣漪 從滑鼠位置 Direction Aware Hover Fill Ripple Button CTA
 - Tag: CSS + JS
-- Example text: "Contact Now" (stage background: dark)
+- Example text: "CONTACT US" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Direction-aware Fill Button (游標擴散填滿按鈕)" motion effect: An outlined pill button. When the mouse moves in, an accent-colored circle enlarges starting from "the exact point where the cursor entered the button", spreading until it fills the whole button, while the text color switches at the same time to a color that contrasts with the fill; when the mouse moves out, the circle shrinks away centered on "the point where the cursor left", so the color retracts toward whichever side it exits from. About 0.55 seconds, ease-in-out. (How it works: the button has overflow:hidden; on pointerenter / pointerleave, getBoundingClientRect is used to calculate the cursor's coordinates inside the button and write them into the CSS variables --x and --y, the circle's diameter is taken as "distance to the farthest corner × 2" to ensure full coverage; the circle uses transform:scale(0→1) as a transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Direction-aware Fill Button" motion effect: An outlined pill button. On mouse enter, an accent-colored circle grows from the exact point where the cursor entered the button until it fills the whole button, and the text switches to a color that contrasts with the fill. On mouse leave, the circle shrinks away toward the point where the cursor exited, so the color retracts in the direction you leave. About 0.55 s, ease-in-out. (How: button overflow:hidden; on pointerenter / pointerleave use getBoundingClientRect to get the cursor position within the button, write it to CSS variables --x, --y; the circle's diameter is twice the distance to the farthest corner so it always covers; the circle transitions transform:scale(0→1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx103">`, preview text "Contact Now". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Direction-aware Fill Button".
+Preview stage: `<div class="stage dark fx103">`, preview text "CONTACT US". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Direction-aware Fill Button".
 
 ### JavaScript — `FX[103]` from `site/fx.js`
 
@@ -40,6 +40,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx103` rules from `site/fx.css`
 
-_No dedicated `.fx103` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx103` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #103
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #103

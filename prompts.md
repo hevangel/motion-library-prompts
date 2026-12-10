@@ -1,8 +1,8 @@
-# Motion Library 動態收藏 — All 327 Prompts
+# Motion Library 動態收藏 — All 347 Prompts
 
 Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/extract.py`. Prompts are shown exactly as the site's 「複製 AI 提示詞」 button copies them (raw prompt + the site's palette line). Animated examples: see `examples/` and the runnable copy in `site/`.
 
-## 文字 (text) — 105
+## 文字 (text) — 106
 
 ### 001 · 閃電砸落 — Lightning Strike
 
@@ -35,7 +35,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 轉場切換、標題・Hero
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: SF・切斷
-- 範例文字 Example text: 「切断」（預覽底色：acc）
+- 範例文字 Example text: 「切斷」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/002-laser-cut.md](examples/text/002-laser-cut.md)
 
@@ -56,7 +56,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 碰運氣・遊戲
-- 範例文字 Example text: 「表か裏か」（預覽底色：cream）
+- 範例文字 Example text: 「正面或反面」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/003-coin-flip.md](examples/text/003-coin-flip.md)
 
@@ -77,7 +77,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 轉場切換、強調重點
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 衝擊・副歌
-- 範例文字 Example text: 「爆発四散」（預覽底色：dark）
+- 範例文字 Example text: 「爆發四散」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/004-explode-out.md](examples/text/004-explode-out.md)
 
@@ -140,7 +140,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 背景裝飾、Logo・品牌
 - 風格／關鍵字 Style: 3D 空間旋轉
 - 標籤 Tag: 迷幻・MV
-- 範例文字 Example text: 「万華鏡」（預覽底色：cream）
+- 範例文字 Example text: 「萬花筒」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/007-text-kaleido.md](examples/text/007-text-kaleido.md)
 
@@ -182,7 +182,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 歡樂・夏日
-- 範例文字 Example text: 「うねる波」（預覽底色：dark）
+- 範例文字 Example text: 「起伏波浪」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/009-wave-letters.md](examples/text/009-wave-letters.md)
 
@@ -203,7 +203,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 手作・玩具
-- 範例文字 Example text: 「コマ撮り」（預覽底色：acc）
+- 範例文字 Example text: 「定格動畫」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/010-stop-motion.md](examples/text/010-stop-motion.md)
 
@@ -224,7 +224,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 解說・發現
-- 範例文字 Example text: 「虫眼鏡で拡大」（預覽底色：dark）
+- 範例文字 Example text: 「用放大鏡看」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/012-magnifier-lens.md](examples/text/012-magnifier-lens.md)
 
@@ -245,7 +245,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero、數字資訊
 - 風格／關鍵字 Style: 文字切換
 - 標籤 Tag: 駭客・SF
-- 範例文字 Example text: 「解読完了」（預覽底色：dark）
+- 範例文字 Example text: 「解讀完成」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/013-scramble-decode.md](examples/text/013-scramble-decode.md)
 
@@ -266,7 +266,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 幽默・連鎖
-- 範例文字 Example text: 「ドミノ倒し」（預覽底色：acc）
+- 範例文字 Example text: 「骨牌倒下」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/014-domino-letters.md](examples/text/014-domino-letters.md)
 
@@ -287,7 +287,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero、Logo・品牌
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 標題・潮流
-- 範例文字 Example text: 「流れる色」（預覽底色：cream）
+- 範例文字 Example text: 「流動色彩」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/015-gradient-flow.md](examples/text/015-gradient-flow.md)
 
@@ -350,7 +350,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動 Canva 風格 Canva Bounce 彈跳
 - 標籤 Tag: 可愛・MV
-- 範例文字 Example text: 「はずむ文字」（預覽底色：acc）
+- 範例文字 Example text: 「彈跳文字」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/018-letter-bounce.md](examples/text/018-letter-bounce.md)
 
@@ -371,7 +371,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 氣勢・應援
-- 範例文字 Example text: 「はためく旗」（預覽底色：cream）
+- 範例文字 Example text: 「飄揚旗幟」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/019-text-flag.md](examples/text/019-text-flag.md)
 
@@ -392,7 +392,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 轉場切換
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 驚奇・SF
-- 範例文字 Example text: 「重力反転」（預覽底色：dark）
+- 範例文字 Example text: 「重力反轉」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/020-gravity-flip.md](examples/text/020-gravity-flip.md)
 
@@ -413,7 +413,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: Logo・品牌、標題・Hero
 - 風格／關鍵字 Style: 衝擊登場
 - 標籤 Tag: 集中・Logo
-- 範例文字 Example text: 「引き寄せる」（預覽底色：dark）
+- 範例文字 Example text: 「互相吸引」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/021-magnet-pull.md](examples/text/021-magnet-pull.md)
 
@@ -434,7 +434,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 強調・變化
-- 範例文字 Example text: 「太くなる」（預覽底色：cream）
+- 範例文字 Example text: 「越來越粗」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/023-weight-grow.md](examples/text/023-weight-grow.md)
 
@@ -476,7 +476,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 歌曲・字幕
-- 範例文字 Example text: 「ボールが跳ねる」（預覽底色：dark）
+- 範例文字 Example text: 「小球彈跳」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/025-karaoke-ball.md](examples/text/025-karaoke-ball.md)
 
@@ -497,7 +497,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: Logo・品牌
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 可愛・慵懶
-- 範例文字 Example text: 「ゆらゆら」（預覽底色：acc）
+- 範例文字 Example text: 「搖搖晃晃」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/026-swing-letters.md](examples/text/026-swing-letters.md)
 
@@ -518,7 +518,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 轉場切換
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 數位
-- 範例文字 Example text: 「ピクセル化」（預覽底色：cream）
+- 範例文字 Example text: 「像素化」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/027-pixel-dissolve.md](examples/text/027-pixel-dissolve.md)
 
@@ -581,7 +581,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 背景裝飾
 - 風格／關鍵字 Style: 流動背景
 - 標籤 Tag: 疾走・歡樂
-- 範例文字 Example text: 「ころがる」（預覽底色：cream）
+- 範例文字 Example text: 「滾來滾去」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/031-roller-path.md](examples/text/031-roller-path.md)
 
@@ -602,7 +602,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 遊戲・解謎
-- 範例文字 Example text: 「ならびかえ」（預覽底色：dark）
+- 範例文字 Example text: 「重新排列」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/032-shuffle-letters.md](examples/text/032-shuffle-letters.md)
 
@@ -623,7 +623,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 背景裝飾、轉場切換
 - 風格／關鍵字 Style: 3D 空間旋轉
 - 標籤 Tag: 奇幻・吸入
-- 範例文字 Example text: 「うずまき」（預覽底色：dark）
+- 範例文字 Example text: 「漩渦」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/033-text-spiral.md](examples/text/033-text-spiral.md)
 
@@ -644,7 +644,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 驚嚇・緊張
-- 範例文字 Example text: 「ブルブル」（預覽底色：acc）
+- 範例文字 Example text: 「抖抖抖」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/034-jitter-settle.md](examples/text/034-jitter-settle.md)
 
@@ -665,7 +665,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 流行・音樂
-- 範例文字 Example text: 「のびる波」（預覽底色：cream）
+- 範例文字 Example text: 「伸展波浪」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/035-elastic-wave-stretch.md](examples/text/035-elastic-wave-stretch.md)
 
@@ -686,7 +686,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 和風・手寫感
-- 範例文字 Example text: 「にじむ墨」（預覽底色：dark）
+- 範例文字 Example text: 「墨水暈染」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/036-ink-bleed.md](examples/text/036-ink-bleed.md)
 
@@ -707,7 +707,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 標題・Hero、Logo・品牌
 - 風格／關鍵字 Style: 衝擊登場
 - 標籤 Tag: 標題・導入
-- 範例文字 Example text: 「あつまる」（預覽底色：dark）
+- 範例文字 Example text: 「聚集」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/037-letter-assemble.md](examples/text/037-letter-assemble.md)
 
@@ -749,7 +749,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 轉場切換
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 結尾・翻轉
-- 範例文字 Example text: 「崩れ落ちる」（預覽底色：cream）
+- 範例文字 Example text: 「崩塌落下」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/039-crumble-down.md](examples/text/039-crumble-down.md)
 
@@ -770,7 +770,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 情境 Uses: 背景裝飾、Logo・品牌
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 療癒・夢幻
-- 範例文字 Example text: 「ふわふわ」（預覽底色：dark）
+- 範例文字 Example text: 「輕飄飄」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/text/040-float-drift.md](examples/text/040-float-drift.md)
 
@@ -1852,7 +1852,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 274 · 穿越大字轉場 — Zoom Through Text
+### 272 · 穿越大字轉場 — Zoom Through Text
 
 巨大的標題隨捲動不斷放大，鏡頭像穿過字母進入下一個畫面
 
@@ -1864,7 +1864,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/text/274-zoom-through-text.md](examples/text/274-zoom-through-text.md)
+- 完整範例 Example: [examples/text/272-zoom-through-text.md](examples/text/272-zoom-through-text.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1873,7 +1873,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 276 · 散落文字聚合 — Scattered Assemble
+### 274 · 散落文字聚合 — Scattered Assemble
 
 散落在四處、翻轉縮放的字母，隨著捲動飛回原位組成標題
 
@@ -1885,7 +1885,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「ASSEMBLE」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/text/276-scattered-assemble.md](examples/text/276-scattered-assemble.md)
+- 完整範例 Example: [examples/text/274-scattered-assemble.md](examples/text/274-scattered-assemble.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1894,7 +1894,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 279 · 模糊對焦 — Blur to Focus
+### 277 · 模糊對焦 — Blur to Focus
 
 段落標題捲進畫面時由模糊變清楚，捲出時又慢慢糊掉
 
@@ -1906,7 +1906,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「慢慢 看清楚 再離開」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/text/279-blur-to-focus.md](examples/text/279-blur-to-focus.md)
+- 完整範例 Example: [examples/text/277-blur-to-focus.md](examples/text/277-blur-to-focus.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1915,7 +1915,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 280 · 沿曲線跑的文字 — Text Along Path
+### 278 · 沿曲線跑的文字 — Text Along Path
 
 一行文字沿著彎曲的線條移動，捲動決定它跑到哪裡
 
@@ -1927,7 +1927,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: SVG textPath
 - 範例文字 Example text: 「Follow the curve」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/text/280-text-along-path.md](examples/text/280-text-along-path.md)
+- 完整範例 Example: [examples/text/278-text-along-path.md](examples/text/278-text-along-path.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1936,7 +1936,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 282 · 上下切開文字 — Split Text Hover
+### 280 · 上下切開文字 — Split Text Hover
 
 滑過時標題沿水平中線切成上下兩半，往反方向錯開，中間露出一行小字
 
@@ -1948,7 +1948,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: clip-path
 - 範例文字 Example text: 「SPLIT」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/282-split-text-hover.md](examples/text/282-split-text-hover.md)
+- 完整範例 Example: [examples/text/280-split-text-hover.md](examples/text/280-split-text-hover.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1957,7 +1957,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 283 · 字距展開 — Letter Spacing Expand
+### 281 · 字距展開 — Letter Spacing Expand
 
 滑過時字母間距慢慢拉開、字重變粗，像深呼吸一樣
 
@@ -1969,7 +1969,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: letter-spacing
 - 範例文字 Example text: 「ABOUT WORK CONTACT」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/283-letter-spacing-expand.md](examples/text/283-letter-spacing-expand.md)
+- 完整範例 Example: [examples/text/281-letter-spacing-expand.md](examples/text/281-letter-spacing-expand.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1978,7 +1978,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 288 · 螢光筆劃記 — Highlighter Hover
+### 286 · 螢光筆劃記 — Highlighter Hover
 
 段落中的重點詞滑過時，背後像用螢光筆由左往右劃過一道
 
@@ -1990,7 +1990,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: background-size
 - 範例文字 Example text: 「好的 設計 是 讓人 一眼 看懂」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/288-highlighter-hover.md](examples/text/288-highlighter-hover.md)
+- 完整範例 Example: [examples/text/286-highlighter-hover.md](examples/text/286-highlighter-hover.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -1999,7 +1999,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 290 · 連結預覽卡 — Link Preview Popover
+### 288 · 連結預覽卡 — Link Preview Popover
 
 滑過文章中的連結時，上方彈出一張小卡，預覽連結頁面的圖片與標題
 
@@ -2011,7 +2011,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: :has()
 - 範例文字 Example text: 「Hannah」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/290-link-preview-popover.md](examples/text/290-link-preview-popover.md)
+- 完整範例 Example: [examples/text/288-link-preview-popover.md](examples/text/288-link-preview-popover.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2020,7 +2020,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 292 · 手寫描繪 — Handwriting Draw
+### 290 · 手寫描繪 — Handwriting Draw
 
 文字的筆畫像用筆一筆一筆寫出來，寫完後填滿
 
@@ -2032,7 +2032,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: stroke-dashoffset
 - 範例文字 Example text: 「Thank you」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/292-handwriting-draw.md](examples/text/292-handwriting-draw.md)
+- 完整範例 Example: [examples/text/290-handwriting-draw.md](examples/text/290-handwriting-draw.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2041,7 +2041,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 293 · 字重波浪 — Weight Wave
+### 291 · 字重波浪 — Weight Wave
 
 每個字的粗細輪流變化，像一道波浪從左掃到右
 
@@ -2053,7 +2053,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: variable font
 - 範例文字 Example text: 「WEIGHT」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/293-weight-wave.md](examples/text/293-weight-wave.md)
+- 完整範例 Example: [examples/text/291-weight-wave.md](examples/text/291-weight-wave.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2062,7 +2062,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 294 · 光源投影字 — Light Source Shadow
+### 292 · 光源投影字 — Light Source Shadow
 
 游標像一盞燈，文字的長陰影永遠朝游標的反方向延伸
 
@@ -2074,7 +2074,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: text-shadow
 - 範例文字 Example text: 「SHADOW」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/294-light-source-shadow.md](examples/text/294-light-source-shadow.md)
+- 完整範例 Example: [examples/text/292-light-source-shadow.md](examples/text/292-light-source-shadow.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2083,7 +2083,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 295 · 圖片填字 — Image Filled Text
+### 293 · 圖片填字 — Image Filled Text
 
 大字裡面填的是一張風景圖片，圖片在字裡緩慢平移縮放
 
@@ -2095,7 +2095,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: background-clip
 - 範例文字 Example text: 「WILD」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/295-image-filled-text.md](examples/text/295-image-filled-text.md)
+- 完整範例 Example: [examples/text/293-image-filled-text.md](examples/text/293-image-filled-text.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2104,7 +2104,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 296 · 逐字模糊浮現 — Blur In Letters
+### 294 · 逐字模糊浮現 — Blur In Letters
 
 每個字從模糊、略大的狀態依序變清楚並落定
 
@@ -2116,7 +2116,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: SplitText
 - 範例文字 Example text: 「慢慢浮現」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/296-blur-in-letters.md](examples/text/296-blur-in-letters.md)
+- 完整範例 Example: [examples/text/294-blur-in-letters.md](examples/text/294-blur-in-letters.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2125,7 +2125,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 297 · 劃掉改寫 — Strike & Rewrite
+### 295 · 劃掉改寫 — Strike & Rewrite
 
 一個詞被一筆劃掉，上面再用手寫字一個字一個字寫出新的詞
 
@@ -2137,7 +2137,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「便宜 實惠」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/297-strike-rewrite.md](examples/text/297-strike-rewrite.md)
+- 完整範例 Example: [examples/text/295-strike-rewrite.md](examples/text/295-strike-rewrite.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2146,7 +2146,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 298 · 聊天訊息出現 — Chat Message Pop
+### 296 · 聊天訊息出現 — Chat Message Pop
 
 對方先出現「輸入中」的三個點，接著變成訊息，再彈出你的回覆
 
@@ -2158,7 +2158,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「有的！歡迎詢問 😊」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/298-chat-message-pop.md](examples/text/298-chat-message-pop.md)
+- 完整範例 Example: [examples/text/296-chat-message-pop.md](examples/text/296-chat-message-pop.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2167,7 +2167,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 299 · 殘影堆疊 — Echo Stack
+### 297 · 殘影堆疊 — Echo Stack
 
 文字後面疊著好幾層空心的複製，依序往斜後方展開再收回
 
@@ -2179,7 +2179,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: CSS keyframes
 - 範例文字 Example text: 「ECHO」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/299-echo-stack.md](examples/text/299-echo-stack.md)
+- 完整範例 Example: [examples/text/297-echo-stack.md](examples/text/297-echo-stack.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2188,7 +2188,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 301 · 多語問候切換 — Multilingual Greeting
+### 298 · 多語問候切換 — Multilingual Greeting
 
 不同語言的「你好」輪流出現，模糊淡入淡出，外框寬度平滑跟著變
 
@@ -2200,7 +2200,7 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/text/301-multilingual-greeting.md](examples/text/301-multilingual-greeting.md)
+- 完整範例 Example: [examples/text/298-multilingual-greeting.md](examples/text/298-multilingual-greeting.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2209,7 +2209,29 @@ Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/ex
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 按鈕 (button) — 21
+### 328 · 重力標籤堆 — Gravity Tag Pile
+
+膠囊標籤從上方掉落、碰撞堆疊，可以抓起來甩，點空白處把標籤震飛
+
+- 元件 Component: 文字 (`text`)
+- 時機 Timing: 進場、拖曳手勢
+- 技術 Tech: Canvas
+- 情境 Uses: 標題・Hero、介面互動
+- 風格／關鍵字 Style: 重力 物理 標籤 掉落 堆疊 碰撞 拖曳 甩動 技能 Gravity Physics Tag Pill Pile Drop Stack Drag Throw Verlet Canvas 互動
+- 標籤 Tag: Canvas Verlet
+- 範例文字 Example text: 「品牌設計、插畫、UI/UX、動態設計、IP 角色、Design System、Flutter、前端」（預覽底色：dark）
+- 收錄日期 Added: 2026-10-31
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/text/328-gravity-tag-pile.md](examples/text/328-gravity-tag-pile.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「重力標籤堆（Gravity Tag Pile）」動態效果：一組膠囊形的標籤（技能、服務項目）從畫面上方依序掉下來，受重力加速、互相碰撞、帶著旋轉自然堆在底部；標籤分成實心、外框、反白三種樣式交錯。訪客可以用滑鼠或手指抓住任何一個標籤拖曳、甩出去，放開後依甩動速度飛出並重新落下；點空白處會從該點把附近標籤往外往上震飛。沒有互動時，每隔幾秒會有一個標籤自己輕輕彈起。（Canvas 2D + Verlet 物理：每個標籤是一排圓形粒子，用距離約束保持長度與筆直，粒子間做圓形碰撞推開，地板加摩擦；用「（頓號）分隔自訂文字產生標籤）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+## 按鈕 (button) — 26
 
 ### 095 · 磁吸按鈕 — Magnetic Button
 
@@ -2421,7 +2443,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 232 · 立體按壓按鈕 — 3D Press Button
+### 231 · 立體按壓按鈕 — 3D Press Button
 
 按鈕下方有一層厚度，按下時整顆往下壓、厚度消失，像實體按鍵
 
@@ -2433,7 +2455,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS :active
 - 範例文字 Example text: 「立即開始」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/232-3d-press-button.md](examples/button/232-3d-press-button.md)
+- 完整範例 Example: [examples/button/231-3d-press-button.md](examples/button/231-3d-press-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2442,7 +2464,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 233 · 果凍彈跳按鈕 — Jelly Button
+### 232 · 果凍彈跳按鈕 — Jelly Button
 
 滑過或點擊時按鈕像果凍一樣被壓扁、拉長再彈回
 
@@ -2454,7 +2476,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS keyframes
 - 範例文字 Example text: 「點我試試」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/233-jelly-button.md](examples/button/233-jelly-button.md)
+- 完整範例 Example: [examples/button/232-jelly-button.md](examples/button/232-jelly-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2463,7 +2485,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 234 · 按鈕漣漪回饋 — Ripple Click
+### 233 · 按鈕漣漪回饋 — Ripple Click
 
 從手指點下的位置擴散出一圈漣漪，Material Design 經典回饋
 
@@ -2475,7 +2497,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「送出表單」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/234-ripple-click.md](examples/button/234-ripple-click.md)
+- 完整範例 Example: [examples/button/233-ripple-click.md](examples/button/233-ripple-click.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2484,7 +2506,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 235 · 滑動確認 — Slide to Confirm
+### 234 · 滑動確認 — Slide to Confirm
 
 拖曳圓鈕滑到底才確認，未到底會彈回，文字有流光提示
 
@@ -2496,7 +2518,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: Draggable
 - 範例文字 Example text: 「滑動以付款」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/235-slide-to-confirm.md](examples/button/235-slide-to-confirm.md)
+- 完整範例 Example: [examples/button/234-slide-to-confirm.md](examples/button/234-slide-to-confirm.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2505,7 +2527,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 236 · 長按確認 — Hold to Confirm
+### 235 · 長按確認 — Hold to Confirm
 
 按住不放時進度慢慢填滿，放開就退回，填滿才執行，適合刪除等危險操作
 
@@ -2517,7 +2539,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「按住刪除」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/236-hold-to-confirm.md](examples/button/236-hold-to-confirm.md)
+- 完整範例 Example: [examples/button/235-hold-to-confirm.md](examples/button/235-hold-to-confirm.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2526,7 +2548,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 237 · 箭頭接力按鈕 — Icon Slide Button
+### 236 · 箭頭接力按鈕 — Icon Slide Button
 
 滑過時右側箭頭往右滑出，同時新箭頭從左側滑入、文字讓位
 
@@ -2538,7 +2560,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「了解更多」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/237-icon-slide-button.md](examples/button/237-icon-slide-button.md)
+- 完整範例 Example: [examples/button/236-icon-slide-button.md](examples/button/236-icon-slide-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2547,7 +2569,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 238 · 霓虹呼吸按鈕 — Neon Glow Button
+### 237 · 霓虹呼吸按鈕 — Neon Glow Button
 
 外框與光暈像呼吸般忽明忽暗，滑過時填滿並大量發光
 
@@ -2559,7 +2581,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: box-shadow
 - 範例文字 Example text: 「加入我們」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/238-neon-glow-button.md](examples/button/238-neon-glow-button.md)
+- 完整範例 Example: [examples/button/237-neon-glow-button.md](examples/button/237-neon-glow-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2568,7 +2590,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 239 · 複製成功回饋 — Copy Feedback
+### 238 · 複製成功回饋 — Copy Feedback
 
 按下複製後圖示旋轉變成打勾，上方彈出「已複製」小提示
 
@@ -2580,7 +2602,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「npm i gsap」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/239-copy-feedback.md](examples/button/239-copy-feedback.md)
+- 完整範例 Example: [examples/button/238-copy-feedback.md](examples/button/238-copy-feedback.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2589,7 +2611,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 240 · 展開文字按鈕 — Expanding Button
+### 239 · 展開文字按鈕 — Expanding Button
 
 平常只有圓形「+」圖示，滑過時向右展開出文字、加號旋轉
 
@@ -2601,7 +2623,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS max-width
 - 範例文字 Example text: 「新增專案」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/240-expanding-button.md](examples/button/240-expanding-button.md)
+- 完整範例 Example: [examples/button/239-expanding-button.md](examples/button/239-expanding-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2610,7 +2632,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 241 · 紙飛機送出 — Send Plane Button
+### 240 · 紙飛機送出 — Send Plane Button
 
 按下送出，紙飛機從按鈕飛走，文字換成「已送出」再恢復
 
@@ -2622,7 +2644,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「送出訊息」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/button/241-send-plane-button.md](examples/button/241-send-plane-button.md)
+- 完整範例 Example: [examples/button/240-send-plane-button.md](examples/button/240-send-plane-button.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2631,7 +2653,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 287 · 社群圖示填滿 — Social Icon Fill
+### 285 · 社群圖示填滿 — Social Icon Fill
 
 圓形社群圖示滑過時底色從下往上填滿，圖示往上換成另一個、按鈕微微浮起
 
@@ -2643,7 +2665,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/button/287-social-icon-fill.md](examples/button/287-social-icon-fill.md)
+- 完整範例 Example: [examples/button/285-social-icon-fill.md](examples/button/285-social-icon-fill.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2652,7 +2674,113 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 表單・控制項 (control) — 17
+### 335 · 跟隨眼睛按鈕 — Eye Follow Button
+
+按鈕裡的一對眼睛會盯著游標看，游標移到哪、瞳孔就轉到哪，沒人動時自己東張西望、偶爾眨眼
+
+- 元件 Component: 按鈕 (`button`)
+- 時機 Timing: 懸停・點擊、循環待機
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、強調重點
+- 風格／關鍵字 Style: 眼睛 跟隨 盯著 瞳孔 眨眼 可愛 俏皮 角色 聯絡按鈕 CTA Eyes Follow Cursor Pupil Tracking Blink Googly Eyes Playful Button
+- 標籤 Tag: Eyes・CTA
+- 範例文字 Example text: 「Get in touch」（預覽底色：acc）
+- 收錄日期 Added: 2026-11-12
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/button/335-eye-follow-button.md](examples/button/335-eye-follow-button.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「跟隨眼睛按鈕（Eye Follow Button）」動態效果：一顆膠囊形的行動按鈕：左邊是粗體文字，右邊緊貼著兩顆圓形眼白、各有一顆小瞳孔，按鈕右側內距很小讓眼睛幾乎貼邊。瞳孔會追著游標的位置轉動（游標在頁面任何地方都會追，不只在按鈕上），以平滑減速的方式跟上，移動範圍限制在眼白內約九成；兩顆眼睛各自依自己的中心計算方向，游標靠近時會有一點鬥雞眼。游標停止不動幾秒後，眼睛自己東張西望、偶爾看回正前方；每隔 2 到 4.6 秒隨機眨一次眼（眼白垂直壓扁再彈回，約 0.2 秒）。游標移到按鈕上時按鈕微微放大、陰影加深，按下時縮小。（GSAP：瞳孔用 gsap.quickTo 補間 x、y，約 0.55 秒 power3.out；方向 = 目標點減去眼睛中心，長度取 min(距離, (眼白直徑 − 瞳孔直徑)/2 × 0.9)；監聽 window 的 pointermove）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 337 · 表情反應選單 — Reaction Picker
+
+游標停在按讚按鈕上，表情列從上方依序彈出，滑過的表情放大並顯示名稱，點下去表情飛回按鈕
+
+- 元件 Component: 按鈕 (`button`)
+- 時機 Timing: 懸停・點擊、切換
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 表情 反應 按讚 心情 表情符號 社群 留言 互動 放大 彈出 Reaction Picker Emoji Like Button Social Feedback Hover Magnify Pop
+- 標籤 Tag: 按讚・表情
+- 範例文字 Example text: 「讚」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/button/337-reaction-picker.md](examples/button/337-reaction-picker.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「表情反應選單（Reaction Picker）」動態效果：社群貼文底下的按讚按鈕（圖示加文字的膠囊按鈕）。游標停在按鈕上約 0.25 秒後，上方彈出一條膠囊形的表情列，裡面六個表情（讚、大心、哈、哇、嗚、怒）由左到右依序從下方彈起並帶回彈。游標滑過某個表情時，它放大到約 1.6 倍並往上浮，左右相鄰的稍微放大、其他的稍微縮小，像 Dock 一樣，並在它上方出現黑底的小名稱標籤。點下某個表情時，表情列收起，同時那個表情複製一份沿弧線飛進按鈕的圖示位置並縮小，落下後按鈕換成該表情與名稱、文字變成強調色，並以彈性放大一下。直接點按鈕則是按讚或取消；觸控裝置點按鈕改成打開或收起表情列。游標離開約 0.35 秒後表情列淡出收起。沒有互動時自動示範：打開、從左滑到某個表情、選它，幾秒後再恢復。（GSAP：表情列 fromTo autoAlpha、scale 搭配 back.out；表情 stagger 0.045 秒彈入；飛行時 x 用 power1.inOut、y 用 back.in 做出弧線）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 339 · 漢堡圖示變形 — Hamburger Icon Morphs
+
+四種三條線的變形：旋轉成叉叉、折成返回箭頭、滑出換成叉叉、收成一條線，點一下切換
+
+- 元件 Component: 按鈕 (`button`)
+- 時機 Timing: 切換、懸停・點擊
+- 技術 Tech: CSS
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 漢堡選單 漢堡圖示 選單按鈕 三條線 變形 叉叉 關閉 返回箭頭 微互動 Hamburger Menu Icon Morph Toggle Close X Back Arrow Micro Interaction
+- 標籤 Tag: 漢堡・圖示
+- 範例文字 Example text: 「Menu Icons」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/button/339-hamburger-icon-morphs.md](examples/button/339-hamburger-icon-morphs.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「漢堡圖示變形（Hamburger Icon Morphs）」動態效果：一排四顆圓形的漢堡選單按鈕，每顆下方有小字說明，點一下切換開關狀態（開啟時按鈕底色換成強調色、線條變深色），再點一次變回三條線。四種變形：① 旋轉叉叉：整個圖示帶過衝地轉半圈，上下兩條移到中間交叉成 ×、中間那條縮短消失；② 返回箭頭：上下兩條以左端為軸往中間折、縮短到一半，和中間那條組成 ← 箭頭，整個圖示同時轉一圈；③ 滑出換線：三條線由上到下依序往右滑出框外，接著兩條斜線依序從左邊滑進來組成 ×，關閉時反向；④ 收成一線：上下兩條帶彈性地疊進中間，三條合成一條稍短的線。游標移到還沒開啟的按鈕上時，中間那條縮短一些。沒有互動時依序示範每一顆。（CSS：每條線 position:absolute，用 transform 的 translateY + rotate 變形，transition 用 cubic-bezier(.68,−.55,.27,1.55) 做出過衝；③ 用 overflow:hidden 與各線不同的 transition-delay）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 342 · 扇形選單 — Radial Arc Menu
+
+圓形漢堡按鈕按下後轉成叉叉，五個圖示按鈕沿半圓弧依序彈出，弧線同時描繪出來
+
+- 元件 Component: 按鈕 (`button`)
+- 時機 Timing: 切換、懸停・點擊
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 漢堡選單 扇形選單 環形選單 圓弧 放射 彈出 圖示按鈕 快速動作 Hamburger Radial Menu Arc Menu Circular Fan Out Pop Icon Buttons Quick Actions
+- 標籤 Tag: 漢堡・扇形
+- 範例文字 Example text: 「選單」（預覽底色：dark，固定文字）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/button/342-radial-arc-menu.md](examples/button/342-radial-arc-menu.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「扇形選單（Radial Arc Menu）」動態效果：一顆強調色的圓形漢堡按鈕，上方是一道細細的半圓弧軌道（平常看不到）。按下按鈕：按鈕帶過衝地轉半圈、三條線變成叉叉；半圓弧從左到右描繪出來，同時五個白色圓形圖示按鈕（首頁、搜尋、收藏、訊息、個人）從按鈕中心依序（間隔約 0.06 秒）沿各自的方向飛出，一邊旋轉回正、一邊從小放大，帶一點回彈地停在弧線上（從左 180° 到右 0° 平均分布）。游標移到圖示上時放大、底色換成強調色，上方浮出名稱小標籤。再按一次或點任一圖示：圖示從最後一個開始依序縮小、旋轉飛回中心，弧線收回。沒有互動時自動開關示範。（GSAP：第 i 個圖示的位置 x = R·cos(π·(1 − i/4))、y = −R·sin(π·(1 − i/4))，從 x:0、y:0、rotation:−120 補間過去，back.out(1.7)；弧線用 pathLength=1 的 path 補間 stroke-dashoffset 1→0）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 346 · 按住錄音 — Hold to Record
+
+按住麥克風錄音，往左滑取消（麥克風掉進垃圾桶）、往上滑鎖定免持，放開就送出語音訊息
+
+- 元件 Component: 按鈕 (`button`)
+- 時機 Timing: 拖曳手勢、懸停・點擊
+- 技術 Tech: GSAP
+- 情境 Uses: App 介面、介面互動
+- 風格／關鍵字 Style: 按住錄音 語音訊息 錄音按鈕 滑動取消 鎖定 垃圾桶 聊天 通訊 手勢 Hold to Record Voice Message Slide to Cancel Lock Recording Chat Messenger Gesture
+- 標籤 Tag: App・錄音
+- 範例文字 Example text: 「訊息…」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-24
+- 完整範例 Example: [examples/button/346-hold-to-record.md](examples/button/346-hold-to-record.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「按住錄音（Hold to Record）」動態效果：聊天視窗底部的輸入列：左邊是輸入框，右邊一顆圓形麥克風按鈕，上方有幾則聊天泡泡。按住麥克風：按鈕帶回彈放大到約 1.55 倍並換成強調色，外圈有一層隨音量忽大忽小的光暈；輸入框淡出，換成錄音列（閃爍的紅點、從 0:00 開始計時、中間一段有光澤掃過的「‹ 滑動取消」提示），按鈕上方浮出一個鎖頭膠囊加往上的箭頭。手指往左拖時按鈕和提示跟著往左、提示漸淡，超過一段距離就取消：左邊彈出紅色垃圾桶、蓋子打開，一個小麥克風沿弧線跳進垃圾桶、蓋子蓋上、垃圾桶縮小消失。手指往上拖時鎖頭膠囊跟著上移，超過一段距離就鎖定：鎖頭扣上，麥克風變成送出鍵，可以放開手繼續錄，之後點送出鍵才送出。在錄音中直接放開就送出：輸入列恢復，聊天裡從右下方彈出一則語音訊息泡泡（播放鍵、長短不一的波形條、秒數）。沒有互動時輪流示範送出、滑動取消、往上鎖定。（GSAP：拖曳只取一個方向，左右的位移決定取消、上下的位移決定鎖定；垃圾桶動畫用一條 timeline：彈出 → 開蓋 → 麥克風 left 補間加 y 先上後下做出弧線 → 蓋上 → 縮小）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+## 表單・控制項 (control) — 19
 
 ### 141 · 開關切換 — Toggle Switch
 
@@ -2780,7 +2908,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 242 · 勾選框打勾 — Animated Checkbox
+### 241 · 勾選框打勾 — Animated Checkbox
 
 勾選時方框彈一下、勾勾像用筆畫出來，項目文字加上刪除線
 
@@ -2792,7 +2920,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: stroke-dashoffset
 - 範例文字 Example text: 「買咖啡豆 回覆信件 整理桌面」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/242-animated-checkbox.md](examples/control/242-animated-checkbox.md)
+- 完整範例 Example: [examples/control/241-animated-checkbox.md](examples/control/241-animated-checkbox.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2801,7 +2929,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 243 · 分段控制器 — Segmented Control
+### 242 · 分段控制器 — Segmented Control
 
 一排選項底下有一塊滑塊，點哪個就帶點彈性滑過去並改變寬度
 
@@ -2813,7 +2941,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「日 週 月 年」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/243-segmented-control.md](examples/control/243-segmented-control.md)
+- 完整範例 Example: [examples/control/242-segmented-control.md](examples/control/242-segmented-control.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2822,7 +2950,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 244 · 密碼強度條 — Password Strength
+### 243 · 密碼強度條 — Password Strength
 
 輸入密碼時下方的強度條逐格長出，依強弱改變並顯示提示
 
@@ -2834,7 +2962,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/244-password-strength.md](examples/control/244-password-strength.md)
+- 完整範例 Example: [examples/control/243-password-strength.md](examples/control/243-password-strength.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2843,7 +2971,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 245 · 滑桿數值氣泡 — Range Slider Bubble
+### 244 · 滑桿數值氣泡 — Range Slider Bubble
 
 拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回
 
@@ -2855,7 +2983,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: input range
 - 範例文字 Example text: 「音量」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/245-range-slider-bubble.md](examples/control/245-range-slider-bubble.md)
+- 完整範例 Example: [examples/control/244-range-slider-bubble.md](examples/control/244-range-slider-bubble.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2864,7 +2992,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 246 · 驗證碼輸入 — OTP Input
+### 245 · 驗證碼輸入 — OTP Input
 
 四格驗證碼，輸入一格自動跳下一格；正確時依序跳起，錯誤時整排抖動
 
@@ -2876,7 +3004,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/246-otp-input.md](examples/control/246-otp-input.md)
+- 完整範例 Example: [examples/control/245-otp-input.md](examples/control/245-otp-input.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2885,7 +3013,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 247 · 展開搜尋框 — Expanding Search
+### 246 · 展開搜尋框 — Expanding Search
 
 平常只有一個放大鏡圓鈕，點下後向左展開成搜尋框
 
@@ -2897,7 +3025,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「搜尋作品…」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/247-expanding-search.md](examples/control/247-expanding-search.md)
+- 完整範例 Example: [examples/control/246-expanding-search.md](examples/control/246-expanding-search.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2906,7 +3034,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 248 · 下拉選單展開 — Dropdown Reveal
+### 247 · 下拉選單展開 — Dropdown Reveal
 
 點開下拉選單時面板從上方彈出，選項一個接一個滑入，箭頭翻轉
 
@@ -2918,7 +3046,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: transition-delay
 - 範例文字 Example text: 「台北 台中 高雄 花蓮 台南」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/248-dropdown-reveal.md](examples/control/248-dropdown-reveal.md)
+- 完整範例 Example: [examples/control/247-dropdown-reveal.md](examples/control/247-dropdown-reveal.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2927,7 +3055,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 249 · 標籤輸入 — Tag Input
+### 248 · 標籤輸入 — Tag Input
 
 輸入文字按 Enter 變成彈出的標籤，按 × 或倒退鍵時標籤縮小消失
 
@@ -2939,7 +3067,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「設計 動態 前端 插畫 品牌」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/249-tag-input.md](examples/control/249-tag-input.md)
+- 完整範例 Example: [examples/control/248-tag-input.md](examples/control/248-tag-input.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2948,7 +3076,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 250 · 水滴單選 — Liquid Radio
+### 249 · 水滴單選 — Liquid Radio
 
 切換單選項時，選中的圓點被拉長成水滴滑到新選項，再彈回圓形
 
@@ -2960,7 +3088,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: GSAP elastic
 - 範例文字 Example text: 「標準寄送 快速到貨 門市自取」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/250-liquid-radio.md](examples/control/250-liquid-radio.md)
+- 完整範例 Example: [examples/control/249-liquid-radio.md](examples/control/249-liquid-radio.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2969,7 +3097,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 251 · 拖放上傳 — File Drop Upload
+### 250 · 拖放上傳 — File Drop Upload
 
 檔案拖進區塊時框線亮起、圖示上浮；放下後出現檔案列，進度條跑完打勾
 
@@ -2981,7 +3109,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/control/251-file-drop-upload.md](examples/control/251-file-drop-upload.md)
+- 完整範例 Example: [examples/control/250-file-drop-upload.md](examples/control/250-file-drop-upload.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -2990,7 +3118,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 291 · 表格十字高亮 — Table Crosshair Highlight
+### 289 · 表格十字高亮 — Table Crosshair Highlight
 
 滑過表格某一格時，整列與整欄淡淡亮起，該格放大突顯
 
@@ -3002,7 +3130,7 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/control/291-table-crosshair-highlight.md](examples/control/291-table-crosshair-highlight.md)
+- 完整範例 Example: [examples/control/289-table-crosshair-highlight.md](examples/control/289-table-crosshair-highlight.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3011,7 +3139,49 @@ hover 時字逐一往上翻滾、按鈕反轉、箭頭轉向
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 卡片・群組 (card) — 39
+### 336 · 旋鈕調整 — Rotary Knob
+
+拖曳旋鈕轉到想要的角度，外圈刻度跟著數值一格格亮起，數字平滑跟上
+
+- 元件 Component: 表單・控制項 (`control`)
+- 時機 Timing: 拖曳手勢、懸停・點擊
+- 技術 Tech: CSS
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 旋鈕 調整鈕 音量 數值 刻度 擬物 硬體 混音台 Rotary Knob Dial Volume Control Skeuomorphic Ticks Value Drag
+- 標籤 Tag: 旋鈕・控制
+- 範例文字 Example text: 「VOLUME」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/control/336-rotary-knob.md](examples/control/336-rotary-knob.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「旋鈕調整（Rotary Knob）」動態效果：一顆擬物的圓形旋鈕：外緣有一圈細細的滾花紋、中間是略凹的蓋子、上面一個發光的小指示點；旋鈕外圍是一圈 31 格的刻度，從左下 -135° 排到右下 135°，底部留 90° 空檔，下方顯示目前數值與小標籤。按住旋鈕（或點刻度圈任一處）並繞著它拖曳，旋鈕就轉到指標所在的角度，對應 0 到 100；拖過底部空檔時停在較近的一端，不會從 100 跳到 0。顯示的數值以平滑減速追上目標，刻度從起點亮到目前數值、亮起的刻度帶一點光暈。游標移到旋鈕上微微放大，按住時微微縮小。沒有操作幾秒後自己轉到隨機數值，示範效果。（角度 = atan2(dx, −dy)，以正上方為 0°、順時針為正；每格用 rotate 排成弧形、transform-origin 設在圓心）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 345 · 滾輪選擇器 — Picker Wheel
+
+像 iOS 時間選擇器的 3D 滾筒，拖曳後帶慣性滾動並吸附到選項，中間那格最清楚
+
+- 元件 Component: 表單・控制項 (`control`)
+- 時機 Timing: 拖曳手勢、切換
+- 技術 Tech: GSAP
+- 情境 Uses: App 介面、介面互動
+- 風格／關鍵字 Style: 滾輪選擇器 時間選擇器 日期選擇器 滾筒 3D 慣性 吸附 iOS Picker Wheel Time Picker Date Picker Drum Inertia Snap Scroll Select
+- 標籤 Tag: App・滾輪
+- 範例文字 Example text: 「提醒時間」（預覽底色：acc）
+- 收錄日期 Added: 2026-11-24
+- 完整範例 Example: [examples/control/345-picker-wheel.md](examples/control/345-picker-wheel.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「滾輪選擇器（Picker Wheel）」動態效果：一張深色卡片，上方左邊是小標籤、右邊用強調色大字顯示目前選到的時間；下方是三欄 3D 滾筒（時、分每 5 分鐘一格、上午／下午）。每欄的選項排在一個圓柱上，每格相差 20°，正中間那格正對著使用者、文字最亮最粗，越往上下越傾斜、越暗並逐漸消失；中間有一條淡淡的圓角選取帶，上下邊緣用漸層遮罩淡出。上下拖曳任一欄時滾筒跟著轉動，放開時依甩動速度帶慣性繼續轉一段再減速吸附到最近的一格；點上下的某格會直接轉過去。時與分可以無限循環，上午／下午只有兩格，拖過頭有阻力。上方顯示的時間隨滾動即時更新。沒有互動時三欄依序自己轉到隨機時間。（每格 transform：translateZ(R) rotateX(−角度) translateZ(−R)，R = 格高 ÷ (2·tan 10°)，欄位加 perspective；放開時目標 = round(目前位置 + 速度 × 0.18)，GSAP power3.out 補間位置）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+## 卡片・群組 (card) — 45
 
 ### 091 · 版面重排 — Flip Layout
 
@@ -3559,7 +3729,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 272 · 捲動翻轉卡片 — Scroll Flip Card
+### 270 · 捲動翻轉卡片 — Scroll Flip Card
 
 往下捲時卡片立體翻轉到背面，同時微微放大
 
@@ -3571,7 +3741,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「背面的故事」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/card/272-scroll-flip-card.md](examples/card/272-scroll-flip-card.md)
+- 完整範例 Example: [examples/card/270-scroll-flip-card.md](examples/card/270-scroll-flip-card.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3580,7 +3750,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 278 · 捲動扇形展開 — Scroll Fan Out
+### 276 · 捲動扇形展開 — Scroll Fan Out
 
 疊在一起的卡片隨捲動展開成一把扇子
 
@@ -3592,7 +3762,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「海邊 山林 夜空 午後 城市」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/card/278-scroll-fan-out.md](examples/card/278-scroll-fan-out.md)
+- 完整範例 Example: [examples/card/276-scroll-fan-out.md](examples/card/276-scroll-fan-out.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3601,7 +3771,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 286 · 資訊面板滑上 — Card Info Slide Up
+### 284 · 資訊面板滑上 — Card Info Slide Up
 
 圖片卡片平常只露出標題，滑過時資訊面板從底部滑上來，圖片同時上移放大
 
@@ -3613,7 +3783,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「海邊 山林 夜空」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/286-card-info-slide-up.md](examples/card/286-card-info-slide-up.md)
+- 完整範例 Example: [examples/card/284-card-info-slide-up.md](examples/card/284-card-info-slide-up.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3622,7 +3792,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 289 · 全息閃卡 — Holographic Card
+### 287 · 全息閃卡 — Holographic Card
 
 收藏卡跟著游標立體傾斜，表面的炫彩箔光和反光跟著角度流動
 
@@ -3634,7 +3804,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: mix-blend-mode
 - 範例文字 Example text: 「HOLO」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/289-holographic-card.md](examples/card/289-holographic-card.md)
+- 完整範例 Example: [examples/card/287-holographic-card.md](examples/card/287-holographic-card.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3643,7 +3813,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 302 · 拖曳排序清單 — Drag to Reorder
+### 299 · 拖曳排序清單 — Drag to Reorder
 
 拖住某一列上下移動，其他列自動讓位，放開時彈回定位並更新編號
 
@@ -3655,7 +3825,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: Draggable
 - 範例文字 Example text: 「企劃 設計 開發 上線」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/302-drag-to-reorder.md](examples/card/302-drag-to-reorder.md)
+- 完整範例 Example: [examples/card/299-drag-to-reorder.md](examples/card/299-drag-to-reorder.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3664,7 +3834,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 304 · 多選卡片 — Selectable Cards
+### 300 · 多選卡片 — Selectable Cards
 
 點卡片選取時出現框線與打勾，底部彈出「已選 N 項」的操作列
 
@@ -3676,7 +3846,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「海邊 山林 夜空 午後」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/304-selectable-cards.md](examples/card/304-selectable-cards.md)
+- 完整範例 Example: [examples/card/300-selectable-cards.md](examples/card/300-selectable-cards.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3685,7 +3855,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 305 · 邊框聚光網格 — Border Spotlight Grid
+### 301 · 邊框聚光網格 — Border Spotlight Grid
 
 游標在卡片群之間移動時，靠近的卡片邊框和內部被一團光照亮
 
@@ -3697,7 +3867,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: radial-gradient
 - 範例文字 Example text: 「速度 安全 協作 整合 分析 支援」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/305-border-spotlight-grid.md](examples/card/305-border-spotlight-grid.md)
+- 完整範例 Example: [examples/card/301-border-spotlight-grid.md](examples/card/301-border-spotlight-grid.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3706,7 +3876,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 306 · 3D 環形輪播 — 3D Ring Carousel
+### 302 · 3D 環形輪播 — 3D Ring Carousel
 
 卡片圍成一圈在 3D 空間緩慢旋轉，可以用滑鼠左右拖轉
 
@@ -3718,7 +3888,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: GSAP 3D
 - 範例文字 Example text: 「海邊 山林 夜空 午後 城市 森林 湖畔 沙漠」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/306-3d-ring-carousel.md](examples/card/306-3d-ring-carousel.md)
+- 完整範例 Example: [examples/card/302-3d-ring-carousel.md](examples/card/302-3d-ring-carousel.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3727,7 +3897,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 307 · 翻牌配對遊戲 — Memory Match
+### 303 · 翻牌配對遊戲 — Memory Match
 
 點兩張卡片翻開，一樣就留下並彈一下，不一樣就翻回去
 
@@ -3739,7 +3909,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/307-memory-match.md](examples/card/307-memory-match.md)
+- 完整範例 Example: [examples/card/303-memory-match.md](examples/card/303-memory-match.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3748,7 +3918,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 308 · 數據儀表卡片 — Stat Cards
+### 304 · 數據儀表卡片 — Stat Cards
 
 三張數據卡片依序浮上來，數字累加、迷你折線圖畫出、成長率淡入
 
@@ -3760,7 +3930,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/308-stat-cards.md](examples/card/308-stat-cards.md)
+- 完整範例 Example: [examples/card/304-stat-cards.md](examples/card/304-stat-cards.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3769,7 +3939,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 309 · 翻頁書 — Page Flip Book
+### 305 · 翻頁書 — Page Flip Book
 
 點一下書頁就以書脊為軸立體翻到左邊，翻完再一起翻回第一頁
 
@@ -3781,7 +3951,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: GSAP 3D
 - 範例文字 Example text: 「序章 旅程 相遇 尾聲」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/309-page-flip-book.md](examples/card/309-page-flip-book.md)
+- 完整範例 Example: [examples/card/305-page-flip-book.md](examples/card/305-page-flip-book.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3790,7 +3960,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 310 · 照片堆展開 — Stack to Grid
+### 306 · 照片堆展開 — Stack to Grid
 
 一疊散亂的照片，點一下平滑排成整齊的網格，再點收回成一疊
 
@@ -3802,7 +3972,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: Flip
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/310-stack-to-grid.md](examples/card/310-stack-to-grid.md)
+- 完整範例 Example: [examples/card/306-stack-to-grid.md](examples/card/306-stack-to-grid.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3811,7 +3981,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 311 · 對折邀請卡 — Folding Card
+### 307 · 對折邀請卡 — Folding Card
 
 像實體卡片一樣，封面以左邊為軸立體打開，露出裡面的圖片和文字
 
@@ -3823,7 +3993,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 - 標籤 Tag: GSAP 3D
 - 範例文字 Example text: 「YOU ARE INVITED」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/card/311-folding-card.md](examples/card/311-folding-card.md)
+- 完整範例 Example: [examples/card/307-folding-card.md](examples/card/307-folding-card.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -3832,7 +4002,138 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 圖片・媒體 (media) — 21
+### 329 · 掛繩識別證 — Lanyard Badge
+
+掛在繩子上的識別證擺盪落下，可以抓住甩動，甩得快時會翻到背面
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 進場、拖曳手勢
+- 技術 Tech: Canvas
+- 情境 Uses: 標題・Hero、介面互動
+- 風格／關鍵字 Style: 掛繩 識別證 名牌 工作證 通行證 擺盪 繩子 物理 拖曳 甩動 翻面 Lanyard Badge ID Card Pass Rope Swing Physics Drag Verlet Canvas
+- 標籤 Tag: Canvas Verlet
+- 範例文字 Example text: 「HANNAH」（預覽底色：dark）
+- 收錄日期 Added: 2026-10-31
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/card/329-lanyard-badge.md](examples/card/329-lanyard-badge.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「掛繩識別證（Lanyard Badge）」動態效果：一張掛在繩子上的識別證，從畫面上方被甩進來、像鐘擺一樣擺盪後慢慢停在中央。證件正面有頭像、名字、「VISITOR PASS」與條碼，頂端有金屬夾與掛孔。訪客可以抓住證件拖曳、往旁邊甩，繩子會被拉直再鬆開，證件跟著擺盪；水平甩得越快，證件越會沿垂直軸轉動，轉過一半時看到背面（大字「PASS」）。沒有互動時偶爾被輕推一下。（Canvas 2D + Verlet：繩子是一串只抗拉伸的粒子，頂端固定；證件用上下兩個粒子決定擺動角度；翻面角度用水平速度驅動的彈簧，scaleX = cos(角度)）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 330 · 撕貼紙 — Sticker Peel
+
+游標靠近時貼紙最近的角跟著翻起、露出背面，點一下整張撕掉再啪地貼上新的
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 懸停・點擊、循環待機
+- 技術 Tech: GSAP
+- 情境 Uses: 強調重點、介面互動
+- 風格／關鍵字 Style: 貼紙 撕開 翻角 捲角 背膠 撕下 貼上 Sticker Peel Corner Curl Fold Flap Clip Path 互動 懸停 點擊
+- 標籤 Tag: clip-path
+- 範例文字 Example text: 「HELLO!」（預覽底色：cream）
+- 收錄日期 Added: 2026-10-31
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/card/330-sticker-peel.md](examples/card/330-sticker-peel.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「撕貼紙（Sticker Peel）」動態效果：一張有粗邊框的圓角貼紙，平常一個角微微翹起呼吸般起伏；游標移到貼紙上時，離游標最近的角會跟著游標翻起來，翻起的部分露出背膠面，摺線處有陰影與高光，翻起的部分在貼紙上投下影子；游標離開後角慢慢貼回去。點一下時整張貼紙從那個角撕下並往對角飛走，接著一張新樣式的貼紙從放大、透明的狀態「啪」地貼上並帶回彈與隨機小角度。（JS 幾何：摺線 = 角與游標連線的垂直平分線，用 clip-path polygon 切出剩下的貼紙，把被摺起的部分對摺線鏡射後畫成背面；GSAP 負責撕下與貼上的動畫）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 332 · 液態玻璃翻牌 — Liquid Glass Flip Card
+
+霧面玻璃卡片從游標進入的那一邊翻面，翻轉時光帶掃過、邊緣有稜鏡光，放開後帶彈性翻回
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 懸停・點擊、切換
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、強調重點
+- 風格／關鍵字 Style: 液態玻璃 毛玻璃 霧面 玻璃擬態 翻牌 翻面 3D 稜鏡 折射 光帶 Liquid Glass Glassmorphism Frosted Flip Card 3D Reveal Prism Refraction Hover Edge Aware
+- 標籤 Tag: 3D・Glass
+- 範例文字 Example text: 「Crafted with light」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-11
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/card/332-liquid-glass-flip-card.md](examples/card/332-liquid-glass-flip-card.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「液態玻璃翻牌（Liquid Glass Flip Card）」動態效果：放在風景背景上的一張直式霧面玻璃卡片：透過卡片看到的背景被模糊、略微放大，像隔著一片厚玻璃；卡片邊緣有一圈細細的稜鏡彩光，表面有柔和高光並跟著游標位置移動。正面左上是小標籤、右上是翻面圖示、下方是標題；背面是說明文字與按鈕。游標從卡片哪一邊進入，卡片就往那個方向 3D 翻面（從左右進入沿垂直軸翻、從上下進入沿水平軸翻），翻轉時一條斜向光帶掃過、稜鏡光跟著旋轉、底下的影子在翻到側面時變窄；游標在卡片上移動時卡片微微傾斜，離開後以帶彈性的動作翻回正面。觸控裝置改成點一下翻面。沒有互動時每隔幾秒從隨機方向自動翻一次。（GSAP：rotateX／rotateY 用 elastic.out 補間，依進入點相對卡片中心的 dx、dy 決定方向；玻璃不用 backdrop-filter，而是在卡片內放一份對齊位置的背景副本加 blur、saturate、scale 當透鏡，避免 3D 中失效；稜鏡邊框用 conic-gradient 加 mask-composite 只留外框）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 333 · 檔案抽屜推薦卡 — Card File Testimonials
+
+推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 進場、切換、懸停・點擊、拖曳手勢
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、強調重點
+- 風格／關鍵字 Style: 檔案抽屜 卡片櫃 索引卡 標籤 推薦語 客戶評價 見證 輪播 歸檔 抽出 拖曳 Card File Drawer Index Card Tabs Testimonial Review Carousel Archive Docket Drag to File Spring
+- 標籤 Tag: 抽屜・推薦語
+- 範例文字 Example text: 「十分鐘就開完」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-12
+- 參考來源 Source: [Framer Marketplace](https://framer.com/m/Docket-bUiXTw.js@Ng9fXttlL2B8cqH3aiFf)
+- 完整範例 Example: [examples/card/333-card-file-testimonials.md](examples/card/333-card-file-testimonials.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「檔案抽屜推薦卡（Card File Testimonials）」動態效果：一個木頭卡片抽屜，裡面插著一疊推薦語索引卡：每張卡上緣有一個小標籤（寫著推薦人名字與編號），標籤在左、中、右三個位置輪流錯開，所以插在抽屜裡時每張卡都看得到標籤；抽屜正面有金屬框名牌與把手，兩側有抽屜側板擋住卡片。目前選中的那張卡被抽出來停在抽屜上方，完整顯示編號、公司、星等、引言（重點詞加底色標記）、分隔線、頭像縮寫、姓名與職稱，並帶較深的陰影；其餘卡片依序插在抽屜裡，越後面的越低、越靠前。進場時抽屜先淡入上浮，卡片從下方依序彈入，最後選中的那張再抽出來。游標移到抽屜裡某張卡上，那張卡會往上探頭一點；點擊就換成那張抽出、原本那張插回抽屜。抽出的卡可以上下拖曳（有阻尼感），往下拖超過一段距離或甩得夠快就歸檔並換下一張，往上拖則換上一張，不夠就彈回原位。沒有互動時每隔幾秒自動換下一張，游標停在上面時暫停。（GSAP：每張卡用 translateY 補間，power3.out 約 0.8 秒、接近臨界阻尼的彈簧感；進場用 stagger 0.07 秒；抽出的卡 z-index 最高、抽屜正面與側板蓋在卡片上方遮住插在裡面的部分）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 334 · Bento 評價牆 — Bento Testimonial Wall
+
+評價卡片排成 Bento 格局，自動換頁時卡片變形換位，重點句被螢光筆劃過、數字跳動
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 切換、循環待機、懸停・點擊
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、強調重點、數字資訊
+- 風格／關鍵字 Style: Bento 便當盒 評價 推薦 見證 客戶回饋 社會證明 輪播 換頁 變形 螢光筆 數字 Testimonial Review Social Proof Bento Grid Carousel Layout Morph Highlight Counter
+- 標籤 Tag: Layout morph
+- 範例文字 Example text: 「合作過的人這樣說」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-12
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/card/334-bento-testimonial-wall.md](examples/card/334-bento-testimonial-wall.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「Bento 評價牆（Bento Testimonial Wall）」動態效果：客戶評價區塊：上方左邊是小標籤與標題，右邊是一排重疊的小頭像、平均分數（從 0 跳到 4.9）、星星與評價總數。下方是五張大小不一的 Bento 卡片，有引言卡（頭像、名字加認證勾、星等、引言、署名）、數據卡（大數字從 0 跳到目標值、說明）、照片卡（滿版照片、下方漸層壓暗、文字疊在照片上）。每張卡片的引言中有一段重點句，出現時像被螢光筆由左往右劃過。每隔幾秒自動換頁：所有卡片內容先依序往上淡出，接著五張卡片同時變形移動到新的 Bento 排版（例如上排兩張、下排三張 → 左邊一張高卡、右邊四張），底色也跟著換；新內容依序往上淡入、重點句再被劃一次。底部有頁碼、會拉長的指示點和左右箭頭可手動切換；游標移到卡片上時卡片微微浮起並有跟著游標的柔光，游標在區塊上時暫停自動換頁。（GSAP：卡片 absolute 定位，用 left／top／width／height 百分比補間做排版變形並稍微錯開；螢光筆是 mark 的 linear-gradient 背景，backgroundSize 0% → 100%；數字用物件補間 onUpdate 寫入）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 343 · 長按快速選單 — Long-press Quick Menu
+
+長按清單某一列，它先微微下壓再浮起放大，背景模糊變暗，旁邊彈出快速動作選單
+
+- 元件 Component: 卡片・群組 (`card`)
+- 時機 Timing: 懸停・點擊、切換
+- 技術 Tech: GSAP
+- 情境 Uses: App 介面、介面互動
+- 風格／關鍵字 Style: 長按 快速選單 情境選單 觸感觸控 右鍵選單 浮起 模糊背景 App 手勢 Long Press Context Menu Haptic Touch Quick Actions Peek Blur Backdrop Mobile Gesture
+- 標籤 Tag: App・長按
+- 範例文字 Example text: 「訊息」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-24
+- 完整範例 Example: [examples/card/343-long-press-quick-menu.md](examples/card/343-long-press-quick-menu.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「長按快速選單（Long-press Quick Menu）」動態效果：手機畫面中的訊息清單（頭像、名字、最後一則訊息、時間）。手指按住某一列時，那一列在約 0.45 秒內慢慢縮小到 0.96 倍，像被壓下去；時間到就以帶回彈的動作放大到 1.04 倍、變成白底圓角卡片並加上陰影浮起來，同時其他內容蓋上一層模糊加變暗的背景。浮起的那列下方（靠下面的列則改在上方）從靠近該列的角落彈出一個圓角快速動作選單（回覆、釘選、標為已讀、紅字的刪除，每項右側有線條圖示），選單從 0.3 倍放大到原尺寸並帶回彈，選項依序淡入。按下選項時該項短暫變深再收起；點模糊背景也會收起：選單縮小淡出、背景恢復、那一列縮回原位。按住不到 0.45 秒就放開則只是輕輕回彈。沒有互動時自動示範長按一列。（GSAP：按壓用 scale 0.96 power1.in；浮起 back.out(3)；選單 transform-origin 設在靠近該列的角落，back.out(1.5)；背景用 backdrop-filter blur 加半透明底）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+## 圖片・媒體 (media) — 24
 
 ### 105 · 3D 傾斜視差圖片 — Tilt Parallax Image
 
@@ -4044,7 +4345,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 262 · 框內微放大 — Hover Zoom in Frame
+### 260 · 框內微放大 — Hover Zoom in Frame
 
 滑過圖片時，圖片在固定的框內慢慢微放大，標題從底部浮上來
 
@@ -4056,7 +4357,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「海邊 山林 城市」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/262-hover-zoom-in-frame.md](examples/media/262-hover-zoom-in-frame.md)
+- 完整範例 Example: [examples/media/260-hover-zoom-in-frame.md](examples/media/260-hover-zoom-in-frame.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4065,7 +4366,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 263 · 滑過放大檢視 — Hover Zoom & Pan
+### 261 · 滑過放大檢視 — Hover Zoom & Pan
 
 滑過圖片時放大兩倍，放大的位置跟著游標移動，看商品細節
 
@@ -4077,7 +4378,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: transform-origin
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/263-hover-zoom-pan.md](examples/media/263-hover-zoom-pan.md)
+- 完整範例 Example: [examples/media/261-hover-zoom-pan.md](examples/media/261-hover-zoom-pan.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4086,7 +4387,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 264 · 低飽和喚醒 — Saturate on Hover
+### 262 · 低飽和喚醒 — Saturate on Hover
 
 圖片平常是低飽和、偏暗，滑過時恢復鮮豔並微微放大
 
@@ -4098,7 +4399,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS filter
 - 範例文字 Example text: 「春 夏 秋」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/264-saturate-on-hover.md](examples/media/264-saturate-on-hover.md)
+- 完整範例 Example: [examples/media/262-saturate-on-hover.md](examples/media/262-saturate-on-hover.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4107,7 +4408,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 265 · 商品圖切換 — Image Swap on Hover
+### 263 · 商品圖切換 — Image Swap on Hover
 
 電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換
 
@@ -4119,7 +4420,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「亞麻襯衫」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/265-image-swap-on-hover.md](examples/media/265-image-swap-on-hover.md)
+- 完整範例 Example: [examples/media/263-image-swap-on-hover.md](examples/media/263-image-swap-on-hover.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4128,7 +4429,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 266 · 滑過預覽影片 — Hover to Play Video
+### 264 · 滑過預覽影片 — Hover to Play Video
 
 影片縮圖平常靜止，滑過時播放鍵縮小消失、畫面開始播放、進度條前進
 
@@ -4140,7 +4441,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「旅行紀錄」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/266-hover-to-play-video.md](examples/media/266-hover-to-play-video.md)
+- 完整範例 Example: [examples/media/264-hover-to-play-video.md](examples/media/264-hover-to-play-video.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4149,7 +4450,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 267 · 點圖放大燈箱 — Lightbox Zoom
+### 265 · 點圖放大燈箱 — Lightbox Zoom
 
 點一下縮圖，它從原位置平滑放大到畫面中央，背景變暗；再點縮回
 
@@ -4161,7 +4462,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: Flip
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/267-lightbox-zoom.md](examples/media/267-lightbox-zoom.md)
+- 完整範例 Example: [examples/media/265-lightbox-zoom.md](examples/media/265-lightbox-zoom.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4170,7 +4471,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 268 · 縮圖列相簿 — Thumbnail Gallery
+### 266 · 縮圖列相簿 — Thumbnail Gallery
 
 點下方縮圖，大圖從側邊推入換張並微微縮回，指示條滑到目前縮圖
 
@@ -4182,7 +4483,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/268-thumbnail-gallery.md](examples/media/268-thumbnail-gallery.md)
+- 完整範例 Example: [examples/media/266-thumbnail-gallery.md](examples/media/266-thumbnail-gallery.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4191,7 +4492,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 269 · 切片轉場 — Slice Transition
+### 267 · 切片轉場 — Slice Transition
 
 圖片被切成直條，一條上一條下依序滑走，露出下一張
 
@@ -4203,7 +4504,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP stagger
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/269-slice-transition.md](examples/media/269-slice-transition.md)
+- 完整範例 Example: [examples/media/267-slice-transition.md](examples/media/267-slice-transition.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4212,7 +4513,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 270 · 拍立得洗牌 — Photo Stack Shuffle
+### 268 · 拍立得洗牌 — Photo Stack Shuffle
 
 一疊微歪的拍立得照片，點一下最上面那張被抽走、塞回最底下
 
@@ -4224,7 +4525,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/270-photo-stack-shuffle.md](examples/media/270-photo-stack-shuffle.md)
+- 完整範例 Example: [examples/media/268-photo-stack-shuffle.md](examples/media/268-photo-stack-shuffle.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4233,7 +4534,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 271 · 故障錯位圖片 — Glitch Image
+### 269 · 故障錯位圖片 — Glitch Image
 
 滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良
 
@@ -4245,7 +4546,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS clip-path
 - 範例文字 Example text: 「SIGNAL」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/271-glitch-image.md](examples/media/271-glitch-image.md)
+- 完整範例 Example: [examples/media/269-glitch-image.md](examples/media/269-glitch-image.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4254,7 +4555,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 275 · 捲動速度傾斜 — Scroll Velocity Skew
+### 273 · 捲動速度傾斜 — Scroll Velocity Skew
 
 圖片列表在快速捲動時跟著速度歪斜，停下來就回正
 
@@ -4266,12 +4567,76 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: getVelocity
 - 範例文字 Example text: 「山 海 城 林」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/media/275-scroll-velocity-skew.md](examples/media/275-scroll-velocity-skew.md)
+- 完整範例 Example: [examples/media/273-scroll-velocity-skew.md](examples/media/273-scroll-velocity-skew.md)
 
 **AI 提示詞（網站複製格式）:**
 
 ```text
 「捲動速度傾斜（Scroll Velocity Skew）」動態效果：一列可捲動的圖片卡片，平常排列整齊；當使用者快速捲動時，所有卡片依捲動速度沿垂直方向歪斜（skewY），捲得越快歪得越多，方向跟著捲動方向，最大約 12 度；捲動減速或停止時平滑回正，帶出慣性與速度感。（GSAP：ScrollTrigger.create 的 onUpdate 中取得 self.getVelocity()，換算成角度並 clamp，用 gsap.quickTo(元素, "skewY", {duration:.5, ease:"power3.out"}) 平滑設定）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 331 · 揉紙攤開 — Crumpled Paper Reveal
+
+一團揉皺的紙球旋轉著攤開成平整的海報，留下淡淡摺痕，再揉回去循環
+
+- 元件 Component: 圖片・媒體 (`media`)
+- 時機 Timing: 進場、循環待機
+- 技術 Tech: Canvas
+- 情境 Uses: 標題・Hero、轉場切換
+- 風格／關鍵字 Style: 揉紙 紙團 皺紙 攤開 展開 摺痕 海報 圖片揭示 Crumpled Paper Unfold Reveal Crease Wrinkle Mesh Texture Mapping Canvas 3D
+- 標籤 Tag: Canvas mesh
+- 範例文字 Example text: 「MEMORY」（預覽底色：dark）
+- 收錄日期 Added: 2026-10-31
+- 參考來源 Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- 完整範例 Example: [examples/media/331-crumpled-paper-reveal.md](examples/media/331-crumpled-paper-reveal.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「揉紙攤開（Crumpled Paper Reveal）」動態效果：一張圖片（或海報）一開始被揉成一團紙球，紙球邊旋轉邊從中心往外攤開，最後帶一點回彈變成平整的紙張，但表面仍留下淡淡的摺痕光影；停一下後又從邊緣開始揉回紙球，循環播放；點一下重新播放。紙球狀態能看到紙的背面與明暗起伏，底下的影子跟著從小團變成整張紙的大小。（Canvas 2D：圖片切成三角網格，每格用仿射變換 setTransform + clip 貼圖；每個頂點有揉皺位置、深度 z 與攤平位置，依進度內插並加旋轉；三角形依平均深度排序，依法線與光源方向疊加明暗，背面朝上時畫紙背色）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 338 · 黑膠唱盤 — Vinyl Turntable
+
+按下播放，唱片轉速慢慢加快、唱臂擺上唱片並隨進度往內移；暫停時唱片慢慢停下、唱臂回到臂架
+
+- 元件 Component: 圖片・媒體 (`media`)
+- 時機 Timing: 切換、循環待機
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 黑膠 唱片 唱盤 唱臂 音樂播放器 復古 擬物 旋轉 播放 暫停 Vinyl Record Turntable Tonearm Music Player Retro Skeuomorphic Spin Play Pause
+- 標籤 Tag: 音樂・播放
+- 範例文字 Example text: 「Side A」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/media/338-vinyl-turntable.md](examples/media/338-vinyl-turntable.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「黑膠唱盤（Vinyl Turntable）」動態效果：一台俯視角的復古唱盤：木紋機身左邊是轉盤與黑膠唱片（細密同心圓溝紋、中間圓形標籤印著曲名與 33⅓ RPM），右上是金屬唱臂（後端配重、轉軸、前端唱頭），右側是 NOW PLAYING 小字、播放時間、四根跳動的等化器長條與進度條，右下是圓形播放鍵。按下播放（或點唱片）：唱片轉速從 0 慢慢加速到一圈約 1.8 秒，唱臂從臂架擺到唱片外圈，之後隨播放進度慢慢往內圈移動，時間與進度條跟著前進、等化器開始跳動，播放鍵變成暫停圖示。按下暫停：唱片慢慢減速停下、唱臂擺回臂架、等化器停住。唱片上的反光固定不動，所以轉動時看得出溝紋在走。沒有互動時自動播放幾秒、暫停一下再繼續。（GSAP：唱片用 rotation +=360 repeat −1 的補間，補間 timeScale 0 ↔ 1 做加速與減速；唱臂以轉軸為原點 rotation 擺動，播放中依進度在兩個角度間內移）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 344 · 下滑關閉全螢幕檢視 — Swipe Down to Dismiss
+
+點縮圖放大成全螢幕，往下拖時照片跟著手指縮小、背景變透明，拖夠遠就飛回原本的縮圖位置
+
+- 元件 Component: 圖片・媒體 (`media`)
+- 時機 Timing: 拖曳手勢、切換
+- 技術 Tech: GSAP
+- 情境 Uses: App 介面、介面互動
+- 風格／關鍵字 Style: 下滑關閉 全螢幕檢視 相片檢視 燈箱 拖曳 手勢 縮圖展開 飛回 共用元素 Swipe to Dismiss Drag Down Close Fullscreen Viewer Lightbox Photo Gesture Shared Element
+- 標籤 Tag: App・下滑關閉
+- 範例文字 Example text: 「相簿」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-24
+- 完整範例 Example: [examples/media/344-swipe-down-to-dismiss.md](examples/media/344-swipe-down-to-dismiss.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「下滑關閉全螢幕檢視（Swipe Down to Dismiss）」動態效果：手機的相簿畫面，三欄正方形縮圖。點一張縮圖：它從原本的位置和大小平滑放大成全螢幕寬的照片（垂直置中），圓角變直角，背景同時變成全黑，下方出現小把手與「向下拖曳關閉」提示。手指按住照片往下拖：照片跟著手指移動（也能左右偏移），拖得越遠縮得越小（最小約 0.6 倍），黑色背景也越來越透明、露出底下的相簿；往上拖則有很強的阻力。放開時如果拖超過畫面高度約 15% 或往下甩得夠快，照片就從目前的位置與大小飛回原本那張縮圖的位置並變回小圓角、背景淡出；不夠遠則帶回彈回到全螢幕原位、背景恢復全黑。沒有互動時自動示範：打開一張、往下拖、關閉。（GSAP：開啟與關閉都是把照片的 left、top、width、height 從縮圖的位置補間到目標位置；拖曳中用 x、y、scale 跟手，關閉前先把當下畫面上的位置換算回 left、top、width、height 再補間）
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
@@ -4739,7 +5104,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 273 · 捲動旋轉立方體 — Scroll Rotating Cube
+### 271 · 捲動旋轉立方體 — Scroll Rotating Cube
 
 一個 3D 立方體隨捲動旋轉，每一面寫著不同的關鍵字
 
@@ -4751,7 +5116,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「設計 開發 動態 品牌 策略 測試」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/shape/273-scroll-rotating-cube.md](examples/shape/273-scroll-rotating-cube.md)
+- 完整範例 Example: [examples/shape/271-scroll-rotating-cube.md](examples/shape/271-scroll-rotating-cube.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4760,7 +5125,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 277 · 捲動形狀變形 — Scroll Shape Morph
+### 275 · 捲動形狀變形 — Scroll Shape Morph
 
 一個圖形隨捲動依序變形成星星、愛心、方塊，邊變邊轉
 
@@ -4772,7 +5137,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: MorphSVG
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/shape/277-scroll-shape-morph.md](examples/shape/277-scroll-shape-morph.md)
+- 完整範例 Example: [examples/shape/275-scroll-shape-morph.md](examples/shape/275-scroll-shape-morph.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4781,7 +5146,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 285 · 圖示微動畫 — Icon Micro-animations
+### 283 · 圖示微動畫 — Icon Micro-animations
 
 滑過圖示時各自做出符合意思的小動作：鈴鐺搖、愛心跳、齒輪轉、垃圾桶掀蓋
 
@@ -4793,7 +5158,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS keyframes
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/shape/285-icon-micro-animations.md](examples/shape/285-icon-micro-animations.md)
+- 完整範例 Example: [examples/shape/283-icon-micro-animations.md](examples/shape/283-icon-micro-animations.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4802,7 +5167,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 322 · 地圖路線導航 — Map Route
+### 318 · 地圖路線導航 — Map Route
 
 地圖上的地標針依序落下，路線從起點畫到終點，小圓點沿路線前進
 
@@ -4814,7 +5179,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: MotionPath
 - 範例文字 Example text: 「台北 台中 高雄」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/322-map-route.md](examples/shape/322-map-route.md)
+- 完整範例 Example: [examples/shape/318-map-route.md](examples/shape/318-map-route.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4823,7 +5188,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 323 · 即時時鐘 — Analog Clock
+### 319 · 即時時鐘 — Analog Clock
 
 顯示現在時間的指針時鐘，秒針每秒跳一格並帶一點回彈
 
@@ -4835,7 +5200,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS rAF
 - 範例文字 Example text: 「現在時間」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/323-analog-clock.md](examples/shape/323-analog-clock.md)
+- 完整範例 Example: [examples/shape/319-analog-clock.md](examples/shape/319-analog-clock.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4844,7 +5209,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 324 · 天氣圖示動畫 — Animated Weather Icons
+### 320 · 天氣圖示動畫 — Animated Weather Icons
 
 晴天太陽緩轉、雲朵飄動、雨滴落下、閃電閃一下
 
@@ -4856,7 +5221,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS keyframes
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/324-animated-weather-icons.md](examples/shape/324-animated-weather-icons.md)
+- 完整範例 Example: [examples/shape/320-animated-weather-icons.md](examples/shape/320-animated-weather-icons.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4865,7 +5230,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 325 · 選取框螞蟻線 — Marching Ants Selection
+### 321 · 選取框螞蟻線 — Marching Ants Selection
 
 虛線選取框的線條持續流動，四角有控制點，框的大小改變時尺寸數字即時更新
 
@@ -4877,7 +5242,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: stroke-dashoffset
 - 範例文字 Example text: 「設計工具」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/325-marching-ants-selection.md](examples/shape/325-marching-ants-selection.md)
+- 完整範例 Example: [examples/shape/321-marching-ants-selection.md](examples/shape/321-marching-ants-selection.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4886,7 +5251,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 326 · 有機流動色塊 — Organic Blob
+### 322 · 有機流動色塊 — Organic Blob
 
 一團不規則的柔軟色塊持續緩慢變形，後面還有一層淡淡的影子
 
@@ -4898,7 +5263,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS + SVG
 - 範例文字 Example text: 「Blob」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/326-organic-blob.md](examples/shape/326-organic-blob.md)
+- 完整範例 Example: [examples/shape/322-organic-blob.md](examples/shape/322-organic-blob.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4907,7 +5272,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 327 · 成就徽章解鎖 — Badge Unlock
+### 323 · 成就徽章解鎖 — Badge Unlock
 
 六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射
 
@@ -4919,7 +5284,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: DrawSVG
 - 範例文字 Example text: 「連續登入 7 天」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/327-badge-unlock.md](examples/shape/327-badge-unlock.md)
+- 完整範例 Example: [examples/shape/323-badge-unlock.md](examples/shape/323-badge-unlock.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4928,7 +5293,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 328 · 心電圖線條 — ECG Heartbeat Line
+### 324 · 心電圖線條 — ECG Heartbeat Line
 
 心電圖的波形由左往右畫出，發光的游標點沿線前進，旁邊心跳數字跳動
 
@@ -4940,7 +5305,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: DrawSVG
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/328-ecg-heartbeat-line.md](examples/shape/328-ecg-heartbeat-line.md)
+- 完整範例 Example: [examples/shape/324-ecg-heartbeat-line.md](examples/shape/324-ecg-heartbeat-line.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4949,7 +5314,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 329 · 樹枝生長 — Growing Plant
+### 325 · 樹枝生長 — Growing Plant
 
 樹幹先長出來，再分出枝條，最後葉子一片片冒出
 
@@ -4961,7 +5326,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: DrawSVG
 - 範例文字 Example text: 「慢慢長大」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/329-growing-plant.md](examples/shape/329-growing-plant.md)
+- 完整範例 Example: [examples/shape/325-growing-plant.md](examples/shape/325-growing-plant.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4970,7 +5335,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 330 · 齒輪連動 — Gear Train
+### 326 · 齒輪連動 — Gear Train
 
 三個大小不同的齒輪咬合在一起，依齒數比例以不同速度互相帶動
 
@@ -4982,7 +5347,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「系統運作中」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/330-gear-train.md](examples/shape/330-gear-train.md)
+- 完整範例 Example: [examples/shape/326-gear-train.md](examples/shape/326-gear-train.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -4991,7 +5356,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 331 · 指紋掃描解鎖 — Fingerprint Scan
+### 327 · 指紋掃描解鎖 — Fingerprint Scan
 
 指紋紋路一圈圈畫出，掃描光條上下掃過，成功後外框發光並打勾
 
@@ -5003,7 +5368,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: DrawSVG
 - 範例文字 Example text: 「驗證成功」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/shape/331-fingerprint-scan.md](examples/shape/331-fingerprint-scan.md)
+- 完整範例 Example: [examples/shape/327-fingerprint-scan.md](examples/shape/327-fingerprint-scan.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5024,7 +5389,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 情境 Uses: 背景裝飾
 - 風格／關鍵字 Style: 流動背景
 - 標籤 Tag: 奇幻・背景
-- 範例文字 Example text: 「あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ」（預覽底色：cream，固定文字）
+- 範例文字 Example text: 「天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜」（預覽底色：cream，固定文字）
 - 收錄日期 Added: 2026-10-15
 - 完整範例 Example: [examples/bg/011-letter-rain.md](examples/bg/011-letter-rain.md)
 
@@ -5644,7 +6009,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 226 · 同心圓擴散 — Pulse Rings
+### 225 · 同心圓擴散 — Pulse Rings
 
 中心點規律脈動，一圈圈圓環向外擴散後淡出
 
@@ -5656,7 +6021,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS keyframes
 - 範例文字 Example text: 「Live」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/226-pulse-rings.md](examples/bg/226-pulse-rings.md)
+- 完整範例 Example: [examples/bg/225-pulse-rings.md](examples/bg/225-pulse-rings.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5665,7 +6030,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 227 · 旋轉光芒 — Sunburst Rays
+### 226 · 旋轉光芒 — Sunburst Rays
 
 放射狀光芒在標題後方緩緩旋轉，中心最亮往外淡出
 
@@ -5677,7 +6042,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: conic-gradient
 - 範例文字 Example text: 「WINNER」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/227-sunburst-rays.md](examples/bg/227-sunburst-rays.md)
+- 完整範例 Example: [examples/bg/226-sunburst-rays.md](examples/bg/226-sunburst-rays.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5686,7 +6051,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 228 · 閃爍星空 — Twinkling Sky
+### 227 · 閃爍星空 — Twinkling Sky
 
 滿天星星各自閃爍，偶爾劃過一道流星，游標移動時星空微微視差
 
@@ -5698,7 +6063,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: Canvas 2D
 - 範例文字 Example text: 「晚安」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/228-twinkling-sky.md](examples/bg/228-twinkling-sky.md)
+- 完整範例 Example: [examples/bg/227-twinkling-sky.md](examples/bg/227-twinkling-sky.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5707,7 +6072,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 229 · 景深視差圖層 — Depth Parallax
+### 228 · 景深視差圖層 — Depth Parallax
 
 前中後三層圖形依距離不同幅度跟著游標反向移動，產生立體感
 
@@ -5719,7 +6084,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS parallax
 - 範例文字 Example text: 「Depth」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/229-depth-parallax.md](examples/bg/229-depth-parallax.md)
+- 完整範例 Example: [examples/bg/228-depth-parallax.md](examples/bg/228-depth-parallax.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5728,7 +6093,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 230 · 起伏線條 — Wavy Lines
+### 229 · 起伏線條 — Wavy Lines
 
 一整片細線像布料般起伏，游標經過的地方被輕輕拱起
 
@@ -5740,7 +6105,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: Canvas 2D
 - 範例文字 Example text: 「Flow」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/230-wavy-lines.md](examples/bg/230-wavy-lines.md)
+- 完整範例 Example: [examples/bg/229-wavy-lines.md](examples/bg/229-wavy-lines.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5749,7 +6114,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 231 · 漂浮幾何 — Floating Shapes
+### 230 · 漂浮幾何 — Floating Shapes
 
 圓形、方塊、三角形、圓環等幾何圖形在背景隨機緩慢漂浮旋轉
 
@@ -5761,7 +6126,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: repeatRefresh
 - 範例文字 Example text: 「Shapes」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/bg/231-floating-shapes.md](examples/bg/231-floating-shapes.md)
+- 完整範例 Example: [examples/bg/230-floating-shapes.md](examples/bg/230-floating-shapes.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -5770,7 +6135,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 版面・頁面 (layout) — 37
+## 版面・頁面 (layout) — 40
 
 ### 092 · 捲動揭示 — Scroll Reveal
 
@@ -6297,7 +6662,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 281 · 對開門轉場 — Split Doors Reveal
+### 279 · 對開門轉場 — Split Doors Reveal
 
 整個畫面從中間切開成左右兩扇門，隨捲動往兩側拉開，露出下一段
 
@@ -6309,7 +6674,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: ScrollTrigger
 - 範例文字 Example text: 「歡迎光臨」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/layout/281-split-doors-reveal.md](examples/layout/281-split-doors-reveal.md)
+- 完整範例 Example: [examples/layout/279-split-doors-reveal.md](examples/layout/279-split-doors-reveal.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6318,7 +6683,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 284 · 清單列滑入填滿 — List Row Fill
+### 282 · 清單列滑入填滿 — List Row Fill
 
 滑過清單某一列時，底色從左邊刷進來，文字往右讓位、箭頭滑出
 
@@ -6330,7 +6695,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS hover
 - 範例文字 Example text: 「品牌識別 網站設計 動態影像 包裝設計」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-20
-- 完整範例 Example: [examples/layout/284-list-row-fill.md](examples/layout/284-list-row-fill.md)
+- 完整範例 Example: [examples/layout/282-list-row-fill.md](examples/layout/282-list-row-fill.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6339,7 +6704,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 312 · 頂部載入進度條 — Top Loading Bar
+### 308 · 頂部載入進度條 — Top Loading Bar
 
 換頁時頁面頂端一條細線快速跑到一半、慢慢爬，載完衝到底消失，內容再依序浮現
 
@@ -6351,7 +6716,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「文章標題」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/312-top-loading-bar.md](examples/layout/312-top-loading-bar.md)
+- 完整範例 Example: [examples/layout/308-top-loading-bar.md](examples/layout/308-top-loading-bar.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6360,7 +6725,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 313 · 步驟進度條 — Step Progress
+### 309 · 步驟進度條 — Step Progress
 
 多步驟表單上方的步驟圓點，完成的打勾、目前這步放大，連接線跟著填滿
 
@@ -6372,7 +6737,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「帳號 資料 付款 完成」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/313-step-progress.md](examples/layout/313-step-progress.md)
+- 完整範例 Example: [examples/layout/309-step-progress.md](examples/layout/309-step-progress.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6381,7 +6746,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 314 · 大型下拉選單 — Mega Menu
+### 310 · 大型下拉選單 — Mega Menu
 
 滑過導覽列項目時，下方展開一大塊多欄選單，各欄依序滑入
 
@@ -6393,7 +6758,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「品牌設計 網站開發 動態影像 社群經營 案例分享 設計指南」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/314-mega-menu.md](examples/layout/314-mega-menu.md)
+- 完整範例 Example: [examples/layout/310-mega-menu.md](examples/layout/310-mega-menu.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6402,7 +6767,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 315 · 推入換頁 — Push Navigation
+### 311 · 推入換頁 — Push Navigation
 
 點清單項目，新頁面從右邊推進來、舊頁面往左退並變暗；按返回則反向
 
@@ -6414,7 +6779,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「設定 通知 隱私 關於」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/315-push-navigation.md](examples/layout/315-push-navigation.md)
+- 完整範例 Example: [examples/layout/311-push-navigation.md](examples/layout/311-push-navigation.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6423,7 +6788,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 316 · 空狀態插畫 — Empty State
+### 312 · 空狀態插畫 — Empty State
 
 沒有搜尋結果時，空箱子彈跳落下、蓋子掀開冒出問號，文字與按鈕依序出現
 
@@ -6435,7 +6800,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「找不到相關效果」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/316-empty-state.md](examples/layout/316-empty-state.md)
+- 完整範例 Example: [examples/layout/312-empty-state.md](examples/layout/312-empty-state.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6444,7 +6809,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 317 · Cookie 同意橫幅 — Cookie Banner
+### 313 · Cookie 同意橫幅 — Cookie Banner
 
 底部彈出 Cookie 同意卡片，餅乾圖示晃一下；按下按鈕後縮回滑走
 
@@ -6456,7 +6821,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「這個網站使用 Cookie」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/317-cookie-banner.md](examples/layout/317-cookie-banner.md)
+- 完整範例 Example: [examples/layout/313-cookie-banner.md](examples/layout/313-cookie-banner.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6465,7 +6830,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 318 · 浮動按鈕展開選單 — Speed Dial FAB
+### 314 · 浮動按鈕展開選單 — Speed Dial FAB
 
 右下角的「+」按鈕點開時轉成「×」，上方依序彈出幾個小動作按鈕和標籤
 
@@ -6477,7 +6842,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/318-speed-dial-fab.md](examples/layout/318-speed-dial-fab.md)
+- 完整範例 Example: [examples/layout/314-speed-dial-fab.md](examples/layout/314-speed-dial-fab.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6486,7 +6851,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 319 · 無限捲動載入 — Infinite Scroll
+### 315 · 無限捲動載入 — Infinite Scroll
 
 捲到底時出現轉圈的「載入更多」，新內容接著一張張浮上來
 
@@ -6498,7 +6863,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/319-infinite-scroll.md](examples/layout/319-infinite-scroll.md)
+- 完整範例 Example: [examples/layout/315-infinite-scroll.md](examples/layout/315-infinite-scroll.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6507,7 +6872,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 320 · 側欄收合 — Collapsible Sidebar
+### 316 · 側欄收合 — Collapsible Sidebar
 
 後台側邊欄按一下收成只剩圖示，文字淡出，主內容區同步變寬
 
@@ -6519,7 +6884,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: CSS transition
 - 範例文字 Example text: 「首頁 報表 訊息 設定」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/320-collapsible-sidebar.md](examples/layout/320-collapsible-sidebar.md)
+- 完整範例 Example: [examples/layout/316-collapsible-sidebar.md](examples/layout/316-collapsible-sidebar.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6528,7 +6893,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 321 · 指令面板 — Command Palette
+### 317 · 指令面板 — Command Palette
 
 按 ⌘K 跳出搜尋面板，邊打字邊篩選指令，選中的那項亮起、按 Enter 執行
 
@@ -6540,12 +6905,75 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP timeline
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-21
-- 完整範例 Example: [examples/layout/321-command-palette.md](examples/layout/321-command-palette.md)
+- 完整範例 Example: [examples/layout/317-command-palette.md](examples/layout/317-command-palette.md)
 
 **AI 提示詞（網站複製格式）:**
 
 ```text
 「指令面板（Command Palette）」動態效果：類似 ⌘K 的指令面板：按下快捷鍵時，背景模糊變暗，畫面上方中央彈出一個搜尋面板（從略小略高處放大出現），輸入框有閃爍游標，下方列出所有指令；使用者邊打字，清單即時篩選只留下符合的項目，第一個符合項目以強調底色亮起並顯示 ↵ 提示；按 Enter 時該項閃一下並關閉面板。（JS：keydown 監聽 Meta/Ctrl + K 開啟；input 事件篩選清單；CSS 面板 opacity + scale(.95) → 1 過渡、背景 backdrop-filter:blur）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 340 · 百葉簾選單 — Blinds Menu
+
+點漢堡後幾條直條依序往下蓋住頁面，選單大字再從遮罩裡往上滑出；關閉時反向收起
+
+- 元件 Component: 版面・頁面 (`layout`)
+- 時機 Timing: 切換
+- 技術 Tech: GSAP
+- 情境 Uses: 轉場切換、介面互動
+- 風格／關鍵字 Style: 漢堡選單 全螢幕選單 百葉簾 直條 遮罩 轉場 大字選單 導覽 Hamburger Fullscreen Menu Blinds Stripes Staggered Overlay Reveal Navigation
+- 標籤 Tag: 漢堡・百葉簾
+- 範例文字 Example text: 「作品 關於 服務 聯絡」（預覽底色：dark）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/layout/340-blinds-menu.md](examples/layout/340-blinds-menu.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「百葉簾選單（Blinds Menu）」動態效果：網站頁面右上角的漢堡選單按鈕：點擊後五條等寬的直條由左到右依序（間隔約 0.06 秒）從上往下伸長，蓋滿整個頁面，每條直條的深淺略有不同；直條快蓋滿時，大字選單項目（前面帶小編號）由上到下依序從各自的遮罩裡往上滑出。漢堡的三條線同時變成叉叉，線條與 Logo 改成深色以便在新底色上看得清楚。游標移到選單項目上時文字往右移一點、右邊滑出箭頭。再點一次關閉：選單文字依序往上滑出遮罩，接著直條由右到左依序往上收回，露出原本的頁面。沒有互動時自動開關示範。（GSAP：直條 scaleY 0→1、transform-origin 頂端、stagger 0.06、power3.inOut；文字包在 overflow:hidden 的容器裡做 yPercent 110→0）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 341 · 膠囊導覽變形 — Morphing Pill Nav
+
+頂端的膠囊導覽列按下漢堡後，像動態島一樣撐開成選單面板，連結依序浮現，背景變暗
+
+- 元件 Component: 版面・頁面 (`layout`)
+- 時機 Timing: 切換
+- 技術 Tech: GSAP
+- 情境 Uses: 介面互動、App 介面
+- 風格／關鍵字 Style: 漢堡選單 膠囊導覽 浮動導覽列 動態島 變形 展開 選單面板 Hamburger Pill Navbar Floating Nav Dynamic Island Morph Expand Menu Panel
+- 標籤 Tag: 漢堡・膠囊
+- 範例文字 Example text: 「Studio」（預覽底色：cream）
+- 收錄日期 Added: 2026-11-23
+- 完整範例 Example: [examples/layout/341-morphing-pill-nav.md](examples/layout/341-morphing-pill-nav.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「膠囊導覽變形（Morphing Pill Nav）」動態效果：頁面上方中央浮著一條深色的膠囊導覽列：左邊一顆強調色圓點加品牌名稱，右邊一顆圓形的兩條線漢堡按鈕。按下漢堡：膠囊先微微縮小蓄力，接著寬度與高度同時撐開成一塊圓角選單面板（圓角半徑維持不變，像動態島一樣變形），背後頁面蓋上一層半透明暗色；面板裡的四個大字連結（每列右側有 ↗、列與列間有細分隔線）與底部的強調色行動按鈕、社群小圓點依序由下往上淡入。兩條線同時轉成叉叉。游標移到連結上時文字往右移、箭頭往右上跳一下。再按一次（或點暗色背景）：內容由下往上依序淡出，面板收回成膠囊、暗色背景淡出。沒有互動時自動開關示範。（GSAP：timeline 先 scale 0.95 約 0.12 秒，再同時補間 width、height，expo.out 約 0.75 秒；面板內容固定用展開後的寬度排版，變形中不會換行跳動）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 347 · 圖示抖動編輯模式 — Jiggle Edit Mode
+
+長按 App 圖示進入編輯，所有圖示開始抖動並出現刪除鈕，可以拖曳換位置、其他圖示自動讓位
+
+- 元件 Component: 版面・頁面 (`layout`)
+- 時機 Timing: 拖曳手勢、懸停・點擊、切換
+- 技術 Tech: GSAP
+- 情境 Uses: App 介面、介面互動
+- 風格／關鍵字 Style: 抖動 編輯模式 主畫面 App 圖示 長按 拖曳排序 刪除 讓位 iOS Jiggle Mode Wiggle Edit Home Screen App Icons Long Press Drag Reorder Delete
+- 標籤 Tag: App・編輯
+- 範例文字 Example text: 「主畫面」（預覽底色：dark，固定文字）
+- 收錄日期 Added: 2026-11-24
+- 完整範例 Example: [examples/layout/347-jiggle-edit-mode.md](examples/layout/347-jiggle-edit-mode.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「圖示抖動編輯模式（Jiggle Edit Mode）」動態效果：手機主畫面上 4×3 排的 App 圖示（圓角方塊加名稱）。長按任一圖示約 0.5 秒（按住時圖示微微縮小）就進入編輯模式：所有圖示開始左右小幅抖動（約 ±2°、0.26 秒一輪，相鄰圖示方向相反、起始時間錯開），每個圖示左上角彈出一顆「−」刪除鈕，右上角出現「完成」按鈕。編輯中按住圖示可以拖曳：被拖的圖示停止抖動、放大到 1.15 倍並跟著手指；手指移到哪一格，它就插到那個位置，其他圖示平滑移動讓位；放開後落到所在的格子。點「−」時該圖示縮小消失，後面的圖示依序往前補位。按「完成」或點空白處結束編輯，抖動停止、刪除鈕縮回。沒有互動時自動示範：長按 → 抖動 → 拖曳換位 → 刪除一個 → 完成（示範刪掉的圖示會再彈回來）。（CSS：抖動用 keyframes rotate，奇數圖示 animation-direction:reverse、隨機負的 animation-delay；GSAP：每個圖示用 left、top 百分比放在第 i 格，順序陣列改變時補間到新位置）
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
@@ -6698,7 +7126,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 252 · 反色混合游標 — Blend Difference Cursor
+### 251 · 反色混合游標 — Blend Difference Cursor
 
 一顆圓形游標，經過文字時放大，重疊的地方顏色反轉
 
@@ -6710,7 +7138,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: mix-blend-mode
 - 範例文字 Example text: 「INVERT」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/252-blend-difference-cursor.md](examples/cursor/252-blend-difference-cursor.md)
+- 完整範例 Example: [examples/cursor/251-blend-difference-cursor.md](examples/cursor/251-blend-difference-cursor.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6719,7 +7147,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 253 · 黏性游標 — Sticky Cursor
+### 252 · 黏性游標 — Sticky Cursor
 
 游標靠近按鈕時被吸附，變形包住整顆按鈕，按鈕也被輕輕拉動
 
@@ -6731,7 +7159,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP
 - 範例文字 Example text: 「作品 關於 聯絡」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/253-sticky-cursor.md](examples/cursor/253-sticky-cursor.md)
+- 完整範例 Example: [examples/cursor/252-sticky-cursor.md](examples/cursor/252-sticky-cursor.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6740,7 +7168,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 254 · 速度拉伸游標 — Velocity Stretch Cursor
+### 253 · 速度拉伸游標 — Velocity Stretch Cursor
 
 圓形游標依移動速度沿著方向拉長，停下來時恢復圓形
 
@@ -6752,7 +7180,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS rAF
 - 範例文字 Example text: 「Stretch」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/254-velocity-stretch-cursor.md](examples/cursor/254-velocity-stretch-cursor.md)
+- 完整範例 Example: [examples/cursor/253-velocity-stretch-cursor.md](examples/cursor/253-velocity-stretch-cursor.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6761,7 +7189,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 255 · 情境標籤游標 — Contextual Cursor
+### 254 · 情境標籤游標 — Contextual Cursor
 
 游標移到不同內容上，變成對應動作的大圓圈加文字，例如播放、查看、拖曳
 
@@ -6773,7 +7201,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/255-contextual-cursor.md](examples/cursor/255-contextual-cursor.md)
+- 完整範例 Example: [examples/cursor/254-contextual-cursor.md](examples/cursor/254-contextual-cursor.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6782,7 +7210,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 256 · 十字準星座標 — Crosshair Cursor
+### 255 · 十字準星座標 — Crosshair Cursor
 
 橫豎兩條細線跟著游標，旁邊即時顯示座標數字
 
@@ -6794,7 +7222,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「Precision」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/256-crosshair-cursor.md](examples/cursor/256-crosshair-cursor.md)
+- 完整範例 Example: [examples/cursor/255-crosshair-cursor.md](examples/cursor/255-crosshair-cursor.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6803,7 +7231,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 257 · 眼睛跟隨 — Following Eyes
+### 256 · 眼睛跟隨 — Following Eyes
 
 一對大眼睛的眼珠一直盯著游標轉，偶爾眨眼
 
@@ -6815,7 +7243,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS atan2
 - 範例文字 Example text: 「」（預覽底色：dark，固定文字）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/257-following-eyes.md](examples/cursor/257-following-eyes.md)
+- 完整範例 Example: [examples/cursor/256-following-eyes.md](examples/cursor/256-following-eyes.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6824,7 +7252,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 258 · 放大鏡游標 — Magnifier Lens
+### 257 · 放大鏡游標 — Magnifier Lens
 
 游標變成圓形放大鏡，鏡片裡的內容放大顯示
 
@@ -6836,7 +7264,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: JS + CSS
 - 範例文字 Example text: 「放大檢視」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/258-magnifier-lens.md](examples/cursor/258-magnifier-lens.md)
+- 完整範例 Example: [examples/cursor/257-magnifier-lens.md](examples/cursor/257-magnifier-lens.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6845,7 +7273,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 260 · 黏液拖尾 — Gooey Trail
+### 258 · 黏液拖尾 — Gooey Trail
 
 一串圓球跟著游標，彼此像黏液一樣融合拉絲
 
@@ -6857,7 +7285,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: SVG goo filter
 - 範例文字 Example text: 「Gooey」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/260-gooey-trail.md](examples/cursor/260-gooey-trail.md)
+- 完整範例 Example: [examples/cursor/258-gooey-trail.md](examples/cursor/258-gooey-trail.md)
 
 **AI 提示詞（網站複製格式）:**
 
@@ -6866,7 +7294,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-### 261 · 點擊噴出小物 — Click Confetti Pop
+### 259 · 點擊噴出小物 — Click Confetti Pop
 
 在畫面任何地方點擊，就從那裡噴出愛心星星等小圖案再落下
 
@@ -6878,7 +7306,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 - 標籤 Tag: GSAP keyframes
 - 範例文字 Example text: 「Click!」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-19
-- 完整範例 Example: [examples/cursor/261-click-confetti-pop.md](examples/cursor/261-click-confetti-pop.md)
+- 完整範例 Example: [examples/cursor/259-click-confetti-pop.md](examples/cursor/259-click-confetti-pop.md)
 
 **AI 提示詞（網站複製格式）:**
 

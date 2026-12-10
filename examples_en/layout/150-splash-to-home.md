@@ -1,26 +1,26 @@
 # 150 · Splash to Home — 啟動頁轉場
 
-The launch logo pops out and breathes, then zooms through the screen into the home page
+A launch logo pops and breathes, then zooms through into the home screen
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance
+- Component: Layout & page (`layout`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: App Interface, Transitions, Logo · Brand
-- Style / keywords: Splash Screen Opening splash Loading Logo Home Transition Launch Screen Intro Zoom Through App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, Transition, Logo & brand
+- Style / keywords: 啟動頁 開場 splash 載入 Logo 首頁 轉場 Launch Screen Intro Zoom Through App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Splash
 - Example text: "M" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Splash to Home (啟動頁轉場)" motion effect: When the app opens, the logo in the center of the screen pops out from small (back.out) and breathes gently once; then the logo accelerates and zooms until it fills the whole screen and fades out, as if passing through the logo into the app, while the home content underneath (hero card, list) fades in and rises in sequence from top to bottom. The whole sequence is about 2 seconds, ending on the home screen. (GSAP: timeline: logo scale 0.6→1 → yoyo 1.06 → scale 14 (power3.in) + the splash layer opacity 0 → home elements stagger fromTo y:10 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Splash to Home" motion effect: When the app opens, the logo in the middle pops up from small (back.out) and breathes once; then it accelerates and scales up to fill the whole screen while fading, as if passing through the logo into the app, while the home content underneath (hero card, list) fades and rises in from top to bottom. About 2 s in total, ending on the home screen. (GSAP: timeline: logo scale 0.6→1 → yoyo 1.06 → scale 14 (power3.in) + splash layer opacity 0 → home elements stagger fromTo y:10 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx150">`, preview text "M". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Splash to Home".
+Preview stage: `<div class="stage dark fx150">`, preview text "M". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Splash to Home".
 
 ### JavaScript — `FX[150]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx150` rules from `site/fx.css`
 
-_No dedicated `.fx150` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx150` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #150
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #150

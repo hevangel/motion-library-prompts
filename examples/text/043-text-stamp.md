@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx43">`, preview text 「確定」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「印章」.
+Preview stage: `<div class="stage cream fx43">`, preview text 「確定」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「印章」。
 
 ### JavaScript — `FX[43]` from `site/fx.js`
 
 ```js
-43(s,x){[[x,'-9deg','18%','24%','0s'],['核准','7deg','55%','46%','.55s']].forEach(([w,r,l,t,d])=>{const e=el('div','st');e.textContent=w;e.style.cssText+=`;left:${l};top:${t};--r:${r};--d:${d}`;s.append(e)})}
+43(s,x){[[x,'-9deg','18%','24%','0s'],[TL('核准','OK'),'7deg','55%','46%','.55s']].forEach(([w,r,l,t,d])=>{const e=el('div','st');e.textContent=w;e.style.cssText+=`;left:${l};top:${t};--r:${r};--d:${d}`;s.append(e)})}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

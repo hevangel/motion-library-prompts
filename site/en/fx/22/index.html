@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Word Pulse Grid: Web Motion Effect &amp; AI Prompt | Motion Library</title>
+<meta name="description" content="A grid of text swells in waves. Built with CSS, good for background decor. Includes a ready-to-copy AI prompt and how it's built.">
+<link rel="canonical" href="https://motion.kittenjam.com/en/fx/22/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/22/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/22/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/22/">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Word Pulse Grid | Web Motion Effect">
+<meta property="og:description" content="A grid of text swells in waves. Built with CSS, good for background decor. Includes a ready-to-copy AI prompt and how it's built.">
+<meta property="og:url" content="https://motion.kittenjam.com/en/fx/22/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/22/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Word Pulse Grid | Web Motion Effect">
+<meta name="twitter:description" content="A grid of text swells in waves. Built with CSS, good for background decor. Includes a ready-to-copy AI prompt and how it's built.">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/22/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../fx.css">
+<link rel="stylesheet" href="../../../page.css">
+<link rel="stylesheet" href="../../../switch.css">
+<link rel="stylesheet" href="../../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Word Pulse Grid","description":"A grid of text swells in waves","url":"https://motion.kittenjam.com/en/fx/22/","image":"https://motion.kittenjam.com/fx/22/og.jpg","inLanguage":"en","keywords":"Word Pulse Grid, CSS, Background, Idle loop, Background decor","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isBasedOn":"https://www.threads.com/@ai_yunon_ai/post/DeeJRUjkXlM","isPartOf":{"@type":"WebSite","name":"Motion Library","url":"https://motion.kittenjam.com/en/"}}</script>
+<script src="../../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#6fb3a0">
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../../en/">Motion Library</a><span class="cat">/</span><span class="cat">Background</span><span>/</span><span>022</span><a class="qa-link" href="../../../en/faq/">Q&amp;A</a><a class="lang" href="../../../fx/22/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">022</span><h1>Word Pulse Grid</h1></div>
+  <p class="desc">A grid of text swells in waves</p>
+  <p class="src">📌 Source: <a href="https://www.threads.com/@ai_yunon_ai/post/DeeJRUjkXlM" target="_blank" rel="noopener">@ai_yunon_ai “40 text motion effects” ↗</a>　Names and descriptions come from the original author; the preview is a recreation.</p>
+  <div class="tags"><span class="w">Background</span><span class="w">Idle loop</span><span>Background decor</span><span>CSS</span><span>Background · Rhythm</span></div>
+  <div class="preview">
+    <div id="stage" class="stage acc fx22" role="img" aria-label="Word Pulse Grid motion effect preview"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="Custom preview text (blank = default)" aria-label="Custom preview text" disabled>
+      <button class="btn" id="replay" type="button">Replay</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">This effect uses fixed demo content, so custom text isn’t applied.</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>Web motion effects × AI prompts</p>
+  <section>
+    <h2>AI prompt</h2>
+    <div class="prompt">
+      <p>The same character is arranged in an 8×4 grid; ring by ring from the center outward, characters grow and brighten, then shrink and dim, forming a pulsing ripple. About 1.8 s per wave, a rhythmic background.</p>
+      <p class="note">When you copy it, a note to “match the site’s existing theme colors” is added automatically, so you don’t need to specify colors.</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>Copy AI prompt</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>Add to favorites</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share this effect</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Tap “Copy AI prompt”.</li>
+      <li>Paste it into an AI such as ChatGPT or Claude, and tell it which element on your site to apply it to (for example, the homepage headline or a buy button).</li>
+      <li>The AI writes code that matches your site’s colors. Paste it into your project, then fine-tune the timing and distances.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>More background effects</h2>
+    <div class="rel"><a href="../../../en/fx/30/"><div class="stage acc fx30" data-fx="30" aria-hidden="true"></div><b><em>030</em>Checker Words</b></a><a href="../../../en/fx/11/"><div class="stage cream fx11" data-fx="11" aria-hidden="true"></div><b><em>011</em>Letter Rain</b></a><a href="../../../en/fx/48/"><div class="stage dark fx48" data-fx="48" aria-hidden="true"></div><b><em>048</em>Huge Text Scroll</b></a><a href="../../../en/fx/49/"><div class="stage acc fx49" data-fx="49" aria-hidden="true"></div><b><em>049</em>Vertical Typography</b></a><a href="../../../en/fx/50/"><div class="stage dark fx50" data-fx="50" aria-hidden="true"></div><b><em>050</em>Diagonal Text Bands</b></a><a href="../../../en/fx/51/"><div class="stage dark fx51" data-fx="51" aria-hidden="true"></div><b><em>051</em>Text Ribbon</b></a></div>
+  </section>
+  <div class="back"><p>346 more motion effects<small>Text, buttons, cards, backgrounds, cursors… preview them all and copy AI prompts</small></p><a class="btn pri" href="../../../en/#22">Browse all effects →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">See my portfolio →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../../i18n.js"></script>
+<script src="../../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":22,"tech":"CSS","tag":"Background · Rhythm","txt":"M","fixed":true,"zh":"脈動格子","en":"Word Pulse Grid","desc":"A grid of text swells in waves","prompt":"The same character is arranged in an 8×4 grid; ring by ring from the center outward, characters grow and brighten, then shrink and dim, forming a pulsing ripple. About 1.8 s per wave, a rhythmic background.","rel":[{"id":30,"tech":"CSS","tag":"Pattern · Background","txt":"M","fixed":true},{"id":11,"tech":"CSS","tag":"Fantasy · Background","txt":"天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜","fixed":true},{"id":48,"tech":"CSS","tag":"Background · Distant","txt":"NIGHT CITY","fixed":false},{"id":49,"tech":"CSS","tag":"East Asian · Still & motion","txt":"SILENCE","fixed":false},{"id":50,"tech":"CSS","tag":"Transition · Playful","txt":"BEFORE DAWN","fixed":false},{"id":51,"tech":"CSS","tag":"Decor · Musical","txt":"FEEL THE BEAT","fixed":false}]}</script>
+<script src="../../../fav.js"></script>
+<script src="../../../fx-page.js"></script>
+<script src="../../../switch.js"></script>
+</body>
+</html>

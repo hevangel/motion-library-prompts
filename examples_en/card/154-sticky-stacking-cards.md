@@ -1,26 +1,26 @@
 # 154 · Sticky Stacking Cards — 黏著堆疊卡片
 
-Cards scroll up one by one and stack over each other, while the one below shrinks and darkens
+Cards scroll up and stack, the one underneath shrinking and dimming
 
-- Component: Cards · Groups (`card`)
-- Timing: Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects
-- Style / keywords: Cards Stacking Sticky sticky Stacked Service Intro Stacking Cards Sticky Stack Deck Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
-- Tag: Sticky·scrub
-- Example text: "Research Design Develop Launch" (stage background: dark)
+- Uses: UI interaction, Scroll effect
+- Style / keywords: 卡片 堆疊 黏著 sticky 疊起來 服務介紹 Stacking Cards Sticky Stack Deck 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
+- Tag: Sticky · scrub
+- Example text: "RESEARCH DESIGN BUILD LAUNCH" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sticky Stacking Cards (黏著堆疊卡片)" motion effect: A set of large cards arranged in sequence; when each card scrolls to near the top of the screen it sticks (each card's resting position is offset slightly further down, so the edge of the previous card is visible); when the next card scrolls up and stacks on top of it, the covered card simultaneously shrinks to about 90% and darkens, creating the depth of a stack of cards; scrolling back restores it. (CSS position:sticky + top increasing by index; with GSAP, each card gets a ScrollTrigger that scrubs its scale and brightness over the range 'from the next card entering the viewport to its reaching the top')
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sticky Stacking Cards" motion effect: A set of large cards stacked down the page; each one sticks when it scrolls near the top (each stopping slightly lower so the previous card's edge shows), and when the next card scrolls up over it, the covered card shrinks to about 90% and darkens, creating the depth of a stack of cards; scrolling back restores them. (CSS position:sticky with top increasing by index; GSAP one ScrollTrigger per card, scrubbing scale and brightness over the range from the next card entering the viewport to reaching the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx154">`, preview text "Research Design Develop Launch". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Sticky Stacking Cards".
+Preview stage: `<div class="stage dark fx154">`, preview text "RESEARCH DESIGN BUILD LAUNCH". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Sticky Stacking Cards".
 
 ### JavaScript — `FX[154]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx154` rules from `site/fx.css`
 
-_No dedicated `.fx154` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx154` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #154
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #154

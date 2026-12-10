@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx126">`, preview text 「好的動態 不是搶走目光 而是輕輕帶著視線 往下一步走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「逐行淡入」.
+Preview stage: `<div class="stage cream fx126">`, preview text 「好的動態 不是搶走目光 而是輕輕帶著視線 往下一步走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「逐行淡入」。
 
 ### JavaScript — `FX[126]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx126` rules from `site/fx.css`
 
-_No dedicated `.fx126` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx126` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #126

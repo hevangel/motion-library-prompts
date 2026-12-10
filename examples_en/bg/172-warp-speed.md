@@ -1,26 +1,26 @@
 # 172 · Warp Speed — 星空穿越
 
-Stars fly outward from the center into streaks of light; hovering speeds them up
+Stars fly out from the center as streaks of light, speeding up when the cursor enters
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: starfield stars warp space light speed tunnel Starfield Warp Hyperspace Space Canvas particles particles requestAnimationFrame interactive background
+- Uses: Headline & hero, Background decor
+- Style / keywords: 星空 星星 穿越 太空 光速 隧道 Starfield Warp Hyperspace Space Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas 3D
-- Example text: "Warp Ahead" (stage background: dark)
+- Example text: "WARP SPEED" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Warp Speed (星空穿越)" motion effect: The Hero background is a field of stars flying toward the camera: each star starts near the center of the screen, gets brighter and larger as it approaches the viewer, and pulls out short radial streaks of light, like a spaceship accelerating through space; when the cursor moves into the section, the speed smoothly increases, and the vanishing point shifts slightly toward the cursor direction, returning slowly to cruising speed after it leaves. The foreground title stays clear. (Canvas 2D: each star has x, y, z, z decreases each frame, projected coordinates = center + x/z × focal length, draw a line from the previous frame's projected position to this frame's; cover the screen with a translucent background color to create afterimages)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Warp Speed" motion effect: A hero background of stars flying toward the camera: each star starts near the center of the screen and gets brighter and bigger as it approaches, stretching into short radial streaks like a spaceship jumping to warp; when the cursor enters, the speed ramps up smoothly and the vanishing point shifts slightly toward the cursor, easing back to cruising speed when it leaves. The headline in front stays clear. (Canvas 2D: each star has x, y, z; z decreases each frame, projected position = center + x/z × focal length, draw a line from last frame's projected position to this frame's; cover the canvas with a semi-transparent fill each frame for trails)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx172">`, preview text "Warp Ahead". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Warp Speed".
+Preview stage: `<div class="stage dark fx172">`, preview text "WARP SPEED". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Warp Speed".
 
 ### JavaScript — `FX[172]` from `site/fx.js`
 
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx172` rules from `site/fx.css`
 
-_No dedicated `.fx172` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx172` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #172
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #172

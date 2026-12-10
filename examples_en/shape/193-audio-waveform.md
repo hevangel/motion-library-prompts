@@ -1,26 +1,26 @@
 # 193 · Audio Waveform — 音訊波形
 
-A row of bars jumps randomly like an audio waveform
+A row of bars bounces randomly like an audio waveform
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction, App Interface
-- Style / keywords: audio waveform music player equalizer Podcast Audio Waveform Equalizer Visualizer SVG graphic
+- Uses: Numbers & data, UI interaction, App UI
+- Style / keywords: 音訊 波形 音樂 播放器 等化器 Podcast Audio Waveform Equalizer Visualizer SVG 圖形
 - Tag: SVG bars
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Audio Waveform (音訊波形)" motion effect: A waveform in an audio player: a row of thin, rounded bars stretches up and down with the center line as a baseline, each bar's height is random, their speeds differ slightly and they keep changing, like sound being played; there is a circular play button on the left, and the time is shown on the right. (GSAP: tween all rects with scaleY:"random(.12,1)", duration:"random(.22,.5)", repeat:-1, yoyo:true, repeatRefresh:true so each repeat picks new random numbers, transformOrigin centered)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Audio Waveform" motion effect: A waveform in an audio player: a row of thin rounded bars stretch up and down from a center line, each with a random height and slightly different speed that keeps changing, like sound playing; a round play button on the left and the time on the right. (GSAP: tween all rects scaleY:"random(.12,1)", duration:"random(.22,.5)", repeat:-1, yoyo:true, repeatRefresh:true so each repeat picks new random values, transformOrigin center)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx193">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Audio Waveform".
+Preview stage: `<div class="stage dark fx193">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Audio Waveform".
 
 ### JavaScript — `FX[193]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx193` rules from `site/fx.css`
 
-_No dedicated `.fx193` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx193` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #193
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #193

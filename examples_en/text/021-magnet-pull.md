@@ -1,26 +1,26 @@
 # 021 · Magnet Pull — 磁鐵吸附
 
-Text is pulled in as if by a magnet
+Letters snap together like magnets
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: Impact Entrance
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 衝擊登場
 - Tag: Focus · Logo
-- Example text: "Drawn In" (stage background: dark)
+- Example text: "ATTRACT" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnet Pull (磁鐵吸附)" motion effect: The text starts spread far apart, blurred and semi-transparent, then, as if pulled in by a magnet, accelerates toward the center, overshoots slightly, and snaps into place; after a pause it spreads apart again. The last two characters use an accent color as the focal point. About 2.8 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnet Pull" motion effect: The text starts widely spread out, blurred and semi-transparent, then accelerates toward the center as if pulled by a magnet, overshoots slightly and snaps into place; it holds, then spreads out again. The last two letters use the accent color. About 2.8 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx21">`, preview text "Drawn In". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Magnet Pull".
+Preview stage: `<div class="stage dark fx21">`, preview text "ATTRACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Magnet Pull".
 
 ### JavaScript — `FX[21]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes mag{0%,8%{transform:translateX(calc(var(--o)*16cqw)) scale(.75);filter:blur(3px);opacity:.25;animation-timing-function:cubic-bezier(.7,0,1,.6)}48%{transform:translateX(calc(var(--o)*-.8cqw)) scale(1.05);filter:none;opacity:1}55%,82%{transform:none;filter:none;opacity:1}100%{transform:translateX(calc(var(--o)*16cqw)) scale(.75);filter:blur(3px);opacity:.25}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #21
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #21

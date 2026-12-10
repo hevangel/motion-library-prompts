@@ -1,26 +1,26 @@
 # 111 · Like Burst — 愛心按讚爆開
 
-Clicking the heart makes it bounce and scale up, spraying small dots and a ring of light around it
+Tapping the heart pops it with dots and a ring
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Entrance
+- Timing: Hover & click, Enter
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Button Like Favorite Heart Click Feedback Micro-interaction Like Heart Burst Micro-interaction Twitter
+- Uses: UI interaction
+- Style / keywords: 按鈕 按讚 喜歡 愛心 點擊 回饋 微互動 Like Heart Burst Micro-interaction Twitter
 - Tag: CSS keyframes
-- Example text: "Like" (stage background: dark)
+- Example text: "LIKE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Like Burst (愛心按讚爆開)" motion effect: When the "Like" button is clicked, the hollow heart instantly fills and bounces up from small to large, while 8 small dots spray outward from around the heart and a ring of light expands and disappears, and the number beside it goes +1; clicking again cancels it, the heart returns to hollow and the number goes −1. The whole thing takes about 0.5 seconds, with an elastic feedback feel. (CSS: toggling the .on class; the heart uses a scale bounce keyframes, the small dots use rotate(var(--r)) translateY to fly outward while shrinking and fading, the ring uses scale + opacity; before replaying, remove the class first and trigger a reflow)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Like Burst" motion effect: When the “Like” button is tapped, the outlined heart instantly fills and springs up from small to large, while 8 small dots shoot outward around it and a ring expands and vanishes, and the number next to it goes up by 1; tapping again un-likes it, the heart goes back to an outline and the number goes down by 1. About 0.5 s, springy feedback. (CSS: toggle an .on class; the heart uses scale bounce keyframes, the dots fly out with rotate(var(--r)) translateY while shrinking and fading, the ring uses scale + opacity; remove the class and force a reflow before replaying)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx111">`, preview text "Like". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Like Burst".
+Preview stage: `<div class="stage dark fx111">`, preview text "LIKE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Like Burst".
 
 ### JavaScript — `FX[111]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx111` rules from `site/fx.css`
 
-_No dedicated `.fx111` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx111` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #111
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #111

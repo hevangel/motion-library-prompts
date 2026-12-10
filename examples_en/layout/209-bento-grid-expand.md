@@ -1,26 +1,26 @@
 # 209 · Bento Grid Expand — Bento 格局展開
 
-Hover over one cell of the bento grid and that cell grows while the other cells yield space in sync
+Hovering a cell of a bento grid enlarges it while the others make room
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Bento Lunch Box Grid Mesh Expand Enlarge Feature Introduction Bento Grid Expand Hover Feature Layout Page Web Structure
+- Uses: UI interaction, Headline & hero
+- Style / keywords: Bento 便當盒 格局 網格 展開 放大 特色介紹 Bento Grid Expand Hover Feature 版面 頁面 網頁結構
 - Tag: CSS grid
-- Example text: "Design Development Strategy Brand Data Community" (stage background: dark)
+- Example text: "DESIGN BUILD STRATEGY BRAND DATA SOCIAL" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bento Grid Expand (Bento 格局展開)" motion effect: A Bento (lunch-box style) 3x2 grid; when the mouse moves over a cell, the column and row containing that cell enlarge (column width about 2.4x, row height about 1.8x), the other cells shrink in sync to yield space, the whole grid smoothly redistributes, and the title in the enlarged cell also grows in sync; when the mouse leaves, it returns to even sizes. About 0.55 seconds, ease-in-out. (CSS: the container's grid-template-columns / rows use fr values; on hover, JS rewrites the fr values of the target column and row, and a transition is added to grid-template-columns and grid-template-rows)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bento Grid Expand" motion effect: A 3×2 bento-box grid; when the mouse moves over a cell, its column and row grow (column about 2.4× wider, row about 1.8× taller) while the other cells shrink to make room and the whole grid redistributes smoothly, with the enlarged cell's title growing too; leaving restores even sizes. About 0.55 s, ease-in-out. (CSS: container grid-template-columns / rows in fr units, JS rewrites the target column and row's fr on hover, with transitions on grid-template-columns and grid-template-rows)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx209">`, preview text "Design Development Strategy Brand Data Community". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Bento Grid Expand".
+Preview stage: `<div class="stage dark fx209">`, preview text "DESIGN BUILD STRATEGY BRAND DATA SOCIAL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Bento Grid Expand".
 
 ### JavaScript — `FX[209]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx209` rules from `site/fx.css`
 
-_No dedicated `.fx209` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx209` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #209
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #209

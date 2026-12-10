@@ -1,26 +1,26 @@
 # 109 · Shine Sweep Button — 光澤掃過按鈕
 
-A diagonal sheen sweeps across the button on a timer; on hover it speeds up and the button lifts
+A diagonal shine sweeps the button; faster and lifted on hover
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button Sheen Reflection Light Sweep Flash Shine Sweep Glint Shimmer Button CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 光澤 反光 掃光 閃光 Shine Sweep Glint Shimmer Button CTA
 - Tag: CSS hover
-- Example text: "Buy Now" (stage background: cream)
+- Example text: "BUY NOW" (stage background: cream)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shine Sweep Button (光澤掃過按鈕)" motion effect: On a solid button there is a diagonal translucent highlight that quickly sweeps from left to right about every 2.4 seconds, like a reflection on metal or glass; when the mouse moves over it, the sheen sweeps faster, and the button lifts slightly while its shadow deepens at the same time. (CSS: the button has overflow:hidden, ::after creates a gradient highlight band with skewX(-20deg), and keyframes change its left position; :hover shortens the animation-duration and adds translateY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shine Sweep Button" motion effect: A diagonal, semi-transparent shine sweeps quickly across a solid button from left to right about every 2.4 s, like a reflection on metal or glass; on hover the shine sweeps faster and the button lifts slightly with a deeper shadow. (CSS: button overflow:hidden, ::after is a skewX(-20deg) gradient band whose left position is animated by keyframes; :hover shortens animation-duration and adds translateY)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx109">`, preview text "Buy Now". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Shine Sweep Button".
+Preview stage: `<div class="stage cream fx109">`, preview text "BUY NOW". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Shine Sweep Button".
 
 ### JavaScript — `FX[109]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx109` rules from `site/fx.css`
 
-_No dedicated `.fx109` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx109` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #109
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #109

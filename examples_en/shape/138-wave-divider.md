@@ -1,26 +1,26 @@
 # 138 · Wave Divider — 波浪分隔線
 
-Multiple wave layers at the bottom of a section flow slowly at different speeds
+Layered waves at the bottom of a section flow slowly at different speeds
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Transitions
-- Style / keywords: Wave Divider Section Separator Water Wave Ocean Wave Wave Divider Section Separator Liquid
+- Uses: Background decor, Transition
+- Style / keywords: 波浪 分隔線 區塊分隔 水波 海浪 Wave Divider Section Separator Liquid
 - Tag: SVG wave
-- Example text: "Wave Divider" (stage background: dark)
+- Example text: "WAVES" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Wave Divider (波浪分隔線)" motion effect: A wave shape separates two sections. The wave is made of 3 layers — the back layer paler and taller, the front layer more solid and lower — and the three layers flow slowly left and right at different speeds (about 6, 9, and 13 seconds per cycle), in not entirely the same direction, creating a sense of depth like water, looping seamlessly. (CSS: each layer is an SVG path 200% wide containing two full wavelengths, using a linear infinite animation of translateX(0 → -50%) for seamlessness; different layers are given different animation-duration and direction)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Wave Divider" motion effect: Two sections are divided by a wave shape made of 3 layers: the back layers lighter and taller, the front more solid and lower. The layers drift slowly sideways at different speeds (about 6, 9 and 13 s per loop) and not all in the same direction, creating a sense of depth like water, looping seamlessly. (CSS: each layer is a 200%-wide SVG path containing two full wavelengths, animated with an infinite linear translateX(0 → -50%) for a seamless loop; give each layer its own animation-duration and direction)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx138">`, preview text "Wave Divider". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Wave Divider".
+Preview stage: `<div class="stage dark fx138">`, preview text "WAVES". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Wave Divider".
 
 ### JavaScript — `FX[138]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx138 .t{color:#fff;margin-bottom:16cqw}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #138
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #138

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>往下捲隱藏導覽列（Hide Header on Scroll）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="往下捲時導覽列收起，往回捲時立刻滑出。GSAP 製作，適合介面互動、捲動效果、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/156/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/156/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/156/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/156/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="往下捲隱藏導覽列（Hide Header on Scroll）｜網頁動態效果">
+<meta property="og:description" content="往下捲時導覽列收起，往回捲時立刻滑出。GSAP 製作，適合介面互動、捲動效果、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/156/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/156/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="往下捲隱藏導覽列（Hide Header on Scroll）｜網頁動態效果">
+<meta name="twitter:description" content="往下捲時導覽列收起，往回捲時立刻滑出。GSAP 製作，適合介面互動、捲動效果、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/156/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"往下捲隱藏導覽列 Hide Header on Scroll","description":"往下捲時導覽列收起，往回捲時立刻滑出","url":"https://motion.kittenjam.com/fx/156/","image":"https://motion.kittenjam.com/fx/156/og.jpg","inLanguage":"zh-Hant","keywords":"往下捲隱藏導覽列, Hide Header on Scroll, GSAP, 版面・頁面, 捲動觸發, 介面互動, 捲動效果, App 介面","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#d88fa5">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">版面・頁面</span><span>/</span><span>156</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/156/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">156</span><h1>往下捲隱藏導覽列<small>Hide Header on Scroll</small></h1></div>
+  <p class="desc">往下捲時導覽列收起，往回捲時立刻滑出</p>
+  <div class="tags"><span class="w">版面・頁面</span><span class="w">捲動觸發</span><span>介面互動</span><span>捲動效果</span><span>App 介面</span><span>GSAP</span><span>ScrollTrigger direction</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx156" role="img" aria-label="往下捲隱藏導覽列 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>頁首導覽列固定在頂端；使用者往下捲動（閱讀內容）時導覽列往上滑出畫面讓出空間，一旦往上捲（想找選單）就立刻從頂端滑回來，在最頂端時一定顯示；約 0.35 秒、減速。手機版很常用。（做法：比較目前與上一次的 scrollY 判斷方向，或用 ScrollTrigger 的 self.direction；切換 class 讓 header translateY(-100%)，加 transition）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多版面・頁面效果</h2>
+    <div class="rel"><a href="../../fx/161/"><div class="stage dark fx161" data-fx="161" aria-hidden="true"></div><b><em>161</em>圓形擴張轉場</b></a><a href="../../fx/150/"><div class="stage dark fx150" data-fx="150" aria-hidden="true"></div><b><em>150</em>啟動頁轉場</b></a><a href="../../fx/167/"><div class="stage dark fx167" data-fx="167" aria-hidden="true"></div><b><em>167</em>選單滑塊跟隨</b></a><a href="../../fx/144/"><div class="stage dark fx144" data-fx="144" aria-hidden="true"></div><b><em>144</em>底部導覽列切換</b></a><a href="../../fx/143/"><div class="stage dark fx143" data-fx="143" aria-hidden="true"></div><b><em>143</em>底部抽屜</b></a><a href="../../fx/142/"><div class="stage dark fx142" data-fx="142" aria-hidden="true"></div><b><em>142</em>下拉重新整理</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#156">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":156,"tech":"GSAP","tag":"ScrollTrigger direction","txt":"LOGO","fixed":false,"zh":"往下捲隱藏導覽列","en":"Hide Header on Scroll","desc":"往下捲時導覽列收起，往回捲時立刻滑出","prompt":"頁首導覽列固定在頂端；使用者往下捲動（閱讀內容）時導覽列往上滑出畫面讓出空間，一旦往上捲（想找選單）就立刻從頂端滑回來，在最頂端時一定顯示；約 0.35 秒、減速。手機版很常用。（做法：比較目前與上一次的 scrollY 判斷方向，或用 ScrollTrigger 的 self.direction；切換 class 讓 header translateY(-100%)，加 transition）","rel":[{"id":161,"tech":"GSAP","tag":"clip-path scrub","txt":"第二章","fixed":false},{"id":150,"tech":"GSAP","tag":"Splash","txt":"M","fixed":false},{"id":167,"tech":"CSS","tag":"CSS + JS","txt":"首頁 作品 服務 文章 聯絡","fixed":false},{"id":144,"tech":"GSAP","tag":"Tab bar","txt":"","fixed":true},{"id":143,"tech":"GSAP","tag":"Bottom sheet","txt":"分享到","fixed":false},{"id":142,"tech":"GSAP","tag":"Pull to refresh","txt":"","fixed":true}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

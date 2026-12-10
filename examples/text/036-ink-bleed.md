@@ -8,7 +8,7 @@
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 和風・手寫感
-- 範例文字 Example text: 「にじむ墨」（預覽底色：dark）
+- 範例文字 Example text: 「墨水暈染」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx36">`, preview text 「にじむ墨」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「墨水暈開」.
+Preview stage: `<div class="stage dark fx36">`, preview text 「墨水暈染」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「墨水暈開」。
 
 ### JavaScript — `FX[36]` from `site/fx.js`
 

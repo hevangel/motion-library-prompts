@@ -1,26 +1,26 @@
 # 076 · Split Rise — 逐字升起
 
-Each character slides up from below a mask
+Each letter slides up from under a mask
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Canva Style Canva Ascend Rise Rise
+- Uses: Headline & hero
+- Style / keywords: Canva 風格 Canva Ascend Rise 上升
 - Tag: SplitText
-- Example text: "Rise Letter by Letter" (stage background: dark)
+- Example text: "RISE UP" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Rise (逐字升起)" motion effect: The text is split into individual characters, each placed inside a clipping mask, sliding up in sequence from below the mask (about 0.06 seconds between characters, with strong deceleration); after lingering, they slide out upward. (GSAP: SplitText with type chars + mask, from yPercent: 110, ease power4.out, stagger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Rise" motion effect: The text is split into letters, each inside a clipping mask, and they slide up from below the mask in turn (about 0.06 s apart, with a strong ease-out); after a pause they slide out upward. (GSAP: SplitText type chars + mask, from yPercent:110, ease power4.out, stagger)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx76">`, preview text "Rise Letter by Letter". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Split Rise".
+Preview stage: `<div class="stage dark fx76">`, preview text "RISE UP". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Split Rise".
 
 ### JavaScript — `FX[76]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx76` rules from `site/fx.css`
 
-_No dedicated `.fx76` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx76` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #76
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #76

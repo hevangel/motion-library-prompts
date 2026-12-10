@@ -8,7 +8,7 @@
 - 情境 Uses: 轉場切換、強調重點
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 衝擊・副歌
-- 範例文字 Example text: 「爆発四散」（預覽底色：dark）
+- 範例文字 Example text: 「爆發四散」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx4">`, preview text 「爆発四散」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「爆炸四散」.
+Preview stage: `<div class="stage dark fx4">`, preview text 「爆發四散」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「爆炸四散」。
 
 ### JavaScript — `FX[4]` from `site/fx.js`
 

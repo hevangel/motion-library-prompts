@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx161">`, preview text 「第二章」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓形擴張轉場」.
+Preview stage: `<div class="stage dark fx161">`, preview text 「第二章」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓形擴張轉場」。
 
 ### JavaScript — `FX[161]` from `site/fx.js`
 
 ```js
-161(s,x){const{sc,wrap,view}=scrollBox(s);view.classList.add('crv');view.innerHTML='<div class="c1"></div><div class="c2"></div>';const a=T('第一章',12),b=T(x,Math.min(12,56/chars(x).length));view.firstChild.append(a);view.lastChild.append(b);
+161(s,x){const{sc,wrap,view}=scrollBox(s);view.classList.add('crv');view.innerHTML='<div class="c1"></div><div class="c2"></div>';const a=T(TL('第一章','Chapter one'),12),b=T(x,Math.min(12,56/chars(x).length));view.firstChild.append(a);view.lastChild.append(b);
   gsap.timeline({scrollTrigger:{trigger:wrap,scroller:sc,start:'top top',end:'bottom bottom',scrub:true}}).fromTo(view.lastChild,{clipPath:'circle(0% at 50% 50%)'},{clipPath:'circle(75% at 50% 50%)',ease:'none'},0).fromTo(a,{scale:1,opacity:1},{scale:.8,opacity:.3,ease:'none'},0).fromTo(b,{scale:1.2},{scale:1,ease:'none'},0);autoScroll(sc)}
 ```
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx161` rules from `site/fx.css`
 
-_No dedicated `.fx161` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx161` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #161

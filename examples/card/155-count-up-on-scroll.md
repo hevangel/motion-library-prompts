@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx155">`, preview text 「完成專案 客戶滿意度 平均評分」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「數據捲到才計數」.
+Preview stage: `<div class="stage dark fx155">`, preview text 「完成專案 客戶滿意度 平均評分」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「數據捲到才計數」。
 
 ### JavaScript — `FX[155]` from `site/fx.js`
 
 ```js
-155(s,x){const sc=el('div','scr nopad');const ws=words(x);const T3=[[128,'',0],[99,'%',0],[4.9,'',1]];sc.innerHTML='<div class="sp1">↓ 往下捲到數據區</div><div class="stg"></div><div class="sp2"></div>';const g=sc.querySelector('.stg');
+155(s,x){const sc=el('div','scr nopad');const ws=words(x);const T3=[[128,'',0],[99,'%',0],[4.9,'',1]];sc.innerHTML=TL('<div class="sp1">↓ 往下捲到數據區</div><div class="stg"></div><div class="sp2"></div>','<div class="sp1">↓ Scroll down to the stats</div><div class="stg"></div><div class="sp2"></div>');const g=sc.querySelector('.stg');
   const its=T3.map(([v,u,d],i)=>{const e=el('div','sti');e.innerHTML='<b>0</b><span></span>';e.querySelector('span').textContent=ws[i%ws.length];g.append(e);return [e,v,u,d]});s.append(sc);
   const play=()=>{gsap.fromTo(its.map(a=>a[0]),{y:16,opacity:0},{y:0,opacity:1,duration:.6,stagger:.12,ease:'power2.out',overwrite:true});its.forEach(([e,v,u,d])=>{const o={v:0},b=e.querySelector('b');gsap.to(o,{v,duration:1.6,ease:'power2.out',onUpdate:()=>b.textContent=o.v.toFixed(d)+u})})};
   const reset=()=>its.forEach(([e])=>{gsap.set(e,{opacity:0});e.querySelector('b').textContent='0'});reset();
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx155` rules from `site/fx.css`
 
-_No dedicated `.fx155` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx155` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #155

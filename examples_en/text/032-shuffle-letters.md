@@ -1,26 +1,26 @@
 # 032 · Shuffle Letters — 洗牌重排
 
-Text swaps positions, then lines up neatly
+Letters swap places, then line up
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion
+- Uses: Headline & hero
+- Style / keywords: 逐字律動
 - Tag: Game · Puzzle
-- Example text: "Shuffled" (stage background: dark)
+- Example text: "SHUFFLE" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shuffle Letters (洗牌重排)" motion effect: Each character of the text swaps positions randomly with a little bounce and tilt; after shuffling several times in a row, it returns to its place and lines up neatly, pauses, then starts shuffling again. Each swap takes about 0.6 seconds, with a game-puzzle feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shuffle Letters" motion effect: The letters swap places at random with a bit of bounce and tilt, shuffle a few times in a row, then settle back into order; after a pause the shuffling starts again. About 0.6 s per swap, a game / puzzle feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx32">`, preview text "Shuffled". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Shuffle Letters".
+Preview stage: `<div class="stage dark fx32">`, preview text "SHUFFLE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Shuffle Letters".
 
 ### JavaScript — `FX[32]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx32 .c:nth-child(odd){color:var(--a)}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #32
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #32

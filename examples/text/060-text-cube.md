@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx60">`, preview text 「春夏秋冬」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「方塊」.
+Preview stage: `<div class="stage cream fx60">`, preview text 「春夏秋冬」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「方塊」。
 
 ### JavaScript — `FX[60]` from `site/fx.js`
 

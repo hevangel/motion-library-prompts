@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx65">`, preview text 「大吉利」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「拉霸」.
+Preview stage: `<div class="stage dark fx65">`, preview text 「大吉利」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「拉霸」。
 
 ### JavaScript — `FX[65]` from `site/fx.js`
 
 ```js
-65(s,x,card){const w=el('div','w');s.append(w);const tg=chars(x).slice(0,4);const pool=[...'大吉利福壽財中凶7★♥'];const spin=()=>{w.innerHTML='';tg.forEach((t,i)=>{const r=el('div','reel');const st=el('div','strip');const n=18+i*6;for(let k=0;k<n;k++){const e=el('span');e.textContent=k===n-1?t:pool[Math.floor(Math.random()*pool.length)];st.append(e)}r.append(st);w.append(r);st.animate([{transform:'translateY(0)'},{transform:`translateY(calc(${-(n-1)} * 20cqw))`}],{duration:1400+i*500,easing:'cubic-bezier(.2,.75,.25,1.04)',fill:'forwards'})})};spin();card._timers.push(setInterval(spin,4200))}
+65(s,x,card){const w=el('div','w');s.append(w);const tg=chars(x).slice(0,4);const pool=[...TL('大吉利福壽財中凶7★♥','WINLUCKJACKPOT7★♥')];const spin=()=>{w.innerHTML='';tg.forEach((t,i)=>{const r=el('div','reel');const st=el('div','strip');const n=18+i*6;for(let k=0;k<n;k++){const e=el('span');e.textContent=k===n-1?t:pool[Math.floor(Math.random()*pool.length)];st.append(e)}r.append(st);w.append(r);st.animate([{transform:'translateY(0)'},{transform:`translateY(calc(${-(n-1)} * 20cqw))`}],{duration:1400+i*500,easing:'cubic-bezier(.2,.75,.25,1.04)',fill:'forwards'})})};spin();card._timers.push(setInterval(spin,4200))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

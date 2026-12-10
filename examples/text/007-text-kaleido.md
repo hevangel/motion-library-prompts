@@ -8,7 +8,7 @@
 - 情境 Uses: 背景裝飾、Logo・品牌
 - 風格／關鍵字 Style: 3D 空間旋轉
 - 標籤 Tag: 迷幻・MV
-- 範例文字 Example text: 「万華鏡」（預覽底色：cream）
+- 範例文字 Example text: 「萬花筒」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx7">`, preview text 「万華鏡」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字萬花筒」.
+Preview stage: `<div class="stage cream fx7">`, preview text 「萬花筒」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字萬花筒」。
 
 ### JavaScript — `FX[7]` from `site/fx.js`
 

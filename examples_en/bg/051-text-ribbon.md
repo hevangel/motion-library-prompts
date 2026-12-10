@@ -2,25 +2,25 @@
 
 Text flows along a wavy line
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Decoration·Soundtrack Feel
-- Example text: "Move to the Beat" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Decor · Musical
+- Example text: "FEEL THE BEAT" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Ribbon (緞帶)" motion effect: A wide, semi-transparent wavy ribbon crosses the frame, and text continuously flows forward along the wavy curve. It flows through a segment in about 2.4 seconds, with a decorative, musical rhythm.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Ribbon" motion effect: A wide, semi-transparent wavy ribbon crosses the screen while text keeps flowing along its curve. About 2.4 s per segment, decorative with a musical rhythm.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx51">`, preview text "Move to the Beat". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Ribbon".
+Preview stage: `<div class="stage dark fx51">`, preview text "FEEL THE BEAT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Ribbon".
 
 ### JavaScript — `FX[51]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx51 svg,.fx56 svg{width:100%;height:100%}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #51
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #51

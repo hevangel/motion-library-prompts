@@ -1,26 +1,26 @@
 # 146 · Loading Button — 按鈕載入成功
 
-On press, the button shrinks into a spinning circle, then a checkmark appears on completion and it restores
+The button shrinks into a spinning circle, then shows a check and restores
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Switch
+- Timing: Hover & click, Switch
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Button Loading Submit Spinner Success Checkmark State Loading Button Submit Spinner Success Morph App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 按鈕 載入 送出 轉圈 成功 打勾 狀態 Loading Button Submit Spinner Success Morph App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Loading state
-- Example text: "Submit Order" (stage background: dark)
+- Example text: "PLACE ORDER" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Loading Button (按鈕載入成功)" motion effect: When the 'Submit' button is clicked, the button first presses in gently (scaling to 95%), the text fades out, and the button's width contracts into a circle (about 0.4 seconds) with a spinning loading ring appearing inside it; when done, the loading ring disappears and is replaced by a checkmark being drawn, and the button pops slightly; after holding for about 0.8 seconds, it expands back to its original width and the text fades in. This prevents duplicate clicks and lets the user clearly know the state. (GSAP: a timeline tweens in sequence the width, the spinner rotation, and the DrawSVG checkmark; the width uses fromTo with fixed units)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Loading Button" motion effect: When the “Submit” button is tapped, it presses down slightly (to 95%), the label fades out and the button's width shrinks into a circle (about 0.4 s) with a spinning loader inside; when done, the loader disappears and a check mark is drawn in, with a small pop; after about 0.8 s the button expands back to its width and the label fades in. Prevents double clicks and clearly shows the state. (GSAP: a timeline tweening width, spinner rotation and a DrawSVG check in turn; use fixed units for the width fromTo)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx146">`, preview text "Submit Order". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Loading Button".
+Preview stage: `<div class="stage dark fx146">`, preview text "PLACE ORDER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Loading Button".
 
 ### JavaScript — `FX[146]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx146` rules from `site/fx.css`
 
-_No dedicated `.fx146` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx146` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #146
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #146

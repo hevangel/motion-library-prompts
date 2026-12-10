@@ -8,7 +8,7 @@
 - 情境 Uses: Logo・品牌
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 可愛・慵懶
-- 範例文字 Example text: 「ゆらゆら」（預覽底色：acc）
+- 範例文字 Example text: 「搖搖晃晃」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx26">`, preview text 「ゆらゆら」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「鐘擺搖晃」.
+Preview stage: `<div class="stage acc fx26">`, preview text 「搖搖晃晃」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「鐘擺搖晃」。
 
 ### JavaScript — `FX[26]` from `site/fx.js`
 

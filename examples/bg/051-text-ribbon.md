@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx51">`, preview text 「跟著節奏走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「緞帶」.
+Preview stage: `<div class="stage dark fx51">`, preview text 「跟著節奏走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「緞帶」。
 
 ### JavaScript — `FX[51]` from `site/fx.js`
 

@@ -9,6 +9,14 @@
   // 有記號就整筆不送
   window.va('beforeSend',function(ev){return read()?null:ev});
 
+  // GoatCounter（kittenjam-motion-library.goatcounter.com）：記錄效果頁瀏覽與「複製／收藏／分享」事件，每天由 GitHub Actions 讀回來算熱門度（tools/popularity.mjs）
+  // 排除自己（?notrack）時不載入；在本機測試（localhost）GoatCounter 本身也不會記
+  var gcq=[];
+  window.gcEvent=function(path){if(read())return;if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:path,event:true});else gcq.push(path)};
+  if(!read()){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://kittenjam-motion-library.goatcounter.com/count');
+    g.onload=function(){var t=setInterval(function(){if(window.goatcounter&&window.goatcounter.count){clearInterval(t);gcq.splice(0).forEach(function(p){window.goatcounter.count({path:p,event:true})})}},200);setTimeout(function(){clearInterval(t)},5000)};
+    (document.head||document.documentElement).appendChild(g)}
+
   // 處理網址上的暗號，處理完從網址拿掉（不會被分享出去、也不會出現在統計網址裡）
   var url=new URL(location.href),off=url.searchParams.has('notrack'),on=url.searchParams.has('track');
   if(!off&&!on)return;
@@ -18,7 +26,7 @@
   var text=off?'已排除這個瀏覽器的瀏覽紀錄':'這個瀏覽器的瀏覽會重新計入統計';
   addEventListener('DOMContentLoaded',function(){
     var el=document.createElement('div');el.textContent=text;
-    el.style.cssText='position:fixed;right:16px;bottom:16px;z-index:9999;padding:10px 16px;border-radius:999px;background:#c8f03c;color:#111;font:600 14px/1.4 "Noto Sans JP",sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:opacity .4s';
+    el.style.cssText='position:fixed;right:16px;bottom:16px;z-index:9999;padding:10px 16px;border-radius:999px;background:#705d44;color:#fff;font:600 14px/1.4 "Noto Sans TC",sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:opacity .4s';
     document.body.appendChild(el);setTimeout(function(){el.style.opacity='0'},2600);setTimeout(function(){el.remove()},3100);
   });
 })();

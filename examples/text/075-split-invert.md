@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx75">`, preview text 「反轉」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「斜線反轉」.
+Preview stage: `<div class="stage cream fx75">`, preview text 「反轉」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「斜線反轉」。
 
 ### JavaScript — `FX[75]` from `site/fx.js`
 

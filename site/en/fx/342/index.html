@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radial Arc Menu: Web Motion Effect &amp; AI Prompt | Motion Library</title>
+<meta name="description" content="Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in. Built with GSAP, good for ui interaction, app ui. Includes a ready-to-copy AI prompt and how it's built.">
+<link rel="canonical" href="https://motion.kittenjam.com/en/fx/342/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/342/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/342/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/342/">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Radial Arc Menu | Web Motion Effect">
+<meta property="og:description" content="Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in. Built with GSAP, good for ui interaction, app ui. Includes a ready-to-copy AI prompt and how it's built.">
+<meta property="og:url" content="https://motion.kittenjam.com/en/fx/342/">
+<meta property="og:image" content="https://motion.kittenjam.com/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Radial Arc Menu | Web Motion Effect">
+<meta name="twitter:description" content="Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in. Built with GSAP, good for ui interaction, app ui. Includes a ready-to-copy AI prompt and how it's built.">
+<meta name="twitter:image" content="https://motion.kittenjam.com/og.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../fx.css">
+<link rel="stylesheet" href="../../../page.css">
+<link rel="stylesheet" href="../../../switch.css">
+<link rel="stylesheet" href="../../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Radial Arc Menu","description":"Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in","url":"https://motion.kittenjam.com/en/fx/342/","image":"https://motion.kittenjam.com/og.png?v=3","inLanguage":"en","keywords":"Radial Arc Menu, GSAP, Button, Switch, Hover & click, UI interaction, App UI","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library","url":"https://motion.kittenjam.com/en/"}}</script>
+<script src="../../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#de7a55">
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../../en/">Motion Library</a><span class="cat">/</span><span class="cat">Button</span><span>/</span><span>342</span><a class="qa-link" href="../../../en/faq/">Q&amp;A</a><a class="lang" href="../../../fx/342/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">342</span><h1>Radial Arc Menu</h1></div>
+  <p class="desc">Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in</p>
+  <div class="tags"><span class="w">Button</span><span class="w">Switch</span><span class="w">Hover &amp; click</span><span>UI interaction</span><span>App UI</span><span>GSAP</span><span>Hamburger · Radial</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx342" role="img" aria-label="Radial Arc Menu motion effect preview"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="Custom preview text (blank = default)" aria-label="Custom preview text" disabled>
+      <button class="btn" id="replay" type="button">Replay</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">This effect uses fixed demo content, so custom text isn’t applied.</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>Web motion effects × AI prompts</p>
+  <section>
+    <h2>AI prompt</h2>
+    <div class="prompt">
+      <p>An accent-colored round hamburger button with a thin semicircular arc track above it (hidden at first). Pressing the button: it spins half a turn with overshoot and the three lines become an ×; the semicircle draws in from left to right while five white round icon buttons (home, search, saved, messages, profile) fly out of the button's center one after another (about 0.06 s apart), each spinning upright and growing from small, settling on the arc with a little bounce (spread evenly from 180° on the left to 0° on the right). Hovering an icon grows it, switches its fill to the accent color and shows a small name label above. Pressing again or clicking any icon: the icons shrink and spin back to the center starting from the last one, and the arc retracts. When idle it opens and closes on its own. (GSAP: icon i sits at x = R·cos(π·(1 − i/4)), y = −R·sin(π·(1 − i/4)), tweened from x:0, y:0, rotation:−120 with back.out(1.7); the arc is a path with pathLength=1 tweening stroke-dashoffset 1→0)</p>
+      <p class="note">When you copy it, a note to “match the site’s existing theme colors” is added automatically, so you don’t need to specify colors.</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>Copy AI prompt</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>Add to favorites</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share this effect</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Tap “Copy AI prompt”.</li>
+      <li>Paste it into an AI such as ChatGPT or Claude, and tell it which element on your site to apply it to (for example, the homepage headline or a buy button).</li>
+      <li>The AI writes code that matches your site’s colors. Paste it into your project, then fine-tune the timing and distances.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>More button effects</h2>
+    <div class="rel"><a href="../../../en/fx/339/"><div class="stage dark fx339" data-fx="339" aria-hidden="true"></div><b><em>339</em>Hamburger Icon Morphs</b></a><a href="../../../en/fx/346/"><div class="stage cream fx346" data-fx="346" aria-hidden="true"></div><b><em>346</em>Hold to Record</b></a><a href="../../../en/fx/337/"><div class="stage cream fx337" data-fx="337" aria-hidden="true"></div><b><em>337</em>Reaction Picker</b></a><a href="../../../en/fx/335/"><div class="stage acc fx335" data-fx="335" aria-hidden="true"></div><b><em>335</em>Eye Follow Button</b></a><a href="../../../en/fx/285/"><div class="stage dark fx285" data-fx="285" aria-hidden="true"></div><b><em>285</em>Social Icon Fill</b></a><a href="../../../en/fx/240/"><div class="stage dark fx240" data-fx="240" aria-hidden="true"></div><b><em>240</em>Send Plane Button</b></a></div>
+  </section>
+  <div class="back"><p>346 more motion effects<small>Text, buttons, cards, backgrounds, cursors… preview them all and copy AI prompts</small></p><a class="btn pri" href="../../../en/#342">Browse all effects →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">See my portfolio →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../../i18n.js"></script>
+<script src="../../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":342,"tech":"GSAP","tag":"Hamburger · Radial","txt":"選單","fixed":true,"zh":"扇形選單","en":"Radial Arc Menu","desc":"Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in","prompt":"An accent-colored round hamburger button with a thin semicircular arc track above it (hidden at first). Pressing the button: it spins half a turn with overshoot and the three lines become an ×; the semicircle draws in from left to right while five white round icon buttons (home, search, saved, messages, profile) fly out of the button's center one after another (about 0.06 s apart), each spinning upright and growing from small, settling on the arc with a little bounce (spread evenly from 180° on the left to 0° on the right). Hovering an icon grows it, switches its fill to the accent color and shows a small name label above. Pressing again or clicking any icon: the icons shrink and spin back to the center starting from the last one, and the arc retracts. When idle it opens and closes on its own. (GSAP: icon i sits at x = R·cos(π·(1 − i/4)), y = −R·sin(π·(1 − i/4)), tweened from x:0, y:0, rotation:−120 with back.out(1.7); the arc is a path with pathLength=1 tweening stroke-dashoffset 1→0)","rel":[{"id":339,"tech":"CSS","tag":"Hamburger · Icon","txt":"Menu Icons","fixed":false},{"id":346,"tech":"GSAP","tag":"App · Voice","txt":"Message…","fixed":false},{"id":337,"tech":"GSAP","tag":"Like · Reactions","txt":"Like","fixed":false},{"id":335,"tech":"GSAP","tag":"Eyes · CTA","txt":"Get in touch","fixed":false},{"id":285,"tech":"CSS","tag":"CSS hover","txt":"","fixed":true},{"id":240,"tech":"GSAP","tag":"GSAP timeline","txt":"SEND","fixed":false}]}</script>
+<script src="../../../fav.js"></script>
+<script src="../../../fx-page.js"></script>
+<script src="../../../switch.js"></script>
+</body>
+</html>

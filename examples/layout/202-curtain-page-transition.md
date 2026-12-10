@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx202">`, preview text 「首頁 作品 關於」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「頁面轉場簾幕」.
+Preview stage: `<div class="stage dark fx202">`, preview text 「首頁 作品 關於」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「頁面轉場簾幕」。
 
 ### JavaScript — `FX[202]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx202` rules from `site/fx.css`
 
-_No dedicated `.fx202` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx202` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #202

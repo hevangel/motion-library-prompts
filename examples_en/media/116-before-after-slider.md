@@ -1,26 +1,26 @@
 # 116 · Before / After Slider — 前後對比滑桿
 
-Drag the handle in the middle to compare the difference between two images, left and right
+Drag the middle handle to compare two images
 
-- Component: Images · Media (`media`)
-- Timing: Drag Gesture, Hover · Click
+- Component: Image & media (`media`)
+- Timing: Drag & gesture, Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Image Comparison Contrast Before and After Slider Drag Before After Compare Slider Image Comparison
-- Tag: clip-path·Drag
-- Example text: "" (stage background: dark, fixed text)
+- Uses: UI interaction
+- Style / keywords: 圖片 比較 對比 前後 滑桿 拖曳 Before After Compare Slider Image Comparison
+- Tag: clip-path · Drag
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Before / After Slider (前後對比滑桿)" motion effect: Two images of the same size overlap, with a straight line and a circular handle (with left and right arrows) in the middle, BEFORE marked in the top-left corner and AFTER in the top-right; when the handle is dragged, the dividing line moves left and right with it, the left side showing the original image and the right side the edited image, making the differences easy to compare; when not operated, it can sway slowly left and right to hint that it is draggable. (How it works: the upper image uses clip-path:inset(0 0 0 var(--p)), on pointerdown/pointermove the cursor's proportion inside the frame is calculated and written into --p; the handle uses setPointerCapture to ensure dragging continues even when dragged outside the frame; on mobile, set touch-action:pan-y)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Before / After Slider" motion effect: Two images of the same size overlap, with a vertical line and a round handle (with left/right arrows) in the middle, labeled BEFORE at top left and AFTER at top right. Dragging the handle moves the divider left and right, showing the original on the left and the edited image on the right for easy comparison; when idle it can sway slowly to hint that it's draggable. (How: the top image uses clip-path:inset(0 0 0 var(--p)), pointerdown/pointermove compute the cursor's ratio within the frame and write --p; the handle uses setPointerCapture so dragging continues outside the frame; set touch-action:pan-y on mobile)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx116">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Before / After Slider".
+Preview stage: `<div class="stage dark fx116">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Before / After Slider".
 
 ### JavaScript — `FX[116]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx116` rules from `site/fx.css`
 
-_No dedicated `.fx116` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx116` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #116
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #116

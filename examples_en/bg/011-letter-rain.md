@@ -1,26 +1,26 @@
 # 011 · Letter Rain — 文字雨
 
-Text falls like rain
+Letters fall like rain
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Fantasy · Background
-- Example text: "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ" (stage background: cream, fixed text)
+- Example text: "天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜" (stage background: cream — fixed text)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Rain (文字雨)" motion effect: The entire block's background is covered with vertical columns of kana text falling continuously from top to bottom like rain, each column at a different speed (about 3–5 seconds to fall), a few columns in an accent color and the rest in low-contrast tones, for a fantastical background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Rain" motion effect: The whole block's background is filled with vertical columns of kana characters falling continuously like rain, each column at its own speed (about 3–5 s to fall); a few columns use the accent color and the rest a low-contrast tone. A fantasy background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx11">`, preview text "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Letter Rain".
+Preview stage: `<div class="stage cream fx11">`, preview text "天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Letter Rain".
 
 ### JavaScript — `FX[11]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes rain{from{transform:translateY(-100%)}to{transform:translateY(110cqh)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #11
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #11

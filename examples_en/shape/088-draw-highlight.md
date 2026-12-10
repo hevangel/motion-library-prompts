@@ -1,26 +1,26 @@
 # 088 · Draw Highlight — 手繪圈重點
 
-A hand-drawn circle and underline are drawn in
+A hand-drawn circle and underline draw in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: DrawSVG
-- Example text: "Key Point Here" (stage background: cream)
+- Example text: "KEY POINT" (stage background: cream)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Draw Highlight (手繪圈重點)" motion effect: A hand-drawn-style line draws a circle around the key text, then draws an underline beneath it; after a pause, the lines retract in the direction of their starting point, with round line caps. (GSAP: DrawSVGPlugin, drawSVG "0%"→"100%", then to "100% 100%")
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Draw Highlight" motion effect: A hand-drawn-looking line draws a circle around the key text, then an underline is drawn beneath it; after a pause the lines retract from their starting ends, with round line caps. (GSAP: DrawSVGPlugin, drawSVG "0%"→"100%", then to "100% 100%")
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx88">`, preview text "Key Point Here". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Draw Highlight".
+Preview stage: `<div class="stage cream fx88">`, preview text "KEY POINT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Draw Highlight".
 
 ### JavaScript — `FX[88]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx88` rules from `site/fx.css`
 
-_No dedicated `.fx88` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx88` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #88
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #88

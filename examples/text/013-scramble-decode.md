@@ -8,7 +8,7 @@
 - 情境 Uses: 標題・Hero、數字資訊
 - 風格／關鍵字 Style: 文字切換
 - 標籤 Tag: 駭客・SF
-- 範例文字 Example text: 「解読完了」（預覽底色：dark）
+- 範例文字 Example text: 「解讀完成」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx13">`, preview text 「解読完了」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「亂碼解讀」.
+Preview stage: `<div class="stage dark fx13">`, preview text 「解讀完成」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「亂碼解讀」。
 
 ### JavaScript — `FX[13]` from `site/fx.js`
 
 ```js
-13(s,x,card){const t=T(x);s.append(t);const tgt=chars(x),pool='アイウエオカキクケコ#$%&@01XZ暗号解読完了ﾊﾞｸ';let f=0;
+13(s,x,card){const t=T(x);s.append(t);const tgt=chars(x),pool=TL('甲乙丙丁戊己庚辛壬癸#$%&@01XZ密碼解讀完成','ABCDEFGHJKLMNPQRSTUVWXYZ#$%&@01');let f=0;
   card._timers.push(setInterval(()=>{f++;const cyc=f%(tgt.length*7+40);t.innerHTML=tgt.map((c,i)=>cyc>8+i*7?`<span class="r">${c}</span>`:pool[Math.floor(Math.random()*pool.length)]).join('')},55))}
 ```
 

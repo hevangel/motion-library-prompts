@@ -1,31 +1,31 @@
 # 203 · Hamburger Menu Reveal — 漢堡選單展開
 
-Three lines transform into an X, and a fullscreen menu expands in a circle from the button
+Three lines turn into an X as a full-screen menu expands in a circle from the button
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click, Switch
+- Component: Layout & page (`layout`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: hamburger menu menu fullscreen navigation mobile X Hamburger Menu Overlay Fullscreen Nav Toggle layout page web structure
+- Uses: UI interaction, App UI
+- Style / keywords: 漢堡選單 選單 全螢幕 導覽 手機版 叉叉 Hamburger Menu Overlay Fullscreen Nav Toggle 版面 頁面 網頁結構
 - Tag: clip-path
-- Example text: "Home Work Services Contact" (stage background: dark)
+- Example text: "HOME WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hamburger Menu Reveal (漢堡選單展開)" motion effect: When the hamburger menu button at the top-right is clicked, the three lines transform into an X (the top and bottom lines rotate ±45 degrees and move to the middle, the middle line shortens and fades out), while the fullscreen menu expands with a circular mask centered on the button's position, and the menu items slide in from below and fade in, top to bottom in sequence (about 0.07 seconds apart); clicking again collapses it in reverse. About 0.6 seconds, ease in and out. (CSS: toggle an open class; menu layer clip-path:circle(0% at the button position) to circle(150%); the lines transition top and rotate; the items' transition-delay increases by index)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hamburger Menu Reveal" motion effect: Clicking the hamburger button at the top right morphs its three lines into an X (top and bottom lines rotate ±45° and move to the middle, the middle one shrinks and fades), while a full-screen menu expands from the button's position with a circular mask and the menu items slide up and fade in from top to bottom (about 0.07 s apart); clicking again reverses it. About 0.6 s, ease-in-out. (CSS: toggle an open class; the menu layer goes clip-path:circle(0% at button position) → circle(150%); lines transition top and rotate; items have transition-delay increasing by index)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx203">`, preview text "Home Work Services Contact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Hamburger Menu Reveal".
+Preview stage: `<div class="stage dark fx203">`, preview text "HOME WORK SERVICES CONTACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Hamburger Menu Reveal".
 
 ### JavaScript — `FX[203]` from `site/fx.js`
 
 ```js
-203(s,x,card){const f=lyPage(s,true);const bt=el('button','ly-hb');bt.setAttribute('aria-label','選單');bt.innerHTML='<i></i><i></i><i></i>';const ov=el('nav','ly-ov');words(x).slice(0,4).forEach((v,i)=>{const a=el('span');a.textContent=v;a.style.setProperty('--i',i);ov.append(a)});f.append(ov,bt);
+203(s,x,card){const f=lyPage(s,true);const bt=el('button','ly-hb');bt.setAttribute('aria-label',TL('選單','Menu'));bt.innerHTML='<i></i><i></i><i></i>';const ov=el('nav','ly-ov');words(x).slice(0,4).forEach((v,i)=>{const a=el('span');a.textContent=v;a.style.setProperty('--i',i);ov.append(a)});f.append(ov,bt);
   let real=0;const tog=()=>f.classList.toggle('ly-open');bt.onclick=()=>{real=Date.now();tog()};card._timers.push(setInterval(()=>{if(Date.now()-real>4000)tog()},2200))}
 ```
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx203` rules from `site/fx.css`
 
-_No dedicated `.fx203` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx203` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #203
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #203

@@ -8,7 +8,7 @@
 - 情境 Uses: 轉場切換
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 結尾・翻轉
-- 範例文字 Example text: 「崩れ落ちる」（預覽底色：cream）
+- 範例文字 Example text: 「崩塌落下」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx39">`, preview text 「崩れ落ちる」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「崩落」.
+Preview stage: `<div class="stage cream fx39">`, preview text 「崩塌落下」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「崩落」。
 
 ### JavaScript — `FX[39]` from `site/fx.js`
 

@@ -3,24 +3,24 @@
 Ink bleeds into shape
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Japanese Style · Handwritten Feel
-- Example text: "Ink Bleed" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Japanese · Handwritten
+- Example text: "INK" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ink Bleed (墨水暈開)" motion effect: The text is like ink dropped on paper: it starts as a blurred, bleeding blob of ink and gradually converges into a clear, sharp character shape, pauses, then bleeds out and disappears, with each character staggered in sequence. About 3.4 seconds per cycle, with a Japanese-style handwritten feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ink Bleed" motion effect: Like ink dropped on paper, each letter starts as a blurry, spreading blot and gradually tightens into a sharp, clear shape, holds, then bleeds out and disappears, with letters staggered. About 3.4 s per loop, a Japanese brush-written feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx36">`, preview text "Ink Bleed". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Ink Bleed".
+Preview stage: `<div class="stage dark fx36">`, preview text "INK". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Ink Bleed".
 
 ### JavaScript — `FX[36]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes ink{0%{filter:blur(16px);opacity:0;transform:scale(1.3)}15%{opacity:1}55%,80%{filter:blur(0);transform:none;opacity:1}100%{filter:blur(16px);opacity:0;transform:scale(1.2)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #36
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #36

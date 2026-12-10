@@ -1,26 +1,26 @@
 # 071 · Text Mask Pattern — 圖案遮罩
 
-Text becomes a window, stripes flow through inside
+Text becomes a window with stripes flowing inside
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Playful·Festival
-- Example text: "Festival" (stage background: cream)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Playful · Festival
+- Example text: "FESTIVAL" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Mask Pattern (圖案遮罩)" motion effect: The text is like a window, filled inside with diagonal stripes alternating in two colors, the stripes continuously flowing sideways. Bold typeface, flowing through one stripe cycle in about 1 second, with a playful festival feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Mask Pattern" motion effect: The text acts as a window filled with two-tone diagonal stripes that keep flowing sideways. Bold type, about 1 s per stripe cycle, a playful festival feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx71">`, preview text "Festival". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Mask Pattern".
+Preview stage: `<div class="stage cream fx71">`, preview text "FESTIVAL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Mask Pattern".
 
 ### JavaScript — `FX[71]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes mp{to{background-position:3.394cqw 0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #71
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #71

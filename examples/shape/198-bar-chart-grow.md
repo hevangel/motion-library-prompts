@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx198">`, preview text 「每月瀏覽次數」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「長條圖成長」.
+Preview stage: `<div class="stage dark fx198">`, preview text 「每月瀏覽次數」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「長條圖成長」。
 
 ### JavaScript — `FX[198]` from `site/fx.js`
 
 ```js
-198(s,x){const V=[42,65,38,80,58,92],L=['1月','2月','3月','4月','5月','6月'];const w=el('div','bcw');w.innerHTML='<b></b><div class="bars">'+V.map((v,i)=>`<div class="bc"><span>0</span><i style="height:${v}%"></i><em>${L[i]}</em></div>`).join('')+'</div>';w.querySelector('b').textContent=x;s.append(w);
+198(s,x){const V=[42,65,38,80,58,92],L=[TL('1月','Jan'),TL('2月','Feb'),TL('3月','Mar'),TL('4月','Apr'),TL('5月','May'),TL('6月','Jun')];const w=el('div','bcw');w.innerHTML='<b></b><div class="bars">'+V.map((v,i)=>`<div class="bc"><span>0</span><i style="height:${v}%"></i><em>${L[i]}</em></div>`).join('')+'</div>';w.querySelector('b').textContent=x;s.append(w);
   const tl=gsap.timeline({repeat:-1,repeatDelay:.4}).set(w,{opacity:1},0);w.querySelectorAll('.bc').forEach((c,i)=>{const o={v:0},sp=c.querySelector('span');tl.fromTo(c.querySelector('i'),{scaleY:0},{scaleY:1,duration:.8,ease:'back.out(1.6)'},i*.1).fromTo(o,{v:0},{v:V[i],duration:.8,ease:'power2.out',onUpdate:()=>sp.textContent=Math.round(o.v)},i*.1)});tl.to(w,{opacity:0,duration:.5},'+=1.8')}
 ```
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx198` rules from `site/fx.css`
 
-_No dedicated `.fx198` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx198` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #198

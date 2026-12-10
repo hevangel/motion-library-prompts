@@ -1,26 +1,26 @@
 # 197 · Line Chart Draw — 折線圖繪製
 
-A line chart is drawn from left to right, data points pop out in sequence, and the area below fades in
+A line draws left to right, data points pop in turn and the area below fades in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: line chart chart data growth trend Dashboard Line Chart Graph Data Visualization SVG graphic
+- Uses: Numbers & data
+- Style / keywords: 折線圖 圖表 數據 成長 趨勢 Dashboard Line Chart Graph Data Visualization SVG 圖形
 - Tag: DrawSVG
-- Example text: "Monthly Revenue Growth" (stage background: dark)
+- Example text: "MONTHLY REVENUE" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Chart Draw (折線圖繪製)" motion effect: Line chart entrance: there are faint horizontal grid lines in the background, and the line is drawn from left to right (about 1.6 seconds). Each data point pops out from 0 in sequence as the line passes it, and when the line reaches its later section, the area below the line fades in with a gradient, and finally a growth value label floats up above the endpoint. (GSAP: DrawSVGPlugin draws the line path; the data points' stagger time = drawing time / number of points; the area uses the same path, closed along the bottom edge and filled with a gradient fading from top to bottom; on a real website it can be played when scrolled to, paired with ScrollTrigger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Chart Draw" motion effect: A line chart entrance: faint horizontal gridlines in the background, the line draws from left to right (about 1.6 s), each data point pops up from 0 as the line passes it, and late in the draw the area under the line fades in with a gradient; finally a growth value label floats up above the end point. (GSAP: DrawSVGPlugin draws the line path; the points' stagger = draw time ÷ number of points; the area is the same path closed along the bottom, filled with a gradient fading from top to bottom; on a real site play it with ScrollTrigger when scrolled into view)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx197">`, preview text "Monthly Revenue Growth". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Line Chart Draw".
+Preview stage: `<div class="stage dark fx197">`, preview text "MONTHLY REVENUE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Line Chart Draw".
 
 ### JavaScript — `FX[197]` from `site/fx.js`
 
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx197` rules from `site/fx.css`
 
-_No dedicated `.fx197` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx197` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #197
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #197

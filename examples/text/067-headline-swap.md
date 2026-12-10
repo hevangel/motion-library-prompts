@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx67">`, preview text 「全面免費 今晚上線 限時三天」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「標題切換」.
+Preview stage: `<div class="stage acc fx67">`, preview text 「全面免費 今晚上線 限時三天」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「標題切換」。
 
 ### JavaScript — `FX[67]` from `site/fx.js`
 
 ```js
-67(s,x,card){const w=el('div','w');w.innerHTML='<div class="lab">快訊</div>';const box=el('div','box');w.append(box);s.append(w);const ws=words(x);let i=0;const show=()=>{box.querySelector('.hl:not(.out)')?.classList.add('out');const h=el('div','hl');h.textContent=ws[i++%ws.length];box.append(h);setTimeout(()=>{box.querySelectorAll('.out').forEach(o=>o.remove())},500)};show();card._timers.push(setInterval(show,1600))}
+67(s,x,card){const w=el('div','w');w.innerHTML=TL('<div class="lab">快訊</div>','<div class="lab">NEWS</div>');const box=el('div','box');w.append(box);s.append(w);const ws=words(x);let i=0;const show=()=>{box.querySelector('.hl:not(.out)')?.classList.add('out');const h=el('div','hl');h.textContent=ws[i++%ws.length];box.append(h);setTimeout(()=>{box.querySelectorAll('.out').forEach(o=>o.remove())},500)};show();card._timers.push(setInterval(show,1600))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

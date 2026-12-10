@@ -1,26 +1,26 @@
 # 004 · Explode Out — 爆炸四散
 
-Text explodes and flies in all directions
+Letters blast out in every direction
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions, Emphasis
-- Style / keywords: Dissipating Exit
+- Uses: Transition, Emphasis
+- Style / keywords: 消散退場
 - Tag: Impact · Chorus
-- Example text: "Explode" (stage background: dark)
+- Example text: "BOOM" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Explode Out (爆炸四散)" motion effect: The text first swells slightly to build up energy, then each character explodes randomly in a different direction, spinning, shrinking and fading out; after a pause, the characters fly back into place to form the text again, alternating between the primary color and an accent color. About 2.8 seconds per cycle, with a strong sense of impact.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Explode Out" motion effect: The text swells slightly to build up energy, then each letter flies off in a random direction, spinning, shrinking and fading out; after a pause they fly back and reassemble. Letters can alternate between the main and accent colors. About 2.8 s per loop, high impact.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx4">`, preview text "Explode". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Explode Out".
+Preview stage: `<div class="stage dark fx4">`, preview text "BOOM". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Explode Out".
 
 ### JavaScript — `FX[4]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes exp{0%,22%{transform:none;opacity:1}26%{transform:scale(1.15)}50%,72%{transform:translate(var(--dx),var(--dy)) rotate(var(--r)) scale(.5);opacity:0}90%,100%{transform:none;opacity:1}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #4
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #4

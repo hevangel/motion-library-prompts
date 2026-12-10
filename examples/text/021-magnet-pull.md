@@ -8,7 +8,7 @@
 - 情境 Uses: Logo・品牌、標題・Hero
 - 風格／關鍵字 Style: 衝擊登場
 - 標籤 Tag: 集中・Logo
-- 範例文字 Example text: 「引き寄せる」（預覽底色：dark）
+- 範例文字 Example text: 「互相吸引」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx21">`, preview text 「引き寄せる」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「磁鐵吸附」.
+Preview stage: `<div class="stage dark fx21">`, preview text 「互相吸引」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「磁鐵吸附」。
 
 ### JavaScript — `FX[21]` from `site/fx.js`
 

@@ -1,26 +1,26 @@
 # 181 · Fireworks — 煙火
 
-Fireworks rise to the clicked position and burst; they launch automatically when there is no interaction
+Fireworks rise to where you click and burst; they launch on their own when idle
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click, Loop · Idle
+- Component: Background (`bg`)
+- Timing: Hover & click, Idle loop
 - Tech: Canvas
-- Uses: Emphasis, Background Decoration
-- Style / keywords: fireworks celebration explosion particles event festival Fireworks Celebration Particles Explosion Click Canvas particles particles requestAnimationFrame interactive background
+- Uses: Emphasis, Background decor
+- Style / keywords: 煙火 慶祝 爆炸 粒子 活動 節慶 Fireworks Celebration Particles Explosion Click Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas particles
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Fireworks (煙火)" motion effect: A night-sky background. When you click any position, a firework is launched from the bottom of the screen, rises to the clicked spot, and upon arrival bursts into dozens of sparks. The sparks scatter in all directions, fall under gravity, slow down due to drag and gradually fade out, leaving brief trails; when there is no interaction, they launch automatically at random. Suitable for event pages and completion celebrations. (Canvas 2D: the rocket rises with ease-out interpolation, on explosion an array of particles is created, each frame the velocity (× drag, + gravity) and lifespan are updated; each frame the screen is covered with a translucent background color for trails)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Fireworks" motion effect: A night-sky background: clicking anywhere launches a firework from the bottom of the screen up to the click point, where it bursts into dozens of sparks that scatter, fall under gravity, slow with drag and gradually fade, leaving brief trails; when idle, fireworks launch randomly on their own. Good for campaign pages and completion celebrations. (Canvas 2D: rockets rise with ease-out interpolation; on burst create a particle array, each frame updating velocity (× drag, + gravity) and lifetime; cover the canvas with a semi-transparent fill each frame for trails)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx181">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Fireworks".
+Preview stage: `<div class="stage dark fx181">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Fireworks".
 
 ### JavaScript — `FX[181]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx181` rules from `site/fx.css`
 
-_No dedicated `.fx181` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx181` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #181
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #181

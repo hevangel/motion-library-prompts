@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx221">`, preview text 「手工陶杯」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「加入購物車飛入」.
+Preview stage: `<div class="stage dark fx221">`, preview text 「手工陶杯」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「加入購物車飛入」。
 
 ### JavaScript — `FX[221]` from `site/fx.js`
 
 ```js
-221(s,x,card){const w=el('div','kd-shop');w.innerHTML='<div class="kd-cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.8L21 7H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><em>0</em></div><div class="kd-prd"><i class="kd-img"></i><b></b><span>NT$ 1,280</span><button>加入購物車</button></div>';w.querySelector('.kd-prd b').textContent=x;s.append(w);
+221(s,x,card){const w=el('div','kd-shop');w.innerHTML=TL('<div class="kd-cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.8L21 7H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><em>0</em></div><div class="kd-prd"><i class="kd-img"></i><b></b><span>NT$ 1,280</span><button>加入購物車</button></div>','<div class="kd-cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.8L21 7H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><em>0</em></div><div class="kd-prd"><i class="kd-img"></i><b></b><span>$42</span><button>Add to cart</button></div>');w.querySelector('.kd-prd b').textContent=x;s.append(w);
   const cart=w.querySelector('.kd-cart'),badge=cart.querySelector('em'),img=w.querySelector('.kd-img'),bt=w.querySelector('button');let n=0,real=0;
   const add=()=>{const wr=w.getBoundingClientRect(),ir=img.getBoundingClientRect(),cr=cart.getBoundingClientRect();const d=el('i','kd-fly');d.style.background=getComputedStyle(img).background;w.append(d);const sx=ir.left-wr.left+ir.width/2,sy=ir.top-wr.top+ir.height/2,ex=cr.left-wr.left+cr.width/2,ey=cr.top-wr.top+cr.height/2;
     gsap.set(d,{x:sx,y:sy,xPercent:-50,yPercent:-50,scale:1});gsap.to(d,{x:ex,duration:.75,ease:'power1.in'});gsap.to(d,{y:ey,duration:.75,ease:'back.in(2.2)'});gsap.to(d,{scale:.15,duration:.75,ease:'power2.in',onComplete:()=>{d.remove();badge.textContent=++n;gsap.fromTo(cart,{scale:1},{scale:1.25,duration:.15,yoyo:true,repeat:1});gsap.fromTo(badge,{scale:.4},{scale:1,duration:.4,ease:'back.out(3)'})}});
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx221` rules from `site/fx.css`
 
-_No dedicated `.fx221` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx221` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #221

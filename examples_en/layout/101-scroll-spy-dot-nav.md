@@ -1,26 +1,26 @@
 # 101 · Scroll Spy Dot Nav — 捲動導覽點
 
-Side navigation dots light up with scrolling; click one to jump to that section
+Side dots light up as you scroll; tap to jump to a section
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered, Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: On scroll, Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects
-- Style / keywords: Scroll Navigation Side Navigation Dots Anchor Navigation Page Progress Navigation Scroll Spy Navigation Dot Navigation
+- Uses: UI interaction, Scroll effect
+- Style / keywords: 捲動導覽 側邊導覽點 錨點導覽 頁面進度導覽 Scroll Spy Navigation Dot Navigation
 - Tag: ScrollTrigger
-- Example text: "About Works Services Contact" (stage background: dark)
+- Example text: "ABOUT WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Spy Dot Nav (捲動導覽點)" motion effect: Scroll navigation / side navigation dots (Scroll Spy / Dot Navigation, also called anchor navigation or page progress navigation): a row of small dots is fixed on the right side of the page, each dot corresponding to one section; whichever section is scrolled to, its corresponding dot enlarges and fills with the accent color, with a pill label showing that section's name floating out beside it; between the dots there is a thin track, and the progress bar inside the track grows downward in proportion to the whole page's scrolling; clicking any dot smoothly scrolls to that section, and hovering the mouse over a dot also shows its name. The sections alternate between light and dark background shades. (GSAP: one ScrollTrigger per section, start "top center", end "bottom center", onToggle toggles active; the progress bar uses scaleY with scrub:true; clicking uses gsap.to(scroller,{scrollTop}) or ScrollToPlugin)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Spy Dot Nav" motion effect: Scroll spy / dot navigation (also called anchor navigation or page progress nav): a column of small dots is fixed on the right side of the page, one per section; as you scroll into a section its dot grows and fills with the accent color, and a pill label with the section name pops out beside it. A thin track runs between the dots with a progress bar growing down it with overall scroll. Clicking a dot smoothly scrolls to that section, and hovering a dot also shows its name. Sections alternate between darker and lighter backgrounds. (GSAP: one ScrollTrigger per section, start "top center", end "bottom center", onToggle to switch active; progress bar scaleY with scrub:true; clicks use gsap.to(scroller,{scrollTop}) or ScrollToPlugin)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx101">`, preview text "About Works Services Contact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Scroll Spy Dot Nav".
+Preview stage: `<div class="stage dark fx101">`, preview text "ABOUT WORK SERVICES CONTACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Scroll Spy Dot Nav".
 
 ### JavaScript — `FX[101]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx101` rules from `site/fx.css`
 
-_No dedicated `.fx101` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx101` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #101
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #101

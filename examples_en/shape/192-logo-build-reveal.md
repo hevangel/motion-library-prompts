@@ -1,26 +1,26 @@
 # 192 · Logo Build Reveal — Logo 組合登場
 
-The logo's circle, square and dot are drawn and assembled in sequence, then the brand name slides out
+A logo's circle, square and dot draw and assemble, then the brand name slides out
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: Logo logo brand opening assemble draw Logo Reveal Brand Intro Build SVG graphic
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: Logo 標誌 品牌 開場 組合 描繪 Logo Reveal Brand Intro Build SVG 圖形
 - Tag: DrawSVG
 - Example text: "STUDIO" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Logo Build Reveal (Logo 組合登場)" motion effect: A brand logo assembles and enters in sequence: the outer circle is drawn first (about 0.9 seconds), then the square in the middle, rotated 45 degrees, is stroked and filled with an accent color, the center dot pops out from 0 and scales up, and finally the brand name slides in from 12px to the left and fades in; after a pause the whole fades out. Suitable for a website opening or a video intro. (GSAP: DrawSVGPlugin draws the circle and rect in sequence, fill-opacity 0 to 1; the dot's scale uses back.out(3); text fromTo x:-12 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Logo Build Reveal" motion effect: A brand logo assembles in sequence: first the outer circle is drawn (about 0.9 s), then a square rotated 45° in the middle is outlined and filled with the accent color, a center dot pops up from 0, and finally the brand name slides in 12px from the left and fades in; after a pause everything fades out. Good for a website intro or video opener. (GSAP: DrawSVGPlugin draws the circle and rect in turn, fill-opacity 0→1; the dot's scale uses back.out(3); the text fromTo x:-12 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx192">`, preview text "STUDIO". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Logo Build Reveal".
+Preview stage: `<div class="stage dark fx192">`, preview text "STUDIO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Logo Build Reveal".
 
 ### JavaScript — `FX[192]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx192` rules from `site/fx.css`
 
-_No dedicated `.fx192` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx192` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #192
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #192

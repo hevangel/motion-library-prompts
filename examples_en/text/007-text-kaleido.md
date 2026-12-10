@@ -1,26 +1,26 @@
 # 007 · Text Kaleido — 文字萬花筒
 
-Text rotates in a kaleidoscope
+A spinning kaleidoscope of text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: 3D Spatial Rotation
+- Uses: Background decor, Logo & brand
+- Style / keywords: 3D 空間旋轉
 - Tag: Psychedelic · MV
-- Example text: "Kaleido" (stage background: cream)
+- Example text: "KALEIDO" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Kaleido (文字萬花筒)" motion effect: The same word is copied 12 times, arranged radially around a center point in the shape of a flower; the whole group keeps rotating slowly while each copy stretches outward and breathes back in at the same time, forming a kaleidoscope effect, with adjacent copies alternating between light and dark tones. One full rotation takes about 7 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Kaleido" motion effect: The same word is copied 12 times and arranged radially around the center like a flower; the whole thing rotates slowly while each copy breathes in and out, creating a kaleidoscope. Neighboring copies alternate between a darker and a lighter tone. About 7 s per rotation.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx7">`, preview text "Kaleido". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Kaleido".
+Preview stage: `<div class="stage cream fx7">`, preview text "KALEIDO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Kaleido".
 
 ### JavaScript — `FX[7]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes spin{to{transform:rotate(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #7
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #7

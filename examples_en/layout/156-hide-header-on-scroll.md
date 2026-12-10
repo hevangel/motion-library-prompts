@@ -1,26 +1,26 @@
 # 156 · Hide Header on Scroll — 往下捲隱藏導覽列
 
-The navigation bar hides when scrolling down and slides out immediately when scrolling back up
+The nav hides when you scroll down and slides back the moment you scroll up
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects, App Interface
-- Style / keywords: Navigation Bar Header Menu header navbar Hide Show Direction Headroom Hide On Scroll Down Show On Scroll Up Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: UI interaction, Scroll effect, App UI
+- Style / keywords: 導覽列 頁首 選單 header navbar 隱藏 顯示 方向 Headroom Hide On Scroll Down Show On Scroll Up 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger direction
 - Example text: "LOGO" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hide Header on Scroll (往下捲隱藏導覽列)" motion effect: The header navigation bar is fixed at the top; when the user scrolls down (reading content), the navigation bar slides up out of the screen to make room; as soon as they scroll up (looking for the menu), it immediately slides back in from the top, and it is always shown at the very top; about 0.35 seconds, decelerating. Very common on mobile. (How to: compare the current and previous scrollY to judge direction, or use ScrollTrigger's self.direction; toggle a class so the header uses translateY(-100%), with a transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hide Header on Scroll" motion effect: The header nav is fixed at the top; when the user scrolls down (reading), it slides up out of view to make room, and as soon as they scroll up (looking for the menu) it slides right back in from the top; it's always shown at the very top. About 0.35 s, ease-out. Very common on mobile. (How: compare the current and previous scrollY to get the direction, or use ScrollTrigger's self.direction; toggle a class that sets the header to translateY(-100%), with a transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx156">`, preview text "LOGO". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Hide Header on Scroll".
+Preview stage: `<div class="stage dark fx156">`, preview text "LOGO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Hide Header on Scroll".
 
 ### JavaScript — `FX[156]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx156` rules from `site/fx.css`
 
-_No dedicated `.fx156` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx156` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #156
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #156

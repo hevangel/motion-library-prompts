@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx24">`, preview text 「扇」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字扇」.
+Preview stage: `<div class="stage dark fx24">`, preview text 「扇」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字扇」。
 
 ### JavaScript — `FX[24]` from `site/fx.js`
 

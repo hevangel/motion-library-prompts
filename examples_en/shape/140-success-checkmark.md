@@ -1,26 +1,26 @@
 # 140 · Success Checkmark — 打勾完成
 
-A circle is drawn first, then a checkmark pops, and finally a success message appears
+Draws a circle, ticks a check with a little pop, then shows a success message
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Success Complete Checkmark Tick Confirm Submit Payment State Success Check Done Confirm Tick
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 成功 完成 打勾 勾選 確認 送出 付款 狀態 Success Check Done Confirm Tick
 - Tag: DrawSVG
-- Example text: "Payment Successful" (stage background: dark)
+- Example text: "PAYMENT SUCCESSFUL" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Success Checkmark (打勾完成)" motion effect: The success state after submitting or completing payment: first a circle is drawn (about 0.8 seconds), then a checkmark is quickly drawn inside the circle (about 0.45 seconds); the instant the check finishes, the whole icon pops slightly bigger by 8% and back, while the 'Payment Successful' text below fades in from 8px below. Clean, clear, and reassuring. (GSAP: DrawSVGPlugin draws the circle and the check path in sequence; the icon scale 1→1.08 yoyo; the text fromTo y:8 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Success Checkmark" motion effect: A success state after submitting or paying: first a circle is drawn (about 0.8 s), then a check mark is swept quickly inside it (about 0.45 s); the moment the check finishes, the whole icon pops up 8% and back, while the “Payment successful” text fades in from 8px below. Clean, clear and reassuring. (GSAP: DrawSVGPlugin draws the circle and the check path in turn; the icon scales 1→1.08 with yoyo; the text fromTo y:8 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx140">`, preview text "Payment Successful". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Success Checkmark".
+Preview stage: `<div class="stage dark fx140">`, preview text "PAYMENT SUCCESSFUL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Success Checkmark".
 
 ### JavaScript — `FX[140]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx140` rules from `site/fx.css`
 
-_No dedicated `.fx140` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx140` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #140
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #140

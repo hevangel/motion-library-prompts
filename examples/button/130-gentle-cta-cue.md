@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx130">`, preview text 「免費試用」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「行動按鈕提示」.
+Preview stage: `<div class="stage dark fx130">`, preview text 「免費試用」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「行動按鈕提示」。
 
 ### JavaScript — `FX[130]` from `site/fx.js`
 
 ```js
-130(s,x){const w=el('div','gs');w.innerHTML='<b>準備好開始了嗎？</b><i class="ln"></i><i class="ln s"></i><span class="bt ctaa"></span>';const bt=w.querySelector('.bt');bt.textContent=x;s.append(w);const it=[...w.children];
+130(s,x){const w=el('div','gs');w.innerHTML=TL('<b>準備好開始了嗎？</b><i class="ln"></i><i class="ln s"></i><span class="bt ctaa"></span>','<b>Ready to start?</b><i class="ln"></i><i class="ln s"></i><span class="bt ctaa"></span>');const bt=w.querySelector('.bt');bt.textContent=x;s.append(w);const it=[...w.children];
   gsap.timeline({repeat:-1,repeatDelay:.3}).fromTo(it,{opacity:0,y:14},{opacity:1,y:0,duration:.8,ease:'power2.out',stagger:.12})
     .fromTo(bt,{'--ring':0},{'--ring':1,duration:1.3,ease:'power2.out',repeat:1},'+=.3').fromTo(bt,{y:0},{y:-3,duration:.5,ease:'power2.out',yoyo:true,repeat:1},'<').to(it,{opacity:0,duration:.5},'+=1.2')}
 ```
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx130` rules from `site/fx.css`
 
-_No dedicated `.fx130` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx130` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #130

@@ -1,26 +1,26 @@
 # 194 · Flowing Gradient Stroke — 漸層光流線條
 
-A gradient flows continuously along a line, and a point of light travels around the line
+A gradient keeps flowing along a line while a spark travels around it
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: gradient line flow light point comet infinity symbol Gradient Stroke Flow Comet Infinity Loop SVG graphic
+- Uses: Background decor, Logo & brand
+- Style / keywords: 漸層 線條 流動 光點 彗星 無限符號 Gradient Stroke Flow Comet Infinity Loop SVG 圖形
 - Tag: SVG gradient
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flowing Gradient Stroke (漸層光流線條)" motion effect: A closed, infinity-symbol-shaped curve. The line itself is a multicolored gradient, and the gradient flows continuously along the direction of the line; at the same time a small, bright point of light travels around the line like a comet, with a slight glow. Suitable for brand decoration or a tech-feel background. (SVG: linearGradient set to gradientUnits="userSpaceOnUse", spreadMethod="repeat", animate the gradientTransform translation with animateTransform; for the point of light use a second identical path with a stroke-dasharray of one short solid segment, and change stroke-dashoffset with keyframes)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flowing Gradient Stroke" motion effect: A closed infinity-shaped curve whose stroke is a multi-color gradient that keeps flowing along the line, while a short bright spark travels around it like a comet with a slight glow. Good for brand decoration or a tech background. (SVG: linearGradient with gradientUnits="userSpaceOnUse" and spreadMethod="repeat", moving gradientTransform with animateTransform; the spark is a second copy of the path with stroke-dasharray set to one short dash and keyframes changing stroke-dashoffset)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx194">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flowing Gradient Stroke".
+Preview stage: `<div class="stage dark fx194">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flowing Gradient Stroke".
 
 ### JavaScript — `FX[194]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx194` rules from `site/fx.css`
 
-_No dedicated `.fx194` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx194` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #194
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #194

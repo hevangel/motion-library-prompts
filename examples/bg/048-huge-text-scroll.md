@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx48">`, preview text 「台北夜行」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「巨字滑過」.
+Preview stage: `<div class="stage dark fx48">`, preview text 「台北夜行」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「巨字滑過」。
 
 ### JavaScript — `FX[48]` from `site/fx.js`
 

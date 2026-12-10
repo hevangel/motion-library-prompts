@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>檔案抽屜推薦卡（Card File Testimonials）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張。GSAP 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/333/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/333/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/333/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/333/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="檔案抽屜推薦卡（Card File Testimonials）｜網頁動態效果">
+<meta property="og:description" content="推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張。GSAP 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/333/">
+<meta property="og:image" content="https://motion.kittenjam.com/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="檔案抽屜推薦卡（Card File Testimonials）｜網頁動態效果">
+<meta name="twitter:description" content="推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張。GSAP 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/og.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"檔案抽屜推薦卡 Card File Testimonials","description":"推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張","url":"https://motion.kittenjam.com/fx/333/","image":"https://motion.kittenjam.com/og.png?v=3","inLanguage":"zh-Hant","keywords":"檔案抽屜推薦卡, Card File Testimonials, GSAP, 卡片・群組, 進場, 切換, 懸停・點擊, 拖曳手勢, 介面互動, 強調重點","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isBasedOn":"https://framer.com/m/Docket-bUiXTw.js@Ng9fXttlL2B8cqH3aiFf","isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#9db57f">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">卡片・群組</span><span>/</span><span>333</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/333/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">333</span><h1>檔案抽屜推薦卡<small>Card File Testimonials</small></h1></div>
+  <p class="desc">推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張</p>
+  <p class="src">📌 參考來源：<a href="https://framer.com/m/Docket-bUiXTw.js@Ng9fXttlL2B8cqH3aiFf" target="_blank" rel="noopener">Framer Marketplace「Docket」 ↗</a>　預覽動畫為參考原作重新製作的示意。</p>
+  <div class="tags"><span class="w">卡片・群組</span><span class="w">進場</span><span class="w">切換</span><span class="w">懸停・點擊</span><span class="w">拖曳手勢</span><span>介面互動</span><span>強調重點</span><span>GSAP</span><span>抽屜・推薦語</span></div>
+  <div class="preview">
+    <div id="stage" class="stage cream fx333" role="img" aria-label="檔案抽屜推薦卡 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>一個木頭卡片抽屜，裡面插著一疊推薦語索引卡：每張卡上緣有一個小標籤（寫著推薦人名字與編號），標籤在左、中、右三個位置輪流錯開，所以插在抽屜裡時每張卡都看得到標籤；抽屜正面有金屬框名牌與把手，兩側有抽屜側板擋住卡片。目前選中的那張卡被抽出來停在抽屜上方，完整顯示編號、公司、星等、引言（重點詞加底色標記）、分隔線、頭像縮寫、姓名與職稱，並帶較深的陰影；其餘卡片依序插在抽屜裡，越後面的越低、越靠前。進場時抽屜先淡入上浮，卡片從下方依序彈入，最後選中的那張再抽出來。游標移到抽屜裡某張卡上，那張卡會往上探頭一點；點擊就換成那張抽出、原本那張插回抽屜。抽出的卡可以上下拖曳（有阻尼感），往下拖超過一段距離或甩得夠快就歸檔並換下一張，往上拖則換上一張，不夠就彈回原位。沒有互動時每隔幾秒自動換下一張，游標停在上面時暫停。（GSAP：每張卡用 translateY 補間，power3.out 約 0.8 秒、接近臨界阻尼的彈簧感；進場用 stagger 0.07 秒；抽出的卡 z-index 最高、抽屜正面與側板蓋在卡片上方遮住插在裡面的部分）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多卡片・群組效果</h2>
+    <div class="rel"><a href="../../fx/332/"><div class="stage dark fx332" data-fx="332" aria-hidden="true"></div><b><em>332</em>液態玻璃翻牌</b></a><a href="../../fx/334/"><div class="stage cream fx334" data-fx="334" aria-hidden="true"></div><b><em>334</em>Bento 評價牆</b></a><a href="../../fx/330/"><div class="stage cream fx330" data-fx="330" aria-hidden="true"></div><b><em>330</em>撕貼紙</b></a><a href="../../fx/329/"><div class="stage dark fx329" data-fx="329" aria-hidden="true"></div><b><em>329</em>掛繩識別證</b></a><a href="../../fx/343/"><div class="stage cream fx343" data-fx="343" aria-hidden="true"></div><b><em>343</em>長按快速選單</b></a><a href="../../fx/307/"><div class="stage dark fx307" data-fx="307" aria-hidden="true"></div><b><em>307</em>對折邀請卡</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#333">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":333,"tech":"GSAP","tag":"抽屜・推薦語","txt":"十分鐘就開完","fixed":false,"zh":"檔案抽屜推薦卡","en":"Card File Testimonials","desc":"推薦語做成索引卡收在抽屜裡，選中的那張抽出來展示，點標籤換卡、把卡片往下拖就歸檔換下一張","prompt":"一個木頭卡片抽屜，裡面插著一疊推薦語索引卡：每張卡上緣有一個小標籤（寫著推薦人名字與編號），標籤在左、中、右三個位置輪流錯開，所以插在抽屜裡時每張卡都看得到標籤；抽屜正面有金屬框名牌與把手，兩側有抽屜側板擋住卡片。目前選中的那張卡被抽出來停在抽屜上方，完整顯示編號、公司、星等、引言（重點詞加底色標記）、分隔線、頭像縮寫、姓名與職稱，並帶較深的陰影；其餘卡片依序插在抽屜裡，越後面的越低、越靠前。進場時抽屜先淡入上浮，卡片從下方依序彈入，最後選中的那張再抽出來。游標移到抽屜裡某張卡上，那張卡會往上探頭一點；點擊就換成那張抽出、原本那張插回抽屜。抽出的卡可以上下拖曳（有阻尼感），往下拖超過一段距離或甩得夠快就歸檔並換下一張，往上拖則換上一張，不夠就彈回原位。沒有互動時每隔幾秒自動換下一張，游標停在上面時暫停。（GSAP：每張卡用 translateY 補間，power3.out 約 0.8 秒、接近臨界阻尼的彈簧感；進場用 stagger 0.07 秒；抽出的卡 z-index 最高、抽屜正面與側板蓋在卡片上方遮住插在裡面的部分）","rel":[{"id":332,"tech":"GSAP","tag":"3D・Glass","txt":"Crafted with light","fixed":false},{"id":334,"tech":"GSAP","tag":"Layout morph","txt":"合作過的人這樣說","fixed":false},{"id":330,"tech":"GSAP","tag":"clip-path","txt":"HELLO!","fixed":false},{"id":329,"tech":"Canvas","tag":"Canvas Verlet","txt":"HANNAH","fixed":false},{"id":343,"tech":"GSAP","tag":"App・長按","txt":"訊息","fixed":false},{"id":307,"tech":"GSAP","tag":"GSAP 3D","txt":"YOU ARE INVITED","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

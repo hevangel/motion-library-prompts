@@ -1,26 +1,26 @@
 # 090 · Path Flight — 路徑飛行
 
-A paper plane flies along a curve, turning as it goes
+A paper plane flies along a curve and turns
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Background Decoration
+- Uses: Background decor
 - Style / keywords: 
 - Tag: MotionPath
-- Example text: "" (stage background: acc, fixed text)
+- Example text: "" (stage background: acc — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Path Flight (路徑飛行)" motion effect: A paper plane flies across the screen along a dashed curve with a loop, its nose turning to follow the path's direction, and starts over after it flies off-screen. (GSAP: MotionPathPlugin, path/align specify the SVG path, autoRotate:true)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Path Flight" motion effect: A paper plane flies across the screen along a dashed curve with a loop, its nose turning to follow the path; it restarts after leaving the screen. (GSAP: MotionPathPlugin, path/align set to an SVG path, autoRotate:true)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx90">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Path Flight".
+Preview stage: `<div class="stage acc fx90">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Path Flight".
 
 ### JavaScript — `FX[90]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx90` rules from `site/fx.css`
 
-_No dedicated `.fx90` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx90` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #90
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #90

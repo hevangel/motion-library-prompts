@@ -1,26 +1,26 @@
 # 165 · Circle to Card Image — 圖片圓形展開
 
-A circular thumbnail expands on hover into a tall rounded card and a title fades in
+Round thumbnails expand into tall rounded cards on hover and show a title
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: image circle expand thumbnail avatar team image shape expand circle hover hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 圖片 圓形 展開 縮圖 頭像 團隊 image shape expand circle hover hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS hover
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circle to Card Image (圖片圓形展開)" motion effect: A row of circular image thumbnails. When the mouse moves over one, the circle smoothly becomes a taller portrait rounded rectangle (growing downward at the same time), the image content scales back from 1.18x to its original size, revealing more of the picture, and the title below fades in; moving away restores the circle. About 0.55 seconds, ease-out. Suitable for team members or work categories. (CSS: outer frame border-radius 50% to a small rounded corner, height transitions in sync; inner image transform: scale 1.18 to 1; title opacity / translateY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circle to Card Image" motion effect: A row of round image thumbnails; when the mouse moves over one, the circle smoothly becomes a taller rounded rectangle (growing downward), the image eases from 1.18× back to normal size to show more of the picture, and a title fades in below; leaving restores the circle. About 0.55 s, ease-out. Good for team members or work categories. (CSS: the frame transitions border-radius 50%→small radius and height together; the inner image transform:scale 1.18→1; the title uses opacity / translateY)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx165">`, preview text "Morning Afternoon Night". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Circle to Card Image".
+Preview stage: `<div class="stage dark fx165">`, preview text "DAWN AFTERNOON NIGHT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Circle to Card Image".
 
 ### JavaScript — `FX[165]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx165` rules from `site/fx.css`
 
-_No dedicated `.fx165` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx165` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #165
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #165

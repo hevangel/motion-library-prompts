@@ -1,26 +1,26 @@
 # 196 · Radar Sweep — 雷達掃描
 
-A scanning fan sector keeps circling, and dots light up where it sweeps past
+A scanning sector keeps sweeping, lighting up blips as it passes
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, Background Decoration
-- Style / keywords: radar scan search positioning tech map Radar Scan Sweep Ping Search Tech SVG graphic
+- Uses: Numbers & data, Background decor
+- Style / keywords: 雷達 掃描 搜尋 定位 科技 地圖 Radar Scan Sweep Ping Search Tech SVG 圖形
 - Tag: SVG radar
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Radar Sweep (雷達掃描)" motion effect: A radar screen: several concentric circles and crosshairs, and a translucent fan-shaped scanning sector rotates continuously clockwise (about 3 seconds per revolution). Where the scan line passes, dots light up and briefly grow larger, then gradually fade out, lighting up again when the next revolution sweeps past. Suitable for searching, positioning, and tech-style dashboards. (SVG + CSS: the fan-shaped path is placed in a g and rotated around the center; each dot's animation-delay is calculated from its angle as the time the scan line arrives)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Radar Sweep" motion effect: A radar screen: a few concentric circles and crosshairs, with a semi-transparent scanning sector sweeping clockwise continuously (about 3 s per turn); where the sweep line passes, blips light up and briefly grow, then gradually fade until the next sweep. Good for searching, location or tech dashboards. (SVG + CSS: the sector path sits in a g rotated around the center; each blip's animation-delay is its angle converted into the time the sweep line reaches it)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx196">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Radar Sweep".
+Preview stage: `<div class="stage dark fx196">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Radar Sweep".
 
 ### JavaScript — `FX[196]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx196` rules from `site/fx.css`
 
-_No dedicated `.fx196` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx196` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #196
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #196

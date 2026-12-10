@@ -3,24 +3,24 @@
 A gradient flows through the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: Textured Fill
-- Tag: Title · Trendy
-- Example text: "Flowing Colors" (stage background: cream)
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 質感填色
+- Tag: Headline · Trendy
+- Example text: "FLOW" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gradient Flow (漸層流動)" motion effect: The text is filled with a multi-color gradient that keeps flowing from left to right inside the letters. Large bold type, about 3 seconds per flow cycle, with a fashionable headline feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gradient Flow" motion effect: The text is filled with a multi-color gradient that keeps flowing from left to right inside the letters. Big bold type, about 3 s per cycle, a stylish headline.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx15">`, preview text "Flowing Colors". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Gradient Flow".
+Preview stage: `<div class="stage cream fx15">`, preview text "FLOW". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Gradient Flow".
 
 ### JavaScript — `FX[15]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes gf{to{background-position:300% 0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #15
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #15

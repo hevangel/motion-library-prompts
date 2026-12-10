@@ -1,31 +1,31 @@
 # 062 · Split Flap — 翻牌
 
-Flips into place like a station timetable
+Flips into place like a station departure board
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Retro·Station
-- Example text: "On Time" (stage background: dark)
+- Uses: Numbers & data
+- Style / keywords: 文字切換
+- Tag: Retro · Station
+- Example text: "ON TIME" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Flap (翻牌)" motion effect: Each character sits in a split-flap cell (with a divider line in the middle) and, like a station timetable, rapidly flips through many random characters, stopping in sequence from left to right on the correct character; after lingering, it flips again. The flipping is fast, with everything settled in about 1.5 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Flap" motion effect: Each character sits in a split-flap cell (with a divider in the middle) and flips rapidly through random characters like a station departure board, stopping on the right one from left to right; after a pause it flips again. Flips fast; all cells settle in about 1.5 s.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx62">`, preview text "On Time". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Split Flap".
+Preview stage: `<div class="stage dark fx62">`, preview text "ON TIME". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Split Flap".
 
 ### JavaScript — `FX[62]` from `site/fx.js`
 
 ```js
-62(s,x,card){const tg=chars(x).slice(0,6);const w=el('div','w');const cells=tg.map(()=>{const c=el('div','fl');c.innerHTML='<span></span>';w.append(c);return c});s.append(w);const pool=[...'準時延誤出發抵達東西南北甲乙丙丁一二三四五ABC0123'];let f=0;
+62(s,x,card){const tg=chars(x).slice(0,6);const w=el('div','w');const cells=tg.map(()=>{const c=el('div','fl');c.innerHTML='<span></span>';w.append(c);return c});s.append(w);const pool=[...TL('準時延誤出發抵達東西南北甲乙丙丁一二三四五ABC0123','ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789')];let f=0;
   card._timers.push(setInterval(()=>{f=(f+1)%70;cells.forEach((c,i)=>{const stop=12+i*7;if(f<stop){c.firstChild.textContent=pool[Math.floor(Math.random()*pool.length)];c.classList.remove('f');void c.offsetWidth;c.classList.add('f')}else c.firstChild.textContent=tg[i]})},85))}
 ```
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes flap{from{transform:rotateX(70deg) scaleY(.6)}to{transform:none}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #62
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #62

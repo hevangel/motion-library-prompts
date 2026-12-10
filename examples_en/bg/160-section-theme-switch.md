@@ -1,26 +1,26 @@
 # 160 · Section Theme Switch — 章節主題切換
 
-When scrolled to different sections, the whole page's background and text scheme switch along with it
+The whole page's background and text colors switch with each chapter
 
-- Component: Background · Ambience (`bg`)
-- Timing: Scroll-triggered, Switch
+- Component: Background (`bg`)
+- Timing: On scroll, Switch
 - Tech: GSAP
-- Uses: Background Decoration, Scroll Effects, Transitions
-- Style / keywords: Background Theme Switch Section Block Section Theme Background Change On Scroll Chapters Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Background decor, Scroll effect, Transition
+- Style / keywords: 背景 主題 切換 章節 區塊 Section Theme Background Change On Scroll Chapters 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger toggle
-- Example text: "Prologue Philosophy Work Contact" (stage background: dark)
+- Example text: "PROLOGUE VISION WORK CONTACT" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Section Theme Switch (章節主題切換)" motion effect: The page is divided into several sections, each with its own background and text color theme; when a section scrolls to the middle line of the screen, the whole page's background and text smoothly transition over about 0.6 seconds to that section's theme, and scrolling back switches back to the previous one, so each chapter has a clear mood change. (GSAP: one ScrollTrigger per section, start "top 50%", end "bottom 50%", switching CSS variables or a class onToggle; CSS adds a transition to background / color)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Section Theme Switch" motion effect: The page is divided into chapters, each with its own background and text color theme; when a chapter reaches the middle of the screen, the whole page's background and text transition smoothly to that theme in about 0.6 s, switching back to the previous one when scrolling up, so each chapter has a distinct change of mood. (GSAP: one ScrollTrigger per chapter with start "top 50%", end "bottom 50%", switching CSS variables or a class onToggle; CSS transitions background / color)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx160">`, preview text "Prologue Philosophy Work Contact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Section Theme Switch".
+Preview stage: `<div class="stage dark fx160">`, preview text "PROLOGUE VISION WORK CONTACT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Section Theme Switch".
 
 ### JavaScript — `FX[160]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx160` rules from `site/fx.css`
 
-_No dedicated `.fx160` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx160` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #160
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #160

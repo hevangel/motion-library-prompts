@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx16">`, preview text 「CIRCLE TEXT ✦ 」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓環文字」.
+Preview stage: `<div class="stage dark fx16">`, preview text 「CIRCLE TEXT ✦ 」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓環文字」。
 
 ### JavaScript — `FX[16]` from `site/fx.js`
 

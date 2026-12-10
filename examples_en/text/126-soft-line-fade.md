@@ -1,26 +1,26 @@
 # 126 · Soft Line Fade — 逐行淡入
 
-A paragraph becomes clear line by line from a slight blur, setting a reading rhythm
+Lines sharpen one by one from a slight blur, setting a reading rhythm
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Paragraph Body Line-by-Line Blur Copy Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva Style Canva Fade Clarify Fade In Clear
+- Uses: Headline & hero
+- Style / keywords: 段落 內文 逐行 模糊 文案 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva 風格 Canva Fade Clarify 淡入 清晰
 - Tag: Line fade
-- Example text: "Good motion doesn't grab attention it gently guides your gaze to the next step" (stage background: cream)
+- Example text: "GOOD MOTION DOESN'T GRAB ATTENTION IT GENTLY GUIDES" (stage background: cream)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Soft Line Fade (逐行淡入)" motion effect: When a multi-line passage enters, each line in turn slowly becomes clear and fades in from about 10px below, slightly blurred and transparent, with about 0.28 seconds between lines (slower than a typical stagger, close to reading speed), about 1.1 seconds per line, easing out smoothly. The overall feel is quiet and breathable, suited to a brand philosophy or quote section. (GSAP: one element per line or SplitText with type lines, fromTo y:10 / opacity:0 / filter:blur(4px) → clear, stagger 0.28, ease power2.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Soft Line Fade" motion effect: When a multi-line paragraph enters, each line in turn slowly sharpens and fades in from about 10px below, slightly blurred and transparent, about 0.28 s apart (slower than a typical stagger, close to reading speed) and about 1.1 s per line with a smooth ease-out; quiet and airy overall, good for brand statements or quotes. (GSAP: one element per line or SplitText type lines, fromTo y:10 / opacity:0 / filter:blur(4px) → sharp, stagger 0.28, ease power2.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx126">`, preview text "Good motion doesn't grab attention it gently guides your gaze to the next step". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Soft Line Fade".
+Preview stage: `<div class="stage cream fx126">`, preview text "GOOD MOTION DOESN'T GRAB ATTENTION IT GENTLY GUIDES". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Soft Line Fade".
 
 ### JavaScript — `FX[126]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx126` rules from `site/fx.css`
 
-_No dedicated `.fx126` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx126` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #126
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #126

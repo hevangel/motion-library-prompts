@@ -1,26 +1,26 @@
 # 188 · Merge — 合併
 
-The top and bottom halves of the text slide in from the left and right respectively, merging into complete characters
+Top and bottom halves of the text slide in from opposite sides and merge
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Transitions
-- Style / keywords: merge join top and bottom cut in half left and right slide in Merge Split Halves Join Canva style Canva Merge merge presentation social post animation
+- Uses: Headline & hero, Transition
+- Style / keywords: 合併 拼合 上下 切半 左右 滑入 Merge Split Halves Join Canva 風格 Canva Merge 合併 簡報 社群貼文 動畫
 - Tag: clip-path
-- Example text: "Become One" (stage background: dark)
+- Example text: "MERGE" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Merge (合併)" motion effect: A title is cut horizontally into top and bottom halves: the top half slides in and fades in from the left, the bottom half from the right at the same time, precisely aligning in the middle to form the complete text (about 0.9 seconds, strong ease-out), then fades out after a pause. (CSS: the same text is placed twice, using clip-path:inset(0 0 50% 0) and inset(50% 0 0 0) respectively to show only the top half and the bottom half, each with keyframes translateX(∓35%) to 0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Merge" motion effect: The headline is split horizontally into top and bottom halves: the top half slides in from the left and the bottom half from the right at the same time while fading in, lining up precisely in the middle to form the complete text (about 0.9 s, strong ease-out); after a pause it fades out. (CSS: two copies of the text, one showing only the top half with clip-path:inset(0 0 50% 0) and the other the bottom half with inset(50% 0 0 0), each with translateX(∓35%) → 0 keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx188">`, preview text "Become One". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Merge".
+Preview stage: `<div class="stage dark fx188">`, preview text "MERGE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Merge".
 
 ### JavaScript — `FX[188]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx188` rules from `site/fx.css`
 
-_No dedicated `.fx188` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx188` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #188
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #188

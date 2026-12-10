@@ -1,26 +1,26 @@
 # 120 · Hover Image Reveal — 清單懸停預覽圖
 
-When skimming a work list, a preview image floats out following the cursor and tilts as it moves
+Hovering a work list floats a preview image by the cursor that tilts with movement
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Cursor List List Preview Image Emerge Follow Hover Image Reveal List Preview Follow Cursor Portfolio
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 游標 清單 列表 預覽 圖片 浮出 跟隨 Hover Image Reveal List Preview Follow Cursor Portfolio
 - Tag: Hover preview
-- Example text: "Brand Identity Website Design Packaging Illustration" (stage background: dark)
+- Example text: "BRANDING WEBSITES PACKAGING ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Image Reveal (清單懸停預覽圖)" motion effect: A large-text work list (each row has the work's name on the left and its number on the right, with thin divider lines between rows), with unselected rows in fainter text; when the cursor slides onto a row, that row's text becomes clear and pushes slightly to the right, while a preview image of that work scales up from small and floats beside the cursor, following its movement — the faster it moves left or right, the more the image tilts in the direction of movement; when moving to another row, the preview image changes to another one, and when leaving the list, the image shrinks and fades out. (How it works: the preview image uses position:absolute + pointer-events:none, on mousemove it is translated to the cursor position, its rotate is calculated from the horizontal velocity with an upper limit; image switching uses opacity / scale transitions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Image Reveal" motion effect: A list of works in large type (work name on the left, number on the right, thin dividers between rows), with unselected rows faded. When the cursor moves onto a row, its text sharpens and nudges right, while a preview image of that work grows in next to the cursor and follows it; the faster you move sideways, the more the image tilts in that direction. Moving to another row swaps the image, and leaving the list shrinks it away. (How: the preview is position:absolute + pointer-events:none, translated to the cursor on mousemove, rotation computed from horizontal speed with a cap; image swaps use opacity / scale transitions)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx120">`, preview text "Brand Identity Website Design Packaging Illustration". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Hover Image Reveal".
+Preview stage: `<div class="stage dark fx120">`, preview text "BRANDING WEBSITES PACKAGING ILLUSTRATION". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Hover Image Reveal".
 
 ### JavaScript — `FX[120]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx120` rules from `site/fx.css`
 
-_No dedicated `.fx120` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx120` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #120
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #120

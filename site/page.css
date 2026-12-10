@@ -1,0 +1,145 @@
+/* 單一效果頁（/fx/<編號>/）的版面；效果本身的樣式在 /fx.css */
+:root{--bg:#0d0e11;--card:#17181d;--line:#2a2c33;--fg:#f2f2f0;--mut:#9a9ca4;--dark:#15161a;--cream:#f4f1e8;--g1:#c8f03c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:"Noto Sans TC",system-ui,sans-serif;padding:24px 16px 72px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto}
+.crumb{display:flex;align-items:center;gap:8px;font:600 12px/1 ui-monospace,monospace;letter-spacing:.08em;color:var(--mut)}
+.crumb a{color:var(--g1);text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:18px 0 6px}
+.no{font:800 clamp(28px,5vw,40px)/1 ui-monospace,monospace;color:var(--a)}
+h1{font-size:clamp(26px,4.6vw,38px);font-weight:900;line-height:1.2}
+h1 small{display:block;font-size:.5em;font-weight:600;color:var(--mut);margin-top:4px}
+.desc{color:#d6d6d2;font-size:16px;margin:6px 0 14px}
+.src{font-size:13px;color:var(--mut);margin:-6px 0 14px;padding:8px 12px;border-left:3px solid var(--a);background:#ffffff08;border-radius:0 8px 8px 0}.src a{color:var(--fg)}
+html.og .src{display:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.tags a,.tags span{font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mut);text-decoration:none}
+.tags .w{border-color:var(--a);color:var(--fg)}
+.tags a:hover{border-color:var(--a);color:var(--fg)}
+/* 預覽：和首頁卡片同一套 .stage，放大顯示 */
+.preview{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px}
+.stage{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;display:grid;place-items:center;container-type:inline-size;perspective:600px}
+.stage.dark{background:var(--dark);color:#fff}
+.stage.cream{background:var(--cream);color:#111}
+.stage.acc{color:#111;background:var(--a)}
+.tag{pointer-events:none;position:absolute;top:10px;right:10px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;z-index:20;background:#111;color:#fff}
+.stage.dark .tag{background:var(--a);color:#111}
+.gerr{color:var(--mut);font-size:13px}
+.ptools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ptools input{flex:1;min-width:200px;background:var(--bg);border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:9px 12px;font:inherit;font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:9px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;transition:border-color .2s,background .2s}
+.btn:hover,.btn.ok{border-color:var(--a)}
+.btn.pri{background:var(--a);border-color:var(--a);color:#111}
+.btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+h2{font-size:18px;font-weight:800;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--a)}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.prompt p{font-size:15px;color:#e4e4df;white-space:pre-wrap}
+.prompt .note{margin-top:10px;font-size:13px;color:var(--mut)}
+.prompt .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.prompt .row .fav-btn{margin-left:auto}
+@media (max-width:560px){.prompt .row .btn{flex:1 1 auto;justify-content:center}.prompt .row .btn.pri{flex-basis:100%}.prompt .row .fav-btn{margin-left:0}}
+.how{color:#d6d6d2;font-size:15px}
+.how li{margin:4px 0 4px 20px}
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 8px 12px;text-decoration:none;transition:border-color .2s,transform .2s}
+.rel a:hover{border-color:var(--a);transform:translateY(-2px)}
+.rel .stage{border-radius:10px;pointer-events:none}
+.rel .tag{display:none}
+.rel b{display:flex;align-items:baseline;gap:8px;font-size:14px;margin:10px 4px 0}
+.rel em{font:700 13px ui-monospace,monospace;font-style:normal;color:var(--a)}
+@media (max-width:760px){.rel{grid-template-columns:repeat(2,1fr);gap:10px}}
+.back{margin-top:34px;padding:22px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 18%,var(--card)),var(--card));border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.back p{font-size:15px;font-weight:700}
+.back small{display:block;color:var(--mut);font-weight:500;font-size:13px}
+footer{max-width:980px;margin:40px auto 0;color:var(--mut);font-size:12px;border-top:1px solid var(--line);padding-top:16px}
+footer a{color:var(--g1)}
+#pm{position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:99;padding:16px}
+.pm-box{width:min(560px,100%);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pm-box textarea{width:100%;height:220px;margin:10px 0;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;font-size:16px}
+.pm-box button{background:var(--g1);border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+/* 產生社群預覽圖用（?og）：1200×630，只留預覽與名稱 */
+html.og body{padding:0;width:1200px;height:630px;overflow:hidden;background:var(--bg)}
+html.og .wrap{max-width:none;width:1200px;height:630px;display:grid;grid-template-columns:780px 1fr;gap:36px;align-items:center;padding:0 44px}
+html.og .crumb,html.og .tags,html.og .ptools,html.og section,html.og .back,html.og footer,html.og .tag{display:none}
+html.og .preview{grid-column:1;grid-row:1/4;padding:10px;border-radius:24px}
+html.og .head{grid-column:2;margin:0;flex-direction:column;gap:6px;align-self:end}
+html.og h1{font-size:44px}
+html.og .desc{grid-column:2;font-size:20px;align-self:start;margin:0}
+html.og .ogbrand{display:block;grid-column:2;align-self:start;font:700 16px/1.4 ui-monospace,monospace;color:var(--g1);letter-spacing:.08em}
+.ogbrand{display:none}
+@media (max-width:600px){body{padding:18px 14px 64px}.preview{padding:8px;border-radius:16px}.btn{padding:8px 12px}}
+/* ===== 品牌主題（2026-11 改版）：跟首頁、作品集同一套暖色。淺色＝米白、咖啡、麥黃；深色＝深黑藍、麥黃（data-theme 由頁面開頭的小程式設定） ===== */
+:root{--bg:#fffaef;--card:#fffdf6;--line:#eadfce;--fg:#3b2f23;--mut:#8b7a66;--dark:#2a251f;--cream:#f3eadb;--brown-ll:#f8f1e7;--hl:#f3dea0;--hl-ring:#e9cf86;
+  --acc:#705d44;--on-acc:#fff;--link:#705d44;--g1:var(--acc);--txt2:#5c4d3b;--txt3:#6f604e;--txt4:#4a3d2f;--sh1:#efe6d7;--shc:#705d4455}
+:root[data-theme=dark]{--bg:#151a23;--card:#1d2330;--line:#2d3545;--fg:#eceae4;--mut:#8f98aa;--dark:#0f131a;--brown-ll:#232a38;--hl-ring:#b9a56a;
+  --acc:#f3dea0;--on-acc:#151a23;--link:#f3dea0;--txt2:#d3d6dc;--txt3:#b4bac6;--txt4:#e4e3de;--sh1:transparent;--shc:#00000088;color-scheme:dark}
+body{transition:background-color .3s,color .3s}
+.stage{--mut:#9a9ca4}
+.crumb{font:600 13px/1 "Noto Sans TC",sans-serif;letter-spacing:.02em}
+.crumb a{color:var(--link)}
+.crumb .thm{margin-left:auto}
+/* 深淺色開關樣式在 /switch.css */
+.no{font-family:"Noto Sans TC",sans-serif;color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.06em;align-self:center}
+.no::before{content:"No.";font-size:.7em;margin-right:2px}
+h1{color:var(--fg)}
+.desc{color:var(--txt2)}
+.src{background:var(--brown-ll);border-left-color:var(--hl);border-left-width:4px;color:var(--txt3)}
+.tags a,.tags span{border-color:var(--line);color:var(--mut);background:var(--card)}
+.tags .w{color:var(--fg);border-color:color-mix(in srgb,var(--a) 70%,var(--link));background:color-mix(in srgb,var(--a) 18%,var(--card))}
+.preview,.prompt{background:var(--card);border-color:var(--line);box-shadow:0 1px 0 var(--sh1),0 14px 30px -18px var(--shc)}
+.tag{background:#705d44;border-radius:6px}
+.stage.dark .tag{background:#fffaef;color:#705d44}
+.ptools input{background:var(--bg);border-color:var(--line);color:var(--fg)}
+.btn{border-color:var(--line);color:var(--fg);background:var(--card)}
+.btn:hover,.btn.ok{border-color:var(--link)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+h2::before{background:var(--hl);box-shadow:0 0 0 2px var(--hl-ring)}
+.prompt p{color:var(--txt4)}
+.how{color:var(--txt2)}
+.rel a{background:var(--card);border-color:var(--line)}
+.rel a:hover{border-color:var(--link);box-shadow:0 12px 24px -16px var(--shc)}
+.rel em{color:var(--link)}
+.back{background:linear-gradient(135deg,color-mix(in srgb,var(--hl) 40%,transparent),var(--card));border-color:var(--line)}
+footer{color:var(--mut);border-top-color:var(--line)}
+footer a{color:var(--link)}
+#pm{background:#0f131a99}
+.pm-box textarea{background:var(--bg);color:var(--fg)}
+.pm-box button{background:var(--acc);color:var(--on-acc)}
+html.og .ogbrand{font:700 16px/1.5 "Noto Sans TC",sans-serif;letter-spacing:.02em;color:var(--link)}
+html.og .no{font-size:18px;align-self:flex-start}
+
+/* 我的最愛按鈕（效果單頁） */
+.btn.fav-btn{position:relative}
+.btn.fav-btn svg{fill:none;stroke:#e2667f;stroke-width:2.2;stroke-linejoin:round;overflow:visible}
+.btn.fav-btn.on{border-color:#e2667f88;background:color-mix(in srgb,#e2667f 12%,var(--card))}
+.btn.fav-btn.on svg{fill:#e2667f}
+.btn.fav-btn.pop svg{animation:fav-pop .55s cubic-bezier(.3,1.8,.5,1)}
+.btn.fav-btn a{color:#e2667f;font-weight:800}
+/* 英文版：改用 Noto Sans（Noto Sans TC 會把英文的彎引號排成全形） */
+html:lang(en) body,html:lang(en) .crumb,html:lang(en) .no{font-family:"Noto Sans","Noto Sans TC",system-ui,sans-serif}
+/* Q&A 頁（/faq/）：分組標題＋可展開的問答 */
+.faq-toc{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+.faq-toc a{font-size:16px;font-weight:700;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--txt2,var(--fg));text-decoration:none}
+.faq-toc a:hover{border-color:var(--link)}
+.faq-g{scroll-margin-top:16px}
+.faq-q{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;box-shadow:0 1px 0 var(--sh1,transparent)}
+.faq-q summary{list-style:none;cursor:pointer;padding:16px 50px 16px 20px;font-weight:700;font-size:18px;line-height:1.5;position:relative}
+.faq-q summary::-webkit-details-marker{display:none}
+.faq-q summary::after{content:"";position:absolute;right:22px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);border-radius:1px;transform:rotate(45deg);transition:transform .25s}
+.faq-q[open] summary::after{transform:rotate(225deg);margin-top:-2px}
+.faq-q summary:hover{color:var(--link)}
+.faq-a{padding:0 20px 18px;font-size:16px;line-height:1.8;color:var(--txt2,var(--fg))}
+.faq-a ol,.faq-a ul{padding-left:1.4em;margin:6px 0}
+.faq-a li{margin:3px 0}
+.faq-a a{color:var(--link)}
+.faq-a code{font:16px ui-monospace,monospace;background:var(--soft,#0001);border:1px solid var(--line);border-radius:6px;padding:1px 6px;word-break:break-all}
+.faq-a .cp-url{display:inline-block;margin-top:4px;cursor:pointer}
+.faq-a .cp-url:hover{border-color:var(--link)}
+/* Q&A 頁的字級：內文最小 16px、問題 18px、分組標題 22px（頁尾、底部引導也一起放大） */
+body.faq h2{font-size:22px;margin-top:40px}
+body.faq .back p{font-size:18px}
+body.faq .back small,body.faq footer,body.faq .back .btn{font-size:16px}

@@ -1,26 +1,26 @@
 # 127 · Timeline Draw — 時間軸延伸
 
-A line extends downward, and each step appears as the line reaches it
+A line extends downward, revealing each step it reaches
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Timeline Process Steps Journey Line Extend Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 時間軸 流程 步驟 歷程 線條 延伸 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Timeline
-- Example text: "Discovery Concepts Design Launch" (stage background: dark)
+- Example text: "BRIEF IDEAS DESIGN LAUNCH" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Timeline Draw (時間軸延伸)" motion effect: A vertical timeline: a thin line on the left slowly extends downward from the top (about 2.4 seconds, ease-in-out); whenever the line extends to a node, that node's dot, heading, and description row gently slide in and fade in from about 10px to the left, letting the eye follow the line all the way down through the process. (GSAP: the line scaleY 0→1, with transform-origin at the top; each node does fromTo x:-10 / opacity:0 at its corresponding time point; on a real site, ScrollTrigger scrub can be used so the line's length follows scroll progress)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Timeline Draw" motion effect: A vertical timeline: a thin line on the left slowly extends down from the top (about 2.4 s, ease-in-out), and each time it reaches a node, that node's dot, title and description line slide in gently from about 10px to the left and fade in, so the eye follows the line down through the whole process. (GSAP: line scaleY 0→1 with transform-origin at the top; each node fromTo x:-10 / opacity:0 at its matching time; on a real site use ScrollTrigger scrub so the line length follows scroll progress)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx127">`, preview text "Discovery Concepts Design Launch". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Timeline Draw".
+Preview stage: `<div class="stage dark fx127">`, preview text "BRIEF IDEAS DESIGN LAUNCH". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Timeline Draw".
 
 ### JavaScript — `FX[127]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx127` rules from `site/fx.css`
 
-_No dedicated `.fx127` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx127` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #127
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #127

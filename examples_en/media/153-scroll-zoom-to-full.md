@@ -1,26 +1,26 @@
 # 153 · Scroll Zoom to Full — 捲動放大全幅圖片
 
-A small image zooms with scrolling until it fills the screen, then a heading appears
+A small image zooms to fill the screen as you scroll, then a title appears
 
-- Component: Images · Media (`media`)
-- Timing: Scroll-triggered
+- Component: Image & media (`media`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Headline · Hero, Scroll Effects, Transitions
-- Style / keywords: Image Zoom Full-bleed Full Screen Expand Zoom Image Expand Full Screen Fullbleed Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Headline & hero, Scroll effect, Transition
+- Style / keywords: 圖片 放大 全幅 全螢幕 展開 Zoom Image Expand Full Screen Fullbleed 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
-- Example text: "Into the Scenery" (stage background: dark)
+- Example text: "STEP INSIDE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Zoom to Full (捲動放大全幅圖片)" motion effect: A small image with rounded corners at the center of the screen (about 40% wide) gradually enlarges as you scroll down until it fills the whole screen; its corners simultaneously shrink to square corners, and the image content slowly scales back from 1.3x to its original size (so it does not look blurry when enlarged); late in the enlargement, a heading fades in from below, overlaid on the image; scrolling back reverses everything. (GSAP: a timeline bound to ScrollTrigger scrub:true, with the section pinned or sticky; tween width / height / borderRadius and the inner layer's scale; clip-path inset can also be used)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Zoom to Full" motion effect: A small rounded image in the middle of the screen (about 40% wide) gradually grows to fill the whole screen as you scroll, its corners squaring off at the same time, while the image content eases from 1.3× back to its normal size (so it doesn't look soft when enlarged); late in the zoom a title fades in from below over the image. Everything reverses when scrolling back. (GSAP: a timeline bound to ScrollTrigger scrub:true with the section pinned or sticky; tween width / height / borderRadius and the inner scale; clip-path inset works too)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx153">`, preview text "Into the Scenery". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Scroll Zoom to Full".
+Preview stage: `<div class="stage dark fx153">`, preview text "STEP INSIDE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Scroll Zoom to Full".
 
 ### JavaScript — `FX[153]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx153` rules from `site/fx.css`
 
-_No dedicated `.fx153` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx153` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #153
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #153

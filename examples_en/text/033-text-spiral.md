@@ -1,26 +1,26 @@
 # 033 · Text Spiral — 文字漩渦
 
-Text rotates along a spiral
+Text spins along a spiral
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Transitions
-- Style / keywords: 3D Spatial Rotation
-- Tag: Fantasy · Drawn In
-- Example text: "Spiral" (stage background: dark)
+- Uses: Background decor, Transition
+- Style / keywords: 3D 空間旋轉
+- Tag: Fantasy · Pull-in
+- Example text: "SPIRAL" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Spiral (文字漩渦)" motion effect: Text is arranged along a spiral line, gradually growing larger from small characters at the center outward; the whole vortex keeps rotating, and the characters' opacity alternates between bright and dark in turn. About 9 seconds per revolution, with a fantastical drawn-in feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Spiral" motion effect: Text is laid out along a spiral, small at the center and growing larger outward; the whole spiral keeps rotating while the letters' opacity pulses in turn. About 9 s per rotation, a fantasy feel of being drawn in.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx33">`, preview text "Spiral". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Spiral".
+Preview stage: `<div class="stage dark fx33">`, preview text "SPIRAL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Spiral".
 
 ### JavaScript — `FX[33]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes spin{to{transform:rotate(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #33
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #33

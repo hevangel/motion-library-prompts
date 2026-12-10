@@ -1,26 +1,26 @@
 # 169 · Tooltip Pop — 提示框彈出
 
-When you hover over an icon, a tooltip pops up elastically from below
+Hovering an icon pops a tooltip up with a spring
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: tooltip tooltip explanation hint bubble popover hover hint hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: 提示框 tooltip 說明 小提示 氣泡 popover hover hint hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS hover
-- Example text: "Help Info Share" (stage background: dark)
+- Example text: "HELP INFO SHARE" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tooltip Pop (提示框彈出)" motion effect: A row of circular icon buttons. When the mouse moves over an icon, a tooltip with a small triangular arrow pops up above it, elastically scaling up from about 60% size and a slightly lower position, using the arrow as the origin, and moving up into place (about 0.3 seconds, with a slight overshoot); moving away fades it out and shrinks it back. (CSS: tooltip position:absolute, transform-origin set at the arrow, on hover scale(0.6) to 1 + translateY + opacity, transition cubic-bezier(.3,1.5,.5,1); remember pointer-events:none to avoid flickering)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tooltip Pop" motion effect: A row of round icon buttons; when the mouse moves onto one, a tooltip with a small triangular arrow pops up above it, springing from about 60% size and slightly lower, scaling up from the arrow into place (about 0.3 s with a slight overshoot), and fades and shrinks back on leaving. (CSS: tooltip position:absolute with transform-origin at the arrow, on hover scale(0.6)→1 + translateY + opacity, transition cubic-bezier(.3,1.5,.5,1); remember pointer-events:none to prevent flicker)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx169">`, preview text "Help Info Share". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Tooltip Pop".
+Preview stage: `<div class="stage dark fx169">`, preview text "HELP INFO SHARE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Tooltip Pop".
 
 ### JavaScript — `FX[169]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx169` rules from `site/fx.css`
 
-_No dedicated `.fx169` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx169` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #169
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #169

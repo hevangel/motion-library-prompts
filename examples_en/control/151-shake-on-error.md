@@ -1,26 +1,26 @@
 # 151 · Shake on Error — 錯誤震動提示
 
-On an input error, the field shakes left and right and an error message slides out below
+On an input error the field shakes and an error message slides out below
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: App Interface, UI Interaction
-- Style / keywords: Error Shake Shaking Validation Password Login Form Shake Error Validation Wrong Password Login App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 錯誤 震動 搖晃 驗證 密碼 登入 表單 Shake Error Validation Wrong Password Login App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: CSS keyframes
-- Example text: "Incorrect password, please try again" (stage background: dark)
+- Example text: "WRONG PASSWORD, TRY AGAIN" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shake on Error (錯誤震動提示)" motion effect: When the password is wrong at login, the input field shakes rapidly left and right a few times (like shaking its head no, about 0.45 seconds, with the amplitude growing then shrinking), the border simultaneously switches to the error color, and the error message below fades and slides in from 4px above; after the input is corrected, the border and message return to normal. (CSS: keyframes use translateX to move left and right across 10%–90%, cubic-bezier(.36,.07,.19,.97); before replaying, remove the class and trigger a reflow; it can be paired with phone vibration via navigator.vibrate)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shake on Error" motion effect: On a wrong password at login, the input shakes quickly left and right a few times (like shaking its head no, about 0.45 s, the amplitude growing then shrinking), its border switches to the error color, and an error message below fades and slides in from 4px above; correcting the input restores the border and message. (CSS: keyframes with translateX back and forth from 10% to 90%, cubic-bezier(.36,.07,.19,.97); remove the class and force a reflow before replaying; can pair with phone vibration via navigator.vibrate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx151">`, preview text "Incorrect password, please try again". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Shake on Error".
+Preview stage: `<div class="stage dark fx151">`, preview text "WRONG PASSWORD, TRY AGAIN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Shake on Error".
 
 ### JavaScript — `FX[151]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx151` rules from `site/fx.css`
 
-_No dedicated `.fx151` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx151` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #151
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #151

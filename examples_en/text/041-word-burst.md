@@ -1,26 +1,26 @@
 # 041 · Word Burst — 文字爆開
 
-A word pops out with a thump
+A word pops out with a bang
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Impact Entrance Canva Style Canva Pop Pop Out
+- Style / keywords: 衝擊登場 Canva 風格 Canva Pop 跳出
 - Tag: Emphasis · Highlight
-- Example text: "Impact" (stage background: dark)
+- Example text: "POW" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Word Burst (文字爆開)" motion effect: The text rapidly pops out from 0, enlarges to 1.25x, then returns to its original size, while a ring of short lines radiates outward from the center, flying apart and disappearing. About 1.8 seconds per cycle, emphasizing the highlight.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Word Burst" motion effect: The text pops from 0 up to 1.25× and settles back to normal size, while a ring of short lines bursts out from the center and fades away. About 1.8 s per loop, for emphasis and highlights.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx41">`, preview text "Impact". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Word Burst".
+Preview stage: `<div class="stage dark fx41">`, preview text "POW". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Word Burst".
 
 ### JavaScript — `FX[41]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes ray{0%,12%{opacity:0;transform:rotate(var(--r)) translateY(9cqw) scaleY(.2)}24%{opacity:1;transform:rotate(var(--r)) translateY(14cqw) scaleY(1)}45%,100%{opacity:0;transform:rotate(var(--r)) translateY(24cqw) scaleY(.3)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #41
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #41

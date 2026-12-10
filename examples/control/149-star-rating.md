@@ -20,13 +20,13 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx149">`, preview text 「幫這次體驗評分」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「星星評分」.
+Preview stage: `<div class="stage dark fx149">`, preview text 「幫這次體驗評分」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「星星評分」。
 
 ### JavaScript — `FX[149]` from `site/fx.js`
 
 ```js
-149(s,x,card){const c=el('div','rtc');const w=el('div','rtw');const lb=el('div','rtl');lb.textContent=x;const rs=el('div','rts');c.append(w,lb,rs);s.append(c);let real=0;const T2=['','很差','普通','不錯','很好','超讚！'];
-  const st=[...Array(5)].map((_,i)=>{const b=el('button','star');b.setAttribute('aria-label',(i+1)+' 顆星');b.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3l-5.6 2.9 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>';b.onclick=()=>{real=Date.now();rate(i+1)};w.append(b);return b});
+149(s,x,card){const c=el('div','rtc');const w=el('div','rtw');const lb=el('div','rtl');lb.textContent=x;const rs=el('div','rts');c.append(w,lb,rs);s.append(c);let real=0;const T2=['',TL('很差','Poor'),TL('普通','Okay'),TL('不錯','Good'),TL('很好','Great'),TL('超讚！','Amazing!')];
+  const st=[...Array(5)].map((_,i)=>{const b=el('button','star');b.setAttribute('aria-label',(i+1)+TL(' 顆星',' stars'));b.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3l-5.6 2.9 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>';b.onclick=()=>{real=Date.now();rate(i+1)};w.append(b);return b});
   let gen=0;const rate=n=>{const g=++gen;st.forEach((b,k)=>{b.classList.remove('pop');if(k<n)setTimeout(()=>{if(g===gen)b.classList.add('on','pop')},k*80);else b.classList.remove('on')});rs.textContent=T2[n]};
   const demo=()=>{if(Date.now()-real<4000)return;rate(0);setTimeout(()=>{if(Date.now()-real>=4000)rate(3+Math.floor(Math.random()*3))},500)};demo();card._timers.push(setInterval(demo,2600))}
 ```
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx149` rules from `site/fx.css`
 
-_No dedicated `.fx149` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx149` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #149

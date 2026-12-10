@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx56">`, preview text 「前進」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字走廊」.
+Preview stage: `<div class="stage acc fx56">`, preview text 「前進」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字走廊」。
 
 ### JavaScript — `FX[56]` from `site/fx.js`
 

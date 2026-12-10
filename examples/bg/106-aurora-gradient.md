@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx106">`, preview text 「Aurora」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「流動光暈漸層」.
+Preview stage: `<div class="stage dark fx106">`, preview text 「Aurora」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「流動光暈漸層」。
 
 ### JavaScript — `FX[106]` from `site/fx.js`
 

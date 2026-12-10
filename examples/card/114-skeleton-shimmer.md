@@ -20,18 +20,18 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx114">`, preview text 「一起來設計動態吧」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「骨架載入」.
+Preview stage: `<div class="stage dark fx114">`, preview text 「一起來設計動態吧」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「骨架載入」。
 
 ### JavaScript — `FX[114]` from `site/fx.js`
 
 ```js
-114(s,x,card){const c=el('div','skc');c.innerHTML='<div class="sk"><i class="av"></i><i class="l1"></i><i class="l2"></i><i class="im"></i></div><div class="rl"><i class="av"></i><b></b><span>剛剛 · 3 分鐘閱讀</span><i class="im"></i></div>';c.querySelector('.rl b').textContent=x;s.append(c);card._timers.push(setInterval(()=>c.classList.toggle('ld'),2200))}
+114(s,x,card){const c=el('div','skc');c.innerHTML=TL('<div class="sk"><i class="av"></i><i class="l1"></i><i class="l2"></i><i class="im"></i></div><div class="rl"><i class="av"></i><b></b><span>剛剛 · 3 分鐘閱讀</span><i class="im"></i></div>','<div class="sk"><i class="av"></i><i class="l1"></i><i class="l2"></i><i class="im"></i></div><div class="rl"><i class="av"></i><b></b><span>Just now · 3 min read</span><i class="im"></i></div>');c.querySelector('.rl b').textContent=x;s.append(c);card._timers.push(setInterval(()=>c.classList.toggle('ld'),2200))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
 
 ### CSS — direct `.fx114` rules from `site/fx.css`
 
-_No dedicated `.fx114` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx114` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #114

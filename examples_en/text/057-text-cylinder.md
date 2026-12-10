@@ -1,26 +1,26 @@
 # 057 · Text Cylinder — 圓柱
 
-Text cylinders rotate in opposite directions
+Text cylinders spin in opposite directions
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: 3D Spatial Rotation
-- Tag: 3D·Logo
-- Example text: "Spin Around" (stage background: cream)
+- Uses: Logo & brand
+- Style / keywords: 3D 空間旋轉
+- Tag: 3D · Logo
+- Example text: "SPIN" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Cylinder (圓柱)" motion effect: Three 3D cylinders made of text (the same character ringing a full circle), rotating along a horizontal axis, adjacent cylinders in opposite directions, the middle one in an accent color. About 4 seconds per revolution, with a three-dimensional logo feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Cylinder" motion effect: Three 3D cylinders made of text (the same character wrapped around) rotate on the horizontal axis, neighboring cylinders in opposite directions, with the middle one in the accent color. About 4 s per rotation, a 3D logo feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx57">`, preview text "Spin Around". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Cylinder".
+Preview stage: `<div class="stage cream fx57">`, preview text "SPIN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Cylinder".
 
 ### JavaScript — `FX[57]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes cyl{to{transform:rotateX(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #57
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #57

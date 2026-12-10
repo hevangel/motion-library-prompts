@@ -1,26 +1,26 @@
 # 006 · Heartbeat Zoom — 心跳放大
 
-Zooms with a heartbeat and spreads ripples
+Pulses like a heartbeat with ripples
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Impact Entrance
-- Tag: Moving · Drama
-- Example text: "Throb" (stage background: acc)
+- Style / keywords: 衝擊登場
+- Tag: Emotion · Drama
+- Example text: "PULSE" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Heartbeat Zoom (心跳放大)" motion effect: The text zooms in twice in a row like a heartbeat — “thump-thump” — then returns to its original size; with each beat, two circular ripples spread out from the center at the same time and fade away. About 1.3 seconds per beat.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Heartbeat Zoom" motion effect: Like a heartbeat, the text scales up twice in a quick “ba-dum” and returns to size; each beat sends out two circular ripples from the center that fade away. About 1.3 s per beat.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx6">`, preview text "Throb". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Heartbeat Zoom".
+Preview stage: `<div class="stage acc fx6">`, preview text "PULSE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Heartbeat Zoom".
 
 ### JavaScript — `FX[6]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes rng{0%{transform:scale(.4);opacity:.7}100%{transform:scale(2.6);opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #6
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #6

@@ -1,26 +1,26 @@
 # 216 · Card Expand Detail — 卡片展開詳情
 
-Clicking a card smoothly enlarges it into a detail panel while the other cards fade out
+Clicking a card smoothly expands it into a detail panel as the others fade
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
-- Style / keywords: Cards Expand Details Enlarge Shared Element shared element transition Expand Detail Flip Cards Group
+- Uses: UI interaction, Transition
+- Style / keywords: 卡片 展開 詳情 放大 共享元素 shared element transition Expand Detail Flip 卡片 群組
 - Tag: Flip
-- Example text: "Work 1 Work 2 Work 3 Work 4" (stage background: dark)
+- Example text: "ALPHA BETA GAMMA DELTA" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Card Expand Detail (卡片展開詳情)" motion effect: A row of work cards; when one is clicked, it smoothly enlarges from its original position and size into a detail panel that fills the whole area (large image on the left, title and description on the right), while the other cards fade out at the same time; the text inside the detail fades in in sequence around the completion of the enlargement; clicking again shrinks it back to its original position and the other cards fade back in. About 0.6 seconds, ease-in-out. (GSAP Flip: use Flip.getState to record all cards, then toggle the enlarged card's class (changing it to absolute positioning that fills the container with a new layout), then Flip.from to tween, with nested:true so inner elements transform along with it)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Card Expand Detail" motion effect: A row of portfolio cards; clicking one smoothly expands it from its position and size into a detail panel filling the whole area (large image on the left, title and description on the right) while the other cards fade out; the text inside fades in around the end of the expansion. Clicking again shrinks it back and the other cards fade back in. About 0.6 s, ease-in-out. (GSAP Flip: Flip.getState to record all cards → toggle the expanded card's class (absolutely positioned to fill the container with the new layout) → Flip.from, with nested:true so inner elements transform too)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx216">`, preview text "Work 1 Work 2 Work 3 Work 4". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Card Expand Detail".
+Preview stage: `<div class="stage dark fx216">`, preview text "ALPHA BETA GAMMA DELTA". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Card Expand Detail".
 
 ### JavaScript — `FX[216]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx216` rules from `site/fx.css`
 
-_No dedicated `.fx216` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx216` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #216
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #216

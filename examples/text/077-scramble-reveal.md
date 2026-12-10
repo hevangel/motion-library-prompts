@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx77">`, preview text 「解碼完成」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「亂碼揭示」.
+Preview stage: `<div class="stage dark fx77">`, preview text 「解碼完成」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「亂碼揭示」。
 
 ### JavaScript — `FX[77]` from `site/fx.js`
 
 ```js
-77(s,x){const t=T(x);t.style.fontFamily='"DotGothic16",monospace';t.style.fontWeight=400;t.style.minHeight='1.15em';t.textContent='';s.append(t);const o={chars:'アイウエオカキク#%&01XZ',speed:.5,newClass:'r'};
+77(s,x){const t=T(x);t.style.fontFamily='"DotGothic16",monospace';t.style.fontWeight=400;t.style.minHeight='1.15em';t.textContent='';s.append(t);const o={chars:TL('甲乙丙丁戊己庚辛#%&01XZ','ABCDEFGHJKMNPQRX#%&01'),speed:.5,newClass:'r'};
   gsap.timeline({repeat:-1,repeatDelay:.3}).to(t,{duration:1.8,scrambleText:{...o,text:x,revealDelay:.4}}).to(t,{duration:.8,scrambleText:{...o,text:' '}},'+=1.4')}
 ```
 

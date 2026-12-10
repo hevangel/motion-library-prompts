@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx52">`, preview text 「限時開賣 新品上市 預購中 最後一天」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「跑馬燈」.
+Preview stage: `<div class="stage acc fx52">`, preview text 「限時開賣 新品上市 預購中 最後一天」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「跑馬燈」。
 
 ### JavaScript — `FX[52]` from `site/fx.js`
 
 ```js
-52(s,x){const r=el('div','rows');const ws=words(x);const F=['"Noto Sans JP"','"Zen Maru Gothic"','"Noto Serif JP"','"Reggae One"'];const sz=[6,9,5,8],du=[7,11,5,9];for(let i=0;i<4;i++){const w=ws[i%ws.length];r.append(mqRow(rep(w+'・',10),sz[i],du[i],i%2,`font-family:${F[i]}`))}s.append(r)}
+52(s,x){const r=el('div','rows');const ws=words(x);const F=['"Noto Sans TC"','"Huninn"','"Noto Serif TC"','"Reggae One"'];const sz=[6,9,5,8],du=[7,11,5,9];for(let i=0;i<4;i++){const w=ws[i%ws.length];r.append(mqRow(rep(w+'・',10),sz[i],du[i],i%2,`font-family:${F[i]}`))}s.append(r)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

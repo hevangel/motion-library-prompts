@@ -1,26 +1,26 @@
 # 176 · Metaballs — 融合球
 
-Several spheres float and move; when they get close, they stick together like liquid
+Floating blobs stick together like liquid when they get close
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: metaballs liquid goo organic lava lamp Metaballs Liquid Blob Gooey Lava Lamp Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 融合球 液體 黏液 有機 熔岩燈 Metaballs Liquid Blob Gooey Lava Lamp Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas field
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Metaballs (融合球)" motion effect: Several spheres of different sizes float slowly in the background and bounce off the boundaries. When two spheres come close, their edges smoothly stick together like liquid, pulling out a connecting neck, and break apart again when they separate; one of the spheres follows the cursor, so you can go and 'stick' to the other spheres. An organic feel like a lava lamp. (Canvas: on a low-resolution grid, calculate each cell's field strength Σ r²/d², fill with color where it exceeds a threshold and soften the edges for a smooth transition, then scale up and draw to the canvas; or use the gooey technique with a CSS filter blur + contrast)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Metaballs" motion effect: A few blobs of different sizes float slowly in the background, bouncing off the edges; when two get close their edges merge smoothly like liquid, stretching a connecting neck, and break apart again when they separate; one blob follows the cursor so you can “stick” it to the others. An organic lava-lamp feel. (Canvas: on a low-resolution grid compute each cell's field strength Σ r²/d², fill cells above a threshold with soft edges, then draw it scaled up; or use the CSS filter blur + contrast “gooey” trick)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx176">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Metaballs".
+Preview stage: `<div class="stage dark fx176">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Metaballs".
 
 ### JavaScript — `FX[176]` from `site/fx.js`
 
@@ -38,6 +38,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx176` rules from `site/fx.css`
 
-_No dedicated `.fx176` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx176` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #176
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #176

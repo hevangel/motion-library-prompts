@@ -1,26 +1,26 @@
 # 157 · Scroll Draw Path — 捲動繪製路徑
 
-A curve draws its way down with scrolling, connecting each section
+A curve draws itself as you scroll, linking the sections
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Numbers & Data
-- Style / keywords: Path Curve Line Drawing Timeline Journey Story Scroll Path Draw SVG Line Journey Story Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Scroll effect, Numbers & data
+- Style / keywords: 路徑 曲線 線條 繪製 時間軸 旅程 故事 Scroll Path Draw SVG Line Journey Story 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: DrawSVG scrub
-- Example text: "Start Explore Grow Arrive" (stage background: dark)
+- Example text: "START EXPLORE GROW ARRIVE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Draw Path (捲動繪製路徑)" motion effect: In the page background there is a curve winding left and right through the whole stretch of content, with a very faint track underneath it first; as you scroll down, the accent-colored line draws along the track, drawing as far as you have scrolled, and retracts when you scroll back; several nodes along the line (dots + headings) fade in alternately from both sides as the line approaches. Suited to brand stories, journeys, and history introductions. (GSAP: DrawSVGPlugin drawSVG 0%→100% bound to ScrollTrigger scrub; the SVG is the same height as the content, preserveAspectRatio:none; each node fades in with its own toggleActions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Draw Path" motion effect: A curve winds left and right through the whole page behind the content, over a very faint guide track; as you scroll down, an accent-colored line draws along the track, drawn as far as you've scrolled and retracting when you scroll back; a few nodes along the line (dot + title) fade in alternately from either side as the line approaches. Good for brand stories, journeys and timelines. (GSAP: DrawSVGPlugin drawSVG 0%→100% bound to ScrollTrigger scrub; the SVG is as tall as the content with preserveAspectRatio:none; nodes fade in with their own toggleActions)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx157">`, preview text "Start Explore Grow Arrive". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Scroll Draw Path".
+Preview stage: `<div class="stage dark fx157">`, preview text "START EXPLORE GROW ARRIVE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Scroll Draw Path".
 
 ### JavaScript — `FX[157]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx157` rules from `site/fx.css`
 
-_No dedicated `.fx157` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx157` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #157
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #157

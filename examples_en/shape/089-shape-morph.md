@@ -2,25 +2,25 @@
 
 Circle, star, heart and cloud morph into each other
 
-- Component: Shapes · SVG (`shape`)
+- Component: Shape & SVG (`shape`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Logo · Brand, Transitions
+- Uses: Logo & brand, Transition
 - Style / keywords: 
 - Tag: MorphSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shape Morph (形狀變形)" motion effect: A block of color smoothly morphs between a circle, a star, a heart and a cloud, changing to a different color with each morph, while the whole thing rotates slowly. (GSAP: MorphSVGPlugin, morphSVG switches the paths, ease expo.inOut)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shape Morph" motion effect: A blob of color morphs smoothly between a circle, star, heart and cloud, changing color with each morph while the whole shape slowly rotates. (GSAP: MorphSVGPlugin, morphSVG between paths, ease expo.inOut)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx89">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Shape Morph".
+Preview stage: `<div class="stage dark fx89">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Shape Morph".
 
 ### JavaScript — `FX[89]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx89` rules from `site/fx.css`
 
-_No dedicated `.fx89` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx89` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #89
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #89

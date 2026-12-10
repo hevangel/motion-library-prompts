@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 歌曲・字幕
-- 範例文字 Example text: 「ボールが跳ねる」（預覽底色：dark）
+- 範例文字 Example text: 「小球彈跳」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx25">`, preview text 「ボールが跳ねる」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「卡拉OK小球」.
+Preview stage: `<div class="stage dark fx25">`, preview text 「小球彈跳」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「卡拉OK小球」。
 
 ### JavaScript — `FX[25]` from `site/fx.js`
 

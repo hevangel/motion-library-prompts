@@ -8,7 +8,7 @@
 - 情境 Uses: 標題・Hero
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 遊戲・解謎
-- 範例文字 Example text: 「ならびかえ」（預覽底色：dark）
+- 範例文字 Example text: 「重新排列」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx32">`, preview text 「ならびかえ」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「洗牌重排」.
+Preview stage: `<div class="stage dark fx32">`, preview text 「重新排列」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「洗牌重排」。
 
 ### JavaScript — `FX[32]` from `site/fx.js`
 

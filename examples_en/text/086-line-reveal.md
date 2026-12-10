@@ -1,26 +1,26 @@
 # 086 · Line Reveal — 逐行揭示
 
-Lines flip up one by one from beneath a mask
+Lines flip up from under masks one by one
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
+- Uses: Headline & hero
 - Style / keywords: 
-- Tag: Mask·Stagger
-- Example text: "Animation Brings Interfaces to Life" (stage background: dark)
+- Tag: Mask · Stagger
+- Example text: "MOTION BRINGS INTERFACES TO LIFE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Reveal (逐行揭示)" motion effect: Multiple lines of text flip up one by one from beneath their own masks, with a slight rotation, the last line in the accent color; a thin line below is drawn from left to right, and after a pause the whole block sweeps upward and away. (GSAP: each line wrapped in overflow hidden, from yPercent:115, stagger 0.14)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Reveal" motion effect: Lines of text flip up one by one from under their own masks with a slight rotation; the last line uses the accent color, and a thin line draws from left to right underneath. After a pause the whole block slides away upward. (GSAP: each line wrapped in overflow hidden, from yPercent:115, stagger 0.14)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx86">`, preview text "Animation Brings Interfaces to Life". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Line Reveal".
+Preview stage: `<div class="stage dark fx86">`, preview text "MOTION BRINGS INTERFACES TO LIFE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Line Reveal".
 
 ### JavaScript — `FX[86]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx86` rules from `site/fx.css`
 
-_No dedicated `.fx86` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx86` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #86
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #86

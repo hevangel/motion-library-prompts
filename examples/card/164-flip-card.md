@@ -20,18 +20,18 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx164">`, preview text 「品牌 網站 插畫」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「卡片 3D 翻面」.
+Preview stage: `<div class="stage dark fx164">`, preview text 「品牌 網站 插畫」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「卡片 3D 翻面」。
 
 ### JavaScript — `FX[164]` from `site/fx.js`
 
 ```js
-164(s,x,card){const w=el('div','flp');const ws=words(x);const cs=[0,1,2].map(i=>{const c=el('div','fc2');c.innerHTML='<div class="in"><div class="f"><b></b><small>PROJECT 0'+(i+1)+'</small></div><div class="b">查看專案 →</div></div>';c.querySelector('.f').style.background=`linear-gradient(160deg,${GC[i]},${GC[(i+2)%5]})`;c.querySelector('b').textContent=ws[i%ws.length];w.append(c);return c});s.append(w);autoHover(w,cs,card,1400)}
+164(s,x,card){const w=el('div','flp');const ws=words(x);const cs=[0,1,2].map(i=>{const c=el('div','fc2');c.innerHTML='<div class="in"><div class="f"><b></b><small>PROJECT 0'+(i+1)+TL('</small></div><div class="b">查看專案 →</div></div>','</small></div><div class="b">View project →</div></div>');c.querySelector('.f').style.background=`linear-gradient(160deg,${GC[i]},${GC[(i+2)%5]})`;c.querySelector('b').textContent=ws[i%ws.length];w.append(c);return c});s.append(w);autoHover(w,cs,card,1400)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
 
 ### CSS — direct `.fx164` rules from `site/fx.css`
 
-_No dedicated `.fx164` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx164` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #164

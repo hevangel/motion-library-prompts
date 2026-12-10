@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>故障錯位圖片（Glitch Image）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良。CSS 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/269/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/269/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/269/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/269/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="故障錯位圖片（Glitch Image）｜網頁動態效果">
+<meta property="og:description" content="滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良。CSS 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/269/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/269/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="故障錯位圖片（Glitch Image）｜網頁動態效果">
+<meta name="twitter:description" content="滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良。CSS 製作，適合介面互動、強調重點；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/269/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"故障錯位圖片 Glitch Image","description":"滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良","url":"https://motion.kittenjam.com/fx/269/","image":"https://motion.kittenjam.com/fx/269/og.jpg","inLanguage":"zh-Hant","keywords":"故障錯位圖片, Glitch Image, CSS, 圖片・媒體, 懸停・點擊, 介面互動, 強調重點","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#74afc4">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">圖片・媒體</span><span>/</span><span>269</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/269/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">269</span><h1>故障錯位圖片<small>Glitch Image</small></h1></div>
+  <p class="desc">滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良</p>
+  <div class="tags"><span class="w">圖片・媒體</span><span class="w">懸停・點擊</span><span>介面互動</span><span>強調重點</span><span>CSS</span><span>CSS clip-path</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx269" role="img" aria-label="故障錯位圖片 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>滑鼠滑過圖片時觸發故障效果：圖片疊出兩個不同色版的複本，以「濾色」混合模式疊在原圖上，各自左右錯開幾個百分比，並用 clip-path 只顯示隨機的水平條帶，快速跳動閃爍；原圖本身也小幅左右抖動；中間的標題文字出現左右錯開的兩道色邊；滑開後恢復正常。（CSS：兩個複本用 filter:sepia + saturate + hue-rotate 做成不同色版、mix-blend-mode:screen；keyframes 搭配 steps() 改變 transform 與 clip-path: inset(...)）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多圖片・媒體效果</h2>
+    <div class="rel"><a href="../../fx/268/"><div class="stage dark fx268" data-fx="268" aria-hidden="true"></div><b><em>268</em>拍立得洗牌</b></a><a href="../../fx/267/"><div class="stage dark fx267" data-fx="267" aria-hidden="true"></div><b><em>267</em>切片轉場</b></a><a href="../../fx/266/"><div class="stage dark fx266" data-fx="266" aria-hidden="true"></div><b><em>266</em>縮圖列相簿</b></a><a href="../../fx/265/"><div class="stage dark fx265" data-fx="265" aria-hidden="true"></div><b><em>265</em>點圖放大燈箱</b></a><a href="../../fx/273/"><div class="stage dark fx273" data-fx="273" aria-hidden="true"></div><b><em>273</em>捲動速度傾斜</b></a><a href="../../fx/264/"><div class="stage dark fx264" data-fx="264" aria-hidden="true"></div><b><em>264</em>滑過預覽影片</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#269">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":269,"tech":"CSS","tag":"CSS clip-path","txt":"SIGNAL","fixed":false,"zh":"故障錯位圖片","en":"Glitch Image","desc":"滑過時圖片分出兩層色版左右錯位、一段段閃爍，像訊號不良","prompt":"滑鼠滑過圖片時觸發故障效果：圖片疊出兩個不同色版的複本，以「濾色」混合模式疊在原圖上，各自左右錯開幾個百分比，並用 clip-path 只顯示隨機的水平條帶，快速跳動閃爍；原圖本身也小幅左右抖動；中間的標題文字出現左右錯開的兩道色邊；滑開後恢復正常。（CSS：兩個複本用 filter:sepia + saturate + hue-rotate 做成不同色版、mix-blend-mode:screen；keyframes 搭配 steps() 改變 transform 與 clip-path: inset(...)）","rel":[{"id":268,"tech":"GSAP","tag":"GSAP timeline","txt":"","fixed":true},{"id":267,"tech":"GSAP","tag":"GSAP stagger","txt":"","fixed":true},{"id":266,"tech":"GSAP","tag":"GSAP","txt":"","fixed":true},{"id":265,"tech":"GSAP","tag":"Flip","txt":"","fixed":true},{"id":273,"tech":"GSAP","tag":"getVelocity","txt":"山 海 城 林","fixed":false},{"id":264,"tech":"CSS","tag":"CSS hover","txt":"旅行紀錄","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

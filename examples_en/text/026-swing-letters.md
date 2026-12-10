@@ -1,26 +1,26 @@
 # 026 · Swing Letters — 鐘擺搖晃
 
-Swings like a pendulum from a point above
+Letters swing like pendulums from a point
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: Letter-by-Letter Motion
+- Uses: Logo & brand
+- Style / keywords: 逐字律動
 - Tag: Cute · Lazy
-- Example text: "Swaying" (stage background: acc)
+- Example text: "SWING" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Swing Letters (鐘擺搖晃)" motion effect: Each character has a small dot at its top, and the character swings left and right like a pendulum from that pivot point by about ±14 degrees, with each character's swinging offset from the others. About 1.7 seconds per swing, lazy and cute.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Swing Letters" motion effect: A small dot sits on top of each letter, and the letter swings left and right about ±14° from that point like a pendulum, with letters out of step. About 1.7 s per swing, lazy and cute.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx26">`, preview text "Swaying". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Swing Letters".
+Preview stage: `<div class="stage acc fx26">`, preview text "SWING". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Swing Letters".
 
 ### JavaScript — `FX[26]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes sw{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-14deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #26
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #26

@@ -1,26 +1,26 @@
 # 031 · Roller Path — ∞ 軌道
 
-Text races along an ∞ track
+Letters race along an ∞ track
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Racing · Joyful
-- Example text: "Rolling" (stage background: cream)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Dash · Fun
+- Example text: "ROLLING" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Roller Path (∞ 軌道)" motion effect: Each character runs in sequence along a dashed “∞”-shaped track, turning to follow its direction of travel, linked head-to-tail like a little convoy. About 4.5 seconds per lap, with a joyful racing feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Roller Path" motion effect: Letters run one after another along a dashed “∞”-shaped track, turning to face their direction of travel, nose to tail like a little convoy. About 4.5 s per lap, fun and fast.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx31">`, preview text "Rolling". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Roller Path".
+Preview stage: `<div class="stage cream fx31">`, preview text "ROLLING". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Roller Path".
 
 ### JavaScript — `FX[31]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx31 svg{width:100%;height:100%}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #31
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #31

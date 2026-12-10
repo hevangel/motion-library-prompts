@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 手作・玩具
-- 範例文字 Example text: 「コマ撮り」（預覽底色：acc）
+- 範例文字 Example text: 「定格動畫」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx10">`, preview text 「コマ撮り」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「定格晃動」.
+Preview stage: `<div class="stage acc fx10">`, preview text 「定格動畫」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「定格晃動」。
 
 ### JavaScript — `FX[10]` from `site/fx.js`
 

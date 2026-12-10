@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx6">`, preview text 「鼓動」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「心跳放大」.
+Preview stage: `<div class="stage acc fx6">`, preview text 「鼓動」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「心跳放大」。
 
 ### JavaScript — `FX[6]` from `site/fx.js`
 

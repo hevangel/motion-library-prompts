@@ -1,26 +1,26 @@
 # 044 · Punch Zoom — 衝擊放大
 
-Flies out from deep inside, trailing afterimages behind it
+Flies out from the depths with an afterimage
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: Opening·Emphasis
-- Example text: "Breakthrough" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: Opening · Emphasis
+- Example text: "BREAK" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Punch Zoom (衝擊放大)" motion effect: The text rushes forward at high speed from deep in the frame (tiny and blurred), overshooting slightly as it enlarges before rebounding into place, trailing 4 layers of semi-transparent afterimages behind it. About 2.2 seconds per cycle, with a strong opening emphasis.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Punch Zoom" motion effect: The text shoots forward from deep in the screen (tiny and blurred), overshoots slightly and springs back into place, trailing 4 semi-transparent afterimages. About 2.2 s per loop, an emphatic opening.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx44">`, preview text "Breakthrough". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Punch Zoom".
+Preview stage: `<div class="stage dark fx44">`, preview text "BREAK". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Punch Zoom".
 
 ### JavaScript — `FX[44]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes pz{0%{transform:scale(.05);opacity:0;filter:blur(6px)}28%{transform:scale(1.14);filter:none;opacity:1}36%,84%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #44
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #44

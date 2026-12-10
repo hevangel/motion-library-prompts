@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx74">`, preview text 「一句話的力量」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「螢光筆」.
+Preview stage: `<div class="stage acc fx74">`, preview text 「一句話的力量」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「螢光筆」。
 
 ### JavaScript — `FX[74]` from `site/fx.js`
 

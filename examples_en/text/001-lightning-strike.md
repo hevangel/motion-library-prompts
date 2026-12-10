@@ -1,26 +1,26 @@
 # 001 · Lightning Strike — 閃電砸落
 
-Slams down hard with a lightning flash
+Slams down with a flash of lightning
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Impact Entrance
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 衝擊登場
 - Tag: Impact · Opening
-- Example text: "Thunder" (stage background: dark)
+- Example text: "THUNDER" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Lightning Strike (閃電砸落)" motion effect: The screen first flashes brightly twice and a lightning bolt appears; the text slams down instantly from 2x size and shrinks back to its original size, trembling slightly on landing, then keeps a soft outer glow. The whole sequence lasts about 2.4 seconds, with a fast, explosive rhythm.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Lightning Strike" motion effect: The screen flashes bright twice and a lightning bolt appears; the text slams down from 2× size to its normal size, shakes slightly on landing, then keeps a soft outer glow. About 2.4 s in total, fast and explosive.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx1">`, preview text "Thunder". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Lightning Strike".
+Preview stage: `<div class="stage dark fx1">`, preview text "THUNDER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Lightning Strike".
 
 ### JavaScript — `FX[1]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes ls{0%,18%{opacity:0;transform:scale(2.4)}22%{opacity:1;transform:scale(.9)}26%{transform:scale(1.06) translate(-4px,3px)}30%{transform:scale(1) translate(3px,-2px)}34%,85%{transform:none;opacity:1;text-shadow:0 0 10px var(--a),0 0 28px var(--a)}100%{opacity:0;transform:none}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #1
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #1

@@ -1,26 +1,26 @@
 # 079 · Elastic Drop — 彈性落下
 
-Letters fall from the sky and wobble elastically
+Letters drop from the sky and wobble elastically
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Canva Style Canva Bounce Bounce
-- Tag: Stagger·Elastic
-- Example text: "Bouncing Drop" (stage background: acc)
+- Uses: Headline & hero, Emphasis
+- Style / keywords: Canva 風格 Canva Bounce 彈跳
+- Tag: Stagger · Elastic
+- Example text: "DROP" (stage background: acc)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Elastic Drop (彈性落下)" motion effect: Each character drops from above the frame in random order, with random rotation, wobbling elastically like jelly as it lands before settling into place; after lingering, they all drop down and fade out together. (GSAP: SplitText chars, ease elastic.out(1,0.35), stagger from random)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Elastic Drop" motion effect: Letters drop from above in random order with random rotation, wobbling like jelly when they land before settling; after a pause they fall out the bottom together and fade. (GSAP: SplitText chars, ease elastic.out(1,0.35), stagger from random)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx79">`, preview text "Bouncing Drop". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Elastic Drop".
+Preview stage: `<div class="stage acc fx79">`, preview text "DROP". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Elastic Drop".
 
 ### JavaScript — `FX[79]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx79` rules from `site/fx.css`
 
-_No dedicated `.fx79` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx79` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #79
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #79

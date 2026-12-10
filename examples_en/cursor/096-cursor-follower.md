@@ -1,26 +1,26 @@
 # 096 · Cursor Follower — 游標跟隨
 
-Trailing dots and an inverted-color circle
+Trailing dots and an inverting circle
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction
+- Uses: UI interaction
 - Style / keywords: 
 - Tag: quickTo
-- Example text: "Follow the Cursor" (stage background: dark)
+- Example text: "FOLLOW ME" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Cursor Follower (游標跟隨)" motion effect: Behind the cursor follows a string of trailing dots, from fast to slow, plus a larger circle laid over the text in an inverted-color blend mode, so the text turns inverted in color as it passes over. (GSAP: multiple gsap.quickTo with different durations, the large circle uses mix-blend-mode:difference)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Cursor Follower" motion effect: A trail of dots follows the cursor, from fast to slow, plus a larger circle in an inverting blend mode that inverts the text as it passes over it. (GSAP: several gsap.quickTo with different durations; the big circle uses mix-blend-mode:difference)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx96">`, preview text "Follow the Cursor". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Cursor Follower".
+Preview stage: `<div class="stage dark fx96">`, preview text "FOLLOW ME". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Cursor Follower".
 
 ### JavaScript — `FX[96]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx96` rules from `site/fx.css`
 
-_No dedicated `.fx96` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx96` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #96
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #96

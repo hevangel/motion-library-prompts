@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Long-press Quick Menu: Web Motion Effect &amp; AI Prompt | Motion Library</title>
+<meta name="description" content="Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it. Built with GSAP, good for app ui, ui interaction. Includes a ready-to-copy AI prompt and how it's built.">
+<link rel="canonical" href="https://motion.kittenjam.com/en/fx/343/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/343/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/343/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/343/">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Long-press Quick Menu | Web Motion Effect">
+<meta property="og:description" content="Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it. Built with GSAP, good for app ui, ui interaction. Includes a ready-to-copy AI prompt and how it's built.">
+<meta property="og:url" content="https://motion.kittenjam.com/en/fx/343/">
+<meta property="og:image" content="https://motion.kittenjam.com/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Long-press Quick Menu | Web Motion Effect">
+<meta name="twitter:description" content="Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it. Built with GSAP, good for app ui, ui interaction. Includes a ready-to-copy AI prompt and how it's built.">
+<meta name="twitter:image" content="https://motion.kittenjam.com/og.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../fx.css">
+<link rel="stylesheet" href="../../../page.css">
+<link rel="stylesheet" href="../../../switch.css">
+<link rel="stylesheet" href="../../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Long-press Quick Menu","description":"Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it","url":"https://motion.kittenjam.com/en/fx/343/","image":"https://motion.kittenjam.com/og.png?v=3","inLanguage":"en","keywords":"Long-press Quick Menu, GSAP, Card & group, Hover & click, Switch, App UI, UI interaction","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library","url":"https://motion.kittenjam.com/en/"}}</script>
+<script src="../../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#9db57f">
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../../en/">Motion Library</a><span class="cat">/</span><span class="cat">Card &amp; group</span><span>/</span><span>343</span><a class="qa-link" href="../../../en/faq/">Q&amp;A</a><a class="lang" href="../../../fx/343/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">343</span><h1>Long-press Quick Menu</h1></div>
+  <p class="desc">Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it</p>
+  <div class="tags"><span class="w">Card &amp; group</span><span class="w">Hover &amp; click</span><span class="w">Switch</span><span>App UI</span><span>UI interaction</span><span>GSAP</span><span>App · Long press</span></div>
+  <div class="preview">
+    <div id="stage" class="stage cream fx343" role="img" aria-label="Long-press Quick Menu motion effect preview"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="Custom preview text (blank = default)" aria-label="Custom preview text">
+      <button class="btn" id="replay" type="button">Replay</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">This effect uses fixed demo content, so custom text isn’t applied.</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>Web motion effects × AI prompts</p>
+  <section>
+    <h2>AI prompt</h2>
+    <div class="prompt">
+      <p>A message list on a phone screen (avatar, name, last message, time). When a finger holds a row, the row slowly shrinks to 0.96 over about 0.45 s as if pressed; when time is up it springs up to 1.04, becomes a white rounded card with a shadow and lifts, while the rest of the screen gets a blurred, dimmed overlay. Below the lifted row (or above it for rows near the bottom) a rounded quick action menu pops out from the corner nearest the row (Reply, Pin, Mark as read, and a red Delete, each with a line icon on the right), scaling from 0.3 to full size with a bounce while the options fade in one after another. Tapping an option briefly darkens it, then everything closes; tapping the blurred background also closes it: the menu shrinks and fades, the background clears and the row settles back. Releasing before 0.45 s only gives a small rebound. When idle it demonstrates a long-press on its own. (GSAP: the press is scale 0.96 with power1.in; the lift uses back.out(3); the menu's transform-origin sits at the corner near the row with back.out(1.5); the backdrop is backdrop-filter blur plus a translucent fill)</p>
+      <p class="note">When you copy it, a note to “match the site’s existing theme colors” is added automatically, so you don’t need to specify colors.</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>Copy AI prompt</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>Add to favorites</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share this effect</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Tap “Copy AI prompt”.</li>
+      <li>Paste it into an AI such as ChatGPT or Claude, and tell it which element on your site to apply it to (for example, the homepage headline or a buy button).</li>
+      <li>The AI writes code that matches your site’s colors. Paste it into your project, then fine-tune the timing and distances.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>More card &amp; group effects</h2>
+    <div class="rel"><a href="../../../en/fx/334/"><div class="stage cream fx334" data-fx="334" aria-hidden="true"></div><b><em>334</em>Bento Testimonial Wall</b></a><a href="../../../en/fx/333/"><div class="stage cream fx333" data-fx="333" aria-hidden="true"></div><b><em>333</em>Card File Testimonials</b></a><a href="../../../en/fx/332/"><div class="stage dark fx332" data-fx="332" aria-hidden="true"></div><b><em>332</em>Liquid Glass Flip Card</b></a><a href="../../../en/fx/330/"><div class="stage cream fx330" data-fx="330" aria-hidden="true"></div><b><em>330</em>Sticker Peel</b></a><a href="../../../en/fx/329/"><div class="stage dark fx329" data-fx="329" aria-hidden="true"></div><b><em>329</em>Lanyard Badge</b></a><a href="../../../en/fx/307/"><div class="stage dark fx307" data-fx="307" aria-hidden="true"></div><b><em>307</em>Folding Card</b></a></div>
+  </section>
+  <div class="back"><p>346 more motion effects<small>Text, buttons, cards, backgrounds, cursors… preview them all and copy AI prompts</small></p><a class="btn pri" href="../../../en/#343">Browse all effects →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">See my portfolio →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../../i18n.js"></script>
+<script src="../../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":343,"tech":"GSAP","tag":"App · Long press","txt":"Messages","fixed":false,"zh":"長按快速選單","en":"Long-press Quick Menu","desc":"Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it","prompt":"A message list on a phone screen (avatar, name, last message, time). When a finger holds a row, the row slowly shrinks to 0.96 over about 0.45 s as if pressed; when time is up it springs up to 1.04, becomes a white rounded card with a shadow and lifts, while the rest of the screen gets a blurred, dimmed overlay. Below the lifted row (or above it for rows near the bottom) a rounded quick action menu pops out from the corner nearest the row (Reply, Pin, Mark as read, and a red Delete, each with a line icon on the right), scaling from 0.3 to full size with a bounce while the options fade in one after another. Tapping an option briefly darkens it, then everything closes; tapping the blurred background also closes it: the menu shrinks and fades, the background clears and the row settles back. Releasing before 0.45 s only gives a small rebound. When idle it demonstrates a long-press on its own. (GSAP: the press is scale 0.96 with power1.in; the lift uses back.out(3); the menu's transform-origin sits at the corner near the row with back.out(1.5); the backdrop is backdrop-filter blur plus a translucent fill)","rel":[{"id":334,"tech":"GSAP","tag":"Layout morph","txt":"WHAT CLIENTS SAY","fixed":false},{"id":333,"tech":"GSAP","tag":"Drawer · Testimonials","txt":"Kickoff took ten minutes","fixed":false},{"id":332,"tech":"GSAP","tag":"3D · Glass","txt":"Crafted with light","fixed":false},{"id":330,"tech":"GSAP","tag":"clip-path","txt":"HELLO!","fixed":false},{"id":329,"tech":"Canvas","tag":"Canvas Verlet","txt":"HANNAH","fixed":false},{"id":307,"tech":"GSAP","tag":"GSAP 3D","txt":"YOU ARE INVITED","fixed":false}]}</script>
+<script src="../../../fav.js"></script>
+<script src="../../../fx-page.js"></script>
+<script src="../../../switch.js"></script>
+</body>
+</html>

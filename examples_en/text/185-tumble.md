@@ -1,26 +1,26 @@
 # 185 · Tumble — 翻滾
 
-Each character makes its entrance tumbling and rotating from a shrunken state
+Each letter tumbles in from a shrunken, spinning state
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: tumble rotate entrance character-by-character playful Tumble Spin Rotate In Canva style Canva Tumble tumble presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 翻滾 旋轉 登場 逐字 俏皮 Tumble Spin Rotate In Canva 風格 Canva Tumble 翻滾 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Tumbling In" (stage background: acc)
+- Example text: "TUMBLE" (stage background: acc)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tumble (翻滾)" motion effect: Each character enters tumbling: starting from about 0.2x size and rotated 200 degrees counterclockwise, it straightens while scaling up to make its entrance, finally overshooting slightly (rotating 10 degrees too far, scaling to 1.08) before settling upright, with a sequential delay of about 0.08 seconds between characters — playful and full of energy. (CSS: each character is inline-block, keyframes rotate(-200deg) scale(.2) to rotate(10deg) scale(1.08) to none, animation-delay increasing by index)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tumble" motion effect: Each letter enters from about 0.2× size rotated 200° counterclockwise, straightening and growing as it comes in, overshooting slightly (10° too far, up to 1.08×) before settling, with about 0.08 s delay between letters; playful and lively. (CSS: each letter inline-block, keyframes rotate(-200deg) scale(.2) → rotate(10deg) scale(1.08) → none, animation-delay increasing by index)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx185">`, preview text "Tumbling In". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Tumble".
+Preview stage: `<div class="stage acc fx185">`, preview text "TUMBLE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Tumble".
 
 ### JavaScript — `FX[185]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes tumble{0%{transform:rotate(-200deg) scale(.2);opacity:0}24%{transform:rotate(10deg) scale(1.08);opacity:1}32%,80%{transform:none;opacity:1}92%,100%{transform:none;opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #185
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #185

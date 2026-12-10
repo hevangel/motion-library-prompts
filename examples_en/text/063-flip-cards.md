@@ -1,31 +1,31 @@
 # 063 · Flip Cards — 翻卡
 
-Cards flip over one by one to change the text
+Cards flip over one by one to change the word
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Text Switching
-- Tag: Switching·Announcement
-- Example text: "Sleepless Night" (stage background: acc)
+- Uses: Transition
+- Style / keywords: 文字切換
+- Tag: Switch · Notice
+- Example text: "SLEEPLESS" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flip Cards (翻卡)" motion effect: Each character is a card that flips in sequence around the Y axis, front and back in contrasting color schemes; after flipping into another set of text it lingers, then flips back. About 3.4 seconds per cycle, with an announcement-switching feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flip Cards" motion effect: Each letter is a card that flips around the Y axis in turn; the front and back use contrasting colors. After flipping to another word it holds, then flips back. About 3.4 s per loop, a switch / announcement feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx63">`, preview text "Sleepless Night". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flip Cards".
+Preview stage: `<div class="stage acc fx63">`, preview text "SLEEPLESS". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flip Cards".
 
 ### JavaScript — `FX[63]` from `site/fx.js`
 
 ```js
-63(s,x){const w=el('div','w');const a=chars(x).slice(0,4);const b=x==='夜未眠'?[...'月光下']:[...a].reverse();a.forEach((c,i)=>{const d=el('div','cd');d.style.setProperty('--i',i);d.innerHTML=`<b>${c}</b><b>${b[i]}</b>`;w.append(d)});s.append(w)}
+63(s,x){const w=el('div','w');const a=chars(x).slice(0,4);const b=x===TL('夜未眠','AWAKE')?[...TL('月光下','MOON')]:[...a].reverse();a.forEach((c,i)=>{const d=el('div','cd');d.style.setProperty('--i',i);d.innerHTML=`<b>${c}</b><b>${b[i]}</b>`;w.append(d)});s.append(w)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes fc{0%,25%{transform:rotateY(0)}42%,75%{transform:rotateY(180deg)}92%,100%{transform:rotateY(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #63
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #63

@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx22">`, preview text 「脈」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「脈動格子」.
+Preview stage: `<div class="stage acc fx22">`, preview text 「脈」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「脈動格子」。
 
 ### JavaScript — `FX[22]` from `site/fx.js`
 

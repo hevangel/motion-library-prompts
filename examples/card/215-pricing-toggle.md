@@ -20,14 +20,14 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx215">`, preview text 「基本 專業 企業」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「價格方案切換」.
+Preview stage: `<div class="stage dark fx215">`, preview text 「基本 專業 企業」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「價格方案切換」。
 
 ### JavaScript — `FX[215]` from `site/fx.js`
 
 ```js
-215(s,x,card){const P=[[290,2900],[590,5900],[990,9900]],N=words(x);const w=el('div','kd-pr');w.innerHTML='<div class="kd-tg"><i></i><span class="on">月付</span><span>年付 <em>省 17%</em></span></div><div class="kd-pl"></div>';const pl=w.querySelector('.kd-pl'),tg=w.querySelector('.kd-tg');
-  const cs=P.map((p,i)=>{const c=el('div','kd-pc'+(i===1?' hot':''));c.innerHTML=(i===1?'<small>推薦</small>':'')+'<b></b><div class="kd-pv">NT$<strong>'+p[0]+'</strong><span>/月</span></div><i></i><i class="s"></i>';c.querySelector('b').textContent=N[i%N.length];pl.append(c);return c});s.append(w);let yr=false,real=0;
-  const set=y=>{yr=y;tg.classList.toggle('yr',y);tg.querySelectorAll('span').forEach((e,i)=>e.classList.toggle('on',i===(y?1:0)));cs.forEach((c,i)=>{const st=c.querySelector('strong'),o={v:+st.textContent};gsap.to(o,{v:P[i][y?1:0],duration:.6,ease:'power2.out',onUpdate:()=>st.textContent=Math.round(o.v)});c.querySelector('.kd-pv span').textContent=y?'/年':'/月';gsap.fromTo(c,{y:0},{y:-4,duration:.2,yoyo:true,repeat:1,delay:i*.06})})};
+215(s,x,card){const P=[[290,2900],[590,5900],[990,9900]],N=words(x);const w=el('div','kd-pr');w.innerHTML=TL('<div class="kd-tg"><i></i><span class="on">月付</span><span>年付 <em>省 17%</em></span></div><div class="kd-pl"></div>','<div class="kd-tg"><i></i><span class="on">Monthly</span><span>Yearly <em>−17%</em></span></div><div class="kd-pl"></div>');const pl=w.querySelector('.kd-pl'),tg=w.querySelector('.kd-tg');
+  const cs=P.map((p,i)=>{const c=el('div','kd-pc'+(i===1?' hot':''));c.innerHTML=(i===1?TL('<small>推薦</small>','<small>Popular</small>'):'')+'<b></b><div class="kd-pv">NT$<strong>'+p[0]+TL('</strong><span>/月</span></div><i></i><i class="s"></i>','</strong><span>/mo</span></div><i></i><i class="s"></i>');c.querySelector('b').textContent=N[i%N.length];pl.append(c);return c});s.append(w);let yr=false,real=0;
+  const set=y=>{yr=y;tg.classList.toggle('yr',y);tg.querySelectorAll('span').forEach((e,i)=>e.classList.toggle('on',i===(y?1:0)));cs.forEach((c,i)=>{const st=c.querySelector('strong'),o={v:+st.textContent};gsap.to(o,{v:P[i][y?1:0],duration:.6,ease:'power2.out',onUpdate:()=>st.textContent=Math.round(o.v)});c.querySelector('.kd-pv span').textContent=y?TL('/年','/yr'):TL('/月','/mo');gsap.fromTo(c,{y:0},{y:-4,duration:.2,yoyo:true,repeat:1,delay:i*.06})})};
   tg.onclick=()=>{real=Date.now();set(!yr)};card._timers.push(setInterval(()=>{if(Date.now()-real>4000)set(!yr)},2200))}
 ```
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx215` rules from `site/fx.css`
 
-_No dedicated `.fx215` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx215` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #215

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>成就徽章解鎖（Badge Unlock）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射。GSAP 製作，適合強調重點、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/323/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/323/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/323/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/323/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="成就徽章解鎖（Badge Unlock）｜網頁動態效果">
+<meta property="og:description" content="六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射。GSAP 製作，適合強調重點、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/323/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/323/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="成就徽章解鎖（Badge Unlock）｜網頁動態效果">
+<meta name="twitter:description" content="六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射。GSAP 製作，適合強調重點、App 介面；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/323/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"成就徽章解鎖 Badge Unlock","description":"六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射","url":"https://motion.kittenjam.com/fx/323/","image":"https://motion.kittenjam.com/fx/323/og.jpg","inLanguage":"zh-Hant","keywords":"成就徽章解鎖, Badge Unlock, GSAP, 圖形・SVG, 進場, 強調重點, App 介面","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#a893c8">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">圖形・SVG</span><span>/</span><span>323</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/323/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">323</span><h1>成就徽章解鎖<small>Badge Unlock</small></h1></div>
+  <p class="desc">六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射</p>
+  <div class="tags"><span class="w">圖形・SVG</span><span class="w">進場</span><span>強調重點</span><span>App 介面</span><span>GSAP</span><span>DrawSVG</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx323" role="img" aria-label="成就徽章解鎖 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>達成成就時的徽章動畫：六角形徽章的外框先沿著邊一筆畫出，接著內部淡入填滿；一顆星星從很大、旋轉、透明的狀態快速縮小落到徽章中央並帶回彈，像蓋章一樣；同時徽章四周的一圈短光芒由內往外快速射出後消失，徽章整體輕彈一下；下方的成就名稱與「成就解鎖」字樣依序浮現。（GSAP timeline：DrawSVG 畫外框 → fillOpacity → 星星 fromTo scale 3 → 1、rotation −60 → 0、back.out → 光芒 DrawSVG &quot;0% 0%&quot; → &quot;0% 100%&quot; → &quot;100% 100%&quot;）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多圖形・SVG效果</h2>
+    <div class="rel"><a href="../../fx/322/"><div class="stage dark fx322" data-fx="322" aria-hidden="true"></div><b><em>322</em>有機流動色塊</b></a><a href="../../fx/324/"><div class="stage dark fx324" data-fx="324" aria-hidden="true"></div><b><em>324</em>心電圖線條</b></a><a href="../../fx/321/"><div class="stage dark fx321" data-fx="321" aria-hidden="true"></div><b><em>321</em>選取框螞蟻線</b></a><a href="../../fx/325/"><div class="stage dark fx325" data-fx="325" aria-hidden="true"></div><b><em>325</em>樹枝生長</b></a><a href="../../fx/320/"><div class="stage dark fx320" data-fx="320" aria-hidden="true"></div><b><em>320</em>天氣圖示動畫</b></a><a href="../../fx/326/"><div class="stage dark fx326" data-fx="326" aria-hidden="true"></div><b><em>326</em>齒輪連動</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#323">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":323,"tech":"GSAP","tag":"DrawSVG","txt":"連續登入 7 天","fixed":false,"zh":"成就徽章解鎖","en":"Badge Unlock","desc":"六角形徽章描邊畫出、星星從大縮小蓋上去、四周光芒放射","prompt":"達成成就時的徽章動畫：六角形徽章的外框先沿著邊一筆畫出，接著內部淡入填滿；一顆星星從很大、旋轉、透明的狀態快速縮小落到徽章中央並帶回彈，像蓋章一樣；同時徽章四周的一圈短光芒由內往外快速射出後消失，徽章整體輕彈一下；下方的成就名稱與「成就解鎖」字樣依序浮現。（GSAP timeline：DrawSVG 畫外框 → fillOpacity → 星星 fromTo scale 3 → 1、rotation −60 → 0、back.out → 光芒 DrawSVG \"0% 0%\" → \"0% 100%\" → \"100% 100%\"）","rel":[{"id":322,"tech":"CSS","tag":"JS + SVG","txt":"Blob","fixed":false},{"id":324,"tech":"GSAP","tag":"DrawSVG","txt":"","fixed":true},{"id":321,"tech":"CSS","tag":"stroke-dashoffset","txt":"設計工具","fixed":false},{"id":325,"tech":"GSAP","tag":"DrawSVG","txt":"慢慢長大","fixed":false},{"id":320,"tech":"CSS","tag":"CSS keyframes","txt":"","fixed":true},{"id":326,"tech":"GSAP","tag":"GSAP","txt":"系統運作中","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

@@ -1,26 +1,26 @@
 # 186 · Neon Flicker — 霓虹閃爍
 
-Text flickers irregularly like a neon tube, then lights up
+Text flickers irregularly, then lights up like a neon tube
 
 - Component: Text (`text`)
-- Timing: Loop · Idle, Entrance
+- Timing: Idle loop, Enter
 - Tech: CSS
-- Uses: Headline · Hero, Logo · Brand, Emphasis
-- Style / keywords: neon tube flicker glow sign nightclub Neon Glow Flicker Sign Canva style Canva Neon neon presentation social post animation
+- Uses: Headline & hero, Logo & brand, Emphasis
+- Style / keywords: 霓虹 燈管 閃爍 發光 招牌 夜店 Neon Glow Flicker Sign Canva 風格 Canva Neon 霓虹 簡報 社群貼文 動畫
 - Tag: CSS keyframes
 - Example text: "OPEN" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Neon Flicker (霓虹閃爍)" motion effect: Text is like a neon tube that has just been powered: it starts dark, then flickers quickly twice in an irregular pattern, then lights up stably with a multilayer outer glow (brighter inner layer, diffused outer layer); after that it glows stably most of the time, with an occasional brief flicker to add realism. Suitable for signage and nighttime themes. (CSS: keyframes switch opacity and text-shadow at a few percentages for irregular flickering; the glow uses 2–3 layers of text-shadow with different radii; rounded or bold fonts work better)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Neon Flicker" motion effect: The text behaves like a neon tube just switched on: dark at first, then two quick irregular flickers, then a steady glow with layered outer glow (a brighter inner layer and a wider spread outer layer); after that it mostly glows steadily, with an occasional brief flicker for realism. Good for signs and night themes. (CSS: keyframes switch opacity and text-shadow at a few percentages for irregular flicker; the glow uses 2–3 text-shadows with different radii; rounded or bold fonts work best)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx186">`, preview text "OPEN". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Neon Flicker".
+Preview stage: `<div class="stage dark fx186">`, preview text "OPEN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Neon Flicker".
 
 ### JavaScript — `FX[186]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx186` rules from `site/fx.css`
 
-_No dedicated `.fx186` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx186` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #186
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #186

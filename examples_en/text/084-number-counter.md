@@ -1,26 +1,26 @@
 # 084 · Number Counter — 數字累加
 
-Numbers count up in a rolling fashion while a progress bar fills in sync
+A number counts up with a synced progress bar
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Numbers & Data
+- Uses: Numbers & data
 - Style / keywords: 
-- Tag: Tween Value
-- Example text: "Downloads" (stage background: dark)
+- Tag: Tween value
+- Example text: "DOWNLOADS" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Number Counter (數字累加)" motion effect: The large number below the label quickly counts up from 0 to 128,450, slowing down as it gets closer to the end, while the progress bar below fills in sync; after a pause it fades out and starts over, with the number in tabular figures. (GSAP: tween an object's value + onUpdate writes it with toLocaleString, ease power3.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Number Counter" motion effect: Under a label, a big number counts quickly from 0 to 128,450, slowing down as it nears the end, while a progress bar below fills in sync; it holds, fades out and restarts. Use tabular figures. (GSAP: tween a value on an object + onUpdate writing toLocaleString, ease power3.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx84">`, preview text "Downloads". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Number Counter".
+Preview stage: `<div class="stage dark fx84">`, preview text "DOWNLOADS". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Number Counter".
 
 ### JavaScript — `FX[84]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx84` rules from `site/fx.css`
 
-_No dedicated `.fx84` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx84` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #84
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #84

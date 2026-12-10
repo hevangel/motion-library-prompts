@@ -1,26 +1,26 @@
 # 042 · Letter Sequence — 逐字敲擊
 
-Letters slam in one by one
+Letters slam down one at a time
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: Rhythm·Lyrics
-- Example text: "Slam Down" (stage background: acc)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: Rhythm · Lyrics
+- Example text: "BAM BAM" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Sequence (逐字敲擊)" motion effect: The text slams down into place one character at a time from above at large size, each character squashing slightly and rebounding as it lands, spaced about 0.2 seconds apart in sequence; after all have appeared, they fade out together. About 3 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Sequence" motion effect: Letters slam down one at a time from a large size above into place, each squashing slightly and bouncing back on landing, about 0.2 s apart; once all are in, they fade out together. About 3 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx42">`, preview text "Slam Down". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Letter Sequence".
+Preview stage: `<div class="stage acc fx42">`, preview text "BAM BAM". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Letter Sequence".
 
 ### JavaScript — `FX[42]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes seq{0%{opacity:0;transform:scale(2.6) translateY(-20%)}7%{opacity:1;transform:scale(.88)}11%{transform:scale(1.06)}14%,78%{transform:none;opacity:1}90%,100%{opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #42
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #42

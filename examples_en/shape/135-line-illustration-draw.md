@@ -1,26 +1,26 @@
 # 135 · Line Illustration Draw — 線條插畫逐筆描繪
 
-A line illustration is drawn stroke by stroke, then the main subject softly appears
+A line illustration is drawn stroke by stroke, then the subject softly fills in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Illustration Line Illustration Stroke by Stroke Drawing Hand-drawn Diagram Line Art Illustration Draw Sketch
+- Uses: Headline & hero, Background decor
+- Style / keywords: 插畫 線條插畫 逐筆 描繪 手繪 圖解 Line Art Illustration Draw Sketch
 - Tag: DrawSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Illustration Draw (線條插畫逐筆描繪)" motion effect: A line illustration made of multiple lines (for example, a cup of coffee giving off steam: the saucer, cup body, handle, and three wisps of steam) is traced one stroke at a time in order from bottom to top, from the main subject to the details, about 0.9 seconds per stroke with about 0.32 seconds between strokes; once all are drawn, the main subject is softly given a layer of translucent fill, and the steam lines drift gently up and down once. Quiet overall, with a handmade feel. (GSAP: DrawSVGPlugin staggers the drawing across the paths; the fill uses another path of the same shape fading in from opacity 0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Illustration Draw" motion effect: A line illustration made of many strokes (e.g. a steaming cup of coffee: saucer, cup, handle, three wisps of steam) is traced stroke by stroke from bottom to top and from the main subject to the details, about 0.9 s per stroke and 0.32 s apart; once everything is drawn, the main subject gets a soft semi-transparent fill and the steam lines drift gently up and down once. Quiet with a handmade feel. (GSAP: DrawSVGPlugin with a stagger across the paths; the fill is another path of the same shape fading in from opacity 0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx135">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Line Illustration Draw".
+Preview stage: `<div class="stage dark fx135">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Line Illustration Draw".
 
 ### JavaScript — `FX[135]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx135` rules from `site/fx.css`
 
-_No dedicated `.fx135` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx135` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #135
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #135

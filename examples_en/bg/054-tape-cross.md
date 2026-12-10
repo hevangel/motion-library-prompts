@@ -1,26 +1,26 @@
 # 054 · Tape Cross — 封鎖膠帶
 
-Taped text crossed into an X
+Tapes with text cross in an X
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Emphasis, Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Warning·Street
-- Example text: "No Entry" (stage background: dark)
+- Uses: Emphasis, Background decor
+- Style / keywords: 流動背景
+- Tag: Warning · Street
+- Example text: "DO NOT ENTER" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tape Cross (封鎖膠帶)" motion effect: Two caution tapes with thick borders cross into an X shape, the repeated text on the tapes sliding in opposite directions, with shadows. About 6–8 seconds per cycle, with a warning, cordoned-off feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tape Cross" motion effect: Two caution tapes with thick top and bottom edges cross in an X, with repeated text sliding in opposite directions along them, casting shadows. About 6–8 s per loop, a warning / cordoned-off feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx54">`, preview text "No Entry". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Tape Cross".
+Preview stage: `<div class="stage dark fx54">`, preview text "DO NOT ENTER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Tape Cross".
 
 ### JavaScript — `FX[54]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx54` rules from `site/fx.css`
 
-_No dedicated `.fx54` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx54` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #54
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #54

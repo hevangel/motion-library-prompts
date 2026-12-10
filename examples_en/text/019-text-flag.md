@@ -1,26 +1,26 @@
 # 019 · Text Flag — 文字旗幟
 
-Text flutters like a flag
+Text waves like a flag
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Powerful · Cheering
-- Example text: "Fluttering Flag" (stage background: cream)
+- Style / keywords: 逐字律動
+- Tag: Bold · Cheering
+- Example text: "FLAG" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Flag (文字旗幟)" motion effect: There is a flagpole at the left side of the text; each character flips in 3D and tilts in sequence, forming a wave like a flag fluttering in the wind. About 1.3 seconds per wave, with a powerful cheering feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Flag" motion effect: A flagpole stands to the left of the text; letters turn and skew in 3D one after another, forming the wave of a flag in the wind. About 1.3 s per wave, energetic and rallying.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx19">`, preview text "Fluttering Flag". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Flag".
+Preview stage: `<div class="stage cream fx19">`, preview text "FLAG". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Flag".
 
 ### JavaScript — `FX[19]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes flag{0%,100%{transform:rotateY(0) skewY(0) translateY(0)}50%{transform:rotateY(38deg) skewY(-9deg) translateY(-7%)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #19
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #19

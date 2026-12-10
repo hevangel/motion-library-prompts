@@ -1,26 +1,26 @@
 # 136 · Icon Stroke Redraw — 圖示描邊 hover
 
-Hovering over a line icon redraws its strokes and lifts it slightly
+Hovering a line icon redraws its strokes and lifts it slightly
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Hover · Click
+- Component: Shape & SVG (`shape`)
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Icon icon Line Icon hover Redraw Stroke Menu Navigation Icon Stroke Draw Hover Menu
+- Uses: UI interaction
+- Style / keywords: 圖示 icon 線條圖示 hover 重繪 描邊 選單 導覽 Icon Stroke Draw Hover Menu
 - Tag: DrawSVG hover
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Icon Stroke Redraw (圖示描邊 hover)" motion effect: A row of line icons (home, search, heart, notifications), each placed inside a rounded-corner square frame; when the mouse moves over an icon, that icon's lines are redrawn from the beginning (about 0.7 seconds, multiple strokes staggered by 0.12 seconds), the frame border and the lines simultaneously switch to the accent color, and the icon lifts slightly by 6px and returns. (GSAP: on pointerenter, for that icon's path / circle elements, fromTo drawSVG "0%"→"100%", with overwrite:true to avoid conflicts when hovering across quickly)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Icon Stroke Redraw" motion effect: A row of line icons (home, search, heart, bell), each in a rounded square; when the mouse moves over an icon, its lines are redrawn from the start (about 0.7 s, multiple strokes staggered by 0.12 s), the square's border and the lines switch to the accent color, and the icon lifts 6px and settles back. (GSAP: on pointerenter fromTo drawSVG "0%"→"100%" on that icon's path / circle, with overwrite:true so fast hovers don't conflict)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx136">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Icon Stroke Redraw".
+Preview stage: `<div class="stage dark fx136">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Icon Stroke Redraw".
 
 ### JavaScript — `FX[136]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx136` rules from `site/fx.css`
 
-_No dedicated `.fx136` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx136` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #136
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #136

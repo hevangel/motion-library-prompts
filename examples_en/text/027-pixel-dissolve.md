@@ -1,26 +1,26 @@
 # 027 · Pixel Dissolve — 像素溶解
 
-Turns into blocks, dissolves away, then restores
+Dissolves into squares and back
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
+- Uses: Transition
+- Style / keywords: 消散退場
 - Tag: Digital
-- Example text: "Pixelated" (stage background: cream)
+- Example text: "PIXEL" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pixel Dissolve (像素溶解)" motion effect: The text is covered with small squares on top of it; the squares appear randomly, one by one, to hide the text, then disappear one by one to bring the text back, with a few accent-colored squares mixed in, like a pixel dissolve. About 3 seconds per cycle, with a digital feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pixel Dissolve" motion effect: Small squares cover the text, appearing one by one at random to hide it, then disappearing one by one to reveal it again, with a few accent-colored squares mixed in, like a pixel dissolve. About 3 s per loop, digital.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx27">`, preview text "Pixelated". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Pixel Dissolve".
+Preview stage: `<div class="stage cream fx27">`, preview text "PIXEL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Pixel Dissolve".
 
 ### JavaScript — `FX[27]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes pix{0%,25%{opacity:0}40%,60%{opacity:1}75%,100%{opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #27
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #27

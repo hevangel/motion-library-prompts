@@ -1,26 +1,26 @@
 # 108 · Particle Network — 粒子連線
 
-Floating particles automatically connect when close; the cursor attracts nearby particles
+Floating particles link up when close, and the cursor attracts them
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Background Particles Connecting Lines Network Constellation Particles Network Constellation particles.js Canvas
+- Uses: Background decor, Headline & hero
+- Style / keywords: 背景 粒子 連線 網路 星座 Particles Network Constellation particles.js Canvas
 - Tag: Canvas 2D
 - Example text: "Network" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Particle Network (粒子連線)" motion effect: Dozens of small particles in the background drift slowly and randomly, bouncing off the boundaries; when two particles are close enough they automatically connect with a line — the closer they are, the clearer the line, the farther, the fainter; when the cursor moves in, nearby particles are gently drawn toward it and connect to it, forming an effect like a constellation network. The foreground title stays clear. (Canvas 2D: requestAnimationFrame updates the positions every frame, lines are drawn by computing pairwise distances with opacity adjusted by distance; note the canvas size should be set according to devicePixelRatio)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Particle Network" motion effect: Dozens of small particles drift slowly at random in the background, bouncing off the edges; when two particles are close enough a line connects them, clearer when closer and fainter when farther. When the cursor moves in, nearby particles are gently pulled toward it and link to it, like a constellation network. The foreground headline stays clear. (Canvas 2D: update positions every requestAnimationFrame, compute pairwise distances to draw lines with opacity based on distance; size the canvas for devicePixelRatio)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx108">`, preview text "Network". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Particle Network".
+Preview stage: `<div class="stage dark fx108">`, preview text "Network". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Particle Network".
 
 ### JavaScript — `FX[108]` from `site/fx.js`
 
@@ -44,4 +44,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx108 .t{color:#fff;z-index:1;pointer-events:none}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #108
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #108

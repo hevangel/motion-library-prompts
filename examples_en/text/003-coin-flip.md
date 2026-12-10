@@ -1,26 +1,26 @@
 # 003 · Coin Flip — 硬幣翻轉
 
-Text flips and bounces like a coin
+Letters flip and bounce like coins
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Try Your Luck · Game
-- Example text: "Heads or Tails" (stage background: cream)
+- Style / keywords: 逐字律動
+- Tag: Luck · Game
+- Example text: "HEADS" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Coin Flip (硬幣翻轉)" motion effect: Each character flips two full turns around the Y axis like a coin and jumps upward, then bounces once more, small, when it lands, with a sequential delay of about 0.14 seconds between characters. About 2.4 seconds per cycle, light and playful.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Coin Flip" motion effect: Each letter flips twice around the Y axis like a coin while jumping up, then bounces once more after landing, with a delay of about 0.14 s between letters. About 2.4 s per loop, light and playful.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx3">`, preview text "Heads or Tails". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Coin Flip".
+Preview stage: `<div class="stage cream fx3">`, preview text "HEADS". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Coin Flip".
 
 ### JavaScript — `FX[3]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes coin{0%{transform:translateY(0) rotateY(0)}28%{transform:translateY(-45%) rotateY(360deg)}42%{transform:translateY(0) rotateY(720deg)}48%{transform:translateY(-8%) rotateY(720deg)}54%,100%{transform:translateY(0) rotateY(720deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #3
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #3

@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx30">`, preview text 「文」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「棋盤翻轉」.
+Preview stage: `<div class="stage acc fx30">`, preview text 「文」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「棋盤翻轉」。
 
 ### JavaScript — `FX[30]` from `site/fx.js`
 

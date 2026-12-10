@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx47">`, preview text 「反彈 彈力」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「擠壓彈跳」.
+Preview stage: `<div class="stage dark fx47">`, preview text 「反彈 彈力」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「擠壓彈跳」。
 
 ### JavaScript — `FX[47]` from `site/fx.js`
 

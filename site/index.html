@@ -8,19 +8,31 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Motion Library 動態收藏">
 <meta property="og:description" content="網頁動態效果收藏：文字、按鈕、卡片群組、圖形、背景、版面與游標，可預覽並複製 AI 提示詞。">
-<meta property="og:url" content="https://kittenjam-motion-library.vercel.app/">
-<meta property="og:image" content="https://kittenjam-motion-library.vercel.app/og.png">
+<meta property="og:url" content="https://motion.kittenjam.com/">
+<meta property="og:image" content="https://motion.kittenjam.com/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="動態收藏 Motion Library：260+ 種網頁動態效果，可預覽並一鍵複製 AI 提示詞">
+<meta property="og:image:alt" content="動態收藏 Motion Library：300+ 種網頁動態效果，可預覽並一鍵複製 AI 提示詞">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Motion Library 動態收藏">
 <meta name="twitter:description" content="網頁動態效果收藏：文字、按鈕、卡片群組、圖形、背景、版面與游標，可預覽並複製 AI 提示詞。">
-<meta name="twitter:image" content="https://kittenjam-motion-library.vercel.app/og.png">
-<link rel="canonical" href="https://kittenjam-motion-library.vercel.app/">
+<meta name="twitter:image" content="https://motion.kittenjam.com/og.png?v=3">
+<link rel="canonical" href="https://motion.kittenjam.com/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>/* 深淺色：localStorage 有選過就用，沒有就跟系統 */(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+
+<meta name="google-site-verification" content="wfROI7TkkMKxRgrArbUUT7FbWWdPWTdWiceQQRv7jnI">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@400;900&family=DotGothic16&family=Zen+Maru+Gothic:wght@700&family=Yuji+Syuku&family=Rampart+One&family=Reggae+One&family=Kaisei+Decol:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="switch.css">
+<link rel="stylesheet" href="fav.css">
 <!-- Vercel Web Analytics：要先在 Vercel 專案的 Analytics 分頁啟用；?notrack 排除自己（見 tracking.js） -->
 <script src="tracking.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -28,16 +40,19 @@
 :root{--bg:#0d0e11;--card:#17181d;--line:#2a2c33;--fg:#f2f2f0;--mut:#9a9ca4;--dark:#15161a;--cream:#f4f1e8;
   --g1:#c8f03c;--g2:#ff6b4a;--g3:#8b7cf6;--g4:#3dd9b8;--g5:#ffc93c}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",system-ui,sans-serif;padding:32px 16px 64px}
+body{background:var(--bg);color:var(--fg);font-family:"Noto Sans TC",system-ui,sans-serif;padding:32px 16px 64px}
 header{max-width:1240px;margin:0 auto 24px}
 .kick{font:600 12px/1 ui-monospace,monospace;letter-spacing:.12em;color:var(--g1)}
+.to-top{color:inherit;text-decoration:none;cursor:pointer}a.kick{display:inline-block;color:var(--g1)}.to-top:hover{opacity:.8}
 h1{font-size:clamp(28px,5vw,44px);font-weight:900;margin:10px 0 8px}
 h1 b{color:var(--g1)}
 .sub{color:var(--mut);font-size:14px;line-height:1.7}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .tools input,.tools select{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px}
 .tools input{flex:1;min-width:200px}
-.grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 10px 14px;display:flex;flex-direction:column}
 .stage{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;display:grid;place-items:center;container-type:inline-size;perspective:600px}
 .stage.dark{background:var(--dark);color:#fff}
@@ -48,17 +63,50 @@ h1 b{color:var(--g1)}
 .meta{display:flex;gap:10px;align-items:flex-start;margin:12px 0 14px;padding:0 4px}
 .no{font:800 26px/1 ui-monospace,monospace;color:var(--a)}
 .nm{font-weight:800;font-size:17px}
-.zh{font-size:13px;color:#d6d6d2;margin-top:3px}
+.nm-a{color:inherit;text-decoration:none}
+.nm-a:hover{text-decoration:underline;text-decoration-color:var(--a);text-underline-offset:3px}
+.nm-a .go{font-style:normal;font-size:12px;margin-left:4px;color:var(--mut);transition:color .2s,transform .2s;display:inline-block}
+.nm-a:hover .go{color:var(--a);transform:translate(2px,-2px)}
+/* 迷你我的「示範給我看」：不用主題色（跟卡片太像），改用白框＋白色標籤 */
+.card.demo{position:relative}
+.card.demo .nm-a,.card.demo .sh,.card.demo-fav .fav{position:relative;z-index:2;border-radius:8px;animation:demo-hl 1s ease 4}
+@keyframes demo-hl{0%,100%{box-shadow:0 0 0 2px #fff,0 0 0 6px #0008}50%{box-shadow:0 0 0 4px #fff,0 0 22px 6px #ffffffaa}}
+.demo-tip{position:absolute;z-index:5;padding:5px 10px;border-radius:8px;background:#fff;color:#111;font-size:12.5px;font-weight:800;white-space:nowrap;box-shadow:0 6px 18px #000a;pointer-events:none;animation:demo-tip .35s cubic-bezier(.3,1.5,.5,1) both}
+.demo-tip::after{content:'';position:absolute;left:14px;top:100%;border:6px solid transparent;border-top-color:#fff}
+.demo-tip.r{animation-delay:.6s}
+.demo-tip.r::after{left:auto;right:14px}
+@keyframes demo-tip{from{opacity:0;transform:translateY(6px) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.card.demo .nm-a,.card.demo .sh{animation:none;box-shadow:0 0 0 3px #fff}.demo-tip{animation:none}}
+.zh{font-size:14px;color:#d6d6d2;margin-top:3px}
+.card{position:relative}.srcb{position:absolute;top:18px;left:18px;z-index:21;font-size:11px;font-weight:700;line-height:1;padding:5px 10px;max-width:calc(100% - 140px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:99px;background:#111;color:#fff;border:1px solid #ffffffb3;text-decoration:none;box-shadow:0 2px 8px #0006;transition:transform .2s}.srcb:hover{transform:translateY(-1px);border-color:#fff}
+.credit{margin-top:10px;max-width:880px;font-size:13px;line-height:1.7;color:var(--mut);padding:8px 12px;border-left:3px solid var(--g1);background:#ffffff08;border-radius:0 8px 8px 0}.credit a{color:var(--fg)}
 .ja{font-size:11px;color:var(--mut);margin-top:2px}
-.cp{margin:auto 4px 0;align-self:flex-start;background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 10px;font:inherit;font-size:12px;cursor:pointer}
+.acts{margin:auto 4px 0;display:flex;gap:6px;align-items:center;justify-content:space-between}
+.cp{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 10px;font:inherit;font-size:12px;cursor:pointer}
 .cp:hover{color:var(--fg);border-color:var(--a)}
-footer{max-width:1240px;margin:36px auto 0;color:var(--mut);font-size:12px;line-height:1.8}
+.sh{display:inline-flex;align-items:center;gap:5px;background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 9px;font:inherit;font-size:12px;cursor:pointer;transition:color .2s,border-color .2s}
+.sh svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.sh:hover,.sh.ok{color:var(--fg);border-color:var(--a)}
+/* 從分享連結打開時，那張卡片的外框亮兩下 */
+.card{scroll-margin-top:90px}
+.card.hl{animation:card-hl 1.4s ease 2}
+@keyframes card-hl{0%,100%{box-shadow:0 0 0 0 transparent}40%{box-shadow:0 0 0 3px var(--a),0 0 28px color-mix(in srgb,var(--a) 50%,transparent)}}
+@media (prefers-reduced-motion:reduce){.card.hl{animation:none;box-shadow:0 0 0 3px var(--a)}}
+footer{max-width:1240px;margin:36px auto 0;padding-bottom:250px;color:var(--mut);font-size:12px;line-height:1.8}
 footer .by{font-size:14px;color:var(--fg);padding:18px 0;margin-bottom:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 footer .by a{color:var(--g1);font-weight:700;text-decoration:none;margin-left:2px;white-space:nowrap}
 footer .by a:hover{text-decoration:underline}
+footer>a{color:var(--fg)}
 .sec{max-width:1240px;margin:44px auto 18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .sec h2{font-size:22px;font-weight:900}
 .sec span{color:var(--mut);font-size:13px}
+/* 卡片收合切換：分類標題同一行的最右側 */
+.view-tg{margin-left:auto;align-self:center;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt3,var(--mut));cursor:pointer;transition:border-color .2s,color .2s}
+.view-tg svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.view-tg:hover,.view-tg:focus-visible{border-color:var(--link);color:var(--fg)}
+/* 收合時：藏起編號、說明與標籤，只留預覽、名稱與操作按鈕 */
+.cards-compact .card .no,.cards-compact .card .zh,.cards-compact .card .uses{display:none}
+.cards-compact .card .meta{margin:12px 0 10px}
 #pm{position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:99;padding:16px}
 .pm-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;width:min(560px,100%)}
 .pm-h{font-size:14px;margin-bottom:10px;color:var(--fg)}
@@ -87,7 +135,7 @@ footer .by a:hover{text-decoration:underline}
 #mini{position:fixed;top:0;left:0;right:0;z-index:50;background:#0d0e11d9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transform:translateY(-105%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 #mini.show{transform:none}
 .mi-row{max-width:1240px;margin:0 auto;padding:10px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.mi-logo{font:700 11px/1 ui-monospace,monospace;letter-spacing:.1em;color:var(--g1);white-space:nowrap;margin-right:4px}
+.mi-logo{font:700 11px/1 ui-monospace,monospace;letter-spacing:.1em;color:var(--g1);white-space:nowrap;margin-right:4px;text-decoration:none;cursor:pointer;transition:opacity .2s}.mi-logo:hover{opacity:.75}
 #mini input,#mini select{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:7px 10px;font:inherit;font-size:13px;min-width:0}
 #mini select{cursor:pointer}
 #mini select.act{border-color:var(--g1);color:var(--g1)}
@@ -105,7 +153,7 @@ html,body{overflow-x:clip}
 /* 手機：首頁頂部精簡，篩選收進「篩選」按鈕，讓卡片一進來就看得到 */
 .ftog{display:none}
 @media (max-width:760px){
-  .sub{font-size:13px}.sub-more{display:none}
+  .sub{font-size:13px}
   .tools{margin-top:14px;gap:8px}.tools input#q{min-width:0;flex:1 1 0}
   .tools #custom,.tools #tech,.tools #sort{display:none}
   .ftog{display:inline-flex;align-items:center;gap:6px;flex:none;background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:0 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
@@ -118,21 +166,216 @@ html,body{overflow-x:clip}
   .chip{flex:none;white-space:nowrap}
   header{margin-bottom:16px}
 }
+/* 左下角的迷你我：點人物換下一組對話；泡泡的 CTA 連到作品集對應頁面（資料在 app.js 的 KIT_TALKS） */
+.kit{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:0;z-index:55;display:flex;align-items:flex-start;gap:4px;pointer-events:none;transform:translateY(105%);transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.kit.in{transform:none}
+.kit-fig{pointer-events:auto;position:relative;width:104px;padding:0;border:0;background:none;cursor:pointer;transform-origin:50% 100%}
+.kit-fig picture,.kit-fig img{display:block;width:100%;height:auto}
+.kit-fig picture{transform:scaleX(-1)}
+/* 兩個姿勢（作品集導覽員的兩張 GIF）疊在一起，依對話切換顯示哪一張 */
+.kit-fig .pose-present{position:absolute;inset:0}
+.kit-fig .pose-present,.kit-fig.present .pose-wave{visibility:hidden}
+.kit-fig.present .pose-present{visibility:visible}
+/* 人物動作：沿用同一張 GIF，只用位移／旋轉／縮放表現情緒，每次只播一輪 */
+.kit-act-teary{animation:kit-teary 1.6s ease}
+@keyframes kit-teary{0%,100%{rotate:0deg}10%,30%,50%{translate:-1.5px 0}20%,40%{translate:1.5px 0}65%{rotate:-4deg;translate:0 4px}85%{rotate:0deg;translate:0 -6px}}
+.kit-act-type{animation:kit-type .9s ease}
+@keyframes kit-type{0%,100%{translate:0 0}15%,45%,75%{translate:0 2px}30%,60%,90%{translate:0 -1px}}
+.kit-act-shrug{animation:kit-shrug 1.4s ease}
+@keyframes kit-shrug{25%{rotate:-5deg}50%{rotate:5deg;translate:0 -3px}75%{rotate:-2deg}100%{rotate:0deg}}
+.kit-act-proud{animation:kit-proud 1.2s cubic-bezier(.3,1.5,.5,1)}
+@keyframes kit-proud{40%{scale:1.07;rotate:3deg;translate:0 -6px}70%{scale:1.04}100%{scale:1;rotate:0deg;translate:0 0}}
+.kit-act-present{animation:kit-present 1.3s ease}
+@keyframes kit-present{30%{rotate:5deg;translate:5px 0}60%{rotate:-2deg;translate:-2px -4px}100%{rotate:0deg;translate:0 0}}
+.kit-act-spin{animation:kit-spin 1.3s cubic-bezier(.3,1.3,.5,1)}
+@keyframes kit-spin{20%{translate:0 -16px}35%{translate:0 0}55%{rotate:y 180deg}80%{rotate:y 360deg;translate:0 -8px}100%{rotate:y 360deg;translate:0 0}}
+.kit-act-beg{animation:kit-beg 1.5s ease}
+@keyframes kit-beg{20%,60%{rotate:7deg;translate:0 5px}40%,80%{rotate:0deg;translate:0 0}}
+.kit-act-cool{animation:kit-cool 1.4s ease}
+@keyframes kit-cool{30%{rotate:-7deg;translate:0 -4px}70%{rotate:-7deg;translate:0 -4px}100%{rotate:0deg;translate:0 0}}
+.kit-act-hop{animation:kit-hop .55s cubic-bezier(.3,1.6,.5,1)}
+@keyframes kit-hop{30%{translate:0 -12px;rotate:-3deg}60%{translate:0 0;scale:1 .96}}
+/* 插話時泡泡輕晃一下 */
+.kit-say.react{animation:kit-wig .5s}
+@keyframes kit-wig{25%{rotate:-2deg}75%{rotate:2deg}}
+/* 道具：人物舉手的位置冒出，動作的第二段換成另一個 */
+.kit-prop{position:absolute;left:84px;top:6px;font-size:26px;line-height:1;pointer-events:none;opacity:0;transform:scale(.3) translateY(10px)}
+.kit-prop.on{animation:kit-prop .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.kit-prop.two{animation-name:kit-prop2}
+@keyframes kit-prop{to{opacity:1;transform:none}}
+@keyframes kit-prop2{0%{opacity:0;transform:scale(.3) rotate(-30deg)}100%{opacity:1;transform:none}}
+.kit-say{pointer-events:auto;position:relative;margin-top:10px;display:block;cursor:default;width:max-content;max-width:min(300px,calc(100vw - 150px));padding:12px 14px 11px;border-radius:22px 22px 22px 8px;background:#f7f3ea;color:#6b4a3a;text-decoration:none;font-family:"Huninn","Noto Sans TC",sans-serif;box-shadow:0 8px 24px #0006;opacity:0;transform:translateY(8px) rotate(-3deg) scale(.9);transform-origin:0% 100%;transition:opacity .4s .35s,transform .5s .35s cubic-bezier(.3,1.5,.5,1)}
+.kit.in .kit-say{opacity:1;transform:none}
+.kit-say::before{content:'';position:absolute;left:-7px;top:28px;border:8px solid transparent;border-right:12px solid #f7f3ea;border-left:0}
+.kit-say span{display:block;font-size:14px;font-weight:700;line-height:1.45;transition:opacity .2s}
+.kit-say span.sw{opacity:0}
+.kit-say em{display:block;margin-top:2px;font-style:normal;font-size:12px;font-weight:500;opacity:.7}
+.kit-row{display:flex;align-items:center;gap:6px;margin-top:8px;flex-wrap:wrap}
+.kit-cta{cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:#fff;background:#6b4a3a;padding:4px 10px;border-radius:99px;text-decoration:none;transition:transform .25s,background .25s}
+.kit-next{display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:12px;font-weight:700;color:#6b4a3a;background:none;border:1.5px solid #6b4a3a55;padding:3px 9px;border-radius:99px;cursor:pointer;transition:background .2s,border-color .2s}
+.kit-next small{font-size:10.5px;font-weight:500;opacity:.65}
+.kit-next:hover,.kit-next:focus-visible{background:#6b4a3a14;border-color:#6b4a3a}
+/* 第一次看到時，「下一則」輕輕呼吸兩下提示可以點 */
+.kit-next.hint{animation:kit-hint 1.2s ease 2}
+@keyframes kit-hint{50%{background:#6b4a3a22;transform:scale(1.06)}}
+.kit-cta:hover,.kit-cta:focus-visible{transform:translateX(3px);background:#4d3326}
+.kit-x{pointer-events:auto;position:absolute;right:-8px;top:0;width:22px;height:22px;border-radius:50%;border:0;background:#2a2c33;color:#fff;font-size:14px;line-height:22px;cursor:pointer;opacity:0;transition:opacity .2s}
+.kit:hover .kit-x,.kit-x:focus-visible{opacity:1}
+@media (hover:none){.kit-x{opacity:.85}}
+/* 關掉泡泡：只留人物，點人物再打開 */
+.kit.quiet .kit-say,.kit.quiet .kit-x{opacity:0;transform:translateY(8px) scale(.9);pointer-events:none;visibility:hidden;transition:opacity .25s,transform .25s,visibility 0s .25s}
+@media (max-width:760px){.kit{flex-direction:column-reverse;align-items:flex-start;gap:8px}.kit-say::before{left:22px;top:auto;bottom:-11px;border:8px solid transparent;border-top:12px solid #f7f3ea;border-bottom:0}.kit-fig{width:74px}.kit-prop{left:56px;top:auto;bottom:70px;font-size:20px}.kit-say{max-width:calc(100vw - 32px);padding:9px 11px;margin-top:0;border-radius:18px 18px 18px 6px}.kit-say span{font-size:12.5px;line-height:1.4}.kit-say em{font-size:11px}.kit-cta{font-size:11px;padding:3px 8px}.kit-next{font-size:11px;padding:2px 8px}.kit-row{margin-top:6px}.kit-x{top:-6px}}
+@media (prefers-reduced-motion:reduce){.kit,.kit-say,.kit-say span{transition:none}.kit-fig[class*="kit-act-"],.kit-prop.on,.kit-next.hint,.kit-say.react{animation:none}.kit-prop.on{opacity:1;transform:none}}
+/* ===== 品牌主題（2026-11 改版）：跟作品集同一套暖色。淺色＝米白、咖啡、麥黃螢光筆；深色＝深黑藍、麥黃。
+   顏色都用下面的變數，深色只要換變數；頁首與精簡列的 ☀️/🌙 按鈕切換（記在 localStorage 'theme'，沒選過就跟系統） ===== */
+:root{--bg:#fffaef;--card:#fffdf6;--line:#eadfce;--fg:#3b2f23;--mut:#8b7a66;--dark:#2a251f;--cream:#f8f1e7;
+  --brown:#705d44;--brown-l:#dcccba;--brown-ll:#f8f1e7;--hl:#f3dea0;--hl-ring:#e9cf86;
+  --acc:#705d44;--on-acc:#fff;--link:#705d44;--g1:var(--acc);
+  --txt2:#5c4d3b;--txt3:#6f604e;--ph:#b3a48f;--soft:#fffaef;--bar:#fffaefe6;
+  --sh1:#efe6d7;--shc:#705d4440;--shc2:#705d4466;--tip:#3b2f23;--on-tip:#fff;--h1band:var(--hl);--h1b:var(--fg)}
+:root[data-theme=dark]{--bg:#151a23;--card:#1d2330;--line:#2d3545;--fg:#eceae4;--mut:#8f98aa;--dark:#0f131a;--cream:#f3eadb;
+  --brown-l:#3d4659;--brown-ll:#232a38;--hl-ring:#b9a56a;
+  --acc:#f3dea0;--on-acc:#151a23;--link:#f3dea0;
+  --txt2:#d3d6dc;--txt3:#b4bac6;--ph:#6c7587;--soft:#1a202b;--bar:#151a23e6;
+  --sh1:transparent;--shc:#00000066;--shc2:#00000099;--tip:#fffaef;--on-tip:#151a23;--h1band:#f3dea033;--h1b:#f3dea0;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+body{background:var(--bg);color:var(--fg);transition:background-color .3s,color .3s}
+/* 預覽舞台裡的效果沿用原本的灰階 */
+.stage{--mut:#9a9ca4}
+
+/* 頁首：膠囊小標 + 螢光筆標題 */
+header{position:relative}
+.kick,a.kick{font:700 13px/1 "Noto Sans TC",sans-serif;letter-spacing:.04em;color:var(--link);background:var(--brown-ll);border:1px solid var(--line);border-radius:99px;padding:7px 14px 7px 12px}
+a.kick::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hl);box-shadow:0 0 0 2px var(--hl-ring);margin-right:8px;vertical-align:1px}
+h1{color:var(--fg);letter-spacing:.01em}
+h1 b{color:var(--h1b);background:linear-gradient(transparent 58%,var(--h1band) 58%,var(--h1band) 92%,transparent 92%);padding:0 .1em}
+.sub{color:var(--mut)}
+.credit{color:var(--txt3);background:var(--brown-ll);border-left-color:var(--hl);border-left-width:4px}
+.credit a{color:var(--fg)}
+/* 深淺色切換開關：樣式在 /switch.css */
+/* 頁首右上角：Q&A、語言切換、深淺色開關排成一組 */
+header>.hd-r{position:absolute;top:0;right:0;display:flex;align-items:center;gap:8px}
+/* 手機：右上三顆按鈕和小標籤放不下同一行，改成按鈕自成一行靠右、隱藏小標籤（大標題已有 Motion Library） */
+@media (max-width:520px){header>.hd-r{position:static;justify-content:flex-end;margin-bottom:4px}header>a.kick{display:none}header h1{margin-top:0}}
+#mini .thm{--w:56px;--h:28px;--k:22px}
+#mini .thm-knob .c1{left:5px;top:5px}#mini .thm-knob .c2{left:13px;top:12px}#mini .thm-knob .c3{left:6px;top:14px}
+
+/* 搜尋與篩選 */
+.tools input,.tools select{background:var(--card);border-color:var(--line);color:var(--fg)}
+.tools input::placeholder,#mini input::placeholder{color:var(--ph)}
+.chip{background:var(--card);border-color:var(--line);color:var(--txt2)}
+.chip:hover{border-color:var(--brown-l)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.chip.on small{color:var(--on-acc);opacity:.7}
+.fl-lab{color:var(--mut)}
+
+/* 分類標題 */
+.sec h2{color:var(--fg)}
+
+/* 卡片：紙卡 + 柔和陰影，編號是小字（不用大號綠色數字） */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 12px 14px;box-shadow:0 1px 0 var(--sh1),0 10px 24px -14px var(--shc);transition:transform .25s,box-shadow .25s,background-color .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--sh1),0 18px 30px -16px var(--shc2)}
+.stage{border-radius:14px}
+.stage.dark{background:var(--dark)}
+.stage.cream{background:#f3eadb}
+.tag{background:#705d44;color:#fff;border-radius:6px;top:10px;right:10px}
+.stage.dark .tag{background:#fffaef;color:#705d44}
+.meta{flex-direction:column;gap:6px;margin:14px 0 14px}
+.no{font:600 12px/1 "Noto Sans TC",sans-serif;letter-spacing:.06em;color:var(--mut);align-self:flex-start}
+.no::before{content:"No."}
+.nm{color:var(--fg)}
+/* 卡片標題 hover 的螢光筆底線：只用 10% 透明度，提示可點又不搶視線、不壓到文字 */
+.nm-a:hover{text-decoration-color:color-mix(in srgb,var(--hl) 10%,transparent);text-decoration-thickness:6px;text-underline-offset:-2px}
+.nm-a .go{color:var(--ph)}
+.nm-a:hover .go{color:var(--link)}
+.en{color:var(--mut)}
+.zh{color:var(--txt2)}
+.uses em{color:var(--mut);border-color:var(--line);background:var(--soft)}
+.uses em.w{color:var(--fg);border-color:color-mix(in srgb,var(--a) 70%,var(--link));background:color-mix(in srgb,var(--a) 18%,var(--card))}
+.new{background:var(--hl);color:#705d44}
+.cp,.sh{border-color:var(--line);color:var(--txt3);background:var(--soft)}
+.cp:hover,.sh:hover,.sh.ok{color:var(--on-acc);background:var(--acc);border-color:var(--acc)}
+.srcb{background:#fffdf6;color:#705d44;border-color:#dcccba;box-shadow:0 2px 8px #705d4433}
+
+/* 往下捲的精簡列 */
+#mini{background:var(--bar);border-bottom-color:var(--line)}
+.mi-logo{font:800 14px/1 "Noto Sans TC",sans-serif;letter-spacing:.02em;color:var(--link)}
+#mini input,#mini select,.mi-btn{background:var(--card);border-color:var(--line);color:var(--fg)}
+#mini select.act{border-color:var(--link);color:var(--link)}
+/* 全站下拉選單（頁首、精簡列）：統一用圓頭線條箭頭，箭頭離右邊 14px、文字右側留 34px。箭頭顏色跟著深淺色與選取狀態 */
+:root{--sel-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5' fill='none' stroke='%238b7a66' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--sel-arrow-act:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5' fill='none' stroke='%23705d44' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+:root[data-theme=dark]{--sel-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5' fill='none' stroke='%238f98aa' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--sel-arrow-act:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5' fill='none' stroke='%23f3dea0' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.tools select,#mini select{-webkit-appearance:none;appearance:none;padding-right:34px;background-image:var(--sel-arrow);background-repeat:no-repeat;background-position:right 14px center;background-size:11px 7px}
+#mini select.act{background-image:var(--sel-arrow-act)}
+/* 精簡列空間不夠時（篩選後多出「清除」按鈕）先藏筆數，分類標題旁已經有數量 */
+@media (max-width:1400px){.mi-cnt{display:none}}
+#mini:has(#mClear:not([style*="none"])) .mi-cnt{display:none}
+
+/* footer */
+footer{color:var(--mut)}
+footer .by{color:var(--fg);border-color:var(--line)}
+footer .by a{color:var(--link)}
+footer>a{color:var(--fg)}
+
+/* 迷你我泡泡在淺色底要有邊 */
+.kit-say{box-shadow:0 0 0 1px #e6d8c4,0 10px 24px -10px var(--shc2)}
+
+/* 示範提示 */
+@keyframes demo-hl{0%,100%{box-shadow:0 0 0 2px var(--tip),0 0 0 6px color-mix(in srgb,var(--tip) 15%,transparent)}50%{box-shadow:0 0 0 4px var(--tip),0 0 18px 4px color-mix(in srgb,var(--tip) 35%,transparent)}}
+.demo-tip{background:var(--tip);color:var(--on-tip)}.demo-tip::after{border-top-color:var(--tip)}
+
+/* 用主色當底的按鈕 */
+.pm-box textarea{background:var(--bg)}
+.pm-box button,#mFilt b,.ftog b{color:var(--on-acc)}
+#pm{background:#0f131a99}
+.ftog[aria-expanded=true]{border-color:var(--link)}
+.kit-x{background:#705d44}
+.card.hl{--a:var(--link)}
+
+/* 我的最愛：篩選按鈕、清單上方的說明列（愛心按鈕本身在 /fav.css） */
+.acts-r{display:flex;gap:6px;align-items:center}
+.favbtn{display:inline-flex;align-items:center;gap:6px;flex:none;background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:0 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.favbtn svg{width:16px;height:16px;fill:none;stroke:#e2667f;stroke-width:2.2;stroke-linejoin:round}
+.favbtn b{font-size:12px;font-weight:700;color:var(--mut)}
+.favbtn:hover{border-color:#e2667f88}
+.favbtn[aria-pressed=true]{background:#e2667f;border-color:#e2667f;color:#fff}.favbtn[aria-pressed=true] svg{fill:#fff;stroke:#fff}.favbtn[aria-pressed=true] b{color:#fff}
+.favbtn.bump svg{animation:fav-pop .55s cubic-bezier(.3,1.8,.5,1)}
+#mini .favbtn{padding:7px 10px;font-size:13px;border-radius:8px}
+#favBar{max-width:1240px;margin:28px auto 0;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,#e2667f 8%,var(--card));display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+#favBar h3{font-size:17px;font-weight:900;color:var(--fg);display:flex;align-items:center;gap:8px}
+#favBar h3 svg{width:18px;height:18px;fill:#e2667f;stroke:#e2667f}
+#favBar p{flex:1 1 260px;font-size:13px;color:var(--mut);line-height:1.6}
+#favBar .fb-acts{display:flex;gap:8px;flex-wrap:wrap}
+#favBar button{font:inherit;font-size:13px;font-weight:700;padding:8px 14px;border-radius:99px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+#favBar button.pri{background:#e2667f;border-color:#e2667f;color:#fff}
+#favBar button:hover{border-color:#e2667f}
+#favBar[hidden]{display:none}
+/* 英文版：篩選列的標籤字比較長，不固定寬度 */
+html:lang(en) .fl-lab{width:auto;min-width:72px}
+/* 英文版改用 Noto Sans（Noto Sans TC 會把英文的彎引號排成全形）；中文字仍由 Noto Sans TC 顯示 */
+html:lang(en) body,html:lang(en) .kick,html:lang(en) a.kick,html:lang(en) .mi-logo,html:lang(en) .no,html:lang(en) .kit-say{font-family:"Noto Sans","Noto Sans TC",system-ui,sans-serif}
+@media (max-width:760px){html:lang(en) .fl-lab{min-width:0}}
+/* 英文版：選項文字較長，精簡列的下拉選單限制寬度（190px 可完整顯示選中的分類與筆數），才能維持一行 */
+@media (min-width:761px){html:lang(en) #mini select{max-width:190px;text-overflow:ellipsis}}
+@media (max-width:760px){.favbtn span{display:none}.favbtn{padding:0 12px}#favBar{margin-top:18px}
+  #q2{flex:1 1 0;min-width:0}.mi-row{gap:6px}#mini .favbtn{padding:7px 8px}#mini .thm{--w:50px;--h:26px;--k:20px}}
 </style>
-<!-- ml-i18n-style --><style>.lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}.lang-toggle button{background:var(--card);color:var(--mut);border:0;padding:10px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.lang-toggle button.on{background:var(--fg);color:#111}</style>
 </head>
 <body>
 <header>
-  <div class="kick">MOTION LIBRARY / 動態收藏</div>
-  <h1>動態收藏 <b>Motion Library</b></h1>
-  <p class="sub">收錄網頁上好看的動態效果，目前共 <b id="cnt"></b> 種。<span class="sub-more">可以用「元件」和「時機」交叉篩選，例如「按鈕 × 懸停」、「卡片・群組 × 進場」。每格都是示意預覽，點「複製 AI 提示詞」可取得外觀與做法描述；互動類的效果可以直接用滑鼠移動、捲動或拖曳試玩。</span></p>
+  <div class="hd-r"><a class="qa-link" href="faq/">Q&amp;A</a>
+  <a class="lang" href="en/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a>
+  <button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></div>
+  <a class="kick to-top" href="./">Hannah's Motion Library</a>
+  <h1><a class="to-top" href="./">動態收藏 <b>Motion Library</b></a></h1>
+  <p class="sub">收錄網頁上好看的動態效果，目前共 <b id="cnt"></b> 種，點效果名稱可看大預覽與完整提示詞。</p>
   <div class="tools">
-    <div id="langToggle" class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="zh">中文</button><button type="button" data-lang="en">EN</button></div>
     <input id="q" placeholder="搜尋名稱、描述或標籤（例：翻牌、按鈕、Bounce）">
     <button id="fTog" class="ftog" aria-expanded="false" aria-controls="fPanel">篩選 <b></b></button>
     <input id="custom" placeholder="自訂預覽文字（留空用原範例）" style="max-width:280px">
     <select id="tech"><option value="all">全部技術</option><option value="CSS">CSS</option><option value="GSAP">GSAP</option><option value="Canvas">Canvas</option></select>
-    <select id="sort"><option value="comp">依元件分組</option><option value="new">最新收錄</option></select>
+    <select id="sort" aria-label="排序"><option value="hot">熱門度</option><option value="new">最新收錄</option><option value="id">編號順序</option><option value="comp">依元件分組</option></select>
+    <button id="favBtn" class="favbtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>我的最愛</span><b>0</b></button>
   </div>
   <div id="fPanel"><div class="flt"><span class="fl-lab">元件</span><div id="fComp" class="chips"></div></div>
   <div class="flt"><span class="fl-lab">時機</span><div id="fWhen" class="chips"></div></div>
@@ -140,18 +383,27 @@ html,body{overflow-x:clip}
 </header>
 <div id="mini">
   <div class="mi-row">
-    <span class="mi-logo">MOTION LIBRARY</span>
+    <a class="mi-logo" href="./" title="回到最上面">Motion Library</a>
     <input id="q2" placeholder="搜尋效果、標籤…" aria-label="搜尋">
     <button id="mFilt" class="mi-btn" aria-expanded="false">篩選<b></b></button>
     <div class="mi-sel"><select id="sComp" aria-label="元件"></select><select id="sWhen" aria-label="時機"></select><select id="sUse" aria-label="情境"></select><select id="sTech" aria-label="技術"></select></div>
     <span class="mi-cnt" id="mCnt"></span>
+    <button id="mFav" class="mi-btn favbtn" type="button" aria-pressed="false" aria-label="我的最愛"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><b>0</b></button>
     <button id="mClear" class="mi-btn">清除</button>
+    <button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button>
     <button id="mTop" class="mi-btn" aria-label="回到頂部">↑</button>
   </div>
 </div>
+<div id="favBar" hidden></div>
 <div id="sections"></div>
 <div id="empty" style="display:none">這個組合目前還沒有收錄效果。<br>看到喜歡的動態，丟給 Claude 收錄進來吧！</div>
-<footer><div class="by">由 <b>Hannah</b>（UI/UX Designer）整理收藏 ・ <a href="https://hannahchao-portfolio.vercel.app/" target="_blank" rel="noopener">看我的作品集 →</a></div>參考來源：threads.com/@ai_yunon_ai/post/DeeJRUjkXlM ・ threads.com/@ai_tjb/post/DeeHoA3ktZ5 ・ 名稱與描述屬原作者整理，預覽動畫為示意重製，僅供個人參考學習。GSAP 動畫以 GSAP 3.13 自行整理示範，官方文件：gsap.com/docs。</footer>
+<div class="kit" id="kit">
+  <button class="kit-fig" type="button" aria-label="迷你 Hannah：點我換下一句"><picture class="pose-wave"><source srcset="guide/kitten.webp" type="image/webp"><img src="guide/kitten.gif" alt="Hannah 的 Q 版人物" width="260" height="404"></picture><picture class="pose-present"><source srcset="guide/kitten-present.webp" type="image/webp"><img src="guide/kitten-present.gif" alt="" width="260" height="404"></picture></button>
+  <span class="kit-prop" aria-hidden="true"></span>
+  <div class="kit-say" data-talk="01"><span aria-live="polite">我這麼努力學 AI，<br>結果遭到資遣了🥹<em>（默默掏出作品集）</em></span><div class="kit-row"><a class="kit-cta" href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">收留我 or 與我合作</a><button class="kit-next" type="button" aria-label="下一則">下一則 ›<small>1/9</small></button></div></div>
+  <button class="kit-x" type="button" aria-label="關閉對話泡泡">×</button>
+</div>
+<footer><div class="by">Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></div>參考來源：#001–040 參考 <a href="https://www.threads.com/@ai_yunon_ai/post/DeeJRUjkXlM" target="_blank" rel="noopener">@ai_yunon_ai「40 種文字動態效果」</a> ・ #041–075 參考 <a href="https://www.threads.com/@ai_tjb/post/DeeHoA3ktZ5" target="_blank" rel="noopener">@ai_tjb 的貼文</a>。這些效果的名稱與描述來自原作者整理，預覽動畫為重新製作的示意，僅供參考學習。GSAP 動畫以 GSAP 3.13 自行整理示範，官方文件：gsap.com/docs。</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
@@ -168,10 +420,11 @@ html,body{overflow-x:clip}
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="i18n.js"></script>
 <script src="data.js"></script>
+<script src="fav.js"></script>
 <script src="fx.js"></script>
 <script src="app.js"></script>
-<script src="data_en.js"></script>
-<script src="i18n.js"></script>
+<script src="switch.js"></script>
 </body>
 </html>

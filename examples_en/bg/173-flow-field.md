@@ -1,26 +1,26 @@
 # 173 · Flow Field — 流場線條
 
-Hundreds of fine lines flow slowly along an invisible current; the cursor stirs the flow
+Thousands of fine lines flow along invisible currents, and the cursor stirs them
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: flow field current lines generative art organic Flow Field Generative Art Perlin Noise Lines Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 流場 氣流 線條 生成藝術 有機 Flow Field Generative Art Perlin Noise Lines Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas trails
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flow Field (流場線條)" motion effect: The background is filled with hundreds of invisible small particles. Each particle advances according to the 'flow direction' at its location (determined by smoothly varying noise or trigonometric functions, and changing slowly over time) and leaves a very fine trail. The trails fade out gradually, and the whole flows continuously like patterns of wind or water; the flow direction near the cursor is twisted, forming a stirred vortex. (Canvas 2D: each frame first cover the screen with a low-opacity background color to create trails, then let each particle advance a small step according to angle = f(x, y, t) and draw a line; particles respawn when their lifespan ends or they go out of bounds; simplex noise can be used to make the flow field more natural)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flow Field" motion effect: The background is filled with hundreds of invisible tiny particles, each moving according to the “flow direction” at its position (from smoothly varying noise or trig functions that slowly change over time) and leaving a very fine trail that slowly fades, so the whole thing looks like a constantly flowing texture of wind or water; near the cursor the flow is twisted, forming stirred-up eddies. (Canvas 2D: each frame cover the canvas with a low-opacity fill for trails, then move each particle a short step along angle = f(x, y, t) and draw a line; respawn particles when their life ends or they leave the canvas; simplex noise makes the field look more natural)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx173">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flow Field".
+Preview stage: `<div class="stage dark fx173">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flow Field".
 
 ### JavaScript — `FX[173]` from `site/fx.js`
 
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx173` rules from `site/fx.css`
 
-_No dedicated `.fx173` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx173` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #173
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #173

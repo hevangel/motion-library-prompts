@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: 幽默・連鎖
-- 範例文字 Example text: 「ドミノ倒し」（預覽底色：acc）
+- 範例文字 Example text: 「骨牌倒下」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx14">`, preview text 「ドミノ倒し」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「骨牌倒下」.
+Preview stage: `<div class="stage acc fx14">`, preview text 「骨牌倒下」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「骨牌倒下」。
 
 ### JavaScript — `FX[14]` from `site/fx.js`
 

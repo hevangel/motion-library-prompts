@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Magnetic Letters: Web Motion Effect &amp; AI Prompt | Motion Library</title>
+<meta name="description" content="Letters are pushed away as the cursor nears. Built with GSAP, good for ui interaction, logo &amp; brand. Includes a ready-to-copy AI prompt and how it's built.">
+<link rel="canonical" href="https://motion.kittenjam.com/en/fx/85/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/85/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/85/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/85/">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Magnetic Letters | Web Motion Effect">
+<meta property="og:description" content="Letters are pushed away as the cursor nears. Built with GSAP, good for ui interaction, logo &amp; brand. Includes a ready-to-copy AI prompt and how it's built.">
+<meta property="og:url" content="https://motion.kittenjam.com/en/fx/85/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/85/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magnetic Letters | Web Motion Effect">
+<meta name="twitter:description" content="Letters are pushed away as the cursor nears. Built with GSAP, good for ui interaction, logo &amp; brand. Includes a ready-to-copy AI prompt and how it's built.">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/85/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../fx.css">
+<link rel="stylesheet" href="../../../page.css">
+<link rel="stylesheet" href="../../../switch.css">
+<link rel="stylesheet" href="../../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Magnetic Letters","description":"Letters are pushed away as the cursor nears","url":"https://motion.kittenjam.com/en/fx/85/","image":"https://motion.kittenjam.com/fx/85/og.jpg","inLanguage":"en","keywords":"Magnetic Letters, GSAP, Text, Hover & click, UI interaction, Logo & brand","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library","url":"https://motion.kittenjam.com/en/"}}</script>
+<script src="../../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#e0a63c">
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../../en/">Motion Library</a><span class="cat">/</span><span class="cat">Text</span><span>/</span><span>085</span><a class="qa-link" href="../../../en/faq/">Q&amp;A</a><a class="lang" href="../../../fx/85/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">085</span><h1>Magnetic Letters</h1></div>
+  <p class="desc">Letters are pushed away as the cursor nears</p>
+  <div class="tags"><span class="w">Text</span><span class="w">Hover &amp; click</span><span>UI interaction</span><span>Logo &amp; brand</span><span>GSAP</span><span>quickTo</span></div>
+  <div class="preview">
+    <div id="stage" class="stage cream fx85" role="img" aria-label="Magnetic Letters motion effect preview"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="Custom preview text (blank = default)" aria-label="Custom preview text">
+      <button class="btn" id="replay" type="button">Replay</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">This effect uses fixed demo content, so custom text isn’t applied.</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>Web motion effects × AI prompts</p>
+  <section>
+    <h2>AI prompt</h2>
+    <div class="prompt">
+      <p>When the cursor approaches the text, nearby letters are pushed outward and switch to the accent color, the closer the cursor the farther they move; when the cursor leaves they glide smoothly back. (GSAP: SplitText chars, each letter's x/y driven by gsap.quickTo, push force based on cursor distance)</p>
+      <p class="note">When you copy it, a note to “match the site’s existing theme colors” is added automatically, so you don’t need to specify colors.</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>Copy AI prompt</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>Add to favorites</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share this effect</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Tap “Copy AI prompt”.</li>
+      <li>Paste it into an AI such as ChatGPT or Claude, and tell it which element on your site to apply it to (for example, the homepage headline or a buy button).</li>
+      <li>The AI writes code that matches your site’s colors. Paste it into your project, then fine-tune the timing and distances.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>More text effects</h2>
+    <div class="rel"><a href="../../../en/fx/84/"><div class="stage dark fx84" data-fx="84" aria-hidden="true"></div><b><em>084</em>Number Counter</b></a><a href="../../../en/fx/86/"><div class="stage dark fx86" data-fx="86" aria-hidden="true"></div><b><em>086</em>Line Reveal</b></a><a href="../../../en/fx/83/"><div class="stage dark fx83" data-fx="83" aria-hidden="true"></div><b><em>083</em>Word Rotator</b></a><a href="../../../en/fx/87/"><div class="stage acc fx87" data-fx="87" aria-hidden="true"></div><b><em>087</em>Squash Bounce</b></a><a href="../../../en/fx/81/"><div class="stage cream fx81" data-fx="81" aria-hidden="true"></div><b><em>081</em>Random Scatter</b></a><a href="../../../en/fx/80/"><div class="stage dark fx80" data-fx="80" aria-hidden="true"></div><b><em>080</em>3D Char Flip</b></a></div>
+  </section>
+  <div class="back"><p>346 more motion effects<small>Text, buttons, cards, backgrounds, cursors… preview them all and copy AI prompts</small></p><a class="btn pri" href="../../../en/#85">Browse all effects →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">See my portfolio →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../../i18n.js"></script>
+<script src="../../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":85,"tech":"GSAP","tag":"quickTo","txt":"COME CLOSER","fixed":false,"zh":"磁力文字","en":"Magnetic Letters","desc":"Letters are pushed away as the cursor nears","prompt":"When the cursor approaches the text, nearby letters are pushed outward and switch to the accent color, the closer the cursor the farther they move; when the cursor leaves they glide smoothly back. (GSAP: SplitText chars, each letter's x/y driven by gsap.quickTo, push force based on cursor distance)","rel":[{"id":84,"tech":"GSAP","tag":"Tween value","txt":"DOWNLOADS","fixed":false},{"id":86,"tech":"GSAP","tag":"Mask · Stagger","txt":"MOTION BRINGS INTERFACES TO LIFE","fixed":false},{"id":83,"tech":"GSAP","tag":"SplitText mask","txt":"DESIGN MOTION INTERACTION EXPERIENCE","fixed":false},{"id":87,"tech":"GSAP","tag":"CustomBounce","txt":"BOING","fixed":false},{"id":81,"tech":"GSAP","tag":"Stagger random","txt":"SCATTER","fixed":false},{"id":80,"tech":"GSAP","tag":"SplitText · 3D","txt":"FLIP IN","fixed":false}]}</script>
+<script src="../../../fav.js"></script>
+<script src="../../../fx-page.js"></script>
+<script src="../../../switch.js"></script>
+</body>
+</html>

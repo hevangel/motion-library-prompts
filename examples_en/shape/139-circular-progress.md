@@ -1,26 +1,26 @@
 # 139 · Circular Progress — 圓環進度
 
-A ring draws to a specified percentage while the number in the middle counts up in sync
+A ring draws to a set percentage while the number counts up
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: Progress Ring Percentage Gauge Data Statistics Progress Ring Donut Percentage Gauge Stats
+- Uses: Numbers & data
+- Style / keywords: 進度 圓環 百分比 儀表 數據 統計 Progress Ring Donut Percentage Gauge Stats
 - Tag: DrawSVG
-- Example text: "Project Completion" (stage background: dark)
+- Example text: "PROJECT PROGRESS" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circular Progress (圓環進度)" motion effect: A circular progress chart, with a low-contrast track ring underneath. On entry, the progress arc starts at the very top and draws clockwise to a specified percentage (for example 78%), with a rounded line cap; the percentage number in the middle counts up in sync from 0 to 78%, with small text underneath labeling the item's name; about 1.8 seconds, ease-in-out, stopping at the result. (GSAP: DrawSVGPlugin drawSVG "0%"→"0% 78%", the SVG as a whole rotate(-90deg) so the start point is at the top; the number tweens an object value + onUpdate to write it in, with the same timing and ease as the arc)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circular Progress" motion effect: A circular progress chart over a low-contrast track: on entrance the progress arc draws clockwise from the top to a set percentage (e.g. 78%) with round line caps, while the percentage in the middle counts up from 0 to 78% in sync, with the item name in small text below; about 1.8 s, ease-in-out, stopping on the result. (GSAP: DrawSVGPlugin drawSVG "0%"→"0% 78%", the whole SVG rotated -90deg so it starts at the top; the number tweens a value on an object + onUpdate, with the same duration and ease as the arc)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx139">`, preview text "Project Completion". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Circular Progress".
+Preview stage: `<div class="stage dark fx139">`, preview text "PROJECT PROGRESS". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Circular Progress".
 
 ### JavaScript — `FX[139]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx139` rules from `site/fx.css`
 
-_No dedicated `.fx139` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx139` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #139
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #139

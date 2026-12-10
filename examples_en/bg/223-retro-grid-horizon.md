@@ -1,26 +1,26 @@
 # 223 · Retro Grid Horizon — 復古透視網格
 
-A striped sunset above the horizon, and a perspective grid floor continuously advancing forward
+A striped sunset on the horizon over a perspective grid floor that keeps moving forward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Retro Synthwave synthwave vaporwave Perspective Grid Floor Horizon Sunset 80s Retro Grid Horizon Perspective Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 復古 合成波 synthwave vaporwave 透視 網格 地板 地平線 夕陽 80年代 Retro Grid Horizon Perspective 背景 氛圍
 - Tag: CSS 3D
 - Example text: "RETRO WAVE" (stage background: dark)
 - Added: 2026-10-19
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Retro Grid Horizon (復古透視網格)" motion effect: An 80s synthwave-style background: in the middle of the screen is a horizon line; above it is a circular sunset whose lower half is cut by horizontal stripes, with a soft glow; below is a perspective-tilted grid floor whose grid lines continuously advance toward the viewer and fade out in the distance, creating a feeling of endlessly driving forward; the title floats above the sunset with a slight glow. (CSS: the floor is two sets of linear-gradient grid lines, with transform:perspective + rotateX(72deg), and keyframes advancing background-position by one grid length for a seamless loop; the far end fades out with a mask; the sunset stripes use a repeating-linear-gradient mask)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Retro Grid Horizon" motion effect: An 80s synthwave background: a horizon line across the middle with a round sunset above it, its lower half cut by horizontal stripes and softly glowing; below is a perspective-tilted grid floor whose lines keep advancing toward the viewer and fade in the distance, like driving forward forever; the title floats above the sun with a slight glow. (CSS: the floor is two sets of linear-gradient grid lines with transform:perspective + rotateX(72deg), keyframes moving background-position by one grid cell for a seamless loop; the far end fades with a mask; the sun's stripes use a repeating-linear-gradient mask)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx223">`, preview text "RETRO WAVE". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Retro Grid Horizon".
+Preview stage: `<div class="stage dark fx223">`, preview text "RETRO WAVE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Retro Grid Horizon".
 
 ### JavaScript — `FX[223]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx223` rules from `site/fx.css`
 
-_No dedicated `.fx223` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx223` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #223
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #223

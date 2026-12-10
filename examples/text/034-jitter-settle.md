@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 驚嚇・緊張
-- 範例文字 Example text: 「ブルブル」（預覽底色：acc）
+- 範例文字 Example text: 「抖抖抖」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx34">`, preview text 「ブルブル」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「顫抖穩定」.
+Preview stage: `<div class="stage acc fx34">`, preview text 「抖抖抖」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「顫抖穩定」。
 
 ### JavaScript — `FX[34]` from `site/fx.js`
 

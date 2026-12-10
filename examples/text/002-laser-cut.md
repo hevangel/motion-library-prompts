@@ -8,7 +8,7 @@
 - 情境 Uses: 轉場切換、標題・Hero
 - 風格／關鍵字 Style: 消散退場
 - 標籤 Tag: SF・切斷
-- 範例文字 Example text: 「切断」（預覽底色：acc）
+- 範例文字 Example text: 「切斷」（預覽底色：acc）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx2">`, preview text 「切断」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「雷射切斷」.
+Preview stage: `<div class="stage acc fx2">`, preview text 「切斷」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「雷射切斷」。
 
 ### JavaScript — `FX[2]` from `site/fx.js`
 

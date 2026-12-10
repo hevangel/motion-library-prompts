@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx224">`, preview text 「Bokeh」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「散景光點」.
+Preview stage: `<div class="stage dark fx224">`, preview text 「Bokeh」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「散景光點」。
 
 ### JavaScript — `FX[224]` from `site/fx.js`
 
@@ -33,7 +33,7 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 ### CSS — direct `.fx224` rules from `site/fx.css`
 
 ```css
-.fx222 .t,.fx224 .t,.fx227 .t,.fx231 .t{color:#fff;z-index:1;text-shadow:0 .4cqw 2cqw #0006}
+.fx222 .t,.fx224 .t,.fx226 .t,.fx230 .t{color:#fff;z-index:1;text-shadow:0 .4cqw 2cqw #0006}
 ```
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #224

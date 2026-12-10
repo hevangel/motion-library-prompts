@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx38">`, preview text 「愛夢光風花月海空」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「字體樣本」.
+Preview stage: `<div class="stage acc fx38">`, preview text 「愛夢光風花月海空」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「字體樣本」。
 
 ### JavaScript — `FX[38]` from `site/fx.js`
 
 ```js
-38(s,x){const F=['"Noto Sans JP";font-weight:900','"Noto Serif JP";font-weight:900','"DotGothic16"','"Zen Maru Gothic";font-weight:700','"Yuji Syuku"','"Rampart One"','"Reggae One"','"Kaisei Decol";font-weight:700'];const g=el('div','g');chars(x).slice(0,8).forEach((c,i)=>{const e=el('span');e.textContent=c;e.style.cssText+=`;font-family:${F[i%8]}`;e.style.setProperty('--i',i);g.append(e)});s.append(g)}
+38(s,x){const F=['"Noto Sans TC";font-weight:900','"Noto Serif TC";font-weight:900','"DotGothic16"','"Huninn";font-weight:700','"LXGW WenKai TC"','"Rampart One"','"Reggae One"','"Cactus Classical Serif";font-weight:700'];const g=el('div','g');chars(x).slice(0,8).forEach((c,i)=>{const e=el('span');e.textContent=c;e.style.cssText+=`;font-family:${F[i%8]}`;e.style.setProperty('--i',i);g.append(e)});s.append(g)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

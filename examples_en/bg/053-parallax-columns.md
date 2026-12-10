@@ -1,26 +1,26 @@
 # 053 · Parallax Columns — 直書三層
 
-Three layers of vertical text flowing together
+Three layers of vertical text flow together
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Night·Eastern
-- Example text: "Rainy Night Street Lights" (stage background: cream)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Night · East Asian
+- Example text: "RAIN STREET LAMP" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Parallax Columns (直書三層)" motion effect: Three layers of vertical text flowing vertically: the back layer is small, very faint, and fast; the middle layer is semi-transparent at medium speed; the front layer is large, opaque, and slow, creating a parallax depth of field, in a serif (Mincho) typeface. A nighttime Eastern feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Parallax Columns" motion effect: Three layers of vertical text flow vertically: the back layer is small, faint and fast; the middle layer semi-transparent at medium speed; the front layer large, opaque and slow, creating depth parallax, in a serif face. A night-time East Asian feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx53">`, preview text "Rainy Night Street Lights". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Parallax Columns".
+Preview stage: `<div class="stage cream fx53">`, preview text "RAIN STREET LAMP". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Parallax Columns".
 
 ### JavaScript — `FX[53]` from `site/fx.js`
 
@@ -34,8 +34,8 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ```css
 .fx53 .lay{position:absolute;inset:0;display:flex;justify-content:space-around;overflow:hidden}
-.fx53 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif JP",serif;font-weight:900;line-height:1;animation:mqv var(--dur) linear infinite}
+.fx53 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif TC",serif;font-weight:900;line-height:1;animation:mqv var(--dur) linear infinite}
 @keyframes mqv{to{transform:translateY(-50%)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #53
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #53

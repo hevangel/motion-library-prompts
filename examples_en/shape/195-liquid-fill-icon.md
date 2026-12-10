@@ -1,26 +1,26 @@
 # 195 · Liquid Fill Icon — 液體填充圖示
 
-The liquid surface inside an icon rises slowly with waves, and the percentage increases in sync
+Liquid with waves slowly rises inside an icon as a percentage counts up
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction, App Interface
-- Style / keywords: liquid fill wave progress percentage loading Liquid Fill Wave Progress Loading Icon SVG graphic
+- Uses: Numbers & data, UI interaction, App UI
+- Style / keywords: 液體 填充 波浪 進度 百分比 載入 Liquid Fill Wave Progress Loading Icon SVG 圖形
 - Tag: SVG clipPath
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Liquid Fill Icon (液體填充圖示)" motion effect: A heart-shaped icon. The liquid inside flows with two layers of waves crossing each other, and the liquid surface slowly rises from the bottom until it fills up, while the percentage number in the center increases in sync from 0% to 100%; outside the liquid surface, the icon's outline is retained. Can be used for upload progress or a goal completion rate. (SVG: use clipPath to constrain the waves inside the icon shape; the wave path is two wavelengths wide, CSS translateX loops seamlessly; the liquid surface height is controlled by a GSAP tween of the outer g's y, and the number tweens in sync)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Liquid Fill Icon" motion effect: A heart-shaped icon whose liquid has two layers of waves flowing past each other; the liquid level slowly rises from the bottom until full while the percentage in the center counts from 0% to 100%; the icon's outline remains above the liquid. Useful for upload progress or goal completion. (SVG: a clipPath keeps the waves inside the icon shape; the wave path is two wavelengths wide and loops seamlessly with CSS translateX; GSAP controls the liquid level via the outer g's y, with the number tweened in sync)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx195">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Liquid Fill Icon".
+Preview stage: `<div class="stage dark fx195">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Liquid Fill Icon".
 
 ### JavaScript — `FX[195]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx195` rules from `site/fx.css`
 
-_No dedicated `.fx195` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx195` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #195
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #195

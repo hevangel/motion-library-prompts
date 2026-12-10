@@ -1,26 +1,26 @@
 # 030 · Checker Words — 棋盤翻轉
 
-Checkerboard text flips in a wave
+A checkerboard of text flips in a wave
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Pattern · Background
-- Example text: "Text" (stage background: acc, fixed text)
+- Example text: "M" (stage background: acc — fixed text)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Checker Words (棋盤翻轉)" motion effect: The same character is arranged in a 10×4 checkerboard grid, with dark and light blocks alternating, flipping around the Y axis in sequence from top-left to bottom-right, forming a diagonal tile-flipping wave. About 2.6 seconds per cycle, with a patterned background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Checker Words" motion effect: The same character fills a 10×4 checkerboard of alternating dark and light squares, flipping around the Y axis from top-left to bottom-right to form a diagonal wave of flipping tiles. About 2.6 s per loop, a patterned background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx30">`, preview text "Text". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Checker Words".
+Preview stage: `<div class="stage acc fx30">`, preview text "M". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Checker Words".
 
 ### JavaScript — `FX[30]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes chk{0%,15%{transform:rotateY(0)}35%,65%{transform:rotateY(180deg)}85%,100%{transform:rotateY(360deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #30
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #30

@@ -1,26 +1,26 @@
 # 029 · Blur Trail — 殘影疾走
 
-Races past trailing afterimages
+Dashes past with a motion trail
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Flowing Background
-- Tag: Speed · Racing
-- Example text: "Racing" (stage background: dark)
+- Uses: Transition
+- Style / keywords: 流動背景
+- Tag: Speed · Dash
+- Example text: "DASH" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Blur Trail (殘影疾走)" motion effect: The text rushes at high speed from outside the left of the screen into the center, leaning in italics, stops briefly, then rushes out to the right, dragging 4 layers of semi-transparent blurred afterimages behind it, while horizontal speed lines flash across the background. About 2.6 seconds per cycle, with a sense of racing speed.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Blur Trail" motion effect: The text races in from off-screen left to the center with an italic slant, stops briefly, then dashes out to the right, trailing 4 semi-transparent blurred afterimages while horizontal speed lines flash in the background. About 2.6 s per loop, a sense of speed.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx29">`, preview text "Racing". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Blur Trail".
+Preview stage: `<div class="stage dark fx29">`, preview text "DASH". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Blur Trail".
 
 ### JavaScript — `FX[29]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes fl2{0%,30%,60%,100%{opacity:0}40%,90%{opacity:1}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #29
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #29

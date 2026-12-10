@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx73">`, preview text 「滿」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「液體填滿」.
+Preview stage: `<div class="stage dark fx73">`, preview text 「滿」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「液體填滿」。
 
 ### JavaScript — `FX[73]` from `site/fx.js`
 

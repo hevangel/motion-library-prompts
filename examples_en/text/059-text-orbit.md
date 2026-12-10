@@ -1,26 +1,26 @@
 # 059 · Text Orbit — 軌道
 
-A single word orbits with depth of field
+A word circles with depth
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: 3D Spatial Rotation
-- Tag: Logo·Title
-- Example text: "Orbit" (stage background: acc)
+- Uses: Logo & brand
+- Style / keywords: 3D 空間旋轉
+- Tag: Logo · Headline
+- Example text: "ORBIT" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Orbit (軌道)" motion effect: Text circles along an elliptical dashed orbit, growing larger and sharper as it comes to the front and smaller and fainter as it goes to the back, creating depth of field. About 5 seconds per orbit, with a logo title feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Orbit" motion effect: The text circles along a dashed elliptical orbit, getting larger and sharper at the front and smaller and fainter at the back to show depth. About 5 s per orbit, a logo / headline feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx59">`, preview text "Orbit". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Orbit".
+Preview stage: `<div class="stage acc fx59">`, preview text "ORBIT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Orbit".
 
 ### JavaScript — `FX[59]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx59 .ob{position:absolute;left:50%;top:50%;font-weight:900;font-size:13cqw;color:#111;white-space:nowrap}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #59
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #59

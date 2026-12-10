@@ -3,24 +3,24 @@
 Words fly in one by one and stack up
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: MV·Lyrics
-- Example text: "Through the Night Let's Go" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: MV · Lyrics
+- Example text: "THROUGH THE NIGHT" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Kinetic Stack (動態堆疊)" motion effect: Three lines of words fly in with rotation from the left, right, and below respectively, stacking in sequence into a centered layout, each line at a different font size with the middle line in an accent color; after lingering, they fade out together. About 3.4 seconds per cycle, with an MV lyric feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Kinetic Stack" motion effect: Three lines of words spin in from the left, right and bottom and stack into a centered layout in turn; each line has a different size and the middle line uses the accent color. They hold, then fade out together. About 3.4 s per loop, a music-video lyrics feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx45">`, preview text "Through the Night Let's Go". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Kinetic Stack".
+Preview stage: `<div class="stage dark fx45">`, preview text "THROUGH THE NIGHT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Kinetic Stack".
 
 ### JavaScript — `FX[45]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes ks{0%{opacity:0;transform:translate(var(--fx),var(--fy)) rotate(var(--fr)) scale(1.4)}13%{opacity:1;transform:none}82%{opacity:1;transform:none}96%,100%{opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #45
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #45

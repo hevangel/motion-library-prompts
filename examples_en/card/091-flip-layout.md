@@ -1,26 +1,26 @@
 # 091 · Flip Layout — 版面重排
 
-Smoothly rearranges between a grid and a single row
+Smoothly rearranges between a grid and a row
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
+- Uses: UI interaction, Transition
 - Style / keywords: 
 - Tag: Flip
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flip Layout (版面重排)" motion effect: 8 blocks switch between two layouts — a "4×2 grid" and "a single row" — while their order is randomly shuffled at the same time; each block smoothly slides to its new position and new size. (GSAP: Flip.getState to record → change the class and DOM order → Flip.from to tween)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flip Layout" motion effect: 8 tiles switch between a 4×2 grid and a single row while their order is shuffled at random, each tile gliding smoothly to its new position and size. (GSAP: Flip.getState to record → change class and DOM order → Flip.from to animate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx91">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flip Layout".
+Preview stage: `<div class="stage dark fx91">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flip Layout".
 
 ### JavaScript — `FX[91]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx91` rules from `site/fx.css`
 
-_No dedicated `.fx91` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx91` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #91
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #91

@@ -1,26 +1,26 @@
 # 168 · Expanding Panels — 展開式圖片面板
 
-A row of narrow image panels; the hovered panel expands wider and shows its title
+A row of narrow image panels; the hovered one widens and shows a title
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: image panel expand accordion album gallery accordion expanding panels flex hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 圖片 面板 展開 手風琴 相簿 gallery accordion expanding panels flex hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS flex
-- Example text: "Mountains Flowers Night Sky Sunset Coast" (stage background: dark)
+- Example text: "FOREST FLOWERS NIGHT SUNSET COAST" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Expanding Panels (展開式圖片面板)" motion effect: A row of equally wide vertical-strip image panels. When the mouse moves over one panel, it smoothly expands to about 4 times the width of the others, the other panels narrow in sync, and after the expansion completes the title at the bottom-left of that panel fades in; moving to another panel hands off smoothly. About 0.6 seconds, ease-out. Suitable for work categories or gallery entrances. (CSS: container display:flex, each panel flex:1, on hover flex:4, transition flex; images use object-fit:cover to avoid distortion; title gets a transition-delay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Expanding Panels" motion effect: A row of equal-width vertical image panels; when the mouse moves onto one, it smoothly expands to about 4× the width of the others while they narrow in sync, and once expanded a title fades in at its bottom left; moving to another panel hands off smoothly. About 0.6 s, ease-out. Good for work categories or gallery entry points. (CSS: container display:flex, each panel flex:1, flex:4 on hover with transition flex; images use object-fit:cover to avoid distortion; the title has a transition-delay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx168">`, preview text "Mountains Flowers Night Sky Sunset Coast". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Expanding Panels".
+Preview stage: `<div class="stage dark fx168">`, preview text "FOREST FLOWERS NIGHT SUNSET COAST". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Expanding Panels".
 
 ### JavaScript — `FX[168]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx168` rules from `site/fx.css`
 
-_No dedicated `.fx168` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx168` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #168
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #168

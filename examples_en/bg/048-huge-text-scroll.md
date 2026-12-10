@@ -1,26 +1,26 @@
 # 048 · Huge Text Scroll — 巨字滑過
 
-Huge text crosses the screen, one fast and one slow
+Huge text crosses the screen, fast and slow
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Background·Distant View
-- Example text: "Night in Taipei" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Background · Distant
+- Example text: "NIGHT CITY" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Huge Text Scroll (巨字滑過)" motion effect: Text at an oversized scale (larger than the frame) continuously drifts slowly from right to left across the frame, while a thin strip at the bottom carries small text sliding faster in the opposite direction. The large text takes about 9 seconds per cycle, giving a distant background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Huge Text Scroll" motion effect: Huge text (bigger than the screen) keeps crossing slowly from right to left, while a thin band at the bottom carries small text sliding faster in the opposite direction. About 9 s per loop for the big text, a distant background feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx48">`, preview text "Night in Taipei". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Huge Text Scroll".
+Preview stage: `<div class="stage dark fx48">`, preview text "NIGHT CITY". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Huge Text Scroll".
 
 ### JavaScript — `FX[48]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx48 .small{position:absolute;bottom:3cqw;left:0;font-weight:900;font-size:4cqw;background:var(--a);color:#111;padding:.3cqw 0}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #48
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #48

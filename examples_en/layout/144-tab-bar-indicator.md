@@ -1,26 +1,26 @@
 # 144 · Tab Bar Indicator — 底部導覽列切換
 
-When a tab is tapped, the pill indicator stretches and slides to the new position, and the icon pops
+Tapping a tab stretches the pill indicator over to it and pops the icon
 
-- Component: Layout · Pages (`layout`)
-- Timing: Switch, Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Switch, Hover & click
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Bottom Navigation Bar Tabs tab bar Navigation Indicator Switch Bottom Navigation Indicator Gooey App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 底部導覽列 分頁 tab bar 導覽 指示器 切換 Bottom Navigation Indicator Gooey App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Tab bar
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tab Bar Indicator (底部導覽列切換)" motion effect: An app's pill-shaped bottom navigation bar has 4 icons, with a pill indicator under the current tab; when another tab is tapped, the indicator first stretches toward the target, covering both the old and new positions at once (about 0.18 seconds), then contracts onto the new tab (about 0.34 seconds, decelerating), flowing across like liquid; the new tab's icon simultaneously pops back from 0.7x to its original size, contrasting with the indicator. (GSAP: a two-stage timeline changes the indicator's x and width; the icon scale uses back.out(3))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tab Bar Indicator" motion effect: A pill-shaped bottom nav bar with 4 icons and a pill indicator under the current tab; when another tab is tapped, the indicator first stretches toward the target, covering both old and new positions (about 0.18 s), then contracts onto the new tab (about 0.34 s, ease-out), flowing over like liquid; the new tab's icon springs back from 0.7× to full size, contrasting with the indicator. (GSAP: a two-step timeline changing the indicator's x and width; icon scale uses back.out(3))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx144">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Tab Bar Indicator".
+Preview stage: `<div class="stage dark fx144">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Tab Bar Indicator".
 
 ### JavaScript — `FX[144]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx144` rules from `site/fx.css`
 
-_No dedicated `.fx144` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx144` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #144
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #144

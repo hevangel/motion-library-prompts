@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>起伏線條（Wavy Lines）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="一整片細線像布料般起伏，游標經過的地方被輕輕拱起。Canvas 製作，適合標題・Hero、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/229/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/229/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/229/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/229/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="起伏線條（Wavy Lines）｜網頁動態效果">
+<meta property="og:description" content="一整片細線像布料般起伏，游標經過的地方被輕輕拱起。Canvas 製作，適合標題・Hero、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/229/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/229/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="起伏線條（Wavy Lines）｜網頁動態效果">
+<meta name="twitter:description" content="一整片細線像布料般起伏，游標經過的地方被輕輕拱起。Canvas 製作，適合標題・Hero、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/229/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"起伏線條 Wavy Lines","description":"一整片細線像布料般起伏，游標經過的地方被輕輕拱起","url":"https://motion.kittenjam.com/fx/229/","image":"https://motion.kittenjam.com/fx/229/og.jpg","inLanguage":"zh-Hant","keywords":"起伏線條, Wavy Lines, Canvas, 背景・氛圍, 循環待機, 懸停・點擊, 標題・Hero, 背景裝飾","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#6fb3a0">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">背景・氛圍</span><span>/</span><span>229</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/229/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">229</span><h1>起伏線條<small>Wavy Lines</small></h1></div>
+  <p class="desc">一整片細線像布料般起伏，游標經過的地方被輕輕拱起</p>
+  <div class="tags"><span class="w">背景・氛圍</span><span class="w">循環待機</span><span class="w">懸停・點擊</span><span>標題・Hero</span><span>背景裝飾</span><span>Canvas</span><span>Canvas 2D</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx229" role="img" aria-label="起伏線條 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>整個背景是約 26 條水平細線，每條線由兩組不同頻率的正弦波疊加而起伏，並隨時間緩慢流動，相鄰的線相位略錯開，整片看起來像飄動的布料或地形線；其中每隔幾條用較粗、較亮的線點綴；游標經過的地方，附近的線條會被平滑地往上拱起，離開後恢復。（Canvas 2D：每條線取 80 個點，y = 基準 + sin(x×f1 + t + j×相位) × A1 + sin(x×f2 − t + j×相位) × A2，再減去以游標為中心的高斯函數 × 高度）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多背景・氛圍效果</h2>
+    <div class="rel"><a href="../../fx/228/"><div class="stage dark fx228" data-fx="228" aria-hidden="true"></div><b><em>228</em>景深視差圖層</b></a><a href="../../fx/230/"><div class="stage dark fx230" data-fx="230" aria-hidden="true"></div><b><em>230</em>漂浮幾何</b></a><a href="../../fx/227/"><div class="stage dark fx227" data-fx="227" aria-hidden="true"></div><b><em>227</em>閃爍星空</b></a><a href="../../fx/226/"><div class="stage dark fx226" data-fx="226" aria-hidden="true"></div><b><em>226</em>旋轉光芒</b></a><a href="../../fx/225/"><div class="stage dark fx225" data-fx="225" aria-hidden="true"></div><b><em>225</em>同心圓擴散</b></a><a href="../../fx/224/"><div class="stage dark fx224" data-fx="224" aria-hidden="true"></div><b><em>224</em>散景光點</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#229">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":229,"tech":"Canvas","tag":"Canvas 2D","txt":"Flow","fixed":false,"zh":"起伏線條","en":"Wavy Lines","desc":"一整片細線像布料般起伏，游標經過的地方被輕輕拱起","prompt":"整個背景是約 26 條水平細線，每條線由兩組不同頻率的正弦波疊加而起伏，並隨時間緩慢流動，相鄰的線相位略錯開，整片看起來像飄動的布料或地形線；其中每隔幾條用較粗、較亮的線點綴；游標經過的地方，附近的線條會被平滑地往上拱起，離開後恢復。（Canvas 2D：每條線取 80 個點，y = 基準 + sin(x×f1 + t + j×相位) × A1 + sin(x×f2 − t + j×相位) × A2，再減去以游標為中心的高斯函數 × 高度）","rel":[{"id":228,"tech":"CSS","tag":"JS parallax","txt":"Depth","fixed":false},{"id":230,"tech":"GSAP","tag":"repeatRefresh","txt":"Shapes","fixed":false},{"id":227,"tech":"Canvas","tag":"Canvas 2D","txt":"晚安","fixed":false},{"id":226,"tech":"CSS","tag":"conic-gradient","txt":"WINNER","fixed":false},{"id":225,"tech":"CSS","tag":"CSS keyframes","txt":"Live","fixed":false},{"id":224,"tech":"CSS","tag":"CSS blur","txt":"Bokeh","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

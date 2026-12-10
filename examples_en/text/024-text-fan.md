@@ -1,26 +1,26 @@
 # 024 · Text Fan — 文字扇
 
-The same character opens out like a fan
+One character fans out
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Japanese Style · Entrance
-- Example text: "Fan" (stage background: dark, fixed text)
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Japanese · Entrance
+- Example text: "A" (stage background: dark — fixed text)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Fan (文字扇)" motion effect: The same character is copied 7 times and stacked together, opening out into a fan shape pivoting below the character, pausing, then folding closed again. The center copy is opaque and the rest are semi-transparent. About 3 seconds per cycle, with a Japanese-style entrance feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Fan" motion effect: The same character is copied 7 times and stacked, then fans out around a pivot below the character, holds, and folds back. The middle copy is opaque and the others semi-transparent. About 3 s per loop, a Japanese-style entrance.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx24">`, preview text "Fan". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Fan".
+Preview stage: `<div class="stage dark fx24">`, preview text "A". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Fan".
 
 ### JavaScript — `FX[24]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes fan{0%,12%{transform:rotate(0)}45%,80%{transform:rotate(var(--a2))}100%{transform:rotate(0)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #24
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #24

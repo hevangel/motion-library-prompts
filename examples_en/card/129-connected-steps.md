@@ -1,26 +1,26 @@
 # 129 · Connected Steps — 步驟依序連接
 
-After the connector line between step cards draws across, the next step appears
+The connector line draws across before the next step appears
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Steps Process 1 2 3 Connector Line Tutorial Checkout Onboarding Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 步驟 流程 1 2 3 連接線 教學 結帳 Onboarding 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Steps
-- Example text: "Choose a Plan Enter Details Complete Payment" (stage background: dark)
+- Example text: "CHOOSE DETAILS PAY" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Connected Steps (步驟依序連接)" motion effect: Three step cards arranged horizontally (numbers 01, 02, 03 + a heading + one line of description). On entry, the first card fades in from about 14px below, then a thin connector line draws from left to right to the second card, which only then fades in, then the line draws to the third card, which fades in; the rhythm is steady, so users clearly understand 'what to do first, then what.' (GSAP: a timeline chained in sequence; cards fromTo y:14 / opacity:0, connector lines scaleX 0→1 with transform-origin on the left, ease power1.inOut / power2.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Connected Steps" motion effect: Three step cards in a row (numbers 01, 02, 03 + a title + a description line). On entrance the first card fades in from about 14px below, then a thin connector line draws from left to right to the second card, which then fades in, then another line draws to the third card and it fades in. A steady rhythm that makes “what to do first, then next” clear. (GSAP: a timeline chaining these in order, cards fromTo y:14 / opacity:0, connectors scaleX 0→1 with transform-origin on the left, ease power1.inOut / power2.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx129">`, preview text "Choose a Plan Enter Details Complete Payment". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Connected Steps".
+Preview stage: `<div class="stage dark fx129">`, preview text "CHOOSE DETAILS PAY". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Connected Steps".
 
 ### JavaScript — `FX[129]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx129` rules from `site/fx.css`
 
-_No dedicated `.fx129` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx129` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #129
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #129

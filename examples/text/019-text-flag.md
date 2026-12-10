@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 氣勢・應援
-- 範例文字 Example text: 「はためく旗」（預覽底色：cream）
+- 範例文字 Example text: 「飄揚旗幟」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx19">`, preview text 「はためく旗」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字旗幟」.
+Preview stage: `<div class="stage cream fx19">`, preview text 「飄揚旗幟」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字旗幟」。
 
 ### JavaScript — `FX[19]` from `site/fx.js`
 

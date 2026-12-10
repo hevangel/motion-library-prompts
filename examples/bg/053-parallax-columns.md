@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx53">`, preview text 「雨街燈夜」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「直書三層」.
+Preview stage: `<div class="stage cream fx53">`, preview text 「雨街燈夜」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「直書三層」。
 
 ### JavaScript — `FX[53]` from `site/fx.js`
 
@@ -34,7 +34,7 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ```css
 .fx53 .lay{position:absolute;inset:0;display:flex;justify-content:space-around;overflow:hidden}
-.fx53 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif JP",serif;font-weight:900;line-height:1;animation:mqv var(--dur) linear infinite}
+.fx53 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif TC",serif;font-weight:900;line-height:1;animation:mqv var(--dur) linear infinite}
 @keyframes mqv{to{transform:translateY(-50%)}}
 ```
 

@@ -1,26 +1,26 @@
 # 171 · Border Draw Button — 邊框描繪按鈕
 
-When you hover over a button, its four borders are drawn in sequence to enclose it
+Hovering the button draws its four borders in sequence
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: button border stroke line draw border draw outline button hover hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 邊框 描邊 線條 畫出 border draw outline button hover hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS transition
-- Example text: "Learn More" (stage background: dark)
+- Example text: "LEARN MORE" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Border Draw Button (邊框描繪按鈕)" motion effect: A button with only a very faint thin frame normally. On mouse-enter, an accent-colored border is drawn in sequence starting from the top-left corner: top edge to the right, then right edge downward, then bottom edge to the left, then left edge upward, each segment about 0.18 seconds, joining up to enclose the button, and when the drawing finishes the text also changes to the accent color; on mouse-leave it retracts in the reverse order. (CSS: four absolutely positioned line elements, each using scaleX / scaleY with a different transform-origin; use transition-delay to arrange the order, with opposite delays for the hover and non-hover states)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Border Draw Button" motion effect: A button with only a very faint thin border at rest; on mouse enter, an accent-colored border draws in sequence from the top-left corner: top edge rightward → right edge downward → bottom edge leftward → left edge upward, about 0.18 s per segment, enclosing the button, after which the text also turns the accent color; on leave it retracts in reverse order. (CSS: four absolutely positioned line elements, each using scaleX / scaleY with different transform-origins; transition-delay sets the order, with opposite delays for hover and non-hover states)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx171">`, preview text "Learn More". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Border Draw Button".
+Preview stage: `<div class="stage dark fx171">`, preview text "LEARN MORE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Border Draw Button".
 
 ### JavaScript — `FX[171]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx171` rules from `site/fx.css`
 
-_No dedicated `.fx171` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx171` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #171
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #171

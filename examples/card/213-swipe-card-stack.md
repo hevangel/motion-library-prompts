@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx213">`, preview text 「東京 京都 首爾 台南」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「左右滑卡」.
+Preview stage: `<div class="stage dark fx213">`, preview text 「東京 京都 首爾 台南」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「左右滑卡」。
 
 ### JavaScript — `FX[213]` from `site/fx.js`
 
 ```js
-213(s,x,card){const ws=words(x);const w=el('div','kd-sw');let order=[...Array(4)].map((_,i)=>{const c=el('div','kd-sc');c.style.background=`linear-gradient(160deg,${GC[i%5]},${GC[(i+3)%5]})`;c.innerHTML='<em class="y">喜歡</em><em class="n">略過</em><b></b>';c.querySelector('b').textContent=ws[i%ws.length];w.append(c);return c});s.append(w);let idle=0,dr;
+213(s,x,card){const ws=words(x);const w=el('div','kd-sw');let order=[...Array(4)].map((_,i)=>{const c=el('div','kd-sc');c.style.background=`linear-gradient(160deg,${GC[i%5]},${GC[(i+3)%5]})`;c.innerHTML=TL('<em class="y">喜歡</em><em class="n">略過</em><b></b>','<em class="y">LIKE</em><em class="n">SKIP</em><b></b>');c.querySelector('b').textContent=ws[i%ws.length];w.append(c);return c});s.append(w);let idle=0,dr;
   const stack=()=>{order.forEach((c,i)=>{const k=order.length-1-i;gsap.to(c,{x:0,y:k*-2.4+'%',scale:1-k*.05,rotation:0,duration:.4,ease:'power3.out',overwrite:true});c.style.zIndex=i;gsap.set(c.querySelectorAll('em'),{opacity:0})});bind()};
   const fly=(c,dir)=>{gsap.to(c,{x:dir*w.offsetWidth*1.4,rotation:dir*25,duration:.45,ease:'power2.in',onComplete:()=>{order=[c,...order.filter(o=>o!==c)];w.prepend(c);gsap.set(c,{x:0,rotation:0});stack()}})};
   const bind=()=>{dr&&dr.kill();const top=order[order.length-1];dr=Draggable.create(top,{type:'x,y',onPress(){idle=Date.now()+4000},onDrag(){gsap.set(top,{rotation:this.x*.06});gsap.set(top.querySelector('.y'),{opacity:Math.max(0,this.x/80)});gsap.set(top.querySelector('.n'),{opacity:Math.max(0,-this.x/80)})},onRelease(){if(Math.abs(this.x)>w.offsetWidth*.25)fly(top,Math.sign(this.x));else stack()}})[0]};
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx213` rules from `site/fx.css`
 
-_No dedicated `.fx213` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx213` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #213

@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx205">`, preview text 「確定要送出嗎？」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「彈出視窗」.
+Preview stage: `<div class="stage dark fx205">`, preview text 「確定要送出嗎？」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「彈出視窗」。
 
 ### JavaScript — `FX[205]` from `site/fx.js`
 
 ```js
-205(s,x,card){const f=lyPage(s);f.insertAdjacentHTML('beforeend','<div class="ly-pg"><b>商品頁</b><i class="ly-bl"></i><i class="ly-bl s"></i><button class="ly-ob">開啟視窗</button></div><div class="ly-bd"></div><div class="ly-md"><b></b><i class="ly-bl"></i><i class="ly-bl s"></i><div class="ly-mb"><span>取消</span><span class="p">確定</span></div></div>');f.querySelector('.ly-md b').textContent=x;
+205(s,x,card){const f=lyPage(s);f.insertAdjacentHTML('beforeend',TL('<div class="ly-pg"><b>商品頁</b><i class="ly-bl"></i><i class="ly-bl s"></i><button class="ly-ob">開啟視窗</button></div><div class="ly-bd"></div><div class="ly-md"><b></b><i class="ly-bl"></i><i class="ly-bl s"></i><div class="ly-mb"><span>取消</span><span class="p">確定</span></div></div>','<div class="ly-pg"><b>Product</b><i class="ly-bl"></i><i class="ly-bl s"></i><button class="ly-ob">Open dialog</button></div><div class="ly-bd"></div><div class="ly-md"><b></b><i class="ly-bl"></i><i class="ly-bl s"></i><div class="ly-mb"><span>Cancel</span><span class="p">Confirm</span></div></div>'));f.querySelector('.ly-md b').textContent=x;
   let real=0;const ob=f.querySelector('.ly-ob');const tog=()=>f.classList.toggle('ly-open');ob.onclick=()=>{real=Date.now();tog()};f.querySelector('.ly-bd').onclick=()=>{real=Date.now();f.classList.remove('ly-open')};f.querySelectorAll('.ly-mb span').forEach(e=>e.onclick=()=>{real=Date.now();f.classList.remove('ly-open')});
   card._timers.push(setInterval(()=>{if(Date.now()-real>4000){if(!f.classList.contains('ly-open')){ob.classList.add('pr');setTimeout(()=>ob.classList.remove('pr'),160)}tog()}},1800))}
 ```
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx205` rules from `site/fx.css`
 
-_No dedicated `.fx205` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx205` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #205

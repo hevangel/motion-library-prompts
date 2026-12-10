@@ -1,26 +1,26 @@
 # 104 · Staggered Card Reveal — 卡片依序浮現
 
-A group of cards floats up in sequence from top-left to bottom-right, going from blurry to clear
+Cards rise in diagonally from top-left, blur to sharp
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Exit
+- Component: Card & group (`card`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
-- Style / keywords: Card Group List Entrance In Sequence Staggered Emerge Fade In Stagger Fade Up Grid Reveal List Entrance
+- Uses: UI interaction, Transition
+- Style / keywords: 卡片 群組 列表 進場 依序 錯開 浮現 淡入 Stagger Fade Up Grid Reveal List Entrance
 - Tag: Grid stagger
-- Example text: "Brand Website App Poster Packaging Illustration" (stage background: dark)
+- Example text: "BRAND WEB APP POSTER PACKAGING ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Staggered Card Reveal (卡片依序浮現)" motion effect: Work cards in 3 columns × 2 rows (a thumbnail on top, a title and two lines of text below); on entrance, each card floats up from a state 30px below, at 95% size, blurred and transparent, becoming clear, in a sequence staggered diagonally from top-left to bottom-right (about 0.6 seconds in total); the thumbnail, title and text lines inside each card then catch up one by one with a slight extra delay; after a pause, they fade out upward in reverse, starting from the last card. Ease-out (power3.out). (GSAP: stagger { grid:[2,3], from:"start", amount:0.6 }, fromTo y / opacity / scale / filter:blur; on a real site, pair this with ScrollTrigger so it plays when scrolled into view, or use ScrollTrigger.batch to bring lists in in batches)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Staggered Card Reveal" motion effect: A 3-column × 2-row set of portfolio cards (thumbnail on top, title and two text lines below). On entrance, each card rises from 30px below, 95% scale, blurred and transparent, into sharp focus, staggered diagonally from top-left to bottom-right (about 0.6 s total); the thumbnail, title and text lines inside each card follow with a slight delay. After a pause they fade out upward in reverse, starting from the last card. Ease-out (power3.out). (GSAP: stagger { grid:[2,3], from:"start", amount:0.6 }, fromTo y / opacity / scale / filter:blur; on a real site combine with ScrollTrigger to play on scroll, or ScrollTrigger.batch to bring a list in batches)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx104">`, preview text "Brand Website App Poster Packaging Illustration". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Staggered Card Reveal".
+Preview stage: `<div class="stage dark fx104">`, preview text "BRAND WEB APP POSTER PACKAGING ILLUSTRATION". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Staggered Card Reveal".
 
 ### JavaScript — `FX[104]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx104` rules from `site/fx.css`
 
-_No dedicated `.fx104` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx104` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #104
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #104

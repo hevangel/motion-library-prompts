@@ -1,26 +1,26 @@
 # 202 · Curtain Page Transition — 頁面轉場簾幕
 
-When switching pages, three curtains fall in sequence to cover the screen, then retract downward to reveal the new page
+On page change three curtains drop to cover, then pull down to reveal the new page
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Transitions
-- Style / keywords: page transition page change curtain mask SPA routing Page Transition Curtain Wipe Router layout page web structure
+- Uses: Transition
+- Style / keywords: 頁面轉場 換頁 簾幕 遮罩 SPA 路由 Page Transition Curtain Wipe Router 版面 頁面 網頁結構
 - Tag: Timeline
-- Example text: "Home Work About" (stage background: dark)
+- Example text: "HOME WORK ABOUT" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Curtain Page Transition (頁面轉場簾幕)" motion effect: When a navigation click switches the page, three vertical strip curtains fall from the top in sequence (about 0.08 seconds apart) to cover the whole screen — at this moment the page behind is replaced with the new page — then the three curtains retract downward in sequence, and the new page's title and content blocks fade in and float up from top to bottom. The whole sequence takes about 1.4 seconds, giving page changes a complete sense of rhythm. (GSAP: curtains yPercent -101 to 0 to 101, stagger 0.08, ease power3.inOut; switch the content in the callback between the two segments; for an SPA it can be paired with Barba.js or a framework's route transition hooks)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Curtain Page Transition" motion effect: When a nav link is clicked, three vertical curtain panels drop from the top one after another (about 0.08 s apart) to cover the screen; the new page is swapped in behind them, then the three curtains pull away downward in turn and the new page's title and content blocks fade up from top to bottom. About 1.4 s in total, giving page changes a full rhythm. (GSAP: curtains yPercent -101→0→101, stagger 0.08, ease power3.inOut; switch content in a callback between the two halves; SPAs can pair it with Barba.js or the framework's route transition hooks)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx202">`, preview text "Home Work About". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Curtain Page Transition".
+Preview stage: `<div class="stage dark fx202">`, preview text "HOME WORK ABOUT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Curtain Page Transition".
 
 ### JavaScript — `FX[202]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx202` rules from `site/fx.css`
 
-_No dedicated `.fx202` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx202` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #202
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #202

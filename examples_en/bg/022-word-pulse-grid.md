@@ -1,26 +1,26 @@
 # 022 · Word Pulse Grid — 脈動格子
 
-A grid of text expands with a wave
+A grid of text swells in waves
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Background · Rhythm
-- Example text: "Pulse" (stage background: acc, fixed text)
+- Example text: "M" (stage background: acc — fixed text)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Word Pulse Grid (脈動格子)" motion effect: The same character is arranged in an 8×4 grid, expanding in sequence in rings from the center outward, brightening, then shrinking and dimming again, forming a pulsing ripple. About 1.8 seconds per wave, with a rhythmic background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Word Pulse Grid" motion effect: The same character is arranged in an 8×4 grid; ring by ring from the center outward, characters grow and brighten, then shrink and dim, forming a pulsing ripple. About 1.8 s per wave, a rhythmic background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx22">`, preview text "Pulse". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Word Pulse Grid".
+Preview stage: `<div class="stage acc fx22">`, preview text "M". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Word Pulse Grid".
 
 ### JavaScript — `FX[22]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes pg{0%,100%{transform:scale(.55);opacity:.35}45%{transform:scale(1.2);opacity:1;color:#fff}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #22
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #22

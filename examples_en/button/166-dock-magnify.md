@@ -1,26 +1,26 @@
 # 166 · Dock Magnify — Dock 放大選單
 
-As the cursor sweeps over a row of icons, nearby icons magnify and push their neighbors aside
+As the cursor sweeps a row of icons, nearby ones grow and push their neighbors apart
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Dock magnify icons menu macOS toolbar magnify icons toolbar hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: Dock 放大 圖示 選單 macOS 工具列 magnify icons toolbar hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS + JS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Dock Magnify (Dock 放大選單)" motion effect: A row of rounded icons like the macOS Dock: when the cursor moves left and right near the icon row, the icon closest to the cursor magnifies to about 1.9x, and the neighboring icons to its left and right magnify in decreasing amounts according to distance, forming a smooth magnification peak and pushing the other icons aside to both sides; when the cursor leaves, all return to their original size. (How to: on mousemove, calculate the horizontal distance between each icon's center and the cursor, scale = 1 + 0.9 × max(0, 1 − distance/influence range), write it into CSS variables controlling width / height so the layout naturally pushes apart; add a short transition to make the change smooth)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Dock Magnify" motion effect: A row of rounded icons like the macOS Dock: as the cursor moves along the row, the icon closest to it grows to about 1.9×, and neighboring icons grow less with distance, forming a smooth magnification peak that pushes the other icons outward; everything returns to normal size when the cursor leaves. (How: on mousemove compute each icon center's horizontal distance to the cursor, scale = 1 + 0.9 × max(0, 1 − distance/range), and write it to CSS variables controlling width / height so the layout pushes apart naturally; add a short transition for smoothness)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx166">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Dock Magnify".
+Preview stage: `<div class="stage dark fx166">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Dock Magnify".
 
 ### JavaScript — `FX[166]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx166` rules from `site/fx.css`
 
-_No dedicated `.fx166` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx166` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #166
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #166

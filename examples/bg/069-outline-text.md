@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx69">`, preview text 「疾風怒濤」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「空心字」.
+Preview stage: `<div class="stage dark fx69">`, preview text 「疾風怒濤」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「空心字」。
 
 ### JavaScript — `FX[69]` from `site/fx.js`
 

@@ -20,13 +20,13 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx118">`, preview text 「已儲存變更」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「通知堆疊」.
+Preview stage: `<div class="stage dark fx118">`, preview text 「已儲存變更」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「通知堆疊」。
 
 ### JavaScript — `FX[118]` from `site/fx.js`
 
 ```js
-118(s,x,card){const box=el('div','tst');s.append(box);const msgs=[x,'上傳完成','有 3 則新留言','已加入收藏'];let k=0;
-  const push=()=>{const t=el('div','ti');t.innerHTML='<div><div class="tb"><i>✓</i><b></b><small>剛剛</small></div></div>';t.querySelector('b').textContent=msgs[k++%msgs.length];box.append(t);
+118(s,x,card){const box=el('div','tst');s.append(box);const msgs=[x,TL('上傳完成','Upload complete'),TL('有 3 則新留言','3 new comments'),TL('已加入收藏','Added to favorites')];let k=0;
+  const push=()=>{const t=el('div','ti');t.innerHTML=TL('<div><div class="tb"><i>✓</i><b></b><small>剛剛</small></div></div>','<div><div class="tb"><i>✓</i><b></b><small>now</small></div></div>');t.querySelector('b').textContent=msgs[k++%msgs.length];box.append(t);
     const live=[...box.querySelectorAll('.ti:not(.out)')];if(live.length>3)live[0].classList.add('out');setTimeout(()=>t.classList.add('out'),3400);setTimeout(()=>t.remove(),4000)};
   push();card._timers.push(setInterval(push,1100))}
 ```
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx118` rules from `site/fx.css`
 
-_No dedicated `.fx118` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx118` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #118

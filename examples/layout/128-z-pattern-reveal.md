@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx128">`, preview text 「讓動線自然發生」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「Z 字閱讀動線」.
+Preview stage: `<div class="stage dark fx128">`, preview text 「讓動線自然發生」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「Z 字閱讀動線」。
 
 ### JavaScript — `FX[128]` from `site/fx.js`
 
 ```js
-128(s,x){const w=el('div','abs zp');w.innerHTML='<svg viewBox="0 0 100 56" preserveAspectRatio="none"><path d="M10,7 L90,7 L12,47 L90,47"/></svg><i class="lg"></i><div class="nv"><i></i><i></i><i></i></div><b class="hd2"></b><i class="ph"></i><i class="im2"></i><span class="cta">開始</span><i class="lk"></i>';
+128(s,x){const w=el('div','abs zp');w.innerHTML=TL('<svg viewBox="0 0 100 56" preserveAspectRatio="none"><path d="M10,7 L90,7 L12,47 L90,47"/></svg><i class="lg"></i><div class="nv"><i></i><i></i><i></i></div><b class="hd2"></b><i class="ph"></i><i class="im2"></i><span class="cta">開始</span><i class="lk"></i>','<svg viewBox="0 0 100 56" preserveAspectRatio="none"><path d="M10,7 L90,7 L12,47 L90,47"/></svg><i class="lg"></i><div class="nv"><i></i><i></i><i></i></div><b class="hd2"></b><i class="ph"></i><i class="im2"></i><span class="cta">Start</span><i class="lk"></i>');
   w.querySelector('.hd2').textContent=x;s.append(w);const q=c=>w.querySelector(c),path=q('path');
   gsap.timeline({repeat:-1,repeatDelay:.3}).set(w,{opacity:1},0).set(path,{opacity:1},0).fromTo(path,{drawSVG:'0%'},{drawSVG:'100%',duration:3,ease:'power1.inOut'},0)
     .fromTo(['.lg','.nv','.hd2','.ph','.im2','.cta','.lk'].map(q),{opacity:0,y:12},{opacity:1,y:0,duration:.8,ease:'power2.out',stagger:.42},.1)
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx128` rules from `site/fx.css`
 
-_No dedicated `.fx128` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx128` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #128

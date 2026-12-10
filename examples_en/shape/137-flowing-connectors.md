@@ -1,26 +1,26 @@
 # 137 · Flowing Connectors — 流程連線流動
 
-Dashed connectors between nodes keep flowing, with small dots traveling along the lines
+Dashed lines flow between nodes as dots travel along them
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, Background Decoration
-- Style / keywords: Flowchart Architecture Diagram Node Connector Dashed Line Flow Data Flow Flow Diagram Connector Dashed Line Data Flow
+- Uses: Numbers & data, Background decor
+- Style / keywords: 流程圖 架構圖 節點 連線 虛線 流動 資料流 Flow Diagram Connector Dashed Line Data Flow
 - Tag: stroke-dashoffset
-- Example text: "User Frontend Backend Database" (stage background: dark)
+- Example text: "USER FRONTEND BACKEND DATABASE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flowing Connectors (流程連線流動)" motion effect: In a flowchart or system architecture diagram, the nodes (circles + labels underneath) are connected with smooth curves; the connectors are dashed lines whose dashes keep moving in the direction of the data flow, and small dots also travel back and forth along each connector, expressing that data is flowing; the speed is steady and loops without stopping. (CSS: set stroke-dasharray on the paths and use keyframes to continuously change stroke-dashoffset; the small dots use SVG animateMotion or CSS offset-path to move along the same path, each with an offset start time)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flowing Connectors" motion effect: In a flowchart or system diagram, nodes (a circle + a label below) are linked by smooth curves; the links are dashed and the dashes keep moving in the direction of data flow, while small dots travel back and forth along each link to show data moving. Steady speed, looping forever. (CSS: set stroke-dasharray on the paths and keep changing stroke-dashoffset with keyframes; the dots move along the same paths with SVG animateMotion or CSS offset-path, each with a staggered start)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx137">`, preview text "User Frontend Backend Database". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flowing Connectors".
+Preview stage: `<div class="stage dark fx137">`, preview text "USER FRONTEND BACKEND DATABASE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flowing Connectors".
 
 ### JavaScript — `FX[137]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx137` rules from `site/fx.css`
 
-_No dedicated `.fx137` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx137` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #137
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #137

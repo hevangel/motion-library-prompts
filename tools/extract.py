@@ -2,44 +2,98 @@
 """Extract every prompt + animated example from the Motion Library site.
 
 Source : https://kittenjam-motion-library.vercel.app
-  index.html  page shell
-  data.js     COMPS / WHENS / USES taxonomies + ITEMS[] — one object per
-              effect, carrying zh/en names, description, and the AI prompt
-  fx.js       FX[id] — the animated example implementation for each id
-  fx.css      per-effect (.fx<id>) and shared category CSS
-  app.js      page logic; defines how a prompt is copied:
-              「<zh>（<en>）」動態效果：<prompt> + PALETTE line
+         (canonical domain: https://motion.kittenjam.com)
+  index.html / en/        Traditional-Chinese and English home pages
+  faq/ , en/faq/          FAQ pages
+  fx/<id>/ , en/fx/<id>/  one share page per effect (inline #fx-data)
+  data.js                 COMPS / WHENS / USES + ITEMS[] + SOURCES
+  data.en.js              EN_COMPS / EN_WHENS / EN_USES / EN_ITEMS —
+                          the site's official English data (loaded only
+                          by the /en/ pages; merges over data.js)
+  fx.js / fx.css          FX[id] implementations + per-effect CSS
+  app.js / fx-page.js     home / per-effect page logic
 
 Outputs (repo root, relative to this script's parent folder):
-  site/            verbatim copy of the runnable site (the live examples)
-  prompts.json     all prompts + metadata + example code, structured
-  prompts.md       the whole catalog as one readable document
-  prompts.csv      flat table of all prompts
-  examples/<comp>/<NNN>-<slug>.md   one file per effect: prompt + example
-                   preview settings + its FX[id] JavaScript + its direct
-                   .fx<id> CSS rules (with the @keyframes they reference)
+  site/            runnable mirror of the whole site (both languages,
+                   FAQ + all per-effect pages), with the clone patches
+                   below applied
+  prompts.json/.md/.csv        Chinese catalog (site copy format)
+  prompts_en.json/.md/.csv     English catalog, from the site's own
+                               official English data (data.en.js)
+  examples/ , examples_en/     one file per effect and language
+
+Clone patches applied to site/ (this repo's only deviations from
+upstream; re-applied on every run — see site/README.md):
+  1. The 「我要投稿」 submission form is removed (owner's decision):
+     button + dialog + its CSS in the two home pages, and the
+     FormSubmit section of app.js. It posted to the original author's
+     email; this clone does not collect submissions.
+  2. Deployment paths: upstream serves from a domain root and uses
+     root-absolute URLs. In the HTML pages they are rewritten to
+     relative paths, and i18n.js gains a BASEP prefix (computed from
+     the page URL) used by the few root-absolute links/fetches built
+     in JS — so the mirror also works under a subpath such as GitHub
+     Pages. Canonical/OG/share URLs still point at the upstream
+     domain, as upstream designed them. Per-effect og.jpg images are
+     not mirrored (social-preview metadata only; the pages reference
+     them by absolute upstream URL).
 
 Usage:  python3 tools/extract.py            # fetch live and rebuild
-        python3 tools/extract.py --local DIR  # rebuild from a saved copy
+        python3 tools/extract.py --local DIR  # rebuild from a saved
+        mirror laid out with the same paths as site/
 """
 import ast
 import csv
 import io
 import json
 import re
+import shutil
 import sys
 import urllib.request
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 BASE = "https://kittenjam-motion-library.vercel.app"
 ROOT = Path(__file__).resolve().parent.parent
-SITE_FILES = ["index.html", "data.js", "fx.js", "fx.css", "app.js", "tracking.js"]
 PALETTE = "\n配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。"
+PALETTE_EN = "\nColors: match the site's existing theme colors and style; don't introduce new colors."
+
+# site-relative path -> upstream URL path ('' = the file itself)
+CORE_FILES = {
+    "index.html": "",
+    "en/index.html": "en/",
+    "faq/index.html": "faq/",
+    "en/faq/index.html": "en/faq/",
+    "data.js": "data.js",
+    "data.en.js": "data.en.js",
+    "i18n.js": "i18n.js",
+    "fav.js": "fav.js",
+    "fav.css": "fav.css",
+    "fx.js": "fx.js",
+    "fx.css": "fx.css",
+    "app.js": "app.js",
+    "switch.js": "switch.js",
+    "switch.css": "switch.css",
+    "page.css": "page.css",
+    "fx-page.js": "fx-page.js",
+    "tracking.js": "tracking.js",
+    "popularity.json": "popularity.json",
+    "favicon.svg": "favicon.svg",
+    "favicon.ico": "favicon.ico",
+    "apple-touch-icon.png": "apple-touch-icon.png",
+    "og.png": "og.png",
+    "guide/kitten.gif": "guide/kitten.gif",
+    "guide/kitten.webp": "guide/kitten.webp",
+    "guide/kitten-present.gif": "guide/kitten-present.gif",
+    "guide/kitten-present.webp": "guide/kitten-present.webp",
+}
 
 
-def fetch(name: str) -> bytes:
-    with urllib.request.urlopen(f"{BASE}/{name}", timeout=60) as r:
+def fetch(url_path: str) -> bytes:
+    req = urllib.request.Request(f"{BASE}/{url_path}",
+                                 headers={"User-Agent": "motion-library-extract"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
 
@@ -85,6 +139,8 @@ def brace_block(text: str, start: int) -> int:
     raise ValueError("unbalanced braces")
 
 
+# ---------------------------------------------------------------- data
+
 def parse_data(data_js: str):
     def const(name):
         m = re.search(rf"const {name}=", data_js)
@@ -97,6 +153,116 @@ def parse_data(data_js: str):
     items_txt = const("ITEMS")
     items = json.loads(items_txt[items_txt.find("["): items_txt.rfind("];") + 1])
     return comps, whens, uses, items
+
+
+class _JS:
+    """Minimal JS-literal parser: objects/arrays/strings/numbers/bools.
+
+    data.en.js uses unquoted keys, which json.loads cannot read.
+    """
+
+    def __init__(self, s):
+        self.s, self.i = s, 0
+
+    def ws(self):
+        while self.i < len(self.s):
+            if self.s[self.i] in " \t\r\n":
+                self.i += 1
+            elif self.s.startswith("//", self.i):
+                j = self.s.find("\n", self.i)
+                self.i = len(self.s) if j < 0 else j
+            elif self.s.startswith("/*", self.i):
+                self.i = self.s.find("*/", self.i) + 2
+            else:
+                return
+
+    def value(self):
+        self.ws()
+        c = self.s[self.i]
+        if c == "{":
+            return self.obj()
+        if c == "[":
+            return self.arr()
+        if c in "\"'":
+            return self.string()
+        if self.s.startswith("true", self.i):
+            self.i += 4
+            return True
+        if self.s.startswith("false", self.i):
+            self.i += 5
+            return False
+        if self.s.startswith("null", self.i):
+            self.i += 4
+            return None
+        m = re.match(r"-?\d+(?:\.\d+)?", self.s[self.i:])
+        self.i += len(m.group(0))
+        return float(m.group(0)) if "." in m.group(0) else int(m.group(0))
+
+    def obj(self):
+        out = {}
+        self.i += 1
+        while True:
+            self.ws()
+            if self.s[self.i] == "}":
+                self.i += 1
+                return out
+            if self.s[self.i] in "\"'":
+                key = self.string()
+            else:
+                m = re.match(r"[A-Za-z_$][\w$]*|\d+", self.s[self.i:])
+                key = m.group(0)
+                self.i += len(key)
+                if key.isdigit():
+                    key = int(key)
+            self.ws()
+            assert self.s[self.i] == ":", self.s[self.i:self.i + 40]
+            self.i += 1
+            out[key] = self.value()
+            self.ws()
+            if self.s[self.i] == ",":
+                self.i += 1
+
+    def arr(self):
+        out = []
+        self.i += 1
+        while True:
+            self.ws()
+            if self.s[self.i] == "]":
+                self.i += 1
+                return out
+            out.append(self.value())
+            self.ws()
+            if self.s[self.i] == ",":
+                self.i += 1
+
+    def string(self):
+        q = self.s[self.i]
+        self.i += 1
+        buf = []
+        while self.s[self.i] != q:
+            c = self.s[self.i]
+            if c == "\\":
+                n = self.s[self.i + 1]
+                if n == "u":
+                    buf.append(chr(int(self.s[self.i + 2:self.i + 6], 16)))
+                    self.i += 6
+                    continue
+                buf.append({"n": "\n", "t": "\t", "r": "\r"}.get(n, n))
+                self.i += 2
+            else:
+                buf.append(c)
+                self.i += 1
+        self.i += 1
+        return "".join(buf)
+
+
+def parse_en(data_en_js: str):
+    def const(name):
+        m = re.search(rf"const {name}=", data_en_js)
+        end = brace_block(data_en_js, m.end())
+        return _JS(data_en_js[m.end():end]).value()
+
+    return const("EN_COMPS"), const("EN_WHENS"), const("EN_USES"), const("EN_ITEMS")
 
 
 def parse_fx(fx_js: str) -> dict:
@@ -115,7 +281,7 @@ def parse_css(fx_css: str) -> tuple:
             i += 1
         if i >= n:
             break
-        if fx_css.startswith("/*", i):  # comment — keep with next rule context only
+        if fx_css.startswith("/*", i):
             j = fx_css.find("*/", i) + 2
             i = j
             continue
@@ -134,7 +300,6 @@ def parse_css(fx_css: str) -> tuple:
             continue
         for fid in {int(x) for x in re.findall(r"\.fx(\d+)(?!\d)", prelude)}:
             per_id.setdefault(fid, []).append(body)
-    # attach @keyframes referenced (animation: <name> ...) by an id's rules
     result = {}
     for fid, rules in per_id.items():
         joined = "\n".join(rules)
@@ -149,157 +314,402 @@ def slug(en: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", en.lower()).strip("-") or "item"
 
 
-def main() -> None:
-    local = None
-    if "--local" in sys.argv:
-        local = Path(sys.argv[sys.argv.index("--local") + 1])
-    blobs = {}
-    for name in SITE_FILES:
-        blobs[name] = (local / name).read_bytes() if local else fetch(name)
-    try:
-        blobs["og.png"] = (local / "og.png").read_bytes() if local else fetch("og.png")
-    except Exception:
-        pass
+# ------------------------------------------------------------- patches
 
-    site_dir = ROOT / "site"
-    site_dir.mkdir(exist_ok=True)
-    for name, blob in blobs.items():
-        (site_dir / name).write_bytes(blob)
+def strip_form_css(html: str) -> str:
+    """Remove the #sub / #subDlg rules from a home page's inline CSS.
 
-    data_js = blobs["data.js"].decode("utf-8")
-    fx = parse_fx(blobs["fx.js"].decode("utf-8"))
-    css = parse_css(blobs["fx.css"].decode("utf-8"))
-    comps, whens, uses, items = parse_data(data_js)
+    Line-based: drop rules whose selectors are all #sub/#subDlg, drop
+    the two form comment lines, strip #sub selectors out of mixed
+    selector lists, and keep the generic mobile input rule that shares
+    the button's media query.
+    """
+    html = re.sub(r"@media \(max-width:760px\)\{#sub\{[^}]*\}\s*",
+                  "@media (max-width:760px){", html, count=1)
+    out = []
+    for line in html.split("\n"):
+        s = line.strip()
+        if "/* 右下角投稿按鈕與表單 */" in s or s.startswith("/* 手機：按鈕保留文字"):
+            continue
+        if "/* 投稿按鈕、footer */" in s:
+            line = line.replace("/* 投稿按鈕、footer */", "/* footer */")
+            s = line.strip()
+        if "#sub" in s and "{" in s:
+            head, _, rest = s.partition("{")
+            sels = [t.strip() for t in head.split(",")]
+            if all(t.startswith("#sub") for t in sels):
+                # whole line is form CSS (possibly several rules): drop
+                chunks = s.split("}")
+                if all(not c.strip() or c.strip().split("{")[0].strip().startswith("#sub")
+                       or not c.strip() for c in chunks):
+                    continue
+            else:
+                keep = [t for t in sels if not t.startswith("#sub")]
+                if len(keep) != len(sels):
+                    line = ",".join(keep) + "{" + rest
+        out.append(line)
+    return "\n".join(out)
 
-    comp_label = {k: v for k, v, _ in comps}
+
+def strip_form_html(html: str) -> str:
+    html = re.sub(r'<button id="sub"[^>]*>.*?</button>\s*', "", html, flags=re.S)
+    html = re.sub(r'<dialog id="subDlg">.*?</dialog>\s*', "", html, flags=re.S)
+    return strip_form_css(html)
+
+
+def relativize(html: str, depth: int) -> str:
+    """Rewrite root-absolute src/href/srcset URLs to relative ones."""
+    prefix = "../" * depth
+
+    def fix(url: str) -> str:
+        if url.startswith("/_vercel/"):
+            return url
+        path = url[1:]
+        return prefix + path if path else (prefix or "./")
+
+    def attr(m):
+        return f'{m.group(1)}="{fix(m.group(2))}"'
+
+    html = re.sub(r'(src|href)="(/(?:[^"]*)?)"', attr, html)
+    html = re.sub(r'srcset="(/(?:[^"]*)?)"', lambda m: f'srcset="{fix(m.group(1))}"', html)
+    return html
+
+
+BASEP_BLOCK = """
+// Clone deployment patch (not upstream): upstream serves from a domain
+// root; this copy may live under a subpath (e.g. GitHub Pages), so
+// BASEP is the site root's path prefix computed from the current URL.
+// Internal links/fetches built in JS use BASEP + LP; LP alone remains
+// the language prefix, as upstream designed it.
+const BASEP=(()=>{if(typeof location==='undefined')return '';const seg=location.pathname.split('/').filter(s=>s&&!s.endsWith('.html'));let tail=0;if(/^\\d+$/.test(seg[seg.length-1]||'')&&seg[seg.length-2]==='fx')tail=2;else if(seg[seg.length-1]==='faq')tail=1;if(tail&&seg[seg.length-1-tail]==='en')tail++;else if(!tail&&seg[seg.length-1]==='en')tail=1;const root=seg.slice(0,seg.length-tail);return root.length?'/'+root.join('/'):''})();"""
+
+
+def patch_site(site_dir: Path) -> None:
+    # i18n.js: segment-based language detection + BASEP
+    p = site_dir / "i18n.js"
+    js = p.read_text(encoding="utf-8")
+    old_lang = "const LANG=typeof location!=='undefined'&&/^\\/en(\\/|$)/.test(location.pathname)?'en':'zh';"
+    assert old_lang in js, "i18n.js LANG line not found"
+    js = js.replace(old_lang,
+                    "const LANG=typeof location!=='undefined'&&location.pathname.split('/').includes('en')?'en':'zh';")
+    anchor = "const LP=LANG==='en'?'/en':'';"
+    assert anchor in js, "i18n.js LP line not found"
+    js = js.replace(anchor, anchor + BASEP_BLOCK, 1)
+    p.write_text(js, encoding="utf-8")
+
+    # app.js: BASEP for card links + popularity fetch; strip the form
+    p = site_dir / "app.js"
+    js = p.read_text(encoding="utf-8")
+    assert 'href="${LP}/fx/${it.id}/"' in js
+    js = js.replace('href="${LP}/fx/${it.id}/"', 'href="${BASEP}${LP}/fx/${it.id}/"')
+    assert "fetch('/popularity.json'" in js
+    js = js.replace("fetch('/popularity.json'", "fetch(BASEP+'/popularity.json'")
+    start = js.index("// ===== 右下角投稿")
+    end = js.index("// ===== 左下角的迷你我")
+    js = js[:start].rstrip() + "\n\n" + js[end:]
+    assert "formsubmit" not in js and "subDlg" not in js
+    p.write_text(js, encoding="utf-8")
+
+    # fx-page.js: BASEP for the favorites link
+    p = site_dir / "fx-page.js"
+    js = p.read_text(encoding="utf-8")
+    assert 'href="${LP}/?fav-mine"' in js
+    js = js.replace('href="${LP}/?fav-mine"', 'href="${BASEP}${LP}/?fav-mine"')
+    p.write_text(js, encoding="utf-8")
+
+    # HTML pages: form removal on the two home pages + relative paths
+    for html_path in sorted(site_dir.rglob("*.html")):
+        depth = len(html_path.parent.relative_to(site_dir).parts) \
+            if html_path.parent != site_dir else 0
+        text = html_path.read_text(encoding="utf-8")
+        if html_path.name == "index.html" and depth <= 1 and "subDlg" in text:
+            text = strip_form_html(text)
+        text = relativize(text, depth)
+        html_path.write_text(text, encoding="utf-8")
+
+    # global sanity: no form anywhere, no root-absolute refs left
+    for f in site_dir.rglob("*"):
+        if f.is_file() and f.suffix in (".html", ".js"):
+            t = f.read_text(encoding="utf-8", errors="ignore")
+            assert "formsubmit" not in t, f"form left in {f}"
+            assert "subDlg" not in t, f"dialog left in {f}"
+    for home in ("index.html", "en/index.html"):
+        t = (site_dir / home).read_text(encoding="utf-8")
+        assert "#sub" not in t and 'id="sub"' not in t, f"form CSS/markup left in {home}"
+    for html_path in site_dir.rglob("*.html"):
+        t = html_path.read_text(encoding="utf-8")
+        leftovers = [u for u in re.findall(r'(?:src|href)="(/(?:[^"]*)?)"', t)
+                     if not u.startswith("/_vercel/")]
+        assert not leftovers, f"absolute refs left in {html_path}: {leftovers[:3]}"
+
+
+# ------------------------------------------------------------ catalogs
+
+def write_catalogs(items, comps, whens, uses, fx, css, lang, en_pack=None):
+    """Write prompts{,_en}.json/.md/.csv + examples{,_en}/ for one language."""
+    sfx = "_en" if lang == "en" else ""
+    if lang == "en":
+        en_comps, en_whens, en_uses, en_items = en_pack
+        comp_label = {k: en_comps.get(k, v) for k, v, _ in comps}
+        when_label = {k: en_whens.get(k, v) for k, v in whens}
+        uses_l = {k: en_uses.get(k, v) for k, v in uses.items()}
+    else:
+        comp_label = {k: v for k, v, _ in comps}
+        when_label = dict(whens)
+        uses_l = uses
     comp_color = {k: c for k, _, c in comps}
-    when_label = dict(whens)
 
+    rows = []
     for it in items:
-        it["prompt_full"] = f"「{it['zh']}（{it['en']}）」動態效果：{it['prompt']}{PALETTE}"
-        it["example"] = {
-            "preview_text": it.get("txt", ""),
+        m = dict(it)
+        if lang == "en":
+            e = en_items.get(it["id"], {})
+            if e.get("desc"):
+                m["desc"] = e["desc"]
+            if e.get("tag"):
+                m["tag"] = e["tag"]
+            if e.get("prompt"):
+                m["prompt"] = e["prompt"]
+            if e.get("txt") and not it.get("fixed"):
+                m["txt"] = e["txt"]
+            if e.get("ftxt"):
+                m["txt"] = e["ftxt"]
+            m["prompt_full"] = f'"{it["en"]}" motion effect: {m["prompt"]}{PALETTE_EN}'
+        else:
+            m["prompt_full"] = f"「{it['zh']}（{it['en']}）」動態效果：{it['prompt']}{PALETTE}"
+        m["example"] = {
+            "preview_text": m.get("txt", ""),
             "stage_background": it.get("bg", ""),
             "stage_class": f"fx{it['id']}",
             "fixed_preview_text": bool(it.get("fixed", False)),
-            "live_demo": "site/index.html",
+            "live_demo": "site/en/index.html" if lang == "en" else "site/index.html",
             "javascript_fx": fx.get(it["id"], ""),
             "css_fx": css.get(it["id"], ""),
-            "file": f"examples/{it['comp']}/{it['id']:03d}-{slug(it['en'])}.md",
+            "file": f"examples{sfx}/{it['comp']}/{it['id']:03d}-{slug(it['en'])}.md",
         }
+        rows.append(m)
 
     dataset = {
-        "source": BASE + "/",
-        "title": "Motion Library 動態收藏",
+        "source": BASE + ("/en/" if lang == "en" else "/"),
+        "title": "Motion Library" if lang == "en" else "Motion Library 動態收藏",
+        "language": lang,
         "author_credit": "Hannah (UI/UX Designer) — see README.md",
-        "count": len(items),
-        "components": [{"key": k, "label": v, "color": comp_color[k]} for k, v, _ in comps],
-        "timings": [{"key": k, "label": v} for k, v in whens],
-        "uses": uses,
-        "palette_suffix_appended_when_copying": PALETTE.strip(),
-        "items": items,
+        "count": len(rows),
+        "components": [{"key": k, "label": comp_label[k], "color": comp_color[k]}
+                       for k, _, _ in comps],
+        "timings": [{"key": k, "label": when_label[k]} for k, _ in whens],
+        "uses": uses_l,
+        "palette_suffix_appended_when_copying":
+            (PALETTE_EN if lang == "en" else PALETTE).strip(),
+        "items": rows,
     }
-    (ROOT / "prompts.json").write_text(
+    (ROOT / f"prompts{sfx}.json").write_text(
         json.dumps(dataset, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # ---- prompts.csv -------------------------------------------------
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["id", "zh", "en", "desc", "comp", "comp_label", "when", "when_labels",
                 "tech", "style", "uses", "uses_labels", "tag", "preview_text",
                 "fixed", "bg", "added", "prompt", "prompt_full", "example_file"])
-    for it in items:
-        w.writerow([it["id"], it["zh"], it["en"], it["desc"], it["comp"],
-                    comp_label[it["comp"]], "|".join(it["when"]),
-                    "|".join(when_label[x] for x in it["when"]), it["tech"],
-                    it.get("style", ""), "|".join(it["uses"]),
-                    "|".join(uses[x] for x in it["uses"]), it.get("tag", ""),
-                    it.get("txt", ""), it.get("fixed", False), it.get("bg", ""),
-                    it.get("added", ""), it["prompt"], it["prompt_full"],
-                    it["example"]["file"]])
-    (ROOT / "prompts.csv").write_text(buf.getvalue(), encoding="utf-8")
+    for m in rows:
+        w.writerow([m["id"], m["zh"], m["en"], m["desc"], m["comp"],
+                    comp_label[m["comp"]], "|".join(m["when"]),
+                    "|".join(when_label[x] for x in m["when"]), m["tech"],
+                    m.get("style", ""), "|".join(m["uses"]),
+                    "|".join(uses_l[x] for x in m["uses"]), m.get("tag", ""),
+                    m.get("txt", ""), m.get("fixed", False), m.get("bg", ""),
+                    m.get("added", ""), m["prompt"], m["prompt_full"],
+                    m["example"]["file"]])
+    (ROOT / f"prompts{sfx}.csv").write_text(buf.getvalue(), encoding="utf-8")
 
-    # ---- prompts.md + examples/ --------------------------------------
-    def entry_md(it, level=2, example_link=None):
+    def entry_md(m, level=2, example_link=None):
         h = "#" * level
+        src = m.get("src") or {}
+        if lang == "en":
+            lines = [
+                f"{h} {m['id']:03d} · {m['en']} — {m['zh']}",
+                "", m["desc"], "",
+                f"- Component: {comp_label[m['comp']]} (`{m['comp']}`)",
+                f"- Timing: {', '.join(when_label[x] for x in m['when'])}",
+                f"- Tech: {m['tech']}",
+                f"- Uses: {', '.join(uses_l[x] for x in m['uses'])}",
+                f"- Style / keywords: {m.get('style', '')}",
+                f"- Tag: {m.get('tag', '')}",
+                f"- Example text: \"{m.get('txt', '')}\""
+                f" (stage background: {m.get('bg', '')}{' — fixed text' if m.get('fixed') else ''})",
+                f"- Added: {m.get('added', '')}",
+            ]
+            if src:
+                lines.append(f"- Source: [{src.get('name', '')}]({src.get('url', '')})")
+            if example_link:
+                lines.append(f"- Full example: [{example_link}]({example_link})")
+            lines += ["", "**AI prompt (site copy format):**", "",
+                      "```text", m["prompt_full"], "```", ""]
+            return "\n".join(lines)
         lines = [
-            f"{h} {it['id']:03d} · {it['zh']} — {it['en']}",
-            "",
-            f"{it['desc']}",
-            "",
-            f"- 元件 Component: {comp_label[it['comp']]} (`{it['comp']}`)",
-            f"- 時機 Timing: {'、'.join(when_label[x] for x in it['when'])}",
-            f"- 技術 Tech: {it['tech']}",
-            f"- 情境 Uses: {'、'.join(uses[x] for x in it['uses'])}",
-            f"- 風格／關鍵字 Style: {it.get('style', '')}",
-            f"- 標籤 Tag: {it.get('tag', '')}",
-            f"- 範例文字 Example text: 「{it.get('txt', '')}」"
-            f"（預覽底色：{it.get('bg', '')}{'，固定文字' if it.get('fixed') else ''}）",
-            f"- 收錄日期 Added: {it.get('added', '')}",
+            f"{h} {m['id']:03d} · {m['zh']} — {m['en']}",
+            "", m["desc"], "",
+            f"- 元件 Component: {comp_label[m['comp']]} (`{m['comp']}`)",
+            f"- 時機 Timing: {'、'.join(when_label[x] for x in m['when'])}",
+            f"- 技術 Tech: {m['tech']}",
+            f"- 情境 Uses: {'、'.join(uses_l[x] for x in m['uses'])}",
+            f"- 風格／關鍵字 Style: {m.get('style', '')}",
+            f"- 標籤 Tag: {m.get('tag', '')}",
+            f"- 範例文字 Example text: 「{m.get('txt', '')}」"
+            f"（預覽底色：{m.get('bg', '')}{'，固定文字' if m.get('fixed') else ''}）",
+            f"- 收錄日期 Added: {m.get('added', '')}",
         ]
+        if src:
+            lines.append(f"- 參考來源 Source: [{src.get('name', '')}]({src.get('url', '')})")
         if example_link:
             lines.append(f"- 完整範例 Example: [{example_link}]({example_link})")
-        lines += ["", "**AI 提示詞（網站複製格式）:**", "", "```text", it["prompt_full"], "```", ""]
+        lines += ["", "**AI 提示詞（網站複製格式）:**", "", "```text", m["prompt_full"], "```", ""]
         return "\n".join(lines)
 
-    md = [f"# Motion Library 動態收藏 — All {len(items)} Prompts", "",
-          f"Source: {BASE}/ · Extracted with `tools/extract.py`. "
-          "Prompts are shown exactly as the site's 「複製 AI 提示詞」 button copies them "
-          "(raw prompt + the site's palette line). Animated examples: see `examples/` "
-          "and the runnable copy in `site/`.", ""]
-    for key, label, _ in comps:
-        group = [it for it in items if it["comp"] == key]
-        md += [f"## {label} ({key}) — {len(group)}", ""]
-        for it in group:
-            md.append(entry_md(it, level=3, example_link=it["example"]["file"]))
-    (ROOT / "prompts.md").write_text("\n".join(md), encoding="utf-8")
+    if lang == "en":
+        md = [f"# Motion Library — All {len(rows)} Prompts (English)", "",
+              f"Source: {BASE}/en/ · Extracted with `tools/extract.py`. English "
+              "text is the site's own official translation (`data.en.js`). "
+              "Prompts are shown exactly as the site's \"Copy AI prompt\" button "
+              "copies them (raw prompt + the site's palette line). Animated "
+              "examples: see `examples_en/` and the runnable copy in `site/en/`.", ""]
+    else:
+        md = [f"# Motion Library 動態收藏 — All {len(rows)} Prompts", "",
+              f"Source: {BASE}/ · Extracted with `tools/extract.py`. "
+              "Prompts are shown exactly as the site's 「複製 AI 提示詞」 button copies them "
+              "(raw prompt + the site's palette line). Animated examples: see `examples/` "
+              "and the runnable copy in `site/`.", ""]
+    for key, _label, _c in comps:
+        group = [m for m in rows if m["comp"] == key]
+        md += [f"## {comp_label[key]} ({key}) — {len(group)}", ""]
+        for m in group:
+            md.append(entry_md(m, level=3, example_link=m["example"]["file"]))
+    (ROOT / f"prompts{sfx}.md").write_text("\n".join(md), encoding="utf-8")
 
-    ex_root = ROOT / "examples"
-    for it in items:
-        path = ROOT / it["example"]["file"]
+    ex_root = ROOT / f"examples{sfx}"
+    for m in rows:
+        path = ROOT / m["example"]["file"]
         path.parent.mkdir(parents=True, exist_ok=True)
-        body = [entry_md(it, level=1), "## 範例實作 Example implementation", "",
-                f"Preview stage: `<div class=\"stage {it.get('bg', '')} fx{it['id']}\">`, "
-                f"preview text 「{it.get('txt', '')}」. Run it live by opening "
-                "`site/index.html` (serve the folder, e.g. `python3 -m http.server`) "
-                f"and searching 「{it['zh']}」.", "",
-                f"### JavaScript — `FX[{it['id']}]` from `site/fx.js`", "",
-                "```js", it["example"]["javascript_fx"] or "// (no FX entry found)", "```", "",
-                "Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, "
-                "`ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.", "",
-                f"### CSS — direct `.fx{it['id']}` rules from `site/fx.css`", ""]
-        if it["example"]["css_fx"]:
-            body += ["```css", it["example"]["css_fx"], "```", ""]
+        if lang == "en":
+            body = [entry_md(m, level=1), "## Example implementation", "",
+                    f"Preview stage: `<div class=\"stage {m.get('bg', '')} fx{m['id']}\">`, "
+                    f"preview text \"{m.get('txt', '')}\". Run it live by opening "
+                    "`site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) "
+                    f"and searching \"{m['en']}\".", "",
+                    f"### JavaScript — `FX[{m['id']}]` from `site/fx.js`", "",
+                    "```js", m["example"]["javascript_fx"] or "// (no FX entry found)", "```", "",
+                    "Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, "
+                    "`ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.", "",
+                    f"### CSS — direct `.fx{m['id']}` rules from `site/fx.css`", ""]
+            tail = f"Source: {BASE}/en/ — item #{m['id']}"
         else:
-            body += ["_No dedicated `.fx" + str(it["id"]) + "` rules — this effect is "
+            body = [entry_md(m, level=1), "## 範例實作 Example implementation", "",
+                    f"Preview stage: `<div class=\"stage {m.get('bg', '')} fx{m['id']}\">`, "
+                    f"preview text 「{m.get('txt', '')}」. Run it live by opening "
+                    "`site/index.html` (serve the folder, e.g. `python3 -m http.server`) "
+                    f"and searching 「{m['zh']}」。", "",
+                    f"### JavaScript — `FX[{m['id']}]` from `site/fx.js`", "",
+                    "```js", m["example"]["javascript_fx"] or "// (no FX entry found)", "```", "",
+                    "Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, "
+                    "`ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.", "",
+                    f"### CSS — direct `.fx{m['id']}` rules from `site/fx.css`", ""]
+            tail = f"Source: {BASE}/ — item #{m['id']}"
+        if m["example"]["css_fx"]:
+            body += ["```css", m["example"]["css_fx"], "```", ""]
+        else:
+            body += ["_No dedicated `.fx" + str(m["id"]) + "` rules — this effect is "
                      "driven by its JavaScript above and/or the shared category CSS "
-                     "(class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, "
-                     "`cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in "
-                     "`site/fx.css`._", ""]
-        body += [f"Source: {BASE}/ — item #{it['id']}", ""]
+                     "in `site/fx.css`._", ""]
+        body += [tail, ""]
         path.write_text("\n".join(body), encoding="utf-8")
 
-    idx = ["# Examples — animated example for every prompt", "",
-           f"{len(items)} effects. Each file holds the full AI prompt, the preview "
-           "settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) "
-           "extracted from the site. The complete runnable demo stays in `../site/`.", ""]
-    for key, label, _ in comps:
-        group = [it for it in items if it["comp"] == key]
-        idx += [f"## {label} ({key}) — {len(group)}", "",
-                "| # | 名稱 | Name | 時機 | 技術 | 範例 |",
-                "|---|------|------|------|------|------|"]
-        for it in group:
-            rel = it["example"]["file"].split("/", 1)[1]
-            idx.append(f"| {it['id']:03d} | {it['zh']} | {it['en']} | "
-                       f"{'、'.join(when_label[x] for x in it['when'])} | {it['tech']} | "
-                       f"[md]({rel}) |")
+    if lang == "en":
+        idx = ["# Examples (English) — animated example for every prompt", "",
+               f"{len(rows)} effects. Each file holds the full AI prompt (the "
+               "site's official English), the preview settings, and the effect's "
+               "own `FX[id]` JavaScript (+ its direct CSS) extracted from the "
+               "site. The complete runnable demo stays in `../site/en/`.", ""]
+        head = "| # | Name | 名稱 | Timing | Tech | Example |"
+    else:
+        idx = ["# Examples — animated example for every prompt", "",
+               f"{len(rows)} effects. Each file holds the full AI prompt, the preview "
+               "settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) "
+               "extracted from the site. The complete runnable demo stays in `../site/`.", ""]
+        head = "| # | 名稱 | Name | 時機 | 技術 | 範例 |"
+    for key, _label, _c in comps:
+        group = [m for m in rows if m["comp"] == key]
+        idx += [f"## {comp_label[key]} ({key}) — {len(group)}", "",
+                head, "|---|------|------|------|------|------|"]
+        for m in group:
+            rel = m["example"]["file"].split("/", 1)[1]
+            if lang == "en":
+                idx.append(f"| {m['id']:03d} | {m['en']} | {m['zh']} | "
+                           f"{', '.join(when_label[x] for x in m['when'])} | {m['tech']} | "
+                           f"[md]({rel}) |")
+            else:
+                idx.append(f"| {m['id']:03d} | {m['zh']} | {m['en']} | "
+                           f"{'、'.join(when_label[x] for x in m['when'])} | {m['tech']} | "
+                           f"[md]({rel}) |")
         idx.append("")
     (ex_root / "README.md").write_text("\n".join(idx), encoding="utf-8")
+    return rows
 
-    missing_ids = [i for i in range(1, max(it["id"] for it in items) + 1)
-                   if i not in {it["id"] for it in items}]
+
+# ---------------------------------------------------------------- main
+
+def main() -> None:
+    local = None
+    if "--local" in sys.argv:
+        local = Path(sys.argv[sys.argv.index("--local") + 1])
+
+    def get(rel: str, url: str) -> bytes:
+        return (local / rel).read_bytes() if local else fetch(url)
+
+    # data.js first — the fx page list depends on its ids
+    data_js = get("data.js", "data.js").decode("utf-8")
+    comps, whens, uses, items = parse_data(data_js)
+    ids = [it["id"] for it in items]
+
+    tasks = dict(CORE_FILES)
+    for i in ids:
+        tasks[f"fx/{i}/index.html"] = f"fx/{i}/"
+        tasks[f"en/fx/{i}/index.html"] = f"en/fx/{i}/"
+    tasks["data.js"] = "data.js"
+    if local:
+        blobs = {rel: (local / rel).read_bytes() for rel in tasks}
+    else:
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            fetched = list(ex.map(lambda kv: fetch(kv[1]), tasks.items()))
+        blobs = dict(zip(tasks.keys(), fetched))
+    print(f"fetched {len(blobs)} files")
+
+    site_dir = ROOT / "site"
+    readme_stash = None
+    if (site_dir / "README.md").exists():
+        readme_stash = (site_dir / "README.md").read_bytes()
+    for d in (site_dir, ROOT / "examples", ROOT / "examples_en"):
+        shutil.rmtree(d, ignore_errors=True)
+    if readme_stash is not None:
+        site_dir.mkdir(parents=True, exist_ok=True)
+        (site_dir / "README.md").write_bytes(readme_stash)
+    for rel, blob in blobs.items():
+        dest = site_dir / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(blob)
+    patch_site(site_dir)
+
+    fx = parse_fx(blobs["fx.js"].decode("utf-8"))
+    css = parse_css(blobs["fx.css"].decode("utf-8"))
+    en_pack = parse_en(blobs["data.en.js"].decode("utf-8"))
+
+    write_catalogs(items, comps, whens, uses, fx, css, "zh")
+    write_catalogs(items, comps, whens, uses, fx, css, "en", en_pack)
+
+    missing_ids = [i for i in range(1, max(ids) + 1) if i not in set(ids)]
+    no_fx = [i for i in ids if i not in fx]
     print(f"items={len(items)} fx={len(fx)} css_direct={len(css)}")
     print(f"missing ids on source: {missing_ids}")
+    print(f"items without an FX preview: {no_fx}")
     print("by comp:", dict(Counter(it["comp"] for it in items)))
     print("by tech:", dict(Counter(it["tech"] for it in items)))
 

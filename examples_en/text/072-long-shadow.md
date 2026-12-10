@@ -1,26 +1,26 @@
 # 072 · Long Shadow — 長陰影
 
-A long, long shadow turns a full circle
+A long shadow turns a full circle
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: Textured Fill
-- Tag: Flat Style
-- Example text: "Light and Shadow" (stage background: dark)
+- Uses: Logo & brand
+- Style / keywords: 質感填色
+- Tag: Flat design
+- Example text: "SHADOW" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Long Shadow (長陰影)" motion effect: A very long flat shadow trails behind the text, the shadow's direction continuously rotating a full circle around the text. About 7 seconds per revolution, in a flat design style.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Long Shadow" motion effect: The text trails a very long flat shadow whose direction keeps rotating a full circle around the text. About 7 s per rotation, flat design style.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx72">`, preview text "Light and Shadow". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Long Shadow".
+Preview stage: `<div class="stage dark fx72">`, preview text "SHADOW". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Long Shadow".
 
 ### JavaScript — `FX[72]` from `site/fx.js`
 
@@ -36,4 +36,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx72 .t{color:#fff}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #72
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #72

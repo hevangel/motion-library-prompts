@@ -1,31 +1,31 @@
 # 067 · Headline Swap — 標題切換
 
-News headlines swap one for another
+News headlines replace one another
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data, Transitions
-- Style / keywords: Text Switching
-- Tag: Breaking News·Commentary
-- Example text: "Fully Free Live Tonight 3 Days Only" (stage background: acc)
+- Uses: Numbers & data, Transition
+- Style / keywords: 文字切換
+- Tag: Breaking · Explainer
+- Example text: "FREE TONIGHT 3-DAYS" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Headline Swap (標題切換)" motion effect: A 'Breaking News' label stays fixed on the left, while news headlines in the frame on the right slide in from below as the old headline slides out upward, one replacing another. A new headline about every 1.6 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Headline Swap" motion effect: A fixed “Breaking” label sits on the left; in the box on the right, headlines slide in from below while the old one slides out the top, one after another. About 1.6 s per headline.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx67">`, preview text "Fully Free Live Tonight 3 Days Only". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Headline Swap".
+Preview stage: `<div class="stage acc fx67">`, preview text "FREE TONIGHT 3-DAYS". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Headline Swap".
 
 ### JavaScript — `FX[67]` from `site/fx.js`
 
 ```js
-67(s,x,card){const w=el('div','w');w.innerHTML='<div class="lab">快訊</div>';const box=el('div','box');w.append(box);s.append(w);const ws=words(x);let i=0;const show=()=>{box.querySelector('.hl:not(.out)')?.classList.add('out');const h=el('div','hl');h.textContent=ws[i++%ws.length];box.append(h);setTimeout(()=>{box.querySelectorAll('.out').forEach(o=>o.remove())},500)};show();card._timers.push(setInterval(show,1600))}
+67(s,x,card){const w=el('div','w');w.innerHTML=TL('<div class="lab">快訊</div>','<div class="lab">NEWS</div>');const box=el('div','box');w.append(box);s.append(w);const ws=words(x);let i=0;const show=()=>{box.querySelector('.hl:not(.out)')?.classList.add('out');const h=el('div','hl');h.textContent=ws[i++%ws.length];box.append(h);setTimeout(()=>{box.querySelectorAll('.out').forEach(o=>o.remove())},500)};show();card._timers.push(setInterval(show,1600))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
@@ -42,4 +42,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes hlo{to{transform:translateY(-100%)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #67
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #67

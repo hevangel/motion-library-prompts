@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx123">`, preview text 「SCROLL · EXPLORE」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「旋轉文字環游標」.
+Preview stage: `<div class="stage dark fx123">`, preview text 「SCROLL · EXPLORE」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「旋轉文字環游標」。
 
 ### JavaScript — `FX[123]` from `site/fx.js`
 
 ```js
-123(s,x,card){const l=el('div','abs gl tcur');l.append(T('探索作品',12));const id='tc'+Math.random().toString(36).slice(2);const u=x+' • ';const c=el('div','tcr');
+123(s,x,card){const l=el('div','abs gl tcur');l.append(T(TL('探索作品','Explore work'),12));const id='tc'+Math.random().toString(36).slice(2);const u=x+' • ';const c=el('div','tcr');
   c.innerHTML=`<svg viewBox="0 0 100 100"><defs><path id="${id}" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text font-size="10" font-weight="800"><textPath href="#${id}" textLength="236" lengthAdjust="spacing"></textPath></text></svg><i></i>`;
   c.querySelector('textPath').textContent=rep(u,Math.max(1,Math.round(24/chars(u).length)));l.append(c);s.append(l);vpointer(l,card,(px,py)=>c.style.transform=`translate(${px}px,${py}px)`)}
 ```
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx123` rules from `site/fx.css`
 
-_No dedicated `.fx123` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx123` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #123

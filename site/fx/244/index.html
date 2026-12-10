@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>滑桿數值氣泡（Range Slider Bubble）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回。CSS 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/244/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/244/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/244/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/244/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="滑桿數值氣泡（Range Slider Bubble）｜網頁動態效果">
+<meta property="og:description" content="拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回。CSS 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/244/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/244/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="滑桿數值氣泡（Range Slider Bubble）｜網頁動態效果">
+<meta name="twitter:description" content="拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回。CSS 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/244/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"滑桿數值氣泡 Range Slider Bubble","description":"拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回","url":"https://motion.kittenjam.com/fx/244/","image":"https://motion.kittenjam.com/fx/244/og.jpg","inLanguage":"zh-Hant","keywords":"滑桿數值氣泡, Range Slider Bubble, CSS, 表單・控制項, 拖曳手勢, 介面互動, 數字資訊","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#8fa5cc">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">表單・控制項</span><span>/</span><span>244</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/244/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">244</span><h1>滑桿數值氣泡<small>Range Slider Bubble</small></h1></div>
+  <p class="desc">拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回</p>
+  <div class="tags"><span class="w">表單・控制項</span><span class="w">拖曳手勢</span><span>介面互動</span><span>數字資訊</span><span>CSS</span><span>input range</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx244" role="img" aria-label="滑桿數值氣泡 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>範圍滑桿：已拖過的軌道部分填滿；按住或拖曳把手時，把手微微放大，正上方彈出一個帶小三角的數值氣泡，氣泡跟著把手水平移動並即時顯示數字；放開時氣泡縮小淡出。（CSS：自訂 input[type=range] 的軌道與 ::-webkit-slider-thumb；軌道填滿用背景 linear-gradient 搭配 CSS 變數百分比；氣泡為絕對定位的 output，left = 把手寬度 / 2 + (軌道寬 − 把手寬) × 百分比，以 scale 與 opacity 做彈出）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多表單・控制項效果</h2>
+    <div class="rel"><a href="../../fx/243/"><div class="stage dark fx243" data-fx="243" aria-hidden="true"></div><b><em>243</em>密碼強度條</b></a><a href="../../fx/245/"><div class="stage dark fx245" data-fx="245" aria-hidden="true"></div><b><em>245</em>驗證碼輸入</b></a><a href="../../fx/242/"><div class="stage dark fx242" data-fx="242" aria-hidden="true"></div><b><em>242</em>分段控制器</b></a><a href="../../fx/246/"><div class="stage dark fx246" data-fx="246" aria-hidden="true"></div><b><em>246</em>展開搜尋框</b></a><a href="../../fx/241/"><div class="stage dark fx241" data-fx="241" aria-hidden="true"></div><b><em>241</em>勾選框打勾</b></a><a href="../../fx/247/"><div class="stage dark fx247" data-fx="247" aria-hidden="true"></div><b><em>247</em>下拉選單展開</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#244">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":244,"tech":"CSS","tag":"input range","txt":"音量","fixed":false,"zh":"滑桿數值氣泡","en":"Range Slider Bubble","desc":"拖曳滑桿時上方彈出數值氣泡，跟著把手移動，放開時縮回","prompt":"範圍滑桿：已拖過的軌道部分填滿；按住或拖曳把手時，把手微微放大，正上方彈出一個帶小三角的數值氣泡，氣泡跟著把手水平移動並即時顯示數字；放開時氣泡縮小淡出。（CSS：自訂 input[type=range] 的軌道與 ::-webkit-slider-thumb；軌道填滿用背景 linear-gradient 搭配 CSS 變數百分比；氣泡為絕對定位的 output，left = 把手寬度 / 2 + (軌道寬 − 把手寬) × 百分比，以 scale 與 opacity 做彈出）","rel":[{"id":243,"tech":"CSS","tag":"JS + CSS","txt":"","fixed":true},{"id":245,"tech":"CSS","tag":"JS + CSS","txt":"","fixed":true},{"id":242,"tech":"CSS","tag":"CSS transition","txt":"日 週 月 年","fixed":false},{"id":246,"tech":"CSS","tag":"CSS transition","txt":"搜尋作品…","fixed":false},{"id":241,"tech":"CSS","tag":"stroke-dashoffset","txt":"買咖啡豆 回覆信件 整理桌面","fixed":false},{"id":247,"tech":"CSS","tag":"transition-delay","txt":"台北 台中 高雄 花蓮 台南","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

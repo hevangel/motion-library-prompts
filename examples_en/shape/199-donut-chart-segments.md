@@ -1,31 +1,31 @@
 # 199 · Donut Chart Segments — 圓餅圖分段
 
-A donut chart is drawn segment by segment, and the legend slides in in sequence
+A donut chart draws segment by segment as the legend slides in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: pie chart donut chart donut proportion chart data Donut Pie Chart Segments Data SVG graphic
+- Uses: Numbers & data
+- Style / keywords: 圓餅圖 環圈圖 甜甜圈圖 比例 圖表 數據 Donut Pie Chart Segments Data SVG 圖形
 - Tag: DrawSVG
-- Example text: "Traffic Sources" (stage background: dark)
+- Example text: "TRAFFIC SOURCES" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Donut Chart Segments (圓餅圖分段)" motion effect: Donut chart entrance: starting from the very top, the arc segment of the first category is drawn clockwise, then the next segment continues drawing from the previous segment's endpoint, completing the whole circle in sequence, with small gaps kept between segments and each segment in a different category color; the center shows the total and title, and the legend on the right slides in from the right in sequence. (GSAP: each segment is a full circle, drawn to the specified section with DrawSVGPlugin's drawSVG "start% start%" to "start% end%"; the SVG is rotate(-90deg) so the starting point is at the top)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Donut Chart Segments" motion effect: A donut chart entrance: starting from the top, the first category's arc draws clockwise, then the next segment continues from where the previous one ended, completing the circle in turn with small gaps between segments, each in its own category color; the total and title sit in the center, and the legend slides in from the right item by item. (GSAP: each segment is a full circle, drawn over its range with DrawSVGPlugin's drawSVG "start% start%" → "start% end%"; the SVG is rotated -90deg so it starts at the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx199">`, preview text "Traffic Sources". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Donut Chart Segments".
+Preview stage: `<div class="stage dark fx199">`, preview text "TRAFFIC SOURCES". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Donut Chart Segments".
 
 ### JavaScript — `FX[199]` from `site/fx.js`
 
 ```js
-199(s,x){const V=[42,28,18,12],Lb=['搜尋','社群','直接','其他'],C=['#ff7a2f','#7c5cff','#00c8ff','#ffd23f'];let acc=0;const seg=V.map((v,i)=>{const a=acc;acc+=v;return [a,acc,C[i]]});
+199(s,x){const V=[42,28,18,12],Lb=[TL('搜尋','Search'),TL('社群','Social'),TL('直接','Direct'),TL('其他','Other')],C=['#ff7a2f','#7c5cff','#00c8ff','#ffd23f'];let acc=0;const seg=V.map((v,i)=>{const a=acc;acc+=v;return [a,acc,C[i]]});
   const w=el('div','dnw');w.innerHTML=`<div class="dn"><svg viewBox="0 0 100 100">${seg.map(([a,b,c])=>`<circle cx="50" cy="50" r="38" stroke="${c}"/>`).join('')}</svg><div class="dnc"><b>100%</b><span></span></div></div><ul>${V.map((v,i)=>`<li><i style="background:${C[i]}"></i>${Lb[i]}<em>${v}%</em></li>`).join('')}</ul>`;w.querySelector('.dnc span').textContent=x;s.append(w);
   const cs=w.querySelectorAll('circle'),tl=gsap.timeline({repeat:-1,repeatDelay:.4}).set(w,{opacity:1},0);seg.forEach(([a,b],i)=>tl.fromTo(cs[i],{drawSVG:`${a}% ${a}%`},{drawSVG:`${a+.6}% ${b-.6}%`,duration:.5+(b-a)/100,ease:'power2.inOut'},i?'-=.15':0));
   tl.fromTo(w.querySelectorAll('li'),{x:10,opacity:0},{x:0,opacity:1,stagger:.1,duration:.4},.4).to(w,{opacity:0,duration:.5},'+=1.8')}
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx199` rules from `site/fx.css`
 
-_No dedicated `.fx199` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx199` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #199
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #199

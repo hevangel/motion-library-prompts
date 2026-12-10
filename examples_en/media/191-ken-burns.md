@@ -1,26 +1,26 @@
 # 191 · Ken Burns — 緩慢推鏡
 
-An image continuously zooms in slowly and pans slightly, like a documentary push-in
+The image slowly zooms and pans, like a documentary push-in
 
-- Component: Images · Media (`media`)
-- Timing: Loop · Idle
+- Component: Image & media (`media`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: push-in slow zoom pan photo documentary Ken Burns Slow Zoom Pan Photo Canva style Canva Photo Zoom photo zoom presentation social post animation
+- Uses: Headline & hero, Background decor
+- Style / keywords: 推鏡 慢速 放大 平移 相片 紀錄片 Ken Burns Slow Zoom Pan Photo Canva 風格 Canva Photo Zoom 相片放大 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Coastline" (stage background: dark)
+- Example text: "COASTLINE" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ken Burns (緩慢推鏡)" motion effect: A photo zooms in very slowly inside a fixed frame (over about 9 seconds, to 1.22x) while panning slightly to one side at the same time, then slowly retreats back, cycling back and forth, like a documentary push-in on a still photo, giving a static image a sense of life; the title on the image stays still. (CSS: outer frame overflow:hidden, inner image keyframes scale(1) to scale(1.22) translate(-4%, 2%), ease-in-out, alternate infinite, transform-origin set near the subject)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ken Burns" motion effect: Inside a fixed frame, a photo zooms in very slowly (to 1.22× over about 9 s) while panning slightly to one side, then slowly eases back, looping back and forth like a documentary push-in on a still photo, bringing a static image to life; the title over the image stays still. (CSS: frame overflow:hidden, inner image keyframes scale(1)→scale(1.22) translate(-4%, 2%), ease-in-out, alternate infinite, transform-origin near the subject)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx191">`, preview text "Coastline". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Ken Burns".
+Preview stage: `<div class="stage dark fx191">`, preview text "COASTLINE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Ken Burns".
 
 ### JavaScript — `FX[191]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx191` rules from `site/fx.css`
 
-_No dedicated `.fx191` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx191` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #191
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #191

@@ -1,26 +1,26 @@
 # 148 · Floating Label Input — 輸入框浮動標籤
 
-When you tap into an input, the hint text shrinks and floats up, and the underline expands from the center
+On focus the label shrinks and floats up while the underline expands from the middle
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click, Entrance
+- Component: Form & control (`control`)
+- Timing: Hover & click, Enter
 - Tech: CSS
-- Uses: App Interface, UI Interaction
-- Style / keywords: Input Form Label Floating Focus Floating Label Input Focus Form Material App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 輸入框 表單 標籤 浮動 聚焦 Floating Label Input Focus Form Material App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Floating label
-- Example text: "Email" (stage background: dark)
+- Example text: "EMAIL" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Floating Label Input (輸入框浮動標籤)" motion effect: A form input normally shows only a hint label like a placeholder; when you tap in (focus), the label shrinks and floats up above the input, while the underline expands from the center out to both sides in the accent color and the cursor starts blinking; after entering content and leaving, the label stays in the small-text state above, returning to its original position only when the field is cleared. About 0.3–0.4 seconds, decelerating. (CSS: the label is absolutely positioned, using :focus-within or :not(:placeholder-shown) to change top and font-size; the underline uses transform:scaleX(0→1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Floating Label Input" motion effect: A form input that normally shows only a placeholder-like label; on focus the label shrinks and floats above the input while the underline expands from the center outward in the accent color and the caret starts blinking. After typing and leaving, the label stays small at the top, returning only when the field is cleared. About 0.3–0.4 s, ease-out. (CSS: absolutely positioned label, change top and font-size with :focus-within or :not(:placeholder-shown); the underline uses transform:scaleX(0→1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx148">`, preview text "Email". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Floating Label Input".
+Preview stage: `<div class="stage dark fx148">`, preview text "EMAIL". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Floating Label Input".
 
 ### JavaScript — `FX[148]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx148` rules from `site/fx.css`
 
-_No dedicated `.fx148` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx148` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #148
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #148

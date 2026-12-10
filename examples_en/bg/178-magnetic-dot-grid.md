@@ -1,26 +1,26 @@
 # 178 · Magnetic Dot Grid — 磁力點陣
 
-A full screen of small dots; as the cursor passes, they are pushed away and grow larger
+A full grid of dots is pushed away and grows as the cursor passes
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, UI Interaction
-- Style / keywords: dot grid dots grid magnetic repel interactive background Dot Grid Repel Magnetic Interactive Background Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, UI interaction
+- Style / keywords: 點陣 圓點 網格 磁力 排斥 互動背景 Dot Grid Repel Magnetic Interactive Background Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas spring
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnetic Dot Grid (磁力點陣)" motion effect: The background is a neat arrangement of fine dots. When the cursor moves, nearby dots are pushed outward and become larger and switch to an accent color — the closer they are, the farther they are pushed — and after it leaves they return to their original positions with a spring-like motion, forming a dent that flows with the cursor. A low-key background with a strong sense of interaction. (Canvas 2D: each dot records its original position, target position = original position + direction away from the cursor × influence coefficient, use velocity + damping for spring rebound; size and opacity are interpolated according to distance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnetic Dot Grid" motion effect: The background is a neat grid of tiny dots; as the cursor moves, nearby dots are pushed outward, grow and switch to the accent color, the closer the farther, then spring back into place after it leaves, forming a dent that follows the cursor. Subtle but very interactive. (Canvas 2D: each dot stores its original position; target = original + direction away from cursor × influence factor, with velocity + damping for a spring return; size and opacity interpolated by distance)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx178">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Magnetic Dot Grid".
+Preview stage: `<div class="stage dark fx178">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Magnetic Dot Grid".
 
 ### JavaScript — `FX[178]` from `site/fx.js`
 
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx178` rules from `site/fx.css`
 
-_No dedicated `.fx178` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx178` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #178
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #178

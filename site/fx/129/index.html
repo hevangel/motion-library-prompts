@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>步驟依序連接（Connected Steps）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="步驟卡之間的連接線畫過去後，下一步才出現。GSAP 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/129/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/129/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/129/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/129/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="步驟依序連接（Connected Steps）｜網頁動態效果">
+<meta property="og:description" content="步驟卡之間的連接線畫過去後，下一步才出現。GSAP 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/129/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/129/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="步驟依序連接（Connected Steps）｜網頁動態效果">
+<meta name="twitter:description" content="步驟卡之間的連接線畫過去後，下一步才出現。GSAP 製作，適合介面互動、數字資訊；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/129/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"步驟依序連接 Connected Steps","description":"步驟卡之間的連接線畫過去後，下一步才出現","url":"https://motion.kittenjam.com/fx/129/","image":"https://motion.kittenjam.com/fx/129/og.jpg","inLanguage":"zh-Hant","keywords":"步驟依序連接, Connected Steps, GSAP, 卡片・群組, 進場, 介面互動, 數字資訊","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#9db57f">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">卡片・群組</span><span>/</span><span>129</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/129/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">129</span><h1>步驟依序連接<small>Connected Steps</small></h1></div>
+  <p class="desc">步驟卡之間的連接線畫過去後，下一步才出現</p>
+  <div class="tags"><span class="w">卡片・群組</span><span class="w">進場</span><span>介面互動</span><span>數字資訊</span><span>GSAP</span><span>Steps</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx129" role="img" aria-label="步驟依序連接 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>三張橫向排列的步驟卡（編號 01、02、03＋標題＋一條說明文字列），進場時第一張先從下方約 14px 淡入，接著一條細連接線由左往右畫到第二張，第二張才淡入，再畫線到第三張，第三張淡入；節奏平穩，讓使用者清楚理解「先做什麼、再做什麼」。（GSAP：timeline 依序串接，卡片 fromTo y:14 / opacity:0，連接線 scaleX 0→1、transform-origin 左側，ease power1.inOut / power2.out）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多卡片・群組效果</h2>
+    <div class="rel"><a href="../../fx/132/"><div class="stage dark fx132" data-fx="132" aria-hidden="true"></div><b><em>132</em>左右交錯淡入</b></a><a href="../../fx/118/"><div class="stage dark fx118" data-fx="118" aria-hidden="true"></div><b><em>118</em>通知堆疊</b></a><a href="../../fx/114/"><div class="stage dark fx114" data-fx="114" aria-hidden="true"></div><b><em>114</em>骨架載入</b></a><a href="../../fx/113/"><div class="stage dark fx113" data-fx="113" aria-hidden="true"></div><b><em>113</em>光暈邊框卡片</b></a><a href="../../fx/145/"><div class="stage dark fx145" data-fx="145" aria-hidden="true"></div><b><em>145</em>滑動刪除</b></a><a href="../../fx/112/"><div class="stage dark fx112" data-fx="112" aria-hidden="true"></div><b><em>112</em>卡片浮起</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#129">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":129,"tech":"GSAP","tag":"Steps","txt":"選擇方案 填寫資料 完成付款","fixed":false,"zh":"步驟依序連接","en":"Connected Steps","desc":"步驟卡之間的連接線畫過去後，下一步才出現","prompt":"三張橫向排列的步驟卡（編號 01、02、03＋標題＋一條說明文字列），進場時第一張先從下方約 14px 淡入，接著一條細連接線由左往右畫到第二張，第二張才淡入，再畫線到第三張，第三張淡入；節奏平穩，讓使用者清楚理解「先做什麼、再做什麼」。（GSAP：timeline 依序串接，卡片 fromTo y:14 / opacity:0，連接線 scaleX 0→1、transform-origin 左側，ease power1.inOut / power2.out）","rel":[{"id":132,"tech":"GSAP","tag":"Zigzag","txt":"關於 作品 服務 聯絡","fixed":false},{"id":118,"tech":"CSS","tag":"Toast","txt":"已儲存變更","fixed":false},{"id":114,"tech":"CSS","tag":"Skeleton","txt":"一起來設計動態吧","fixed":false},{"id":113,"tech":"CSS","tag":"radial-gradient","txt":"設計 開發 行銷","fixed":false},{"id":145,"tech":"GSAP","tag":"Draggable","txt":"會議提醒 帳單通知 新訊息","fixed":false},{"id":112,"tech":"CSS","tag":"CSS hover","txt":"品牌 網站 插畫","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

@@ -1,26 +1,26 @@
 # 121 · Cursor Trail — 游標拖尾軌跡
 
-A line trails behind the cursor, growing thinner and fainter
+A line trails behind the cursor, thinning and fading
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: Canvas
-- Uses: UI Interaction, Background Decoration
-- Style / keywords: Cursor Trail Trajectory Line Afterimage Cursor Trail Line Comet Canvas
+- Uses: UI interaction, Background decor
+- Style / keywords: 游標 拖尾 軌跡 線條 殘影 Cursor Trail Line Comet Canvas
 - Tag: Canvas trail
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Cursor Trail (游標拖尾軌跡)" motion effect: When the cursor moves, a smooth line trails behind it — thicker and clearer the closer it is to the cursor, thinner and more transparent toward the tail, like a comet's tail; when the cursor stops, the tail gradually retracts to the cursor's position; the cursor itself is a small dot. (Canvas 2D: each frame, push the cursor coordinates into an array and keep only the most recent ~28 points, draw line segments in sequence, with line width and opacity increasing with the index; set the canvas size according to devicePixelRatio; the container uses cursor:none)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Cursor Trail" motion effect: As the cursor moves, a smooth line trails behind it, thicker and clearer near the cursor and thinner and more transparent toward the tail, like a comet's tail; when the cursor stops, the tail gradually retracts into it. The cursor itself is a small dot. (Canvas 2D: each frame push the cursor position into an array keeping only the last ~28 points, draw the segments in order with line width and opacity increasing by index; size the canvas for devicePixelRatio; cursor:none on the container)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx121">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Cursor Trail".
+Preview stage: `<div class="stage dark fx121">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Cursor Trail".
 
 ### JavaScript — `FX[121]` from `site/fx.js`
 
@@ -38,6 +38,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx121` rules from `site/fx.css`
 
-_No dedicated `.fx121` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx121` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #121
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #121

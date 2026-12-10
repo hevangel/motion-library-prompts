@@ -1,26 +1,26 @@
 # 069 · Outline Text — 空心字
 
-Hollow text fills up line by line
+Outlined text fills in line by line
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Texture·MV
-- Example text: "Storm and Fury" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Texture · MV
+- Example text: "STORM" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Outline Text (空心字)" motion effect: The frame is covered with multiple lines of repeated outlined hollow text, each line slowly shifting horizontally in a different direction, and filling with color line by line from top to bottom before returning to hollow. About 3.2 seconds per cycle, with a textured MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Outline Text" motion effect: The screen is covered in rows of repeated outlined text, each row drifting slowly in a different direction; from top to bottom, rows fill in with color one at a time and then go back to outlines. About 3.2 s per loop, a textured music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx69">`, preview text "Storm and Fury". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Outline Text".
+Preview stage: `<div class="stage dark fx69">`, preview text "STORM". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Outline Text".
 
 ### JavaScript — `FX[69]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes ofill{0%,8%{color:transparent}18%,60%{color:var(--a)}72%,100%{color:transparent}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #69
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #69

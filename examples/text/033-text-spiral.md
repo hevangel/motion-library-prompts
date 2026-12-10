@@ -8,7 +8,7 @@
 - 情境 Uses: 背景裝飾、轉場切換
 - 風格／關鍵字 Style: 3D 空間旋轉
 - 標籤 Tag: 奇幻・吸入
-- 範例文字 Example text: 「うずまき」（預覽底色：dark）
+- 範例文字 Example text: 「漩渦」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx33">`, preview text 「うずまき」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字漩渦」.
+Preview stage: `<div class="stage dark fx33">`, preview text 「漩渦」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字漩渦」。
 
 ### JavaScript — `FX[33]` from `site/fx.js`
 

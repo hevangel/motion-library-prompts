@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx49">`, preview text 「寂靜」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「直書逆走」.
+Preview stage: `<div class="stage acc fx49">`, preview text 「寂靜」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「直書逆走」。
 
 ### JavaScript — `FX[49]` from `site/fx.js`
 
 ```js
-49(s,x){const c=el('div','cols');for(let i=0;i<6;i++){const e=el('div','col'+(i%2?' rev':''));const w=i%2?'疾走':x;e.innerHTML=chars(rep(w+'　',8)).join('<br>');e.style.fontSize=(i%2?5:9)+'cqw';e.style.setProperty('--dur',(i%2?6:11)+'s');c.append(e)}s.append(c)}
+49(s,x){const c=el('div','cols');for(let i=0;i<6;i++){const e=el('div','col'+(i%2?' rev':''));const w=i%2?TL('疾走','DASH'):x;e.innerHTML=chars(rep(w+'　',8)).join('<br>');e.style.fontSize=(i%2?5:9)+'cqw';e.style.setProperty('--dur',(i%2?6:11)+'s');c.append(e)}s.append(c)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
@@ -34,7 +34,7 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ```css
 .fx49 .cols{position:absolute;inset:0;display:flex;justify-content:space-around;overflow:hidden}
-.fx49 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif JP",serif;font-weight:900;color:#111;line-height:1;white-space:nowrap;animation:mqv var(--dur) linear infinite}
+.fx49 .col{align-self:flex-start;text-align:center;font-family:"Noto Serif TC",serif;font-weight:900;color:#111;line-height:1;white-space:nowrap;animation:mqv var(--dur) linear infinite}
 .fx49 .col.rev{animation-direction:reverse}
 @keyframes mqv{to{transform:translateY(-50%)}}
 ```

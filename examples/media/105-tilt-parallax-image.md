@@ -20,7 +20,7 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx105">`, preview text 「山嵐 夕照」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「3D 傾斜視差圖片」.
+Preview stage: `<div class="stage dark fx105">`, preview text 「山嵐 夕照」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「3D 傾斜視差圖片」。
 
 ### JavaScript — `FX[105]` from `site/fx.js`
 
@@ -39,6 +39,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx105` rules from `site/fx.css`
 
-_No dedicated `.fx105` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx105` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #105

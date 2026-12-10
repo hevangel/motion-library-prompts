@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage acc fx63">`, preview text 「夜未眠」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「翻卡」.
+Preview stage: `<div class="stage acc fx63">`, preview text 「夜未眠」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「翻卡」。
 
 ### JavaScript — `FX[63]` from `site/fx.js`
 
 ```js
-63(s,x){const w=el('div','w');const a=chars(x).slice(0,4);const b=x==='夜未眠'?[...'月光下']:[...a].reverse();a.forEach((c,i)=>{const d=el('div','cd');d.style.setProperty('--i',i);d.innerHTML=`<b>${c}</b><b>${b[i]}</b>`;w.append(d)});s.append(w)}
+63(s,x){const w=el('div','w');const a=chars(x).slice(0,4);const b=x===TL('夜未眠','AWAKE')?[...TL('月光下','MOON')]:[...a].reverse();a.forEach((c,i)=>{const d=el('div','cd');d.style.setProperty('--i',i);d.innerHTML=`<b>${c}</b><b>${b[i]}</b>`;w.append(d)});s.append(w)}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

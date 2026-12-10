@@ -1,26 +1,26 @@
 # 056 · Text Corridor — 文字走廊
 
-Floor and walls are all text, moving forward all the way
+Floor and walls covered in text, moving forward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Immersive·MV
-- Example text: "Forward" (stage background: acc)
+- Uses: Background decor, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Immersive · MV
+- Example text: "FORWARD" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Corridor (文字走廊)" motion effect: A corridor in 3D perspective, its floor, ceiling, and left and right walls all covered in repeated text, the text continuously flowing toward the viewer, with a dark gradient at the vanishing point in the center. About 6 seconds per cycle, an immersive forward-moving feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Corridor" motion effect: A corridor in 3D perspective with the floor, ceiling and both walls covered in repeated text that keeps flowing toward the viewer, with a dark gradient at the vanishing point. About 6 s per loop, an immersive sense of moving forward.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx56">`, preview text "Forward". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Text Corridor".
+Preview stage: `<div class="stage acc fx56">`, preview text "FORWARD". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Text Corridor".
 
 ### JavaScript — `FX[56]` from `site/fx.js`
 
@@ -43,4 +43,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx51 svg,.fx56 svg{width:100%;height:100%}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #56
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #56

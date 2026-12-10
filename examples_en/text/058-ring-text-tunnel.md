@@ -3,24 +3,24 @@
 Rings of text rush toward you
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Transitions, Background Decoration
-- Style / keywords: 3D Spatial Rotation
-- Tag: Opening·Sci-Fi
-- Example text: "TUNNEL•" (stage background: dark)
+- Uses: Transition, Background decor
+- Style / keywords: 3D 空間旋轉
+- Tag: Opening · Sci-fi
+- Example text: "TUNNEL・" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ring Text Tunnel (圓環隧道)" motion effect: Multiple rings made of text scale up one by one from tiny at the center, rushing toward the viewer and fading out, each ring itself also rotating, adjacent rings in opposite directions. About 4.2 seconds per ring.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ring Text Tunnel" motion effect: Rings made of text grow ring by ring from a tiny point at the center and rush toward the viewer before fading out; each ring also rotates, neighbors in opposite directions. About 4.2 s per ring.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx58">`, preview text "TUNNEL•". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Ring Text Tunnel".
+Preview stage: `<div class="stage dark fx58">`, preview text "TUNNEL・". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Ring Text Tunnel".
 
 ### JavaScript — `FX[58]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes tun{0%{transform:scale(.04);opacity:0}25%{opacity:1}100%{transform:scale(9);opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #58
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #58

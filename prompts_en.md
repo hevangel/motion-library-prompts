@@ -1,28 +1,28 @@
-# Motion Library — All 327 Prompts (English)
+# Motion Library — All 347 Prompts (English)
 
-English version of `prompts.md`, translated from the Chinese original. Animated examples: see `examples_en/` and the runnable site in `site/` (use its 中文 / EN toggle).
+Source: https://kittenjam-motion-library.vercel.app/en/ · Extracted with `tools/extract.py`. English text is the site's own official translation (`data.en.js`). Prompts are shown exactly as the site's "Copy AI prompt" button copies them (raw prompt + the site's palette line). Animated examples: see `examples_en/` and the runnable copy in `site/en/`.
 
-## Text (text) — 105
+## Text (text) — 106
 
 ### 001 · Lightning Strike — 閃電砸落
 
-Slams down hard with a lightning flash
+Slams down with a flash of lightning
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Impact Entrance
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 衝擊登場
 - Tag: Impact · Opening
-- Example text: "Thunder" (stage background: dark)
+- Example text: "THUNDER" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/001-lightning-strike.md](examples_en/text/001-lightning-strike.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Lightning Strike (閃電砸落)" motion effect: The screen first flashes brightly twice and a lightning bolt appears; the text slams down instantly from 2x size and shrinks back to its original size, trembling slightly on landing, then keeps a soft outer glow. The whole sequence lasts about 2.4 seconds, with a fast, explosive rhythm.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Lightning Strike" motion effect: The screen flashes bright twice and a lightning bolt appears; the text slams down from 2× size to its normal size, shakes slightly on landing, then keeps a soft outer glow. About 2.4 s in total, fast and explosive.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 002 · Laser Cut — 雷射切斷
@@ -32,60 +32,60 @@ A laser slices the text in two
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: Dissipating Exit
-- Tag: SF · Severed
-- Example text: "Sliced" (stage background: acc)
+- Uses: Transition, Headline & hero
+- Style / keywords: 消散退場
+- Tag: Sci-fi · Cut
+- Example text: "SLICE" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/002-laser-cut.md](examples_en/text/002-laser-cut.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Laser Cut (雷射切斷)" motion effect: A glowing laser line cuts rapidly from left to right across the middle of the text; after it passes, the top half of the text shifts up-left and the bottom half shifts down-right, tilting slightly, pauses for a moment, then comes back together. About 2.6 seconds per cycle, with a crisp sci-fi feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Laser Cut" motion effect: A glowing laser line sweeps quickly from left to right across the middle of the text; once it passes, the top half shifts up-left and the bottom half down-right with a slight tilt, holds for a moment, then rejoins. About 2.6 s per loop, crisp and sci-fi.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 003 · Coin Flip — 硬幣翻轉
 
-Text flips and bounces like a coin
+Letters flip and bounce like coins
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Try Your Luck · Game
-- Example text: "Heads or Tails" (stage background: cream)
+- Style / keywords: 逐字律動
+- Tag: Luck · Game
+- Example text: "HEADS" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/003-coin-flip.md](examples_en/text/003-coin-flip.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Coin Flip (硬幣翻轉)" motion effect: Each character flips two full turns around the Y axis like a coin and jumps upward, then bounces once more, small, when it lands, with a sequential delay of about 0.14 seconds between characters. About 2.4 seconds per cycle, light and playful.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Coin Flip" motion effect: Each letter flips twice around the Y axis like a coin while jumping up, then bounces once more after landing, with a delay of about 0.14 s between letters. About 2.4 s per loop, light and playful.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 004 · Explode Out — 爆炸四散
 
-Text explodes and flies in all directions
+Letters blast out in every direction
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions, Emphasis
-- Style / keywords: Dissipating Exit
+- Uses: Transition, Emphasis
+- Style / keywords: 消散退場
 - Tag: Impact · Chorus
-- Example text: "Explode" (stage background: dark)
+- Example text: "BOOM" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/004-explode-out.md](examples_en/text/004-explode-out.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Explode Out (爆炸四散)" motion effect: The text first swells slightly to build up energy, then each character explodes randomly in a different direction, spinning, shrinking and fading out; after a pause, the characters fly back into place to form the text again, alternating between the primary color and an accent color. About 2.8 seconds per cycle, with a strong sense of impact.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Explode Out" motion effect: The text swells slightly to build up energy, then each letter flies off in a random direction, spinning, shrinking and fading out; after a pause they fly back and reassemble. Letters can alternate between the main and accent colors. About 2.8 s per loop, high impact.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 005 · Disintegrate — 粒子消散
@@ -95,186 +95,186 @@ Text dissolves into particles
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
-- Tag: Annihilation · Drama
-- Example text: "Vanish" (stage background: dark)
+- Uses: Transition
+- Style / keywords: 消散退場
+- Tag: Vanish · Drama
+- Example text: "VANISH" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/005-disintegrate.md](examples_en/text/005-disintegrate.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Disintegrate (粒子消散)" motion effect: From left to right, each character blurs in turn, drifts up and to the right, and fades out, while many small square particles appear around it and float away; after disappearing, the text re-emerges. About 3 seconds per cycle, dramatic.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Disintegrate" motion effect: Letter by letter from left to right, the text blurs, drifts up and to the right and fades out, while lots of small square particles float away around it; after it disappears it fades back in. About 3 s per loop, dramatic.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 006 · Heartbeat Zoom — 心跳放大
 
-Zooms with a heartbeat and spreads ripples
+Pulses like a heartbeat with ripples
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Impact Entrance
-- Tag: Moving · Drama
-- Example text: "Throb" (stage background: acc)
+- Style / keywords: 衝擊登場
+- Tag: Emotion · Drama
+- Example text: "PULSE" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/006-heartbeat-zoom.md](examples_en/text/006-heartbeat-zoom.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Heartbeat Zoom (心跳放大)" motion effect: The text zooms in twice in a row like a heartbeat — “thump-thump” — then returns to its original size; with each beat, two circular ripples spread out from the center at the same time and fade away. About 1.3 seconds per beat.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Heartbeat Zoom" motion effect: Like a heartbeat, the text scales up twice in a quick “ba-dum” and returns to size; each beat sends out two circular ripples from the center that fade away. About 1.3 s per beat.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 007 · Text Kaleido — 文字萬花筒
 
-Text rotates in a kaleidoscope
+A spinning kaleidoscope of text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: 3D Spatial Rotation
+- Uses: Background decor, Logo & brand
+- Style / keywords: 3D 空間旋轉
 - Tag: Psychedelic · MV
-- Example text: "Kaleido" (stage background: cream)
+- Example text: "KALEIDO" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/007-text-kaleido.md](examples_en/text/007-text-kaleido.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Kaleido (文字萬花筒)" motion effect: The same word is copied 12 times, arranged radially around a center point in the shape of a flower; the whole group keeps rotating slowly while each copy stretches outward and breathes back in at the same time, forming a kaleidoscope effect, with adjacent copies alternating between light and dark tones. One full rotation takes about 7 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Kaleido" motion effect: The same word is copied 12 times and arranged radially around the center like a flower; the whole thing rotates slowly while each copy breathes in and out, creating a kaleidoscope. Neighboring copies alternate between a darker and a lighter tone. About 7 s per rotation.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 008 · Number Slam — 倒數砸落
 
-Countdown numbers slam down hard
+Countdown numbers slam down
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Numbers & Data, Headline · Hero
-- Style / keywords: Impact Entrance
+- Uses: Numbers & data, Headline & hero
+- Style / keywords: 衝擊登場
 - Tag: Opening · Countdown
-- Example text: "3,2,1,GO!" (stage background: dark, fixed text)
+- Example text: "3,2,1,GO!" (stage background: dark — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/008-number-slam.md](examples_en/text/008-number-slam.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Number Slam (倒數砸落)" motion effect: The countdown “3, 2, 1, GO!” appears in sequence; each number slams down forcefully from 3x size and rebounds to its original size, about 0.75 seconds per number, with GO! highlighted in an accent color. Bold black type, with a strong opening feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Number Slam" motion effect: A “3, 2, 1, GO!” countdown appears in order; each number slams down from 3× size and bounces back to normal, about 0.75 s each, with GO! highlighted in the accent color. Heavy bold type, a strong opening feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 009 · Wave Letters — 波浪文字
 
-Text undulates like a wave
+Letters rise and fall like waves
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Joyful · Summer
-- Example text: "Waves" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 逐字律動
+- Tag: Fun · Summer
+- Example text: "WAVES" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/009-wave-letters.md](examples_en/text/009-wave-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Wave Letters (波浪文字)" motion effect: Each character rises and falls in sequence and sways slightly from side to side, forming a continuously flowing wave, with the characters alternating between two tones. About 1.4 seconds per wave, with a relaxed, joyful summer feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Wave Letters" motion effect: Letters rise and fall in sequence with a slight side-to-side sway, forming a continuous flowing wave; letters can alternate between two tones. About 1.4 s per wave, relaxed and summery.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 010 · Stop Motion — 定格晃動
 
-Shakes frame by frame, like stop-motion animation
+Jerky stop-motion wobble
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
+- Style / keywords: 逐字律動
 - Tag: Handmade · Toy
-- Example text: "Stop Motion" (stage background: acc)
+- Example text: "STOP MOTION" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/010-stop-motion.md](examples_en/text/010-stop-motion.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Stop Motion (定格晃動)" motion effect: Each character trembles and rotates slightly at random in a discontinuous, frame-by-frame jumping manner (like stop-motion animation, with no smooth transitions), with each character offset in rhythm from the others. About a 0.9-second loop, with a handmade toy feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Stop Motion" motion effect: Each letter jitters and rotates slightly at random in discrete frame-by-frame jumps (like stop-motion, no smooth transitions), each on its own rhythm. About a 0.9 s loop, handmade and toy-like.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 012 · Magnifier Lens — 放大鏡
 
-Magnifies text with a magnifying glass
+A magnifying glass enlarges the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
+- Style / keywords: 質感填色
 - Tag: Explainer · Discovery
-- Example text: "Magnified" (stage background: dark)
+- Example text: "LOOK CLOSER" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/012-magnifier-lens.md](examples_en/text/012-magnifier-lens.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnifier Lens (放大鏡)" motion effect: A circular magnifying glass moves back and forth, left and right, across the text; the text inside the lens is enlarged about 1.5x and switches to an accent color, while the text outside the lens is fainter; the magnifying glass has a handle. About 6 seconds per round trip, with an explanatory / discovery feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnifier Lens" motion effect: A round magnifying glass with a handle moves back and forth over the text; inside the lens the text is enlarged about 1.5× and switches to the accent color, while text outside the lens is faded. About 6 s back and forth, an explainer / discovery feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 013 · Scramble Decode — 亂碼解讀
 
-Decodes from gibberish into real text
+Scrambled characters decode into the text
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Hacker · SF
-- Example text: "Decoded" (stage background: dark)
+- Uses: Headline & hero, Numbers & data
+- Style / keywords: 文字切換
+- Tag: Hacker · Sci-fi
+- Example text: "DECODED" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/013-scramble-decode.md](examples_en/text/013-scramble-decode.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scramble Decode (亂碼解讀)" motion effect: The text starts as constantly jumping gibberish (katakana, symbols and numbers), then decodes from left to right, character by character, into the correct text and switches to an accent color, pauses, then starts over. A pixel dot-matrix font, with a hacker sci-fi feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scramble Decode" motion effect: The text starts as constantly changing gibberish (katakana, symbols, numbers), then decodes letter by letter from left to right into the real text in the accent color; it holds, then starts over. Pixel bitmap font, a hacker sci-fi feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 014 · Domino Letters — 骨牌倒下
 
-Text topples like dominoes
+Letters topple like dominoes
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Dissipating Exit
-- Tag: Humor · Chain Reaction
-- Example text: "Dominoes" (stage background: acc)
+- Style / keywords: 消散退場
+- Tag: Humor · Chain
+- Example text: "DOMINO" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/014-domino-letters.md](examples_en/text/014-domino-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Domino Letters (骨牌倒下)" motion effect: Each character pivots on its bottom-right corner and topples to the right in sequence by about 72 degrees, falling in a chain like dominoes, then all stand back up together after a pause. There is a floor line beneath the text. About 3.2 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Domino Letters" motion effect: Pivoting on their bottom-right corner, letters fall to the right one after another by about 72°, toppling like dominoes, then stand back up together after a pause. A floor line sits under the text. About 3.2 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 015 · Gradient Flow — 漸層流動
@@ -282,398 +282,398 @@ Colors: please match the website's existing theme colors and style yourself; do 
 A gradient flows through the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: Textured Fill
-- Tag: Title · Trendy
-- Example text: "Flowing Colors" (stage background: cream)
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 質感填色
+- Tag: Headline · Trendy
+- Example text: "FLOW" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/015-gradient-flow.md](examples_en/text/015-gradient-flow.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gradient Flow (漸層流動)" motion effect: The text is filled with a multi-color gradient that keeps flowing from left to right inside the letters. Large bold type, about 3 seconds per flow cycle, with a fashionable headline feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gradient Flow" motion effect: The text is filled with a multi-color gradient that keeps flowing from left to right inside the letters. Big bold type, about 3 s per cycle, a stylish headline.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 016 · Circle Text — 圓環文字
 
-Rings of text rotate in opposite directions
+Rings of text spin in opposite directions
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand, Background Decoration
-- Style / keywords: 3D Spatial Rotation
+- Uses: Logo & brand, Background decor
+- Style / keywords: 3D 空間旋轉
 - Tag: Logo · Hypnotic
-- Example text: "CIRCLE TEXT ✦ " (stage background: dark, fixed text)
+- Example text: "CIRCLE TEXT ✦ " (stage background: dark — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/016-circle-text.md](examples_en/text/016-circle-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circle Text (圓環文字)" motion effect: Two rings of circularly arranged text: the outer ring rotates slowly clockwise and the inner ring rotates faster counterclockwise, with the inner and outer rings distinguished by different tones. The outer ring takes about 9 seconds per revolution and the inner ring about 6 seconds, with a hypnotic logo feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circle Text" motion effect: Two rings of text: the outer ring turns slowly clockwise and the inner ring faster counterclockwise, each in a different tone. About 9 s per turn for the outer ring and 6 s for the inner, a hypnotic logo feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 017 · Water Reflection — 水面倒影
 
-A reflection swaying on the water's surface
+A reflection rippling on water
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Nightscape · Calm
-- Example text: "Water" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Night · Calm
+- Example text: "WATER" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/017-water-reflection.md](examples_en/text/017-water-reflection.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Water Reflection (水面倒影)" motion effect: Below the text is a thin horizontal line; beneath the line is an upside-down reflection that is semi-transparent and fades out as it goes down, continually tilting and swaying side to side like ripples on water, while the text above also floats slightly. A calm night-scene feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Water Reflection" motion effect: A thin horizontal line sits under the text, with an upside-down reflection below it; the reflection is semi-transparent, fades downward and keeps skewing side to side like ripples, while the text above floats gently. A calm night-scene feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 018 · Letter Bounce — 逐字彈跳
 
-Text bounces letter by letter
+Letters bounce one at a time
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion Canva Style Canva Bounce Bounce
+- Uses: Headline & hero
+- Style / keywords: 逐字律動 Canva 風格 Canva Bounce 彈跳
 - Tag: Cute · MV
-- Example text: "Bouncy Letters" (stage background: acc)
+- Example text: "BOUNCE" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/018-letter-bounce.md](examples_en/text/018-letter-bounce.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Bounce (逐字彈跳)" motion effect: Each character in sequence squashes flat, springs up, lands and squashes and rebounds again, with the squash-and-stretch elasticity of a small ball, only one character jumping at a time. About 2.2 seconds per cycle, with a cute MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Bounce" motion effect: One letter at a time squashes, springs up, lands and squashes again, with ball-like squash and stretch. About 2.2 s per loop, a cute music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 019 · Text Flag — 文字旗幟
 
-Text flutters like a flag
+Text waves like a flag
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Powerful · Cheering
-- Example text: "Fluttering Flag" (stage background: cream)
+- Style / keywords: 逐字律動
+- Tag: Bold · Cheering
+- Example text: "FLAG" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/019-text-flag.md](examples_en/text/019-text-flag.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Flag (文字旗幟)" motion effect: There is a flagpole at the left side of the text; each character flips in 3D and tilts in sequence, forming a wave like a flag fluttering in the wind. About 1.3 seconds per wave, with a powerful cheering feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Flag" motion effect: A flagpole stands to the left of the text; letters turn and skew in 3D one after another, forming the wave of a flag in the wind. About 1.3 s per wave, energetic and rallying.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 020 · Gravity Flip — 重力反轉
 
-Gravity reverses and it bounces upward
+Gravity flips and letters fall upward
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Surprise · SF
-- Example text: "Gravity Flip" (stage background: dark)
+- Uses: Transition
+- Style / keywords: 逐字律動
+- Tag: Surprise · Sci-fi
+- Example text: "GRAVITY" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/020-gravity-flip.md](examples_en/text/020-gravity-flip.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gravity Flip (重力反轉)" motion effect: Each character first accelerates as it “falls” upward to the top and flips upside down, pauses, then drops back into place and flips upright, with a small bounce on landing, the characters staggered in sequence from each other. About 3 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gravity Flip" motion effect: Each letter accelerates as it “falls” upward and flips upside down; after a pause it falls back into place, flips upright and bounces slightly on landing, with letters staggered. About 3 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 021 · Magnet Pull — 磁鐵吸附
 
-Text is pulled in as if by a magnet
+Letters snap together like magnets
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: Impact Entrance
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 衝擊登場
 - Tag: Focus · Logo
-- Example text: "Drawn In" (stage background: dark)
+- Example text: "ATTRACT" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/021-magnet-pull.md](examples_en/text/021-magnet-pull.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnet Pull (磁鐵吸附)" motion effect: The text starts spread far apart, blurred and semi-transparent, then, as if pulled in by a magnet, accelerates toward the center, overshoots slightly, and snaps into place; after a pause it spreads apart again. The last two characters use an accent color as the focal point. About 2.8 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnet Pull" motion effect: The text starts widely spread out, blurred and semi-transparent, then accelerates toward the center as if pulled by a magnet, overshoots slightly and snaps into place; it holds, then spreads out again. The last two letters use the accent color. About 2.8 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 023 · Weight Grow — 字重變粗
 
-Thin text gradually grows bolder
+Thin text grows bold
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
+- Style / keywords: 質感填色
 - Tag: Emphasis · Change
-- Example text: "Bolder" (stage background: cream)
+- Example text: "BOLDER" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/023-weight-grow.md](examples_en/text/023-weight-grow.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Weight Grow (字重變粗)" motion effect: The text slowly changes from an extremely thin font weight to the heaviest font weight, pauses, then returns to thin again (a variable-weight font is required). About 3 seconds per cycle, emphasizing the sense of transformation.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Weight Grow" motion effect: The text slowly goes from the thinnest font weight to the heaviest, holds, then thins back out (requires a variable font). About 3 s per loop, emphasizing change.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 024 · Text Fan — 文字扇
 
-The same character opens out like a fan
+One character fans out
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Japanese Style · Entrance
-- Example text: "Fan" (stage background: dark, fixed text)
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Japanese · Entrance
+- Example text: "A" (stage background: dark — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/024-text-fan.md](examples_en/text/024-text-fan.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Fan (文字扇)" motion effect: The same character is copied 7 times and stacked together, opening out into a fan shape pivoting below the character, pausing, then folding closed again. The center copy is opaque and the rest are semi-transparent. About 3 seconds per cycle, with a Japanese-style entrance feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Fan" motion effect: The same character is copied 7 times and stacked, then fans out around a pivot below the character, holds, and folds back. The middle copy is opaque and the others semi-transparent. About 3 s per loop, a Japanese-style entrance.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 025 · Karaoke Ball — 卡拉OK小球
 
-A small ball bounces, lighting up each character
+A bouncing ball lights up each letter
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
+- Style / keywords: 逐字律動
 - Tag: Song · Subtitles
-- Example text: "Bouncing Ball" (stage background: dark)
+- Example text: "SING ALONG" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/025-karaoke-ball.md](examples_en/text/025-karaoke-ball.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Karaoke Ball (卡拉OK小球)" motion effect: A small glowing ball jumps to the right above the text, character by character; each time it lands on a character, that character lights up from dim with a glow, like karaoke subtitles. About 0.38 seconds per character; after jumping through the whole line, it starts again.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Karaoke Ball" motion effect: A small glowing ball hops along the top of the text to the right, one letter at a time; each letter it lands on lights up from dim with a glow, like karaoke subtitles. About 0.38 s per letter, restarting after the whole line.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 026 · Swing Letters — 鐘擺搖晃
 
-Swings like a pendulum from a point above
+Letters swing like pendulums from a point
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: Letter-by-Letter Motion
+- Uses: Logo & brand
+- Style / keywords: 逐字律動
 - Tag: Cute · Lazy
-- Example text: "Swaying" (stage background: acc)
+- Example text: "SWING" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/026-swing-letters.md](examples_en/text/026-swing-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Swing Letters (鐘擺搖晃)" motion effect: Each character has a small dot at its top, and the character swings left and right like a pendulum from that pivot point by about ±14 degrees, with each character's swinging offset from the others. About 1.7 seconds per swing, lazy and cute.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Swing Letters" motion effect: A small dot sits on top of each letter, and the letter swings left and right about ±14° from that point like a pendulum, with letters out of step. About 1.7 s per swing, lazy and cute.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 027 · Pixel Dissolve — 像素溶解
 
-Turns into blocks, dissolves away, then restores
+Dissolves into squares and back
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
+- Uses: Transition
+- Style / keywords: 消散退場
 - Tag: Digital
-- Example text: "Pixelated" (stage background: cream)
+- Example text: "PIXEL" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/027-pixel-dissolve.md](examples_en/text/027-pixel-dissolve.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pixel Dissolve (像素溶解)" motion effect: The text is covered with small squares on top of it; the squares appear randomly, one by one, to hide the text, then disappear one by one to bring the text back, with a few accent-colored squares mixed in, like a pixel dissolve. About 3 seconds per cycle, with a digital feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pixel Dissolve" motion effect: Small squares cover the text, appearing one by one at random to hide it, then disappearing one by one to reveal it again, with a few accent-colored squares mixed in, like a pixel dissolve. About 3 s per loop, digital.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 028 · Rotating Words — 圓環換字
 
-Switches words inside a ring
+Words switch inside a ring
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data, Logo · Brand
-- Style / keywords: Text Switching
+- Uses: Numbers & data, Logo & brand
+- Style / keywords: 文字切換
 - Tag: Time · Seasons
-- Example text: "春夏秋冬" (stage background: dark, fixed text)
+- Example text: "春夏秋冬" (stage background: dark — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/028-rotating-words.md](examples_en/text/028-rotating-words.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rotating Words (圓環換字)" motion effect: The character inside the rounded square at the center switches in sequence (e.g., Spring → Summer → Autumn → Winter), each switch with an up-and-down flipping motion, while a ring of text around it keeps rotating slowly. One switch about every 1.3 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rotating Words" motion effect: The character in a central rounded square switches in sequence (e.g. spring → summer → autumn → winter), flipping vertically on each switch, while a ring of text slowly rotates around it. Switches about every 1.3 s.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 029 · Blur Trail — 殘影疾走
 
-Races past trailing afterimages
+Dashes past with a motion trail
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Flowing Background
-- Tag: Speed · Racing
-- Example text: "Racing" (stage background: dark)
+- Uses: Transition
+- Style / keywords: 流動背景
+- Tag: Speed · Dash
+- Example text: "DASH" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/029-blur-trail.md](examples_en/text/029-blur-trail.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Blur Trail (殘影疾走)" motion effect: The text rushes at high speed from outside the left of the screen into the center, leaning in italics, stops briefly, then rushes out to the right, dragging 4 layers of semi-transparent blurred afterimages behind it, while horizontal speed lines flash across the background. About 2.6 seconds per cycle, with a sense of racing speed.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Blur Trail" motion effect: The text races in from off-screen left to the center with an italic slant, stops briefly, then dashes out to the right, trailing 4 semi-transparent blurred afterimages while horizontal speed lines flash in the background. About 2.6 s per loop, a sense of speed.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 031 · Roller Path — ∞ 軌道
 
-Text races along an ∞ track
+Letters race along an ∞ track
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Racing · Joyful
-- Example text: "Rolling" (stage background: cream)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Dash · Fun
+- Example text: "ROLLING" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/031-roller-path.md](examples_en/text/031-roller-path.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Roller Path (∞ 軌道)" motion effect: Each character runs in sequence along a dashed “∞”-shaped track, turning to follow its direction of travel, linked head-to-tail like a little convoy. About 4.5 seconds per lap, with a joyful racing feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Roller Path" motion effect: Letters run one after another along a dashed “∞”-shaped track, turning to face their direction of travel, nose to tail like a little convoy. About 4.5 s per lap, fun and fast.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 032 · Shuffle Letters — 洗牌重排
 
-Text swaps positions, then lines up neatly
+Letters swap places, then line up
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion
+- Uses: Headline & hero
+- Style / keywords: 逐字律動
 - Tag: Game · Puzzle
-- Example text: "Shuffled" (stage background: dark)
+- Example text: "SHUFFLE" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/032-shuffle-letters.md](examples_en/text/032-shuffle-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shuffle Letters (洗牌重排)" motion effect: Each character of the text swaps positions randomly with a little bounce and tilt; after shuffling several times in a row, it returns to its place and lines up neatly, pauses, then starts shuffling again. Each swap takes about 0.6 seconds, with a game-puzzle feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shuffle Letters" motion effect: The letters swap places at random with a bit of bounce and tilt, shuffle a few times in a row, then settle back into order; after a pause the shuffling starts again. About 0.6 s per swap, a game / puzzle feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 033 · Text Spiral — 文字漩渦
 
-Text rotates along a spiral
+Text spins along a spiral
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Transitions
-- Style / keywords: 3D Spatial Rotation
-- Tag: Fantasy · Drawn In
-- Example text: "Spiral" (stage background: dark)
+- Uses: Background decor, Transition
+- Style / keywords: 3D 空間旋轉
+- Tag: Fantasy · Pull-in
+- Example text: "SPIRAL" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/033-text-spiral.md](examples_en/text/033-text-spiral.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Spiral (文字漩渦)" motion effect: Text is arranged along a spiral line, gradually growing larger from small characters at the center outward; the whole vortex keeps rotating, and the characters' opacity alternates between bright and dark in turn. About 9 seconds per revolution, with a fantastical drawn-in feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Spiral" motion effect: Text is laid out along a spiral, small at the center and growing larger outward; the whole spiral keeps rotating while the letters' opacity pulses in turn. About 9 s per rotation, a fantasy feel of being drawn in.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 034 · Jitter Settle — 顫抖穩定
 
-Shakes, then gradually settles
+Shakes, then slowly settles
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Scary · Tense
-- Example text: "Trembling" (stage background: acc)
+- Style / keywords: 逐字律動
+- Tag: Shock · Tension
+- Example text: "SHAKY" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/034-jitter-settle.md](examples_en/text/034-jitter-settle.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Jitter Settle (顫抖穩定)" motion effect: The text first shakes violently left, right, up and down and rotates; the shaking gradually gets smaller until it finally settles and stops, pauses for a while, then starts shaking again. About 2.4 seconds per cycle, with a startled, tense feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Jitter Settle" motion effect: The text starts shaking violently up, down and sideways with some rotation; the shaking gradually dies down until it settles, holds for a moment, then trembles again. About 2.4 s per loop, a startled, tense feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 035 · Elastic Wave Stretch — 彈性拉伸
 
-Text stretches vertically into a wave
+Letters stretch vertically into a wave
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion
+- Uses: Headline & hero
+- Style / keywords: 逐字律動
 - Tag: Pop · Music
-- Example text: "Stretchy Wave" (stage background: cream)
+- Example text: "STRETCH" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/035-elastic-wave-stretch.md](examples_en/text/035-elastic-wave-stretch.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Elastic Wave Stretch (彈性拉伸)" motion effect: With its base at the bottom, each character stretches vertically in sequence to about 1.7x and then shrinks back, while narrowing horizontally at the same time, forming an elastic wave; the last character uses an accent color. About 1.3 seconds per wave, with a pop-music feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Elastic Wave Stretch" motion effect: Anchored at the bottom, letters stretch vertically to about 1.7× in sequence and spring back while narrowing horizontally, forming an elastic wave; the last letter uses the accent color. About 1.3 s per wave, a pop-music feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 036 · Ink Bleed — 墨水暈開
@@ -681,62 +681,62 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Ink bleeds into shape
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Japanese Style · Handwritten Feel
-- Example text: "Ink Bleed" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Japanese · Handwritten
+- Example text: "INK" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/036-ink-bleed.md](examples_en/text/036-ink-bleed.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ink Bleed (墨水暈開)" motion effect: The text is like ink dropped on paper: it starts as a blurred, bleeding blob of ink and gradually converges into a clear, sharp character shape, pauses, then bleeds out and disappears, with each character staggered in sequence. About 3.4 seconds per cycle, with a Japanese-style handwritten feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ink Bleed" motion effect: Like ink dropped on paper, each letter starts as a blurry, spreading blot and gradually tightens into a sharp, clear shape, holds, then bleeds out and disappears, with letters staggered. About 3.4 s per loop, a Japanese brush-written feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 037 · Letter Assemble — 文字聚集
 
-Scattered text gathers together
+Scattered letters come together
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: Impact Entrance
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 衝擊登場
 - Tag: Headline · Intro
-- Example text: "Gather" (stage background: dark)
+- Example text: "ASSEMBLE" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/037-letter-assemble.md](examples_en/text/037-letter-assemble.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Assemble (文字聚集)" motion effect: Each character of the text flies in from all over the screen with rotation, blur and enlargement, gathering one by one into its correct position and sharpening into focus, pauses, then scatters apart again. About 3.2 seconds per cycle, with a title-intro feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Assemble" motion effect: Each letter flies in from around the screen, spinning, blurred and enlarged, and one by one settles into place and sharpens; after a pause they scatter again. About 3.2 s per loop, a headline intro.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 038 · Text Mosaic — 字體樣本
 
-Different fonts light up in sequence
+Characters in different typefaces light up in turn
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Textured Fill
-- Tag: Font Specimen · Design
-- Example text: "愛夢光風花月海空" (stage background: acc, fixed text)
+- Uses: Background decor
+- Style / keywords: 質感填色
+- Tag: Type specimen · Design
+- Example text: "愛夢光風花月海空" (stage background: acc — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/038-text-mosaic.md](examples_en/text/038-text-mosaic.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Mosaic (字體樣本)" motion effect: 8 characters are arranged in a 4×2 grid, each cell using a different font (sans-serif, serif, dot-matrix, rounded, brush, and so on), lighting up inverted and enlarging slightly one cell at a time in sequence, then dimming back down. About 3.2 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Mosaic" motion effect: 8 characters in a 4×2 grid, each in a different typeface (sans, serif, bitmap, rounded, brush, etc.), light up inverted one cell at a time with a slight scale-up, then dim again. About 3.2 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 039 · Crumble Down — 崩落
@@ -746,81 +746,81 @@ Text crumbles and falls
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
+- Uses: Transition
+- Style / keywords: 消散退場
 - Tag: Ending · Twist
-- Example text: "Crumble" (stage background: cream)
+- Example text: "CRUMBLE" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/039-crumble-down.md](examples_en/text/039-crumble-down.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Crumble Down (崩落)" motion effect: Each character first tilts slightly, then falls downward in sequence as if crumbling, accelerating under gravity, rotating and fading out, then drops back from above into its original place to reassemble. About 3.4 seconds per cycle, with an ending feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Crumble Down" motion effect: Each letter first tilts slightly, then one after another they collapse, accelerating downward under gravity while spinning and fading out, and later drop back into place from above to reassemble. About 3.4 s per loop, an ending feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 040 · Float Drift — 漂浮
 
-Floats light and airy
+Drifts lightly like a feather
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Healing · Dreamy
-- Example text: "Fluffy" (stage background: dark)
+- Uses: Background decor, Logo & brand
+- Style / keywords: 逐字律動
+- Tag: Soothing · Dreamy
+- Example text: "FLOAT" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/040-float-drift.md](examples_en/text/040-float-drift.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Float Drift (漂浮)" motion effect: Each character floats slowly up, down, left and right at a different speed and rotates slightly, with a soft glow, like a feather drifting lightly. About 3–4.5 seconds per cycle for each character, with a soothing, dreamy feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Float Drift" motion effect: Each letter drifts slowly up, down and sideways at its own speed with a slight rotation and a soft glow, light as a feather. About 3–4.5 s per loop per letter, soothing and dreamy.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 041 · Word Burst — 文字爆開
 
-A word pops out with a thump
+A word pops out with a bang
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Impact Entrance Canva Style Canva Pop Pop Out
+- Style / keywords: 衝擊登場 Canva 風格 Canva Pop 跳出
 - Tag: Emphasis · Highlight
-- Example text: "Impact" (stage background: dark)
+- Example text: "POW" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/041-word-burst.md](examples_en/text/041-word-burst.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Word Burst (文字爆開)" motion effect: The text rapidly pops out from 0, enlarges to 1.25x, then returns to its original size, while a ring of short lines radiates outward from the center, flying apart and disappearing. About 1.8 seconds per cycle, emphasizing the highlight.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Word Burst" motion effect: The text pops from 0 up to 1.25× and settles back to normal size, while a ring of short lines bursts out from the center and fades away. About 1.8 s per loop, for emphasis and highlights.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 042 · Letter Sequence — 逐字敲擊
 
-Letters slam in one by one
+Letters slam down one at a time
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: Rhythm·Lyrics
-- Example text: "Slam Down" (stage background: acc)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: Rhythm · Lyrics
+- Example text: "BAM BAM" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/042-letter-sequence.md](examples_en/text/042-letter-sequence.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Sequence (逐字敲擊)" motion effect: The text slams down into place one character at a time from above at large size, each character squashing slightly and rebounding as it lands, spaced about 0.2 seconds apart in sequence; after all have appeared, they fade out together. About 3 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Sequence" motion effect: Letters slam down one at a time from a large size above into place, each squashing slightly and bouncing back on landing, about 0.2 s apart; once all are in, they fade out together. About 3 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 043 · Text Stamp — 印章
@@ -828,41 +828,41 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Stamped on one by one like a seal
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Impact Entrance Canva Style Canva Stomp Smash
-- Tag: Announcement·Decision
-- Example text: "Approved" (stage background: cream)
+- Style / keywords: 衝擊登場 Canva 風格 Canva Stomp 重擊
+- Tag: Notice · Decision
+- Example text: "APPROVED" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/043-text-stamp.md](examples_en/text/043-text-stamp.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Stamp (印章)" motion effect: Two stamped texts with thick borders slam down diagonally with a bang from 2.4x size, settling after shrinking back slightly, the stamp faces with a slightly distressed texture, the two stamps coming down in sequence. About 2.8 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Stamp" motion effect: Two stamps with thick borders slap down at an angle from 2.4× size with a “thunk”, shrink back slightly and stop; the stamp face has a slightly worn texture, and the two land one after the other. About 2.8 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 044 · Punch Zoom — 衝擊放大
 
-Flies out from deep inside, trailing afterimages behind it
+Flies out from the depths with an afterimage
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: Opening·Emphasis
-- Example text: "Breakthrough" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: Opening · Emphasis
+- Example text: "BREAK" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/044-punch-zoom.md](examples_en/text/044-punch-zoom.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Punch Zoom (衝擊放大)" motion effect: The text rushes forward at high speed from deep in the frame (tiny and blurred), overshooting slightly as it enlarges before rebounding into place, trailing 4 layers of semi-transparent afterimages behind it. About 2.2 seconds per cycle, with a strong opening emphasis.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Punch Zoom" motion effect: The text shoots forward from deep in the screen (tiny and blurred), overshoots slightly and springs back into place, trailing 4 semi-transparent afterimages. About 2.2 s per loop, an emphatic opening.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 045 · Kinetic Stack — 動態堆疊
@@ -870,104 +870,104 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Words fly in one by one and stack up
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Impact Entrance
-- Tag: MV·Lyrics
-- Example text: "Through the Night Let's Go" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 衝擊登場
+- Tag: MV · Lyrics
+- Example text: "THROUGH THE NIGHT" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/045-kinetic-stack.md](examples_en/text/045-kinetic-stack.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Kinetic Stack (動態堆疊)" motion effect: Three lines of words fly in with rotation from the left, right, and below respectively, stacking in sequence into a centered layout, each line at a different font size with the middle line in an accent color; after lingering, they fade out together. About 3.4 seconds per cycle, with an MV lyric feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Kinetic Stack" motion effect: Three lines of words spin in from the left, right and bottom and stack into a centered layout in turn; each line has a different size and the middle line uses the accent color. They hold, then fade out together. About 3.4 s per loop, a music-video lyrics feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 046 · Text Zoom Through — 穿越放大
 
-Dives into the letters, connects to the next word
+Zooms into the word, then to the next
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Text Switching
-- Tag: Transition·Sense of Speed
-- Example text: "Into the Words Next" (stage background: cream)
+- Uses: Transition
+- Style / keywords: 文字切換
+- Tag: Transition · Speed
+- Example text: "ZOOM INTO NEXT" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/046-text-zoom-through.md](examples_en/text/046-text-zoom-through.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Zoom Through (穿越放大)" motion effect: A word scales up from small to normal size, then accelerates and enlarges until it fills the frame and fades out, like the camera diving into the letters; the next word then appears from far away to follow. About 1.2 seconds per word.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Zoom Through" motion effect: A word scales up from small to normal size, then accelerates until it fills the screen and fades out, as if the camera dives into the letters; the next word immediately appears from the distance. About 1.2 s per word.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 047 · Text Squeeze — 擠壓彈跳
 
-Squashes flat like rubber, then swaps the word
+Squashed like rubber, then swaps words
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Emphasis, Transitions
-- Style / keywords: Per-Character Motion
-- Tag: Elastic·Switching
-- Example text: "Rebound Elastic" (stage background: dark)
+- Uses: Emphasis, Transition
+- Style / keywords: 逐字律動
+- Tag: Elastic · Switch
+- Example text: "BOUNCE SPRING" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/047-text-squeeze.md](examples_en/text/047-text-squeeze.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Squeeze (擠壓彈跳)" motion effect: The text squashes flat into a line like rubber, then springs up tall and rebounds into place; after pausing, it squashes flat again, swapping to the next word at its flattest point. About 1.5 seconds per cycle, an elastic switch.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Squeeze" motion effect: The text is squashed flat into a line like rubber, springs up tall and settles back; after holding it squashes again and, at its flattest, switches to the next word. About 1.5 s per loop, an elastic switch.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 055 · Text Tunnel — 文字隧道
 
-Pass through the middle of the text
+Fly through the middle of the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Opening·Sci-Fi
-- Example text: "Pass Through" (stage background: dark)
+- Uses: Transition, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Opening · Sci-fi
+- Example text: "WARP" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/055-text-tunnel.md](examples_en/text/055-text-tunnel.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Tunnel (文字隧道)" motion effect: Multiple layered copies of the same word continuously scale up from tiny at the center, growing larger until they rush out of the frame and fade, one layer after another, like passing through a text tunnel, adjacent layers alternating between two color tones. About 3.6 seconds per layer.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Tunnel" motion effect: Many copies of the same word keep growing from a tiny point at the center, bigger and bigger until they rush past the screen edge and fade, layer after layer, like flying through a tunnel of text; neighboring layers alternate between two tones. About 3.6 s per layer.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 057 · Text Cylinder — 圓柱
 
-Text cylinders rotate in opposite directions
+Text cylinders spin in opposite directions
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: 3D Spatial Rotation
-- Tag: 3D·Logo
-- Example text: "Spin Around" (stage background: cream)
+- Uses: Logo & brand
+- Style / keywords: 3D 空間旋轉
+- Tag: 3D · Logo
+- Example text: "SPIN" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/057-text-cylinder.md](examples_en/text/057-text-cylinder.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Cylinder (圓柱)" motion effect: Three 3D cylinders made of text (the same character ringing a full circle), rotating along a horizontal axis, adjacent cylinders in opposite directions, the middle one in an accent color. About 4 seconds per revolution, with a three-dimensional logo feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Cylinder" motion effect: Three 3D cylinders made of text (the same character wrapped around) rotate on the horizontal axis, neighboring cylinders in opposite directions, with the middle one in the accent color. About 4 s per rotation, a 3D logo feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 058 · Ring Text Tunnel — 圓環隧道
@@ -975,209 +975,209 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Rings of text rush toward you
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Transitions, Background Decoration
-- Style / keywords: 3D Spatial Rotation
-- Tag: Opening·Sci-Fi
-- Example text: "TUNNEL•" (stage background: dark)
+- Uses: Transition, Background decor
+- Style / keywords: 3D 空間旋轉
+- Tag: Opening · Sci-fi
+- Example text: "TUNNEL・" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/058-ring-text-tunnel.md](examples_en/text/058-ring-text-tunnel.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ring Text Tunnel (圓環隧道)" motion effect: Multiple rings made of text scale up one by one from tiny at the center, rushing toward the viewer and fading out, each ring itself also rotating, adjacent rings in opposite directions. About 4.2 seconds per ring.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ring Text Tunnel" motion effect: Rings made of text grow ring by ring from a tiny point at the center and rush toward the viewer before fading out; each ring also rotates, neighbors in opposite directions. About 4.2 s per ring.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 059 · Text Orbit — 軌道
 
-A single word orbits with depth of field
+A word circles with depth
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: 3D Spatial Rotation
-- Tag: Logo·Title
-- Example text: "Orbit" (stage background: acc)
+- Uses: Logo & brand
+- Style / keywords: 3D 空間旋轉
+- Tag: Logo · Headline
+- Example text: "ORBIT" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/059-text-orbit.md](examples_en/text/059-text-orbit.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Orbit (軌道)" motion effect: Text circles along an elliptical dashed orbit, growing larger and sharper as it comes to the front and smaller and fainter as it goes to the back, creating depth of field. About 5 seconds per orbit, with a logo title feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Orbit" motion effect: The text circles along a dashed elliptical orbit, getting larger and sharper at the front and smaller and fainter at the back to show depth. About 5 s per orbit, a logo / headline feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 060 · Text Cube — 方塊
 
-A cube with text on four faces flips vertically
+A cube with words on its sides flips vertically
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Transitions, Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Switching·3D
-- Example text: "Spring Summer Fall Winter" (stage background: cream)
+- Uses: Transition, Numbers & data
+- Style / keywords: 文字切換
+- Tag: Switch · 3D
+- Example text: "MOVE" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/060-text-cube.md](examples_en/text/060-text-cube.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Cube (方塊)" motion effect: A 3D cube with one character written on each of its four faces flips 90 degrees around a horizontal axis each time to switch to the next face, pausing after each flip, at a slightly tilted viewing angle, the cube with thick borders. About 1.5 seconds per face.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Cube" motion effect: A 3D cube with a word on each of its four sides flips 90° on the horizontal axis to the next face, pausing after each flip, viewed at a slight angle; the cube has thick borders. About 1.5 s per face.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 061 · Extrude Text — 立體字
 
-The thickness of 3D letters rotates a full turn
+Extruded 3D text turns a full circle
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Title
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Headline
 - Example text: "3D" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/061-extrude-text.md](examples_en/text/061-extrude-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Extrude Text (立體字)" motion effect: Thick 3D extruded text, its front brighter and its sides built from multiple layers of shading from dark to light to form the thickness; the whole set of letters slowly rotates a full turn around a vertical axis, letting the side thickness be seen. About 5 seconds per revolution.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Extrude Text" motion effect: Extruded 3D text with a brighter front face and sides built from layered steps going from dark to light; the whole word slowly rotates a full turn on the vertical axis so you can see its depth. About 5 s per rotation.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 062 · Split Flap — 翻牌
 
-Flips into place like a station timetable
+Flips into place like a station departure board
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Retro·Station
-- Example text: "On Time" (stage background: dark)
+- Uses: Numbers & data
+- Style / keywords: 文字切換
+- Tag: Retro · Station
+- Example text: "ON TIME" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/062-split-flap.md](examples_en/text/062-split-flap.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Flap (翻牌)" motion effect: Each character sits in a split-flap cell (with a divider line in the middle) and, like a station timetable, rapidly flips through many random characters, stopping in sequence from left to right on the correct character; after lingering, it flips again. The flipping is fast, with everything settled in about 1.5 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Flap" motion effect: Each character sits in a split-flap cell (with a divider in the middle) and flips rapidly through random characters like a station departure board, stopping on the right one from left to right; after a pause it flips again. Flips fast; all cells settle in about 1.5 s.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 063 · Flip Cards — 翻卡
 
-Cards flip over one by one to change the text
+Cards flip over one by one to change the word
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Text Switching
-- Tag: Switching·Announcement
-- Example text: "Sleepless Night" (stage background: acc)
+- Uses: Transition
+- Style / keywords: 文字切換
+- Tag: Switch · Notice
+- Example text: "SLEEPLESS" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/063-flip-cards.md](examples_en/text/063-flip-cards.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flip Cards (翻卡)" motion effect: Each character is a card that flips in sequence around the Y axis, front and back in contrasting color schemes; after flipping into another set of text it lingers, then flips back. About 3.4 seconds per cycle, with an announcement-switching feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flip Cards" motion effect: Each letter is a card that flips around the Y axis in turn; the front and back use contrasting colors. After flipping to another word it holds, then flips back. About 3.4 s per loop, a switch / announcement feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 064 · Typewriter — 打字機
 
-Typed out character by character, then replaced
+Typed out letter by letter, then replaced
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Headline · Hero, Numbers & Data
-- Style / keywords: Text Switching Canva Style Canva Typewriter Typewriter
-- Tag: Story·Subtitles
-- Example text: "Before Dawn Goodbye" (stage background: cream)
+- Uses: Headline & hero, Numbers & data
+- Style / keywords: 文字切換 Canva 風格 Canva Typewriter 打字機
+- Tag: Story · Subtitles
+- Example text: "BEFORE DAWN GOODBYE" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/064-typewriter.md](examples_en/text/064-typewriter.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Typewriter (打字機)" motion effect: Text appears over two lines character by character like a typewriter, with a blinking cursor behind it; after finishing and lingering, it is quickly deleted character by character and the next sentence is typed. Serif (Mincho) typeface, the second line fainter, typing at about 0.14 seconds per character.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Typewriter" motion effect: Like a typewriter, text appears letter by letter on two lines with a blinking cursor; after holding, it is quickly deleted letter by letter and the next line is typed. Serif face, second line lighter, about 0.14 s per letter.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 065 · Slot Text — 拉霸
 
-Reels spin and come to a stop
+Reels spin and stop
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Result Reveal
-- Example text: "Great Fortune" (stage background: dark)
+- Uses: Numbers & data
+- Style / keywords: 文字切換
+- Tag: Reveal
+- Example text: "WIN" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/065-slot-text.md](examples_en/text/065-slot-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Slot Text (拉霸)" motion effect: Each character sits in a slot-machine reel window (the windows have inner shadows at the top and bottom); the reels rapidly scroll upward through many random characters, then slow down and stop in sequence from left to right on the result characters (with a slight rebound); after lingering, they spin again. About 4 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Slot Text" motion effect: Each character sits in a slot-machine reel window (with inner shadows top and bottom); the reels scroll quickly upward through random characters, then slow down from left to right and stop on the result (with a slight bounce), hold, and spin again. About 4 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 066 · Odometer — 計數器
 
-Numbers scroll upward and increase
+Numbers roll upward
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Results·Numbers
-- Example text: "Total" (stage background: dark, fixed text)
+- Uses: Numbers & data
+- Style / keywords: 文字切換
+- Tag: Score · Numbers
+- Example text: "TOTAL" (stage background: dark — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/text/066-odometer.md](examples_en/text/066-odometer.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Odometer (計數器)" motion effect: For numbers such as 'Cumulative total: 12,480 people', each digit sits in a small cell, the numbers scrolling upward and incrementing like an odometer, with a slight rebound. It increases about once every 1 second.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Odometer" motion effect: A number such as “12,480 people so far” has each digit in its own small cell; the digits roll upward like an odometer as the count increases, with a little bounce. Increases about once per second.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 067 · Headline Swap — 標題切換
 
-News headlines swap one for another
+News headlines replace one another
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data, Transitions
-- Style / keywords: Text Switching
-- Tag: Breaking News·Commentary
-- Example text: "Fully Free Live Tonight 3 Days Only" (stage background: acc)
+- Uses: Numbers & data, Transition
+- Style / keywords: 文字切換
+- Tag: Breaking · Explainer
+- Example text: "FREE TONIGHT 3-DAYS" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/067-headline-swap.md](examples_en/text/067-headline-swap.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Headline Swap (標題切換)" motion effect: A 'Breaking News' label stays fixed on the left, while news headlines in the frame on the right slide in from below as the old headline slides out upward, one replacing another. A new headline about every 1.6 seconds.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Headline Swap" motion effect: A fixed “Breaking” label sits on the left; in the box on the right, headlines slide in from below while the old one slides out the top, one after another. About 1.6 s per headline.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 068 · LED Text — LED 看板
@@ -1185,545 +1185,545 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Electronic text made of dots
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Retro·Tech
-- Example text: "Latest News •" (stage background: cream)
+- Uses: Numbers & data, Background decor
+- Style / keywords: 流動背景
+- Tag: Retro · Tech
+- Example text: "NEWS FLASH・" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/068-led-text.md](examples_en/text/068-led-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"LED Text (LED 看板)" motion effect: Text made of a dot matrix like an electronic billboard, continuously scrolling from right to left, with clear contrast between lit and unlit dots. Medium scrolling speed, with a retro tech feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"LED Text" motion effect: Text made of a dot matrix like an electronic signboard keeps scrolling from right to left, with strong contrast between lit and unlit dots. Medium scroll speed, a retro tech feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 070 · Glitch Slices — 故障切片
 
-Large text is cut into several offset slices
+Big text sliced into offset strips
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Emphasis, Transitions
-- Style / keywords: Dissipating Exit
-- Tag: Impact·MV
-- Example text: "Glitch" (stage background: acc)
+- Uses: Emphasis, Transition
+- Style / keywords: 消散退場
+- Tag: Impact · MV
+- Example text: "GLITCH" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/070-glitch-slices.md](examples_en/text/070-glitch-slices.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Glitch Slices (故障切片)" motion effect: The large text is normally still, but occasionally it suddenly cuts into 6 horizontal slices, each slice offset randomly left or right with chromatic aberration (RGB split), flashing once before recovering, at an irregular frequency. The glitch flickers about every 0.1 seconds, with an impactful MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Glitch Slices" motion effect: Big text stays still most of the time, but occasionally gets sliced into 6 horizontal strips that shift randomly left and right with an RGB-split offset, flash, and snap back, at irregular intervals. Glitches flicker about every 0.1 s, a punchy music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 071 · Text Mask Pattern — 圖案遮罩
 
-Text becomes a window, stripes flow through inside
+Text becomes a window with stripes flowing inside
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Playful·Festival
-- Example text: "Festival" (stage background: cream)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Playful · Festival
+- Example text: "FESTIVAL" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/071-text-mask-pattern.md](examples_en/text/071-text-mask-pattern.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Mask Pattern (圖案遮罩)" motion effect: The text is like a window, filled inside with diagonal stripes alternating in two colors, the stripes continuously flowing sideways. Bold typeface, flowing through one stripe cycle in about 1 second, with a playful festival feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Mask Pattern" motion effect: The text acts as a window filled with two-tone diagonal stripes that keep flowing sideways. Bold type, about 1 s per stripe cycle, a playful festival feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 072 · Long Shadow — 長陰影
 
-A long, long shadow turns a full circle
+A long shadow turns a full circle
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand
-- Style / keywords: Textured Fill
-- Tag: Flat Style
-- Example text: "Light and Shadow" (stage background: dark)
+- Uses: Logo & brand
+- Style / keywords: 質感填色
+- Tag: Flat design
+- Example text: "SHADOW" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/072-long-shadow.md](examples_en/text/072-long-shadow.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Long Shadow (長陰影)" motion effect: A very long flat shadow trails behind the text, the shadow's direction continuously rotating a full circle around the text. About 7 seconds per revolution, in a flat design style.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Long Shadow" motion effect: The text trails a very long flat shadow whose direction keeps rotating a full circle around the text. About 7 s per rotation, flat design style.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 073 · Liquid Fill — 液體填滿
 
-Hollow text is slowly filled with liquid
+Outlined text slowly fills with liquid
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
-- Tag: Fresh·MV
-- Example text: "Full" (stage background: dark)
+- Style / keywords: 質感填色
+- Tag: Fresh · MV
+- Example text: "FULL" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/text/073-liquid-fill.md](examples_en/text/073-liquid-fill.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Liquid Fill (液體填滿)" motion effect: At first there is only outlined hollow text; liquid slowly fills the letters from bottom to top; after filling and lingering, it empties and starts over. About 3.4 seconds per cycle, with a fresh MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Liquid Fill" motion effect: The text starts as an outline only; liquid slowly fills it from the bottom up, holds when full, then empties and starts over. About 3.4 s per loop, a fresh music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 074 · Highlight Text — 螢光筆
 
-A highlighter sweeps across behind the text
+A highlighter sweeps behind the text
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
-- Tag: Emphasis·Commentary
-- Example text: "Power of Words" (stage background: acc)
+- Style / keywords: 質感填色
+- Tag: Emphasis · Explainer
+- Example text: "ONE KEY LINE" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/text/074-highlight-text.md](examples_en/text/074-highlight-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Highlight Text (螢光筆)" motion effect: For text on a card, a highlighter line sweeps from left to right behind the lower half of the letters, lingers, then fades out. The sweep takes about 1 second, the whole cycle about 3 seconds, with an emphasis-and-commentary feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Highlight Text" motion effect: Text on a card; a highlighter stroke sweeps from left to right behind the lower half of the text, holds, then fades out. About 1 s to sweep, about 3 s per loop, for emphasis in explainers.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 075 · Split Invert — 斜線反轉
 
-A diagonal line sweeps across and the two areas swap
+A diagonal sweep swaps two zones
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Text Switching Canva Style Canva Block Block
-- Tag: Switching·Title
-- Example text: "Invert" (stage background: cream)
+- Uses: Transition
+- Style / keywords: 文字切換 Canva 風格 Canva Block 區塊
+- Tag: Switch · Headline
+- Example text: "INVERT" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/text/075-split-invert.md](examples_en/text/075-split-invert.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Invert (斜線反轉)" motion effect: The frame is divided into two areas by a diagonal line, the two areas' background and text colors in contrast with each other; the diagonal line sweeps across the frame from left to right, swapping the text's two color schemes. One sweep about every 3.4 seconds, with a title-switching feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Invert" motion effect: A diagonal line splits the screen into two zones with inverted background and text colors; the line sweeps across from left to right so the text's two color schemes swap. About 3.4 s per sweep, a switching headline.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 076 · Split Rise — 逐字升起
 
-Each character slides up from below a mask
+Each letter slides up from under a mask
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Canva Style Canva Ascend Rise Rise
+- Uses: Headline & hero
+- Style / keywords: Canva 風格 Canva Ascend Rise 上升
 - Tag: SplitText
-- Example text: "Rise Letter by Letter" (stage background: dark)
+- Example text: "RISE UP" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/076-split-rise.md](examples_en/text/076-split-rise.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Rise (逐字升起)" motion effect: The text is split into individual characters, each placed inside a clipping mask, sliding up in sequence from below the mask (about 0.06 seconds between characters, with strong deceleration); after lingering, they slide out upward. (GSAP: SplitText with type chars + mask, from yPercent: 110, ease power4.out, stagger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Rise" motion effect: The text is split into letters, each inside a clipping mask, and they slide up from below the mask in turn (about 0.06 s apart, with a strong ease-out); after a pause they slide out upward. (GSAP: SplitText type chars + mask, from yPercent:110, ease power4.out, stagger)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 077 · Scramble Reveal — 亂碼揭示
 
-Scrambled characters gradually resolve into the correct text
+Scrambled characters gradually resolve
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Numbers & Data
+- Uses: Headline & hero, Numbers & data
 - Style / keywords: 
 - Tag: ScrambleText
-- Example text: "Decoded" (stage background: dark)
+- Example text: "DECODED" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/077-scramble-reveal.md](examples_en/text/077-scramble-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scramble Reveal (亂碼揭示)" motion effect: The text starts as a string of constantly jittering scrambled characters (katakana, symbols, numbers) and gradually resolves into the correct text from left to right, the scrambled characters and the resolved ones distinguished by different colors; after lingering, it scrambles again. Dot-matrix typeface. (GSAP: ScrambleTextPlugin, revealDelay, speed, newClass)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scramble Reveal" motion effect: The text starts as a string of constantly changing gibberish (katakana, symbols, numbers) and resolves into the real text from left to right; scrambled and resolved characters use different colors. It holds, then scrambles again. Bitmap font. (GSAP: ScrambleTextPlugin, revealDelay, speed, newClass)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 078 · Typing Swap — 打字換句
 
-Type, delete, swap to the next sentence
+Type, delete, next line
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Canva Style Canva Typewriter Typewriter
+- Uses: Headline & hero
+- Style / keywords: Canva 風格 Canva Typewriter 打字機
 - Tag: TextPlugin
-- Example text: "Typing with GSAP" (stage background: cream)
+- Example text: "TYPED WITH GSAP" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/text/078-typing-swap.md](examples_en/text/078-typing-swap.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Typing Swap (打字換句)" motion effect: Like a typewriter, type out a sentence character by character, the cursor blinking behind it; after lingering for about 1 second, delete it character by character from the end, then type the next sentence, cycling through three sentences. (GSAP: TextPlugin typing + a timeline chaining the deletions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Typing Swap" motion effect: A sentence is typed out letter by letter like a typewriter with a blinking cursor; after about 1 s it is deleted letter by letter from the end and the next sentence is typed, rotating through three sentences. (GSAP: TextPlugin for typing + a timeline chaining the deletes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 079 · Elastic Drop — 彈性落下
 
-Letters fall from the sky and wobble elastically
+Letters drop from the sky and wobble elastically
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Canva Style Canva Bounce Bounce
-- Tag: Stagger·Elastic
-- Example text: "Bouncing Drop" (stage background: acc)
+- Uses: Headline & hero, Emphasis
+- Style / keywords: Canva 風格 Canva Bounce 彈跳
+- Tag: Stagger · Elastic
+- Example text: "DROP" (stage background: acc)
 - Added: 2026-10-16
 - Full example: [examples_en/text/079-elastic-drop.md](examples_en/text/079-elastic-drop.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Elastic Drop (彈性落下)" motion effect: Each character drops from above the frame in random order, with random rotation, wobbling elastically like jelly as it lands before settling into place; after lingering, they all drop down and fade out together. (GSAP: SplitText chars, ease elastic.out(1,0.35), stagger from random)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Elastic Drop" motion effect: Letters drop from above in random order with random rotation, wobbling like jelly when they land before settling; after a pause they fall out the bottom together and fade. (GSAP: SplitText chars, ease elastic.out(1,0.35), stagger from random)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 080 · 3D Char Flip — 3D 翻字
 
-Each character enters flipping around the X axis
+Each letter flips in on the X axis
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Transitions, Headline · Hero
+- Uses: Transition, Headline & hero
 - Style / keywords: 
-- Tag: SplitText·3D
-- Example text: "Flipping In" (stage background: dark)
+- Tag: SplitText · 3D
+- Example text: "FLIP IN" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/080-3d-char-flip.md](examples_en/text/080-3d-char-flip.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"3D Char Flip (3D 翻字)" motion effect: Each character enters with a 3D flip around the X axis (flipping from the back to the front, with a slight rebound), spaced 0.07 seconds apart in sequence; after lingering, it flips forward and disappears. (GSAP: SplitText chars, rotationX, transformOrigin with Z depth, ease back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"3D Char Flip" motion effect: Each letter flips in around the X axis in 3D (from back to front with a slight bounce), 0.07 s apart; after a pause they flip forward and disappear. (GSAP: SplitText chars, rotationX, transformOrigin with Z depth, ease back.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 081 · Random Scatter — 隨機散聚
 
-Letters fly in from everywhere, then scatter apart
+Letters fly in from everywhere, then scatter
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: Headline · Hero
+- Uses: Headline & hero
 - Style / keywords: 
 - Tag: Stagger random
-- Example text: "Scatter and Gather" (stage background: cream)
+- Example text: "SCATTER" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/text/081-random-scatter.md](examples_en/text/081-random-scatter.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Random Scatter (隨機散聚)" motion effect: Each character flies in from random positions all over the frame, with random rotation and size, decelerating strongly to assemble into the text; after lingering, it bursts apart to random positions. (GSAP: SplitText chars, "random(-400,400)" function-based values, ease expo, stagger from random)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Random Scatter" motion effect: Each letter flies in from a random position on the screen with random rotation and size, decelerating hard as they come together to form the text; after a pause they burst back out to random positions. (GSAP: SplitText chars, "random(-400,400)" function values, ease expo, stagger from random)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 083 · Word Rotator — 遮罩換詞
 
-A fixed prefix, with the word after it rotating through replacements
+A fixed prefix with rotating words after it
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Headline · Hero, Transitions
+- Uses: Headline & hero, Transition
 - Style / keywords: 
 - Tag: SplitText mask
-- Example text: "Design Animation Interaction Experience" (stage background: dark)
+- Example text: "DESIGN MOTION INTERACTION EXPERIENCE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/083-word-rotator.md](examples_en/text/083-word-rotator.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Word Rotator (遮罩換詞)" motion effect: A fixed prefix "We make", with the word after it rotating inside a mask: each new word slides up letter by letter from below, stays for a while, then slides up and out, followed by the next word; the rotating words use the accent color. (GSAP: SplitText chars + mask, a timeline chains each word in sequence)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Word Rotator" motion effect: A fixed prefix such as “We make” is followed by a word inside a mask that rotates: the new word slides up letter by letter from below, holds, slides out upward, then the next word comes in; the rotating words use the accent color. (GSAP: SplitText chars + mask, a timeline chaining each word in turn)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 084 · Number Counter — 數字累加
 
-Numbers count up in a rolling fashion while a progress bar fills in sync
+A number counts up with a synced progress bar
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Numbers & Data
+- Uses: Numbers & data
 - Style / keywords: 
-- Tag: Tween Value
-- Example text: "Downloads" (stage background: dark)
+- Tag: Tween value
+- Example text: "DOWNLOADS" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/084-number-counter.md](examples_en/text/084-number-counter.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Number Counter (數字累加)" motion effect: The large number below the label quickly counts up from 0 to 128,450, slowing down as it gets closer to the end, while the progress bar below fills in sync; after a pause it fades out and starts over, with the number in tabular figures. (GSAP: tween an object's value + onUpdate writes it with toLocaleString, ease power3.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Number Counter" motion effect: Under a label, a big number counts quickly from 0 to 128,450, slowing down as it nears the end, while a progress bar below fills in sync; it holds, fades out and restarts. Use tabular figures. (GSAP: tween a value on an object + onUpdate writing toLocaleString, ease power3.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 085 · Magnetic Letters — 磁力文字
 
-Letters are pushed away as the cursor approaches
+Letters are pushed away as the cursor nears
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Logo · Brand
+- Uses: UI interaction, Logo & brand
 - Style / keywords: 
 - Tag: quickTo
-- Example text: "Come Closer" (stage background: cream)
+- Example text: "COME CLOSER" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/text/085-magnetic-letters.md](examples_en/text/085-magnetic-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnetic Letters (磁力文字)" motion effect: When the cursor comes near the text, nearby letters are pushed outward and switch to the accent color — the closer the cursor, the farther they are pushed — and when the cursor leaves, they smoothly return to their original positions. (GSAP: SplitText chars, each letter's x/y controlled with gsap.quickTo, with the push force calculated from the cursor distance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnetic Letters" motion effect: When the cursor approaches the text, nearby letters are pushed outward and switch to the accent color, the closer the cursor the farther they move; when the cursor leaves they glide smoothly back. (GSAP: SplitText chars, each letter's x/y driven by gsap.quickTo, push force based on cursor distance)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 086 · Line Reveal — 逐行揭示
 
-Lines flip up one by one from beneath a mask
+Lines flip up from under masks one by one
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
+- Uses: Headline & hero
 - Style / keywords: 
-- Tag: Mask·Stagger
-- Example text: "Animation Brings Interfaces to Life" (stage background: dark)
+- Tag: Mask · Stagger
+- Example text: "MOTION BRINGS INTERFACES TO LIFE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/086-line-reveal.md](examples_en/text/086-line-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Reveal (逐行揭示)" motion effect: Multiple lines of text flip up one by one from beneath their own masks, with a slight rotation, the last line in the accent color; a thin line below is drawn from left to right, and after a pause the whole block sweeps upward and away. (GSAP: each line wrapped in overflow hidden, from yPercent:115, stagger 0.14)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Reveal" motion effect: Lines of text flip up one by one from under their own masks with a slight rotation; the last line uses the accent color, and a thin line draws from left to right underneath. After a pause the whole block slides away upward. (GSAP: each line wrapped in overflow hidden, from yPercent:115, stagger 0.14)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 087 · Squash Bounce — 壓扁彈跳
 
-Squashes flat on landing, stretches on rebound
+Squashes on landing, stretches on the rebound
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: CustomBounce
-- Example text: "Bounce Bounce Bounce" (stage background: acc)
+- Example text: "BOING" (stage background: acc)
 - Added: 2026-10-16
 - Full example: [examples_en/text/087-squash-bounce.md](examples_en/text/087-squash-bounce.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Squash Bounce (壓扁彈跳)" motion effect: The text drops from above, squashing flat like rubber when it lands and stretching out as it rebounds, bouncing a few times before coming to rest, while the ground shadow scales with its height. (GSAP: CustomBounce.create generates two eases, bounce and squash, applied to y and to scaleX/scaleY respectively)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Squash Bounce" motion effect: The text drops from above, squashing like rubber when it lands and stretching as it rebounds, bouncing a few times before settling, while a shadow on the ground scales with its height. (GSAP: CustomBounce.create generates bounce and squash eases, applied to y and scaleX/scaleY respectively)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 126 · Soft Line Fade — 逐行淡入
 
-A paragraph becomes clear line by line from a slight blur, setting a reading rhythm
+Lines sharpen one by one from a slight blur, setting a reading rhythm
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Paragraph Body Line-by-Line Blur Copy Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva Style Canva Fade Clarify Fade In Clear
+- Uses: Headline & hero
+- Style / keywords: 段落 內文 逐行 模糊 文案 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva 風格 Canva Fade Clarify 淡入 清晰
 - Tag: Line fade
-- Example text: "Good motion doesn't grab attention it gently guides your gaze to the next step" (stage background: cream)
+- Example text: "GOOD MOTION DOESN'T GRAB ATTENTION IT GENTLY GUIDES" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/text/126-soft-line-fade.md](examples_en/text/126-soft-line-fade.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Soft Line Fade (逐行淡入)" motion effect: When a multi-line passage enters, each line in turn slowly becomes clear and fades in from about 10px below, slightly blurred and transparent, with about 0.28 seconds between lines (slower than a typical stagger, close to reading speed), about 1.1 seconds per line, easing out smoothly. The overall feel is quiet and breathable, suited to a brand philosophy or quote section. (GSAP: one element per line or SplitText with type lines, fromTo y:10 / opacity:0 / filter:blur(4px) → clear, stagger 0.28, ease power2.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Soft Line Fade" motion effect: When a multi-line paragraph enters, each line in turn slowly sharpens and fades in from about 10px below, slightly blurred and transparent, about 0.28 s apart (slower than a typical stagger, close to reading speed) and about 1.1 s per line with a smooth ease-out; quiet and airy overall, good for brand statements or quotes. (GSAP: one element per line or SplitText type lines, fromTo y:10 / opacity:0 / filter:blur(4px) → sharp, stagger 0.28, ease power2.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 152 · Scroll Text Reveal — 捲動逐字點亮
 
-The characters of a paragraph brighten one by one from faint as you scroll
+A paragraph's words go from faint to bright one by one as you scroll
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Headline · Hero, Scroll Effects
-- Style / keywords: Character by Character Light Up Paragraph Copy Apple Official Site Text Reveal Highlight On Scroll Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Headline & hero, Scroll effect
+- Style / keywords: 逐字 點亮 段落 文案 Apple 官網 Text Reveal Highlight On Scroll 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
-- Example text: "Great motion design lights up word by word as you scroll, guiding your eyes down through this sentence." (stage background: dark)
+- Example text: "Good motion design lights up word by word as you scroll, guiding your eyes through the whole line." (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/152-scroll-text-reveal.md](examples_en/text/152-scroll-text-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Text Reveal (捲動逐字點亮)" motion effect: A passage in large type is fixed at the center of the screen, with all characters very faint at first; as the user scrolls down, the characters become clear in sequence starting from the first one — scroll progress equals the proportion lit — and scrolling back dims them in sequence again, like copy presentation on Apple's official site. (GSAP: SplitText splits the characters, fromTo opacity 0.15→1, stagger 0.1, ease none, bound to ScrollTrigger scrub:true; the section is fixed with pin or position:sticky, and the outer height is about 3–4 viewports)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Text Reveal" motion effect: A paragraph of large copy is pinned in the middle of the screen with every word faint at first; as the user scrolls down, the words sharpen one after another from the first, with scroll progress equal to the portion lit, and dim again in order when scrolling back, like copy on Apple's website. (GSAP: SplitText into words or chars, fromTo opacity 0.15→1, stagger 0.1, ease none, bound to ScrollTrigger scrub:true; pin the section or use position:sticky, with an outer height of about 3–4 viewports)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 159 · Scroll Marquee Text — 捲動橫移大字
 
-Three lines of large text move left and right in opposite directions with scrolling, the middle one hollow
+Three lines of big text move in opposite directions as you scroll, the middle one outlined
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Background Decoration, Scroll Effects, Headline · Hero
-- Style / keywords: Big Type Horizontal Shift Marquee Reverse Heading Scroll Marquee Big Type Horizontal Text Kinetic Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Background decor, Scroll effect, Headline & hero
+- Style / keywords: 大字 橫移 跑馬燈 反向 標題 Scroll Marquee Big Type Horizontal Text Kinetic 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
 - Example text: "MOTION LIBRARY" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/text/159-scroll-marquee-text.md](examples_en/text/159-scroll-marquee-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Marquee Text (捲動橫移大字)" motion effect: There are three lines of extra-large repeated text on screen (the middle line is hollow outline), and when scrolling, the first and third lines move left while the second line moves right, with the distance moved entirely following scroll progress (stopping when scrolling stops), creating a tense layout rhythm. (GSAP: a timeline bound to ScrollTrigger scrub:0.6, each line fromTo xPercent 0↔-40; the section is pinned or sticky)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Marquee Text" motion effect: Three lines of huge repeated text (the middle line outlined), where scrolling moves the first and third lines left and the second right, with the distance tied exactly to scroll progress (it stops when scrolling stops), giving the layout a tense rhythm. (GSAP: a timeline bound to ScrollTrigger scrub:0.6, each line fromTo xPercent 0↔-40; the section pinned or sticky)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 162 · Underline Slide Link — 連結底線滑入
 
-Hovering over a link grows an underline from the left, and leaving retracts it to the right
+Hovering a link grows an underline from the left; leaving sweeps it away to the right
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Link Underline Menu Navigation link underline nav menu hover Hover Mouse Enter Hover Interaction
+- Uses: UI interaction
+- Style / keywords: 連結 底線 選單 導覽 link underline nav menu hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS hover
-- Example text: "Home Work About Contact" (stage background: dark)
+- Example text: "HOME WORK ABOUT CONTACT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/162-underline-slide-link.md](examples_en/text/162-underline-slide-link.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Underline Slide Link (連結底線滑入)" motion effect: Text links in a navigation bar: when the mouse moves in, a thin underline grows from left to right; when the mouse moves out, the underline continues retracting to the right (instead of shrinking back the way it came), like a sweep of light passing through; about 0.45 seconds, ease-in-out. (CSS: ::after makes the underline, transform:scaleX(0); on hover, scaleX(1) with transform-origin:left; when not hovering, transform-origin:right, transition cubic-bezier(.7,0,.2,1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Underline Slide Link" motion effect: Text links in a nav bar: on mouse enter a thin underline grows from left to right; on mouse leave it keeps going and retracts to the right (rather than shrinking back the way it came), like a sweep of light. About 0.45 s, ease-in-out. (CSS: ::after is the underline with transform:scaleX(0); on hover scaleX(1) with transform-origin:left, and transform-origin:right when not hovered, transition cubic-bezier(.7,0,.2,1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 163 · Outline Text Fill — 空心字填滿
 
-Hovering over hollow large text fills it solid from left to right
+Hovering outlined big text fills it solid from left to right
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, UI Interaction
-- Style / keywords: Hollow Text Outline Fill Big Type outline stroke text fill hover hover Hover Mouse Enter Hover Interaction
+- Uses: Headline & hero, UI interaction
+- Style / keywords: 空心字 描邊 填滿 大標 outline stroke text fill hover hover 懸停 滑鼠移入 滑過 互動
 - Tag: background-clip
 - Example text: "DESIGN MOTION PLAY" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/163-outline-text-fill.md](examples_en/text/163-outline-text-fill.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Outline Text Fill (空心字填滿)" motion effect: A few lines of extra-large hollow outline text: when the mouse moves over a line, that line fills in to solid from left to right (like ink pouring in), and when the mouse moves away, it retreats back to hollow from right to left; about 0.6 seconds, ease-in-out, suited to portfolio headings or menus. (CSS: the text uses -webkit-text-stroke for the outline, color:transparent; the background uses a solid-color linear-gradient with background-clip:text, and on hover, background-size 0%→100% with a transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Outline Text Fill" motion effect: A few lines of huge outlined text; when the mouse moves over a line, it fills in solid from left to right (like ink pouring in), and empties back to an outline from right to left on leaving. About 0.6 s, ease-in-out, good for portfolio titles or menus. (CSS: text outlined with -webkit-text-stroke and color:transparent; a single-color linear-gradient background with background-clip:text, background-size 0%→100% on hover with a transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 170 · Letter Hover Bounce — 逐字跳動
 
-When you glide over text, each letter you touch bounces once on its own
+Each letter the cursor touches bounces on its own
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: text character-by-character bouncing bounce playful letter bounce hover playful hover hover mouse-enter hover-over interaction
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 文字 逐字 跳動 彈跳 俏皮 letter bounce hover playful hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS keyframes
-- Example text: "HOVER ME Try It" (stage background: dark)
+- Example text: "HOVER ME" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/170-letter-hover-bounce.md](examples_en/text/170-letter-hover-bounce.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Hover Bounce (逐字跳動)" motion effect: Title text is split into individual characters. Whichever character the cursor glides over, that character bounces up once and briefly turns into an accent color (about 0.5 seconds, elastic), and a fast horizontal sweep of the cursor forms a wave in succession; each character's animation is independent, and it returns to its original position when finished. (How to: wrap each character in an inline-block span, on pointerenter remove and re-add the animation class to replay it, remove it on animationend; keyframes at 30% translateY(-35%) scale(1.12))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Hover Bounce" motion effect: The headline is split into letters; whichever letter the cursor passes over bounces up once and briefly turns the accent color (about 0.5 s, springy), so a quick sweep across makes a wave; each letter's animation is independent and returns to rest afterward. (How: wrap each letter in an inline-block span, on pointerenter remove and re-add the animation class to replay it, remove it on animationend; keyframes translateY(-35%) scale(1.12) at 30%)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 177 · Particle Text — 文字粒子化
 
-Text is made of many small dots; the cursor blows them apart up close, and they gather back when it leaves
+Text made of small dots scatters when the cursor nears and regathers after
 
 - Component: Text (`text`)
-- Timing: Hover · Click, Entrance
+- Timing: Hover & click, Enter
 - Tech: Canvas
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: text particles dot matrix scatter assemble interactive title Particle Text Interactive Typography Scatter Canvas particles particles requestAnimationFrame interactive background
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 文字 粒子 點陣 吹散 聚合 互動標題 Particle Text Interactive Typography Scatter Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas particles
 - Example text: "HELLO" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/177-particle-text.md](examples_en/text/177-particle-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Particle Text (文字粒子化)" motion effect: A large title made up of thousands of small square dots: on entry, the dots fly in from all over the screen and assemble into text; when the cursor approaches, nearby dots are pushed away and scatter, and after it leaves they spring back into place like a spring, and dots pushed away from their original position temporarily switch to an accent color. Suitable as an interactive title on a portfolio homepage. (Canvas 2D: first draw the text on an offscreen canvas, sample opaque points every few pixels as target positions; each particle returns to its target with a spring force, is subject to a repulsive force based on the cursor distance, and has damping added)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Particle Text" motion effect: A big headline made of thousands of small square dots: on entrance the dots fly in from all over and come together into the text; when the cursor approaches, nearby dots are pushed away and scattered, then spring back into place after it leaves, with displaced dots temporarily switching to the accent color. Good for an interactive portfolio headline. (Canvas 2D: draw the text on an offscreen canvas first and sample opaque points every few pixels as target positions; each particle returns to its target with a spring force, is repelled based on cursor distance, with damping)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 182 · Breathe — 呼吸
 
-An element slowly scales up and down, cycling like breathing
+The element slowly grows and shrinks, like breathing
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Emphasis, Logo · Brand
-- Style / keywords: breathing pulse scale up and down idle Pulse Breathing Idle Canva style Canva Breathe breathing presentation social post animation
+- Uses: Emphasis, Logo & brand
+- Style / keywords: 呼吸 脈動 放大縮小 待機 Pulse Breathing Idle Canva 風格 Canva Breathe 呼吸 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Deep Breath" (stage background: cream)
+- Example text: "BREATHE" (stage background: cream)
 - Added: 2026-10-17
 - Full example: [examples_en/text/182-breathe.md](examples_en/text/182-breathe.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Breathe (呼吸)" motion effect: Text or an element continuously scales up slowly to about 1.07x and then back down, while its opacity fluctuates slightly between 0.82 and 1, one cycle taking about 3.2 seconds, easing in and out at both ends, like breathing. Suitable for emphasizing a key point or an idle state. (CSS: keyframes 0%/100% scale(1), 50% scale(1.07), ease-in-out, infinite)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Breathe" motion effect: Text or an element keeps slowly growing to about 1.07× and shrinking back, while its opacity rises and falls gently between 0.82 and 1; one cycle is about 3.2 s with ease-in-out at both ends, like breathing. Good for emphasis or idle states. (CSS: keyframes 0%/100% scale(1), 50% scale(1.07), ease-in-out, infinite)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 183 · Drift — 漂移
@@ -1731,5158 +1731,5586 @@ Colors: please match the website's existing theme colors and style yourself; do 
 Text fades in from the side, keeps drifting slowly, then fades out
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: Headline · Hero, Transitions
-- Style / keywords: drift slow pan fade in and out presentation Drift Slow Slide Fade Canva style Canva Drift drift presentation social post animation
+- Uses: Headline & hero, Transition
+- Style / keywords: 漂移 緩慢 橫移 淡入淡出 簡報 Drift Slow Slide Fade Canva 風格 Canva Drift 漂移 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Drifting Slowly" (stage background: dark)
+- Example text: "DRIFTING" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/183-drift.md](examples_en/text/183-drift.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Drift (漂移)" motion effect: Text fades in from a position about 12% in from the right and decelerates quickly, then instead of stopping it keeps drifting to the left at a very slow constant speed, and at the end fades out while still drifting; the whole sequence takes about 4 seconds, giving a quiet, flowing feeling. Suitable for titles in presentations or social posts. (CSS: in the keyframes, the first 20% fades in with an ease-out curve, 20%–80% is a small linear displacement, then it fades out at the end)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Drift" motion effect: Text fades in from about 12% to the right, decelerating quickly, but instead of stopping it keeps drifting left at a very slow constant speed, finally fading out as it drifts; about 4 s in total, a quiet, flowing feel, good for slide or social post titles. (CSS: keyframes fade in with an ease-out curve for the first 20%, a small linear shift from 20% to 80%, then fade out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 185 · Tumble — 翻滾
 
-Each character makes its entrance tumbling and rotating from a shrunken state
+Each letter tumbles in from a shrunken, spinning state
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: tumble rotate entrance character-by-character playful Tumble Spin Rotate In Canva style Canva Tumble tumble presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 翻滾 旋轉 登場 逐字 俏皮 Tumble Spin Rotate In Canva 風格 Canva Tumble 翻滾 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Tumbling In" (stage background: acc)
+- Example text: "TUMBLE" (stage background: acc)
 - Added: 2026-10-17
 - Full example: [examples_en/text/185-tumble.md](examples_en/text/185-tumble.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tumble (翻滾)" motion effect: Each character enters tumbling: starting from about 0.2x size and rotated 200 degrees counterclockwise, it straightens while scaling up to make its entrance, finally overshooting slightly (rotating 10 degrees too far, scaling to 1.08) before settling upright, with a sequential delay of about 0.08 seconds between characters — playful and full of energy. (CSS: each character is inline-block, keyframes rotate(-200deg) scale(.2) to rotate(10deg) scale(1.08) to none, animation-delay increasing by index)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tumble" motion effect: Each letter enters from about 0.2× size rotated 200° counterclockwise, straightening and growing as it comes in, overshooting slightly (10° too far, up to 1.08×) before settling, with about 0.08 s delay between letters; playful and lively. (CSS: each letter inline-block, keyframes rotate(-200deg) scale(.2) → rotate(10deg) scale(1.08) → none, animation-delay increasing by index)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 186 · Neon Flicker — 霓虹閃爍
 
-Text flickers irregularly like a neon tube, then lights up
+Text flickers irregularly, then lights up like a neon tube
 
 - Component: Text (`text`)
-- Timing: Loop · Idle, Entrance
+- Timing: Idle loop, Enter
 - Tech: CSS
-- Uses: Headline · Hero, Logo · Brand, Emphasis
-- Style / keywords: neon tube flicker glow sign nightclub Neon Glow Flicker Sign Canva style Canva Neon neon presentation social post animation
+- Uses: Headline & hero, Logo & brand, Emphasis
+- Style / keywords: 霓虹 燈管 閃爍 發光 招牌 夜店 Neon Glow Flicker Sign Canva 風格 Canva Neon 霓虹 簡報 社群貼文 動畫
 - Tag: CSS keyframes
 - Example text: "OPEN" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/186-neon-flicker.md](examples_en/text/186-neon-flicker.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Neon Flicker (霓虹閃爍)" motion effect: Text is like a neon tube that has just been powered: it starts dark, then flickers quickly twice in an irregular pattern, then lights up stably with a multilayer outer glow (brighter inner layer, diffused outer layer); after that it glows stably most of the time, with an occasional brief flicker to add realism. Suitable for signage and nighttime themes. (CSS: keyframes switch opacity and text-shadow at a few percentages for irregular flickering; the glow uses 2–3 layers of text-shadow with different radii; rounded or bold fonts work better)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Neon Flicker" motion effect: The text behaves like a neon tube just switched on: dark at first, then two quick irregular flickers, then a steady glow with layered outer glow (a brighter inner layer and a wider spread outer layer); after that it mostly glows steadily, with an occasional brief flicker for realism. Good for signs and night themes. (CSS: keyframes switch opacity and text-shadow at a few percentages for irregular flicker; the glow uses 2–3 text-shadows with different radii; rounded or bold fonts work best)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 188 · Merge — 合併
 
-The top and bottom halves of the text slide in from the left and right respectively, merging into complete characters
+Top and bottom halves of the text slide in from opposite sides and merge
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Transitions
-- Style / keywords: merge join top and bottom cut in half left and right slide in Merge Split Halves Join Canva style Canva Merge merge presentation social post animation
+- Uses: Headline & hero, Transition
+- Style / keywords: 合併 拼合 上下 切半 左右 滑入 Merge Split Halves Join Canva 風格 Canva Merge 合併 簡報 社群貼文 動畫
 - Tag: clip-path
-- Example text: "Become One" (stage background: dark)
+- Example text: "MERGE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/text/188-merge.md](examples_en/text/188-merge.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Merge (合併)" motion effect: A title is cut horizontally into top and bottom halves: the top half slides in and fades in from the left, the bottom half from the right at the same time, precisely aligning in the middle to form the complete text (about 0.9 seconds, strong ease-out), then fades out after a pause. (CSS: the same text is placed twice, using clip-path:inset(0 0 50% 0) and inset(50% 0 0 0) respectively to show only the top half and the bottom half, each with keyframes translateX(∓35%) to 0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Merge" motion effect: The headline is split horizontally into top and bottom halves: the top half slides in from the left and the bottom half from the right at the same time while fading in, lining up precisely in the middle to form the complete text (about 0.9 s, strong ease-out); after a pause it fades out. (CSS: two copies of the text, one showing only the top half with clip-path:inset(0 0 50% 0) and the other the bottom half with inset(50% 0 0 0), each with translateX(∓35%) → 0 keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 189 · Spread — 展開
 
-Characters stacked together spread out from a blur into normal letter spacing
+Stacked letters spread out from a blur to normal spacing
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: spread letter spacing expand blur focus Spread Letter Spacing Tracking Expand Canva style Canva Spread spread presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 展開 字距 擴散 模糊 聚焦 Spread Letter Spacing Tracking Expand Canva 風格 Canva Spread 展開 簡報 社群貼文 動畫
 - Tag: letter-spacing
-- Example text: "Spread Out" (stage background: cream)
+- Example text: "SPREAD" (stage background: cream)
 - Added: 2026-10-17
 - Full example: [examples_en/text/189-spread.md](examples_en/text/189-spread.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Spread (展開)" motion effect: The text starts with extremely tight letter spacing, all characters stacked together and blurred and transparent. Then the letter spacing smoothly expands to normal width while it becomes clear and fades in (about 1.1 seconds, ease-out), as if spreading out and taking shape from the center; it fades out after a pause. (CSS: keyframes letter-spacing:-0.55em to 0.06em, with filter:blur(6px) to 0 and opacity)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Spread" motion effect: The text starts with extremely tight letter spacing, all letters stacked on top of each other, blurred and transparent; then the spacing smoothly opens to normal width while sharpening and fading in (about 1.1 s, ease-out), as if spreading out from the center into shape; after a pause it fades out. (CSS: keyframes letter-spacing:-0.55em → 0.06em, with filter:blur(6px)→0 and opacity)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 190 · Skate — 滑行
 
-Text skates in at a tilt like ice skating, then straightens after braking
+Text skates in at an angle, brakes and straightens up
 
 - Component: Text (`text`)
-- Timing: Entrance, Exit
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: Headline · Hero, Transitions
-- Style / keywords: skate ice skating tilt brake sense of speed Skate Skew Slide Brake Canva style Canva Skate skate presentation social post animation
+- Uses: Headline & hero, Transition
+- Style / keywords: 滑行 溜冰 傾斜 煞車 速度感 Skate Skew Slide Brake Canva 風格 Canva Skate 滑行 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Skating In" (stage background: acc)
+- Example text: "SKATE IN" (stage background: acc)
 - Added: 2026-10-17
 - Full example: [examples_en/text/190-skate.md](examples_en/text/190-skate.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Skate (滑行)" motion effect: As the text slides in at high speed from the left, the whole leans forward (skewX about -28 degrees); on arrival it slides slightly too far and tilts in the opposite direction (like a body leaning back while braking), then straightens and stops; on exit it accelerates out to the right and leans forward again. A sense of speed and weight. (CSS: keyframes in sequence translateX(-70%) skewX(-28deg) to translateX(4%) skewX(14deg) to skewX(-4deg) to none, with an accelerating curve for the exit segment)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Skate" motion effect: The text slides in fast from the left, leaning forward as a whole (skewX about -28°); on arrival it slides slightly too far and leans the other way (like leaning back when braking), then straightens and stops; on exit it accelerates out to the right, leaning forward again. A sense of speed and weight. (CSS: keyframes translateX(-70%) skewX(-28deg) → translateX(4%) skewX(14deg) → skewX(-4deg) → none, with an accelerating curve for the exit)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 274 · Zoom Through Text — 穿越大字轉場
+### 272 · Zoom Through Text — 穿越大字轉場
 
-A huge title keeps enlarging with scrolling, as if the camera passes through a letter into the next screen
+A giant headline keeps growing as you scroll, the camera passing through the letters to the next scene
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Transitions, Headline · Hero
-- Style / keywords: Enlarge Pass Through Large Text Camera Transition Zoom Through Text Scale Scroll Transition Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Transition, Headline & hero
+- Style / keywords: 放大 穿越 大字 鏡頭 轉場 Zoom Through Text Scale Scroll Transition 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/text/274-zoom-through-text.md](examples_en/text/274-zoom-through-text.md)
+- Full example: [examples_en/text/272-zoom-through-text.md](examples_en/text/272-zoom-through-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Zoom Through Text (穿越大字轉場)" motion effect: A huge English title (for example ZOOM) is in the center of the screen, and when the user scrolls down the title starts enlarging, enlarging faster the more they scroll (an accelerating curve), finally enlarging to several tens of times, as if the camera passes through the gap in the middle of a letter, and after the screen is filled by the letter it transitions to the next section of content (the next section fades in from behind and enlarges from 0.8 times to 1 times). (GSAP ScrollTrigger scrub: inside a sticky area, fromTo scale 1 → 38, ease power2.in, transform-origin aligned to the letter gap to pass through; the next section fades in after 70% progress)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Zoom Through Text" motion effect: A giant headline (e.g. ZOOM) sits in the center; as the user scrolls down it starts to grow, faster and faster (an accelerating curve), until it's dozens of times larger and the camera seems to pass through the gap in a letter; once the letters fill the screen it gives way to the next section (which fades in behind and grows from 0.8× to 1×). (GSAP ScrollTrigger scrub: fromTo scale 1 → 38 inside a sticky section, ease power2.in, with transform-origin aimed at the letter gap to pass through; the next section fades in after 70% progress)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 276 · Scattered Assemble — 散落文字聚合
+### 274 · Scattered Assemble — 散落文字聚合
 
-Letters scattered around, flipped and scaled, fly back into place with scrolling to form a title
+Letters scattered everywhere, flipped and scaled, fly back into place as you scroll
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero, Logo · Brand
-- Style / keywords: Scattered Assemble Combine Letters Fly Back Piece Together Scattered Letters Assemble Scroll Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Headline & hero, Logo & brand
+- Style / keywords: 散落 聚合 組合 字母 飛回 拼湊 Scattered Letters Assemble Scroll 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
 - Example text: "ASSEMBLE" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/text/276-scattered-assemble.md](examples_en/text/276-scattered-assemble.md)
+- Full example: [examples_en/text/274-scattered-assemble.md](examples_en/text/274-scattered-assemble.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scattered Assemble (散落文字聚合)" motion effect: Each letter of a title starts randomly scattered around the screen, each with a different rotation angle, scale size, and transparency; when the user scrolls down, the letters in random order fly back in sequence to their original positions, straighten, and recover their size and opacity, assembling into the complete title; scrolling back scatters them again. (GSAP ScrollTrigger scrub: SplitText splits the characters, timeline.from(letters, { x/y/rotation/scale use functions returning random values, opacity: 0, stagger: {each: .02, from: "random"} }))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scattered Assemble" motion effect: Each letter of the headline starts randomly scattered across the screen, each with its own rotation and scale and transparent; as the user scrolls down, the letters fly back to their places in random order, straightening out and returning to full size and opacity to form the complete headline; scrolling back scatters them again. (GSAP ScrollTrigger scrub: SplitText into letters, timeline.from(letters, { x/y/rotation/scale from functions returning random values, opacity:0, stagger:{each:.02, from:"random"} }))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 279 · Blur to Focus — 模糊對焦
+### 277 · Blur to Focus — 模糊對焦
 
-Section headings go from blurred to clear as they scroll into view, and blur again as they scroll out
+Section titles go from blurry to sharp as they scroll in and blur again as they leave
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Blur Focus Clear blur Depth of Field Scroll Blur To Focus Scroll Depth Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 模糊 對焦 清晰 blur 景深 捲動 Blur To Focus Scroll Depth 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "Slowly See Clearly Then Leave" (stage background: dark)
+- Example text: "BLUR FOCUS BLUR" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/text/279-blur-to-focus.md](examples_en/text/279-blur-to-focus.md)
+- Full example: [examples_en/text/277-blur-to-focus.md](examples_en/text/277-blur-to-focus.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Blur to Focus (模糊對焦)" motion effect: Several large headings in a long page: each heading is blurred, transparent, and slightly smaller when it scrolls in from below the screen, becomes clearer the closer it gets to the center of the screen, and is completely clear at the center; continuing to scroll up out of the screen it gradually blurs, fades out, and enlarges slightly, like a camera focusing as it sweeps past, guiding the gaze to stay on the current section. (GSAP ScrollTrigger scrub: each heading start "top bottom", end "bottom top", the timeline first fromTo filter blur(12px) → blur(0), opacity 0 → 1, scale .92 → 1, then to blur(12px), opacity 0, scale 1.06)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Blur to Focus" motion effect: Several large titles along a long page: each title scrolls in from the bottom blurred, transparent and slightly small, getting clearer as it nears the middle and fully sharp at the center; as it keeps scrolling up and out it blurs, fades and grows slightly again, like a camera focus sweep that keeps the eye on the current section. (GSAP ScrollTrigger scrub: each title start "top bottom", end "bottom top", a timeline first fromTo filter blur(12px) → blur(0), opacity 0 → 1, scale .92 → 1, then to blur(12px), opacity 0, scale 1.06)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 280 · Text Along Path — 沿曲線跑的文字
+### 278 · Text Along Path — 沿曲線跑的文字
 
-A line of text moves along a curved line, with scrolling deciding how far it runs
+A line of text travels along a curved line, with scrolling setting where it goes
 
 - Component: Text (`text`)
-- Timing: Scroll-triggered
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Background Decoration, Emphasis
-- Style / keywords: Curve Path Text Marquee textPath Wave Scroll Text On Path Curve Scroll Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Background decor, Emphasis
+- Style / keywords: 曲線 路徑 文字 跑馬燈 textPath 波浪 捲動 Text On Path Curve Scroll 捲動觸發 ScrollTrigger
 - Tag: SVG textPath
 - Example text: "Follow the curve" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/text/280-text-along-path.md](examples_en/text/280-text-along-path.md)
+- Full example: [examples_en/text/278-text-along-path.md](examples_en/text/278-text-along-path.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Along Path (沿曲線跑的文字)" motion effect: In the screen there is a curved wavy line spanning across (a faint thin line), and a line of text is arranged hugging this curve; when the user scrolls down, the text flows along the curve from right to left, the text turns with the curve where it bends, scroll speed determines text movement speed, and scrolling back reverses it. (SVG: <path id> + <text><textPath href="#id">; GSAP ScrollTrigger scrub tweens the textPath's startOffset attribute from 100% → −100%)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Along Path" motion effect: A curvy wave line crosses the screen (a faint thin line) with a line of text set along it; as the user scrolls down, the text flows along the curve from right to left, turning with the bends, its speed set by scroll speed, and moving back when scrolling up. (SVG: <path id> + <text><textPath href="#id">; GSAP ScrollTrigger scrub tweens the textPath's startOffset attribute from 100% → −100%)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 282 · Split Text Hover — 上下切開文字
+### 280 · Split Text Hover — 上下切開文字
 
-On hover, a title is cut along its horizontal midline into upper and lower halves that offset in opposite directions, revealing a line of small text in the middle
+On hover the headline splits along its middle into halves that shift apart, revealing small text
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Cut Apart Split Top Bottom Offset Title clip-path Split Text Slice Hover Reveal hover Hovering Hover Over
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 切開 分割 上下 錯開 標題 clip-path Split Text Slice Hover Reveal hover 懸停 滑過
 - Tag: clip-path
 - Example text: "SPLIT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/282-split-text-hover.md](examples_en/text/282-split-text-hover.md)
+- Full example: [examples_en/text/280-split-text-hover.md](examples_en/text/280-split-text-hover.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Text Hover (上下切開文字)" motion effect: A large title, which when the mouse hovers is cut along the text's horizontal midline into upper and lower halves: the upper half offsets to the upper left, the lower half offsets to the lower right (about 0.5 seconds, easing in and out), and in the gap that cracks open between the two halves, a line of small text (for example OPEN) unfolds vertically and fades in; when moving away the two halves rejoin. (CSS: the same text stacked in two layers, one layer clip-path: inset(0 0 50% 0) showing only the top half, the other inset(50% 0 0 0) showing only the bottom half, on :hover each transforms and displaces in the opposite direction)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Text Hover" motion effect: A big headline that, on hover, splits along its horizontal midline into top and bottom halves: the top shifts up-left and the bottom down-right (about 0.5 s, ease-in-out), and in the gap between them a line of small text (e.g. OPEN) unfolds vertically and fades in; leaving brings the halves back together. (CSS: two stacked copies of the text, one with clip-path: inset(0 0 50% 0) showing the top half, the other inset(50% 0 0 0) showing the bottom, each translated in opposite directions on :hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 283 · Letter Spacing Expand — 字距展開
+### 281 · Letter Spacing Expand — 字距展開
 
-On hover, letter spacing slowly pulls open and font weight becomes bolder, like taking a deep breath
+On hover the letter spacing slowly opens and the weight gets bolder, like a deep breath
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Letter Spacing Pull Open Font Weight Breathing Menu Navigation Letter Spacing Tracking Expand Weight Hover Menu hover Hovering Hover Over
+- Uses: UI interaction, Emphasis
+- Style / keywords: 字距 拉開 字重 呼吸 選單 導覽 Letter Spacing Tracking Expand Weight Hover Menu hover 懸停 滑過
 - Tag: letter-spacing
 - Example text: "ABOUT WORK CONTACT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/283-letter-spacing-expand.md](examples_en/text/283-letter-spacing-expand.md)
+- Full example: [examples_en/text/281-letter-spacing-expand.md](examples_en/text/281-letter-spacing-expand.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Spacing Expand (字距展開)" motion effect: Text in a navigation bar or large menu: when the mouse hovers over an item, the letter spacing smoothly pulls open from 0 to about 0.35em, the font weight changes from thin to bold, and the text becomes clearer, expanding like taking a deep breath; when moving away it retracts. About 0.5 seconds, with a decelerating curve. (CSS: transition letter-spacing and font-weight (using a variable font gives the smoothest effect), :hover changes the values)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Spacing Expand" motion effect: Text in a nav bar or large menu: hovering an item smoothly opens its letter spacing from 0 to about 0.35em while its weight goes from thin to bold and it becomes clearer, expanding like a deep breath; leaving pulls it back. About 0.5 s with an ease-out curve. (CSS: transition letter-spacing and font-weight (smoothest with a variable font), changing the values on :hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 288 · Highlighter Hover — 螢光筆劃記
+### 286 · Highlighter Hover — 螢光筆劃記
 
-When hovering over key words in a paragraph, a stroke like a highlighter pen sweeps behind them from left to right
+Hovering key words in a paragraph sweeps a highlighter stroke behind them from left to right
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Highlighter Mark Highlighting highlight Key Point Highlighter Marker Hover Emphasis Text hover Hovering Hover Over
+- Style / keywords: 螢光筆 標記 劃重點 highlight 重點 Highlighter Marker Hover Emphasis Text hover 懸停 滑過
 - Tag: background-size
-- Example text: "Good Design Is Easy To Grasp At A Glance" (stage background: dark)
+- Example text: "Good design speaks at a glance" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/288-highlighter-hover.md](examples_en/text/288-highlighter-hover.md)
+- Full example: [examples_en/text/286-highlighter-hover.md](examples_en/text/286-highlighter-hover.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Highlighter Hover (螢光筆劃記)" motion effect: Several key words in a paragraph of text; when the mouse hovers over them, behind them a color block with a slight slant, a little lower than the text's midline, sweeps quickly like a highlighter pen from left to right, and the text color inverts at the same time to stay readable; when moving away the color block retracts. About 0.55 seconds. (CSS: the mark element's background uses linear-gradient to draw a color band with a slanted edge, background-size transitions from 0% to 100%, background-position set lower so it looks like a hand-drawn highlighter)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Highlighter Hover" motion effect: A few key words in a paragraph: on hover, a highlighter-like band with a slightly slanted edge, sitting a little below the text's midline, sweeps quickly behind them from left to right while the text color inverts to stay readable; leaving retracts it. About 0.55 s. (CSS: the mark element's background is a linear-gradient band with slanted ends, background-size transitions from 0% to 100%, with background-position set low so it looks like a hand-drawn highlighter)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 290 · Link Preview Popover — 連結預覽卡
+### 288 · Link Preview Popover — 連結預覽卡
 
-When you hover over a link in an article, a small card pops up above it, previewing the linked page's image and title
+Hovering a link in an article pops up a small card previewing the linked page
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Link Preview Pop-out Mini Card popover tooltip Hyperlink Link Preview Hover Card Wiki hover Hover Mouseover
+- Uses: UI interaction
+- Style / keywords: 連結 預覽 彈出 小卡 popover tooltip 超連結 Link Preview Hover Card Wiki hover 懸停 滑過
 - Tag: :has()
 - Example text: "Hannah" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/290-link-preview-popover.md](examples_en/text/290-link-preview-popover.md)
+- Full example: [examples_en/text/288-link-preview-popover.md](examples_en/text/288-link-preview-popover.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Link Preview Popover (連結預覽卡)" motion effect: An underlined link in a paragraph of an article: when the mouse hovers over it (or it receives keyboard focus), a preview mini-card pops up directly above the link with a slight elasticity, containing the linked page's thumbnail, title and URL, appearing by enlarging and moving up from a slightly smaller, slightly lower, transparent state; when the mouse moves away it shrinks back and fades out. Suitable for external links in blogs, wikis or portfolios. (CSS: the preview card is absolutely positioned above the link with transform-origin at the bottom center, scale .9 + translateY → none, transition using cubic-bezier(.3,1.4,.5,1); trigger it with :has(a:hover) or :focus-within)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Link Preview Popover" motion effect: An underlined link in an article paragraph: on hover (or keyboard focus) a small preview card springs up right above it, with the linked page's thumbnail, title and URL, growing and rising from slightly smaller, lower and transparent; leaving shrinks and fades it. Good for external links on blogs, wikis or portfolios. (CSS: the preview card is absolutely positioned above the link with transform-origin at the bottom center, scale .9 + translateY → none, transition cubic-bezier(.3,1.4,.5,1); triggered by :has(a:hover) or :focus-within)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 292 · Handwriting Draw — 手寫描繪
+### 290 · Handwriting Draw — 手寫描繪
 
-The strokes of the text are drawn one stroke at a time as if written with a pen, then fill in once finished
+The text's strokes are written out one by one like a pen, then filled in
 
 - Component: Text (`text`)
-- Timing: Entrance, Loop · Idle
+- Timing: Enter, Idle loop
 - Tech: GSAP
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: Handwriting Signature Stroke Drawing Writing Handwriting Signature Stroke Draw Text SVG Text Heading Animated Text
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 手寫 簽名 筆畫 描繪 書寫 Handwriting Signature Stroke Draw Text SVG 文字 標題 動態文字
 - Tag: stroke-dashoffset
 - Example text: "Thank you" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/292-handwriting-draw.md](examples_en/text/292-handwriting-draw.md)
+- Full example: [examples_en/text/290-handwriting-draw.md](examples_en/text/290-handwriting-draw.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Handwriting Draw (手寫描繪)" motion effect: A piece of text (for example a signature or "Thank you") presented in a handwritten-style font: at first you see only blank space, then the outline strokes of the text are drawn along the letterforms one stroke at a time (about 2.4 seconds), as if someone is writing with a pen; after the strokes are drawn, the inside of the letters fades in to fill them. (SVG: set stroke and fill on the <text>; use a stroke-dasharray equal to or greater than the total path length, and tween stroke-dashoffset from the total length to 0; after drawing, fill-opacity 0 → 1. For greater precision, convert the text to a path and use DrawSVG)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Handwriting Draw" motion effect: A piece of text (such as a signature or Thank you) in a handwriting-style font starts blank, then its outline strokes are traced along the letterforms stroke by stroke (about 2.4 s), as if someone were writing with a pen; once traced, the insides of the letters fade in to fill. (SVG: a <text> with stroke and fill; stroke-dasharray set to a value at least the path's total length, stroke-dashoffset tweened from the total length to 0; then fill-opacity 0 → 1. For more precision, convert the text to paths and use DrawSVG)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 293 · Weight Wave — 字重波浪
+### 291 · Weight Wave — 字重波浪
 
-Each character's weight changes in turn, like a wave sweeping from left to right
+Each letter's weight changes in turn, like a wave sweeping left to right
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Font Weight Thickness Variable Font Wave Breathing Variable Font Weight Wave Breathing Text Heading Animated Text
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 字重 粗細 可變字體 波浪 呼吸 Variable Font Weight Wave Breathing 文字 標題 動態文字
 - Tag: variable font
 - Example text: "WEIGHT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/293-weight-wave.md](examples_en/text/293-weight-wave.md)
+- Full example: [examples_en/text/291-weight-wave.md](examples_en/text/291-weight-wave.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Weight Wave (字重波浪)" motion effect: Each character of a heading alternates in font weight between the thinnest and the boldest, with adjacent characters delayed in sequence, so it looks like a wave of thickness continuously sweeping from left to right; at its boldest, a character also turns into the accent color. (CSS: use a font that supports variable font weight, split each character into its own element, share one keyframes that varies font-weight between 100 ↔ 900, with animation-delay increasing by index)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Weight Wave" motion effect: Each letter of the headline cycles between its thinnest and boldest weight, with neighboring letters delayed in turn, so a wave of weight seems to sweep across from left to right continuously; at their boldest, letters also turn the accent color. (CSS: a variable-weight font, each letter split into its own element, sharing one keyframes animating font-weight 100 ↔ 900, with animation-delay increasing by index)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 294 · Light Source Shadow — 光源投影字
+### 292 · Light Source Shadow — 光源投影字
 
-The cursor is like a lamp, and the text's long shadow always extends in the direction opposite the cursor
+The cursor is a lamp, and the text's long shadow always points away from it
 
 - Component: Text (`text`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Light Source Projection Shadow Long Shadow 3D Cursor Light Source Long Shadow Cursor 3D Text Text Heading Animated Text
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 光源 投影 陰影 長陰影 立體 游標 Light Source Long Shadow Cursor 3D Text 文字 標題 動態文字
 - Tag: text-shadow
 - Example text: "SHADOW" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/294-light-source-shadow.md](examples_en/text/294-light-source-shadow.md)
+- Full example: [examples_en/text/292-light-source-shadow.md](examples_en/text/292-light-source-shadow.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Light Source Shadow (光源投影字)" motion effect: There is a large heading in a section, and the cursor position is a small glowing light source: behind the text is a long shadow made of multiple shadow layers, and the shadow always extends in the direction "away from the cursor", with layers farther away becoming fainter in color; as the cursor moves, the shadow's direction turns in real time to follow, as if the light source is moving around the text. (JS: on mousemove, compute the direction vector of the cursor relative to the text's center, and generate 18 layers of text-shadow, each layer's offset = direction × layer number, with the color gradually fading by layer number)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Light Source Shadow" motion effect: A big headline in the area with a small glowing light source at the cursor: behind the text, a long shadow made of many layers always extends away from the cursor, with farther layers fainter; as the cursor moves, the shadow's direction turns instantly, as if a light were circling the text. (JS: on mousemove compute the direction vector from the text center to the cursor and generate 18 text-shadow layers, each offset = direction × layer number, with color fading by layer)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 295 · Image Filled Text — 圖片填字
+### 293 · Image Filled Text — 圖片填字
 
-A landscape image fills the inside of large text, and the image slowly pans and zooms inside the letters
+Big text is filled with a landscape photo that slowly pans and zooms inside it
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Image Text Fill Knockout Background Text Mask Image Text Background Clip Knockout Mask Text Heading Animated Text
+- Uses: Headline & hero
+- Style / keywords: 圖片 填字 鏤空 背景 文字遮罩 Image Text Background Clip Knockout Mask 文字 標題 動態文字
 - Tag: background-clip
 - Example text: "WILD" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/295-image-filled-text.md](examples_en/text/295-image-filled-text.md)
+- Full example: [examples_en/text/293-image-filled-text.md](examples_en/text/293-image-filled-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Image Filled Text (圖片填字)" motion effect: An extra-large, extra-bold English heading whose letters are filled with a landscape photo (the image is not visible anywhere outside the letters); the photo slowly pans and enlarges slightly inside the letters, going back and forth about once every 9 seconds, like looking at scenery through a text-shaped window; there is a very faint thin outline around the outer edges of the letters. (CSS: color:transparent + background-image + background-clip:text, with keyframes changing background-position and background-size)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Image Filled Text" motion effect: A huge, heavy headline whose letters are filled with a landscape photo (the image isn't visible outside the letters); the photo slowly pans and zooms slightly inside the letters, back and forth about every 9 s, like looking at scenery through a text-shaped window, with a very faint thin outline around the letters. (CSS: color:transparent + background-image + background-clip:text, keyframes changing background-position and background-size)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 296 · Blur In Letters — 逐字模糊浮現
+### 294 · Blur In Letters — 逐字模糊浮現
 
-Each character in turn becomes clear and settles into place from a blurred, slightly larger state
+Each letter sharpens from a slightly larger blur and settles in turn
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Blur Emergence Letter by Letter Soft Entrance Blur In Letters Soft Reveal Stagger Text Heading Animated Text
+- Uses: Headline & hero
+- Style / keywords: 模糊 浮現 逐字 柔和 進場 Blur In Letters Soft Reveal Stagger 文字 標題 動態文字
 - Tag: SplitText
-- Example text: "Slowly Emerging" (stage background: dark)
+- Example text: "FADE IN" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/296-blur-in-letters.md](examples_en/text/296-blur-in-letters.md)
+- Full example: [examples_en/text/294-blur-in-letters.md](examples_en/text/294-blur-in-letters.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Blur In Letters (逐字模糊浮現)" motion effect: Each character of a heading in turn changes from a "blurred, transparent, slightly larger, slightly lower" state to become clear and settle into position, with about 0.07 seconds between each character, giving an overall soft, refined feel; after lingering for a while, they blur out in sequence and replay. (GSAP + SplitText: fromTo on the characters {opacity:0, filter:"blur(10px)", y:".25em", scale:1.15} → {opacity:1, filter:"blur(0px)", y:0, scale:1}, ease power2.out, stagger 0.07)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Blur In Letters" motion effect: Each letter of the headline goes in turn from “blurred, transparent, slightly larger and lower” to sharp and settled in place, about 0.07 s apart, soft and refined overall; after a while they blur and fade out in turn and replay. (GSAP + SplitText: fromTo characters {opacity:0, filter:"blur(10px)", y:".25em", scale:1.15} → {opacity:1, filter:"blur(0px)", y:0, scale:1}, ease power2.out, stagger 0.07)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 297 · Strike & Rewrite — 劃掉改寫
+### 295 · Strike & Rewrite — 劃掉改寫
 
-A word is struck through with one stroke, and a new word is written out above it in handwriting, one character at a time
+A word is struck through in one stroke and a new word is handwritten letter by letter
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Emphasis, Headline · Hero
-- Style / keywords: Strike Through Strikethrough Rewrite Correction Handwriting Copy Strikethrough Rewrite Correction Copywriting Text Heading Animated Text
+- Uses: Emphasis, Headline & hero
+- Style / keywords: 劃掉 刪除線 改寫 修正 手寫 文案 Strikethrough Rewrite Correction Copywriting 文字 標題 動態文字
 - Tag: GSAP timeline
-- Example text: "Cheap Affordable" (stage background: dark)
+- Example text: "CHEAP AFFORDABLE" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/297-strike-rewrite.md](examples_en/text/297-strike-rewrite.md)
+- Full example: [examples_en/text/295-strike-rewrite.md](examples_en/text/295-strike-rewrite.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Strike & Rewrite (劃掉改寫)" motion effect: A word originally in the copy (for example "cheap") is first struck through from left to right by a slightly slanted thick line, and the original word fades; then below it, a new word (for example "affordable") pops out one character at a time in a handwritten-style font in the accent color, as if someone is revising the copy by hand, to emphasize the better wording. (GSAP timeline: the strikethrough element scaleX 0 → 1, transform-origin:left; the original word's opacity drops to 0.4; the new word is split into characters with SplitText and pops out in sequence from below with back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Strike & Rewrite" motion effect: An original word in the copy (e.g. “cheap”) is first struck through from left to right in one stroke by a slightly slanted thick line and fades; then below it a new word (e.g. “affordable”) pops in letter by letter in a handwriting-style font in the accent color, as if someone edited the copy by hand, to emphasize the better wording. (GSAP timeline: the strikethrough scaleX 0 → 1 with transform-origin:left; the original word's opacity drops to 0.4; the new word split with SplitText pops up from below in turn with back.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 298 · Chat Message Pop — 聊天訊息出現
+### 296 · Chat Message Pop — 聊天訊息出現
 
-The other person first shows the three "typing" dots, which then turn into a message, and then your reply pops out
+The other side shows typing dots, which turn into a message, then your reply pops in
 
 - Component: Text (`text`)
-- Timing: Entrance, Loop · Idle
+- Timing: Enter, Idle loop
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Chat Message Chat Box Bubble Typing Typing Indicator Customer Service Chat Bubble Typing Indicator Message Pop Text Heading Animated Text
+- Uses: App UI, UI interaction
+- Style / keywords: 聊天 訊息 對話框 泡泡 輸入中 打字中 客服 Chat Bubble Typing Indicator Message Pop 文字 標題 動態文字
 - Tag: GSAP timeline
-- Example text: "Yes! Feel free to ask 😊" (stage background: dark)
+- Example text: "Yes! Ask away 😊" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/298-chat-message-pop.md](examples_en/text/298-chat-message-pop.md)
+- Full example: [examples_en/text/296-chat-message-pop.md](examples_en/text/296-chat-message-pop.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Chat Message Pop (聊天訊息出現)" motion effect: Simulate a chat interface: the other person's chat bubble first appears on the left, containing three dots bouncing up and down in sequence (typing…); after about 1.4 seconds the bubble turns into a message (for example "Are you there? I have a question~") and bounces lightly; then your reply bubble pops out on the right in the accent color (appearing by enlarging from the bottom-right corner); after lingering, they move up and fade out together, then start again. (GSAP timeline: bubbles scale 0 → 1, transform-origin set at the corner of the bubble's tail, ease back.out; the three dots use CSS keyframes with staggered animation-delay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Chat Message Pop" motion effect: A simulated chat interface: on the left the other person's bubble appears first with three dots bouncing in turn (typing…); after about 1.4 s the bubble turns into a message (e.g. “Hi, quick question~”) with a small bounce; then your reply bubble pops in on the right in the accent color (growing from its bottom-right corner); after a pause they slide up and fade together, then start over. (GSAP timeline: bubbles scale 0 → 1 with transform-origin at the bubble's tail corner, ease back.out; the three dots use CSS keyframes staggered by animation-delay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 299 · Echo Stack — 殘影堆疊
+### 297 · Echo Stack — 殘影堆疊
 
-Several hollow copies are stacked behind the text, unfolding diagonally backward in sequence, then drawing back in
+Outlined copies stacked behind the text fan out diagonally and pull back
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Afterimage Stacking Copies Hollow 3D Echo Echo Stack Outline Layers Repeat Text Text Heading Animated Text
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 殘影 堆疊 複製 空心 立體 迴聲 Echo Stack Outline Layers Repeat Text 文字 標題 動態文字
 - Tag: CSS keyframes
 - Example text: "ECHO" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/text/299-echo-stack.md](examples_en/text/299-echo-stack.md)
+- Full example: [examples_en/text/297-echo-stack.md](examples_en/text/297-echo-stack.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Echo Stack (殘影堆疊)" motion effect: A bold large heading, behind which 5 layers of hollow outlined copies of the same text are stacked, each layer's outline fainter the farther back it goes; during the animation these copy layers unfold in sequence (each layer delayed by about 0.06 seconds) diagonally up and to the right, forming an afterimage like an echo or a 3D staircase, linger for a moment, then draw back in to overlap the original text, looping back and forth. (CSS: multiple spans stacked in the same grid cell, using the CSS variable --i to compute the translate distance, outline opacity and animation-delay; -webkit-text-stroke creates the hollow text)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Echo Stack" motion effect: A bold big headline with 5 outlined copies of the same text stacked behind it, each farther layer fainter; during the animation the copies fan out diagonally up and to the right in sequence (about 0.06 s apart), leaving echo- or staircase-like afterimages, hold briefly, then pull back to overlap the original, looping. (CSS: several spans stacked in one grid cell, using a CSS variable --i to compute translate distance, outline opacity and animation-delay; -webkit-text-stroke for the outlines)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 301 · Multilingual Greeting — 多語問候切換
+### 298 · Multilingual Greeting — 多語問候切換
 
-"Hello" in different languages takes turns appearing, blurring in and out, while the frame's width smoothly follows along
+“Hello” in different languages cycles with blurry fades as the frame width smoothly follows
 
 - Component: Text (`text`)
-- Timing: Switch, Loop · Idle
+- Timing: Switch, Idle loop
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Multilingual Greeting Hello Hello Switching International Multilingual Greeting Hello Languages Rotate Text Heading Animated Text
+- Uses: Headline & hero
+- Style / keywords: 多語 問候 你好 Hello 切換 國際 Multilingual Greeting Hello Languages Rotate 文字 標題 動態文字
 - Tag: GSAP
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/text/301-multilingual-greeting.md](examples_en/text/301-multilingual-greeting.md)
+- Full example: [examples_en/text/298-multilingual-greeting.md](examples_en/text/298-multilingual-greeting.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Multilingual Greeting (多語問候切換)" motion effect: At the Hero heading position, "hello" in different languages is shown in rotation (Hello, Ni Hao, Konnichiwa, Bonjour, Hola, Annyeonghaseyo, Ciao), switching about every 1.6 seconds: the old word blurs and fades out upward, and the new word blurs in from below and becomes clear; because each word has a different length, the width of the container wrapping the text smoothly scales to the new word's width, so the small dot following behind it also moves smoothly instead of jumping instantly. (GSAP: first measure the new word's width (with a hidden measuring element), tween the container's width to the new width with power3.inOut; fade the text out and in with opacity, filter:blur and y)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Multilingual Greeting" motion effect: The hero headline cycles through “hello” in different languages (Hello, 你好, こんにちは, Bonjour, Hola, 안녕하세요, Ciao), switching about every 1.6 s: the old word blurs and fades out upward while the new one fades in from below, sharpening; since each word is a different length, the container around the text smoothly resizes to the new word's width, so the small dot after it also moves smoothly instead of jumping. (GSAP: measure the new word's width first (with a hidden measuring element), tween the container width to it with power3.inOut; the text fades in and out with opacity, filter:blur and y)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Button (button) — 21
+### 328 · Gravity Tag Pile — 重力標籤堆
+
+Pill tags drop from above and pile up; grab and toss them, or tap empty space to blast them away
+
+- Component: Text (`text`)
+- Timing: Enter, Drag & gesture
+- Tech: Canvas
+- Uses: Headline & hero, UI interaction
+- Style / keywords: 重力 物理 標籤 掉落 堆疊 碰撞 拖曳 甩動 技能 Gravity Physics Tag Pill Pile Drop Stack Drag Throw Verlet Canvas 互動
+- Tag: Canvas Verlet
+- Example text: "Branding, Illustration, UI/UX, Motion, Characters, Design System, Flutter, Frontend" (stage background: dark)
+- Added: 2026-10-31
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/text/328-gravity-tag-pile.md](examples_en/text/328-gravity-tag-pile.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Gravity Tag Pile" motion effect: A set of pill-shaped tags (skills or services) drop one after another from the top of the screen, accelerating under gravity, colliding and piling up naturally at the bottom with rotation; tags alternate between solid, outlined and inverted styles. Visitors can grab any tag with a mouse or finger and drag or toss it; on release it flies off at the toss speed and falls again; tapping empty space blasts nearby tags outward and upward from that point. When idle, a tag gently bounces up on its own every few seconds. (Canvas 2D + Verlet physics: each tag is a row of round particles kept straight and at length with distance constraints, particles push apart with circle collisions, the floor adds friction; custom text separated by commas becomes the tags)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+## Button (button) — 26
 
 ### 095 · Magnetic Button — 磁吸按鈕
 
 The button is pulled toward the cursor and springs back
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction
+- Uses: UI interaction
 - Style / keywords: 
-- Tag: quickTo·Elastic
-- Example text: "Press Me" (stage background: cream)
+- Tag: quickTo · Elastic
+- Example text: "CLICK ME" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/button/095-magnetic-button.md](examples_en/button/095-magnetic-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnetic Button (磁吸按鈕)" motion effect: When the cursor approaches the button, the button is pulled toward the cursor's direction, while the text inside the button moves less, creating a layered effect, and it switches to the accent color at the same time; when the cursor leaves, it returns to its original position with elasticity. (GSAP: gsap.quickTo controls x/y, ease elastic.out(1,0.4))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnetic Button" motion effect: When the cursor approaches, the button is pulled toward it while its label moves less, creating layers, and it switches to the accent color; on leaving it springs back elastically. (GSAP: gsap.quickTo for x/y, ease elastic.out(1,0.4))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 102 · Rolling Text Button — 文字翻滾按鈕
 
-On hover the letters roll up one by one, the button inverts, and the arrow turns
+On hover, letters roll up, the button inverts and the arrow turns
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button hover Hover Rolling Text Roll Text Button Hover Stagger CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 hover 懸停 文字翻滾 Roll Text Button Hover Stagger CTA
 - Tag: CSS hover
-- Example text: "View Works" (stage background: cream)
+- Example text: "VIEW WORK" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/button/102-rolling-text-button.md](examples_en/button/102-rolling-text-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rolling Text Button (文字翻滾按鈕)" motion effect: A pill-shaped button, with text on the left and a circular arrow on the right. When the mouse moves over it, each letter of the button text rolls upward in sequence (each letter delayed by about 0.035 seconds), with an identical copy of the text filling in from below; at the same time, the button's background and text colors swap to the accent scheme, the circle on the right also inverts its colors, and the arrow rotates to point up-right at 45 degrees; when the mouse leaves, everything rolls back in reverse. The whole thing takes about 0.55 seconds, with ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: each letter wrapped in a span, ::after{content:attr(data-t);top:100%} creates the second copy of the text, the outer layer has overflow:hidden, on :hover translateY(-100%), and transition-delay uses calc(var(--i)*.035s) to stagger the letters)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rolling Text Button" motion effect: A pill button with text on the left and a round arrow on the right. On hover, each letter of the label rolls upward in turn (about 0.035 s delay per letter) while an identical copy rolls in from below; at the same time the button's background and text colors swap to the accent scheme, the circle on the right inverts too, and the arrow turns 45° to point up-right. On leaving, everything rolls back. About 0.55 s with ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: wrap each letter in a span and use ::after{content:attr(data-t);top:100%} for the second copy, outer overflow:hidden, translateY(-100%) on :hover, transition-delay calc(var(--i)*.035s) for the stagger)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 103 · Direction-aware Fill Button — 游標擴散填滿按鈕
 
-Spreads to fill from the point where the mouse entered, and retracts toward the exit point on leave
+Fills from where the mouse enters and retracts toward where it leaves
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button hover Direction-aware Spread Fill Ripple From Mouse Position Direction Aware Hover Fill Ripple Button CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 hover 方向感知 擴散 填色 漣漪 從滑鼠位置 Direction Aware Hover Fill Ripple Button CTA
 - Tag: CSS + JS
-- Example text: "Contact Now" (stage background: dark)
+- Example text: "CONTACT US" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/button/103-direction-aware-fill-button.md](examples_en/button/103-direction-aware-fill-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Direction-aware Fill Button (游標擴散填滿按鈕)" motion effect: An outlined pill button. When the mouse moves in, an accent-colored circle enlarges starting from "the exact point where the cursor entered the button", spreading until it fills the whole button, while the text color switches at the same time to a color that contrasts with the fill; when the mouse moves out, the circle shrinks away centered on "the point where the cursor left", so the color retracts toward whichever side it exits from. About 0.55 seconds, ease-in-out. (How it works: the button has overflow:hidden; on pointerenter / pointerleave, getBoundingClientRect is used to calculate the cursor's coordinates inside the button and write them into the CSS variables --x and --y, the circle's diameter is taken as "distance to the farthest corner × 2" to ensure full coverage; the circle uses transform:scale(0→1) as a transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Direction-aware Fill Button" motion effect: An outlined pill button. On mouse enter, an accent-colored circle grows from the exact point where the cursor entered the button until it fills the whole button, and the text switches to a color that contrasts with the fill. On mouse leave, the circle shrinks away toward the point where the cursor exited, so the color retracts in the direction you leave. About 0.55 s, ease-in-out. (How: button overflow:hidden; on pointerenter / pointerleave use getBoundingClientRect to get the cursor position within the button, write it to CSS variables --x, --y; the circle's diameter is twice the distance to the farthest corner so it always covers; the circle transitions transform:scale(0→1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 109 · Shine Sweep Button — 光澤掃過按鈕
 
-A diagonal sheen sweeps across the button on a timer; on hover it speeds up and the button lifts
+A diagonal shine sweeps the button; faster and lifted on hover
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button Sheen Reflection Light Sweep Flash Shine Sweep Glint Shimmer Button CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 光澤 反光 掃光 閃光 Shine Sweep Glint Shimmer Button CTA
 - Tag: CSS hover
-- Example text: "Buy Now" (stage background: cream)
+- Example text: "BUY NOW" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/button/109-shine-sweep-button.md](examples_en/button/109-shine-sweep-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shine Sweep Button (光澤掃過按鈕)" motion effect: On a solid button there is a diagonal translucent highlight that quickly sweeps from left to right about every 2.4 seconds, like a reflection on metal or glass; when the mouse moves over it, the sheen sweeps faster, and the button lifts slightly while its shadow deepens at the same time. (CSS: the button has overflow:hidden, ::after creates a gradient highlight band with skewX(-20deg), and keyframes change its left position; :hover shortens the animation-duration and adds translateY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shine Sweep Button" motion effect: A diagonal, semi-transparent shine sweeps quickly across a solid button from left to right about every 2.4 s, like a reflection on metal or glass; on hover the shine sweeps faster and the button lifts slightly with a deeper shadow. (CSS: button overflow:hidden, ::after is a skewX(-20deg) gradient band whose left position is animated by keyframes; :hover shortens animation-duration and adds translateY)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 110 · Rotating Gradient Border — 旋轉光邊按鈕
 
-The gradient light on the button's border keeps rotating around it, with a soft outer glow
+A gradient glow circles the button's border
 
 - Component: Button (`button`)
-- Timing: Loop · Idle, Hover · Click
+- Timing: Idle loop, Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button Border Gradient Rotation Glow Glow Border Conic Gradient Animated Border Button
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 邊框 漸層 旋轉 發光 Glow Border Conic Gradient Animated Border Button
 - Tag: @property
-- Example text: "Get Started" (stage background: dark)
+- Example text: "GET STARTED" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/button/110-rotating-gradient-border.md](examples_en/button/110-rotating-gradient-border.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rotating Gradient Border (旋轉光邊按鈕)" motion effect: The border of a pill button is a ring of multicolored gradient light, and the gradient keeps rotating around the border (about 3 seconds per revolution), with a layer of blurred soft glow behind the border; inside the button are a solid background and text; when the mouse moves over it, the rotation speeds up. (CSS: @property registers the angle variable --ang, the background uses conic-gradient(from var(--ang)), and keyframes rotate --ang to 360deg; an inner span covers the middle so only the border shows; ::before duplicates the background and blurs it for the outer glow)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rotating Gradient Border" motion effect: A pill button whose border is a ring of multi-color gradient light that keeps circling around the edge (about 3 s per turn), with a blurred soft glow behind the border; the inside is a solid fill with text, and the rotation speeds up on hover. (CSS: register an angle variable --ang with @property, background conic-gradient(from var(--ang)), keyframes turn --ang to 360deg; an inner span covers the middle so only the border shows; ::before copies the background and blurs it for the glow)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 111 · Like Burst — 愛心按讚爆開
 
-Clicking the heart makes it bounce and scale up, spraying small dots and a ring of light around it
+Tapping the heart pops it with dots and a ring
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Entrance
+- Timing: Hover & click, Enter
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Button Like Favorite Heart Click Feedback Micro-interaction Like Heart Burst Micro-interaction Twitter
+- Uses: UI interaction
+- Style / keywords: 按鈕 按讚 喜歡 愛心 點擊 回饋 微互動 Like Heart Burst Micro-interaction Twitter
 - Tag: CSS keyframes
-- Example text: "Like" (stage background: dark)
+- Example text: "LIKE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/button/111-like-burst.md](examples_en/button/111-like-burst.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Like Burst (愛心按讚爆開)" motion effect: When the "Like" button is clicked, the hollow heart instantly fills and bounces up from small to large, while 8 small dots spray outward from around the heart and a ring of light expands and disappears, and the number beside it goes +1; clicking again cancels it, the heart returns to hollow and the number goes −1. The whole thing takes about 0.5 seconds, with an elastic feedback feel. (CSS: toggling the .on class; the heart uses a scale bounce keyframes, the small dots use rotate(var(--r)) translateY to fly outward while shrinking and fading, the ring uses scale + opacity; before replaying, remove the class first and trigger a reflow)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Like Burst" motion effect: When the “Like” button is tapped, the outlined heart instantly fills and springs up from small to large, while 8 small dots shoot outward around it and a ring expands and vanishes, and the number next to it goes up by 1; tapping again un-likes it, the heart goes back to an outline and the number goes down by 1. About 0.5 s, springy feedback. (CSS: toggle an .on class; the heart uses scale bounce keyframes, the dots fly out with rotate(var(--r)) translateY while shrinking and fading, the ring uses scale + opacity; remove the class and force a reflow before replaying)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 130 · Gentle CTA Cue — 行動按鈕提示
 
-After the content appears, a halo gently spreads around the button, drawing the eye to it
+After the content appears, a soft glow ripples around the button
 
 - Component: Button (`button`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Emphasis, UI Interaction
-- Style / keywords: CTA Call to Action Button Cue Halo Diffusion Attention Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: Emphasis, UI interaction
+- Style / keywords: CTA 行動呼籲 按鈕 提示 光暈 擴散 注意力 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: CTA cue
-- Example text: "Free Trial" (stage background: dark)
+- Example text: "FREE TRIAL" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/button/130-gentle-cta-cue.md](examples_en/button/130-gentle-cta-cue.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gentle CTA Cue (行動按鈕提示)" motion effect: A content section (heading, two lines of body copy, and a button) first fades in and rises gently in sequence; about 0.3 seconds after everything has appeared, a translucent halo softly spreads out from around the call-to-action button and fades away, twice in a row, while the button lifts slightly by 3px and returns to place, as if gently reminding 'the next step is here,' then stays still without flashing continuously. (GSAP: first a staggered fade-in, then tween the CSS variable --ring 0→1 to control the spread and opacity of the ::after box-shadow, repeat:1; the whole sequence plays only once)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gentle CTA Cue" motion effect: A content block (headline, two lines of body text, a button) first fades up gently in sequence; about 0.3 s after everything appears, a semi-transparent glow ripples out around the call-to-action button and fades, twice, while the button lifts 3px and settles back, like a gentle reminder that “the next step is here”. It then stays still and doesn't keep flashing. (GSAP: stagger the fade-in first, then tween a CSS variable --ring 0→1 that drives the ::after box-shadow spread and opacity, repeat:1; the whole sequence plays only once)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 146 · Loading Button — 按鈕載入成功
 
-On press, the button shrinks into a spinning circle, then a checkmark appears on completion and it restores
+The button shrinks into a spinning circle, then shows a check and restores
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Switch
+- Timing: Hover & click, Switch
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Button Loading Submit Spinner Success Checkmark State Loading Button Submit Spinner Success Morph App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 按鈕 載入 送出 轉圈 成功 打勾 狀態 Loading Button Submit Spinner Success Morph App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Loading state
-- Example text: "Submit Order" (stage background: dark)
+- Example text: "PLACE ORDER" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/button/146-loading-button.md](examples_en/button/146-loading-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Loading Button (按鈕載入成功)" motion effect: When the 'Submit' button is clicked, the button first presses in gently (scaling to 95%), the text fades out, and the button's width contracts into a circle (about 0.4 seconds) with a spinning loading ring appearing inside it; when done, the loading ring disappears and is replaced by a checkmark being drawn, and the button pops slightly; after holding for about 0.8 seconds, it expands back to its original width and the text fades in. This prevents duplicate clicks and lets the user clearly know the state. (GSAP: a timeline tweens in sequence the width, the spinner rotation, and the DrawSVG checkmark; the width uses fromTo with fixed units)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Loading Button" motion effect: When the “Submit” button is tapped, it presses down slightly (to 95%), the label fades out and the button's width shrinks into a circle (about 0.4 s) with a spinning loader inside; when done, the loader disappears and a check mark is drawn in, with a small pop; after about 0.8 s the button expands back to its width and the label fades in. Prevents double clicks and clearly shows the state. (GSAP: a timeline tweening width, spinner rotation and a DrawSVG check in turn; use fixed units for the width fromTo)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 166 · Dock Magnify — Dock 放大選單
 
-As the cursor sweeps over a row of icons, nearby icons magnify and push their neighbors aside
+As the cursor sweeps a row of icons, nearby ones grow and push their neighbors apart
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Dock magnify icons menu macOS toolbar magnify icons toolbar hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: Dock 放大 圖示 選單 macOS 工具列 magnify icons toolbar hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS + JS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/button/166-dock-magnify.md](examples_en/button/166-dock-magnify.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Dock Magnify (Dock 放大選單)" motion effect: A row of rounded icons like the macOS Dock: when the cursor moves left and right near the icon row, the icon closest to the cursor magnifies to about 1.9x, and the neighboring icons to its left and right magnify in decreasing amounts according to distance, forming a smooth magnification peak and pushing the other icons aside to both sides; when the cursor leaves, all return to their original size. (How to: on mousemove, calculate the horizontal distance between each icon's center and the cursor, scale = 1 + 0.9 × max(0, 1 − distance/influence range), write it into CSS variables controlling width / height so the layout naturally pushes apart; add a short transition to make the change smooth)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Dock Magnify" motion effect: A row of rounded icons like the macOS Dock: as the cursor moves along the row, the icon closest to it grows to about 1.9×, and neighboring icons grow less with distance, forming a smooth magnification peak that pushes the other icons outward; everything returns to normal size when the cursor leaves. (How: on mousemove compute each icon center's horizontal distance to the cursor, scale = 1 + 0.9 × max(0, 1 − distance/range), and write it to CSS variables controlling width / height so the layout pushes apart naturally; add a short transition for smoothness)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 171 · Border Draw Button — 邊框描繪按鈕
 
-When you hover over a button, its four borders are drawn in sequence to enclose it
+Hovering the button draws its four borders in sequence
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: button border stroke line draw border draw outline button hover hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 邊框 描邊 線條 畫出 border draw outline button hover hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS transition
-- Example text: "Learn More" (stage background: dark)
+- Example text: "LEARN MORE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/button/171-border-draw-button.md](examples_en/button/171-border-draw-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Border Draw Button (邊框描繪按鈕)" motion effect: A button with only a very faint thin frame normally. On mouse-enter, an accent-colored border is drawn in sequence starting from the top-left corner: top edge to the right, then right edge downward, then bottom edge to the left, then left edge upward, each segment about 0.18 seconds, joining up to enclose the button, and when the drawing finishes the text also changes to the accent color; on mouse-leave it retracts in the reverse order. (CSS: four absolutely positioned line elements, each using scaleX / scaleY with a different transform-origin; use transition-delay to arrange the order, with opposite delays for the hover and non-hover states)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Border Draw Button" motion effect: A button with only a very faint thin border at rest; on mouse enter, an accent-colored border draws in sequence from the top-left corner: top edge rightward → right edge downward → bottom edge leftward → left edge upward, about 0.18 s per segment, enclosing the button, after which the text also turns the accent color; on leave it retracts in reverse order. (CSS: four absolutely positioned line elements, each using scaleX / scaleY with different transform-origins; transition-delay sets the order, with opposite delays for hover and non-hover states)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 232 · 3D Press Button — 立體按壓按鈕
+### 231 · 3D Press Button — 立體按壓按鈕
 
-There is a layer of thickness beneath the button; when pressed, the whole button presses down and the thickness disappears, like a physical key
+A button with thickness underneath presses down flat like a physical key
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Three-Dimensional Press Physical Key 3D Pressable Button Push Tactile Game Button
+- Uses: UI interaction, App UI
+- Style / keywords: 立體 按壓 實體 按鍵 3D Pressable Button Push Tactile 遊戲 按鈕
 - Tag: CSS :active
-- Example text: "Get Started Now" (stage background: dark)
+- Example text: "GET STARTED" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/232-3d-press-button.md](examples_en/button/232-3d-press-button.md)
+- Full example: [examples_en/button/231-3d-press-button.md](examples_en/button/231-3d-press-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"3D Press Button (立體按壓按鈕)" motion effect: A button with the feel of a physical key: below the button body is a layer of "thickness" in the same color family but darker (made with an unblurred shadow below), with another layer of soft shadow around the outside; when the mouse hovers, the button lifts slightly and the thickness increases; when pressed, the whole button presses down until almost flat, the thickness and shadow shrink, and it springs back on release. About 0.12 seconds, crisp and responsive. (CSS: box-shadow: 0 6px 0 darker color, 0 10px 20px semi-transparent; on :active, translateY(5px) and shrink the first shadow layer to 1px)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"3D Press Button" motion effect: A button that feels like a physical key: beneath the button sits a darker “thickness” in the same color family (a non-blurred shadow underneath), plus a soft drop shadow around it; on hover the button lifts slightly and the thickness grows; when pressed the whole button pushes down almost flat as the thickness and shadow shrink, springing back on release. About 0.12 s, snappy. (CSS: box-shadow: 0 6px 0 darker color, 0 10px 20px semi-transparent; on :active translateY(5px) and shrink the first shadow to 1px)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 233 · Jelly Button — 果凍彈跳按鈕
+### 232 · Jelly Button — 果凍彈跳按鈕
 
-On hover or click, the button is squashed flat like jelly, stretched long, then bounces back
+On hover or click the button squashes, stretches and wobbles back like jelly
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis, App Interface
-- Style / keywords: Jelly Bounce Bouncy Squash Stretch Jelly Rubber Squash Stretch Bounce Button Button
+- Uses: UI interaction, Emphasis, App UI
+- Style / keywords: 果凍 彈跳 Q彈 壓扁 拉長 Jelly Rubber Squash Stretch Bounce Button 按鈕
 - Tag: CSS keyframes
-- Example text: "Try Clicking Me" (stage background: dark)
+- Example text: "TRY ME" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/233-jelly-button.md](examples_en/button/233-jelly-button.md)
+- Full example: [examples_en/button/232-jelly-button.md](examples_en/button/232-jelly-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Jelly Button (果凍彈跳按鈕)" motion effect: When the mouse hovers over or clicks it, the button, like jelly, is first squashed horizontally flat (width 1.18, height 0.82), then stretched vertically long (width 0.85, height 1.15), then wobbles back and forth a few times with decreasing amplitude until it returns to its original shape; the whole sequence is about 0.7 seconds, bouncy and cute. (CSS keyframes: in sequence scale(1.18,.82) then (.85,1.15) then (1.08,.92) then (.97,1.03) then (1,1); when triggered by a click, first remove the class, force a reflow, then add it back so it can replay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Jelly Button" motion effect: On hover or click, the button squashes horizontally like jelly (width 1.18, height 0.82), then stretches vertically (width 0.85, height 1.15), then wobbles back and forth a few times with decreasing amplitude to its normal shape, about 0.7 s in total, bouncy and cute. (CSS keyframes: scale(1.18,.82) → (.85,1.15) → (1.08,.92) → (.97,1.03) → (1,1); to replay on click, remove the class, force a reflow, then add it back)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 234 · Ripple Click — 按鈕漣漪回饋
+### 233 · Ripple Click — 按鈕漣漪回饋
 
-A ripple spreads out from the exact position the finger taps, the classic Material Design feedback
+A ripple spreads from where the finger lands, the classic Material Design feedback
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Ripple Water Wave Click Feedback Material Design Ripple Click Feedback Ink Button
+- Uses: UI interaction, App UI
+- Style / keywords: 漣漪 水波 點擊 回饋 Material Design Ripple Click Feedback Ink 按鈕
 - Tag: JS + CSS
-- Example text: "Submit Form" (stage background: dark)
+- Example text: "SUBMIT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/234-ripple-click.md](examples_en/button/234-ripple-click.md)
+- Full example: [examples_en/button/233-ripple-click.md](examples_en/button/233-ripple-click.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ripple Click (按鈕漣漪回饋)" motion effect: When the button is clicked, a circular ripple spreads out from the exact point the finger (cursor) pressed, semi-transparent, growing from small to large enough to cover the whole button while fading out at the same time, about 0.7 seconds; consecutive clicks can produce multiple ripples at once. (JS: on pointerdown, calculate the click position and the distance to the farthest corner x 2 as the diameter, insert a circular span, CSS keyframes scale 0 to 1 with opacity fading, and remove it on animationend; the button has overflow:hidden)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ripple Click" motion effect: When the button is pressed, a circular ripple spreads from the exact point where the finger (cursor) pressed; it's semi-transparent, growing from small to large enough to cover the whole button while fading out, about 0.7 s; rapid clicks can show several ripples at once. (JS: on pointerdown compute the click position and twice the distance to the farthest corner as the diameter, insert a round span, CSS keyframes scale 0→1 with fading opacity, remove it on animationend; button overflow:hidden)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 235 · Slide to Confirm — 滑動確認
+### 234 · Slide to Confirm — 滑動確認
 
-Drag the round knob all the way to the end to confirm; if it does not reach the end it springs back, and the text has a shimmer hint
+Drag the knob all the way to confirm; it springs back if not, with a shimmering hint
 
 - Component: Button (`button`)
-- Timing: Drag Gesture
+- Timing: Drag & gesture
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Slide Confirm Unlock Payment Drag Slide To Unlock Confirm Swipe Button Payment Button
+- Uses: UI interaction, App UI
+- Style / keywords: 滑動 確認 解鎖 付款 拖曳 Slide To Unlock Confirm Swipe Button Payment 按鈕
 - Tag: Draggable
-- Example text: "Slide to Pay" (stage background: dark)
+- Example text: "SLIDE TO PAY" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/235-slide-to-confirm.md](examples_en/button/235-slide-to-confirm.md)
+- Full example: [examples_en/button/234-slide-to-confirm.md](examples_en/button/234-slide-to-confirm.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Slide to Confirm (滑動確認)" motion effect: A capsule-shaped slide track, with a round handle on the left (with a right arrow inside), and a beam of light sweeps across the hint text in the middle from left to right; when the user drags the handle, the track the handle has passed is filled and the hint text gradually fades out; only releasing near the far right counts as confirmation - the whole track fills and the text becomes "Done ✓"; if released before reaching the end, the handle springs back to the start with elasticity. (GSAP Draggable type:"x", with bounds limiting it to the track, onDrag updates the filled width, onRelease checks whether it exceeds 85%; the shimmer uses background-clip:text with a moving gradient)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Slide to Confirm" motion effect: A pill-shaped track with a round handle (with a right arrow) on the left and hint text in the middle with a shine sweeping across it from left to right. As the user drags the handle, the track behind it fills and the hint fades; releasing near the far right confirms, filling the whole track and changing the text to “Done ✓”; releasing short of the end springs the handle back to the start. (GSAP Draggable type:"x" with bounds limited to the track, onDrag updates the fill width, onRelease checks whether it passed 85%; the shine uses background-clip:text with a moving gradient)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 236 · Hold to Confirm — 長按確認
+### 235 · Hold to Confirm — 長按確認
 
-Holding it down slowly fills the progress, releasing rolls it back, and only a full fill executes it, suitable for dangerous actions like deletion
+Hold to fill the progress; release and it retracts; it only acts when full, good for dangerous actions
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Long Press Hold Confirm Delete Dangerous Action Progress Hold To Confirm Long Press Delete Destructive Button
+- Uses: UI interaction, App UI
+- Style / keywords: 長按 按住 確認 刪除 危險操作 進度 Hold To Confirm Long Press Delete Destructive 按鈕
 - Tag: CSS transition
-- Example text: "Hold to Delete" (stage background: dark)
+- Example text: "HOLD TO DELETE" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/236-hold-to-confirm.md](examples_en/button/236-hold-to-confirm.md)
+- Full example: [examples_en/button/235-hold-to-confirm.md](examples_en/button/235-hold-to-confirm.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hold to Confirm (長按確認)" motion effect: A button for dangerous actions (such as deletion): an outline style; when the user holds it down, a fill layer fills the whole button from left to right at a constant speed over about 1.2 seconds, and the button shrinks slightly; if released midway, the fill quickly rolls back and nothing is executed; once fully filled, the button gives a slight bounce and the text becomes "Deleted ✓". This prevents accidental taps. (CSS: the fill layer has transform:scaleX(0); while held, a class changes it to scaleX(1) with a 1.2s linear transition; on release the class is removed and it rolls back with a shorter transition; JS starts a 1.2-second timer on pointerdown and cancels it on pointerup / pointerleave)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hold to Confirm" motion effect: A button for dangerous actions such as delete, with an outlined style: while the user holds it, a fill sweeps from left to right at a steady pace over about 1.2 s until the button is full, and the button shrinks slightly; releasing midway quickly retracts the fill and nothing happens; when full, the button gives a small pop and the text changes to “Deleted ✓”. Prevents accidental taps. (CSS: the fill layer transform:scaleX(0), a class while holding switches it to scaleX(1) with transition 1.2s linear, removing the class on release retracts it with a shorter transition; JS starts a 1.2 s timer on pointerdown and cancels it on pointerup / pointerleave)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 237 · Icon Slide Button — 箭頭接力按鈕
+### 236 · Icon Slide Button — 箭頭接力按鈕
 
-On hover, the arrow on the right slides out to the right while a new arrow slides in from the left, and the text makes way
+On hover the arrow slides out right as a new one slides in from the left
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Arrow Icon Slide In Slide Out Relay Icon Slide Arrow Button Hover CTA Button
+- Uses: UI interaction, Emphasis
+- Style / keywords: 箭頭 圖示 滑入 滑出 接力 Icon Slide Arrow Button Hover CTA 按鈕
 - Tag: CSS hover
-- Example text: "Learn More" (stage background: dark)
+- Example text: "LEARN MORE" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/237-icon-slide-button.md](examples_en/button/237-icon-slide-button.md)
+- Full example: [examples_en/button/236-icon-slide-button.md](examples_en/button/236-icon-slide-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Icon Slide Button (箭頭接力按鈕)" motion effect: A capsule button with a right-pointing arrow to the right of the text; when the mouse hovers, the right arrow slides out of the button to the right and fades out, while another identical arrow slides in from outside the left of the button to the left of the text, and the text shifts right in sync to make way, like an arrow relay pushing forward; when the mouse leaves, it reverses back. About 0.4 seconds, ease-in-out. (CSS: the button has overflow:hidden; the two arrows and the text each have transform and transition settings, switching displacement on hover)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Icon Slide Button" motion effect: A pill button with a right arrow after the text; on hover the arrow slides out of the button to the right and fades, while an identical arrow slides in from outside the left edge to sit before the text, and the text shifts right to make room, like arrows relaying forward; leaving reverses it. About 0.4 s, ease-in-out. (CSS: button overflow:hidden, both arrows and the text each with their own transform and transition, switching offsets on hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 238 · Neon Glow Button — 霓虹呼吸按鈕
+### 237 · Neon Glow Button — 霓虹呼吸按鈕
 
-The border and glow brighten and dim like breathing; on hover it fills and glows strongly
+The border and glow breathe bright and dim; hover fills it with a strong glow
 
 - Component: Button (`button`)
-- Timing: Loop · Idle, Hover · Click
+- Timing: Idle loop, Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis, Headline · Hero
-- Style / keywords: Neon Glow Halo Breathing Neon Glow Pulse Button Cyberpunk Button
+- Uses: UI interaction, Emphasis, Headline & hero
+- Style / keywords: 霓虹 發光 光暈 呼吸 Neon Glow Pulse Button Cyberpunk 按鈕
 - Tag: box-shadow
-- Example text: "Join Us" (stage background: dark)
+- Example text: "JOIN US" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/238-neon-glow-button.md](examples_en/button/238-neon-glow-button.md)
+- Full example: [examples_en/button/237-neon-glow-button.md](examples_en/button/237-neon-glow-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Neon Glow Button (霓虹呼吸按鈕)" motion effect: A neon-style button: the thin border and text use an accent color, surrounded by a ring of soft outer glow and inner glow, with the halo brightening and dimming like breathing on a cycle of about 2.4 seconds; when the mouse hovers, the whole button fills, the text inverts to white, and it emits multiple layers of strong, wide-range glow. (CSS: multiple layers of box-shadow (including inset) create the glow, and keyframes change the halo size and opacity; on hover, the breathing animation stops and changes to a larger multi-layer box-shadow, with a 0.35 second transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Neon Glow Button" motion effect: A neon-style button: a thin border and text in the accent color with a soft outer and inner glow that brightens and dims like breathing on a cycle of about 2.4 s; on hover the whole button fills, the text inverts, and it gives off several layers of wide, strong glow. (CSS: layered box-shadows (including inset) for the glow, keyframes changing glow size and opacity; on hover stop the breathing and switch to larger layered box-shadows with a 0.35 s transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 239 · Copy Feedback — 複製成功回饋
+### 238 · Copy Feedback — 複製成功回饋
 
-After pressing copy, the icon rotates into a checkmark, and a small "Copied" hint pops up above
+After copying, the icon spins into a check and a “Copied” tip pops up
 
 - Component: Button (`button`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Copy Clipboard Check Hint tooltip Feedback Copy To Clipboard Feedback Check Code Button
+- Uses: UI interaction, App UI
+- Style / keywords: 複製 剪貼簿 打勾 提示 tooltip 回饋 Copy To Clipboard Feedback Check Code 按鈕
 - Tag: CSS transition
-- Example text: "npm i gsap" (stage background: dark, fixed text)
+- Example text: "npm i gsap" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/button/239-copy-feedback.md](examples_en/button/239-copy-feedback.md)
+- Full example: [examples_en/button/238-copy-feedback.md](examples_en/button/238-copy-feedback.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Copy Feedback (複製成功回饋)" motion effect: A copy button beside a line of code (or text): when pressed, the copy icon rotates, shrinks and disappears, a check icon appears with an elastic scale-up, and the button background becomes the accent color; at the same time a small "Copied" hint box pops up above the button, and after about 1.5 seconds everything returns to its original state. (CSS: the two SVG icons are stacked in the same cell, using a class to switch transform and opacity, with a transition using a bouncy cubic-bezier(.3,1.5,.5,1); the hint box is absolutely positioned above the button; JS calls navigator.clipboard.writeText, then adds the class and removes it with setTimeout)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Copy Feedback" motion effect: A copy button next to a line of code (or text): when pressed, the copy icon spins and shrinks away while a check icon springs in, and the button background changes to the accent color; at the same time a small “Copied” tooltip pops up above the button, and everything restores after about 1.5 s. (CSS: two SVG icons stacked in the same cell, switching transform and opacity by class with a bouncy cubic-bezier(.3,1.5,.5,1) transition; the tooltip is absolutely positioned above the button; JS adds the class after navigator.clipboard.writeText and removes it with setTimeout)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 240 · Expanding Button — 展開文字按鈕
+### 239 · Expanding Button — 展開文字按鈕
 
-Usually only a round "+" icon; on hover it expands to the right to reveal text, and the plus rotates
+Normally a round “+” icon; on hover it expands right to show text as the plus rotates
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Expand Floating Button FAB Plus Icon Button Expanding Icon Button Floating Action Reveal Label Button
+- Uses: UI interaction, App UI
+- Style / keywords: 展開 浮動按鈕 FAB 加號 圖示按鈕 Expanding Icon Button Floating Action Reveal Label 按鈕
 - Tag: CSS max-width
-- Example text: "New Project" (stage background: dark)
+- Example text: "NEW PROJECT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/240-expanding-button.md](examples_en/button/240-expanding-button.md)
+- Full example: [examples_en/button/239-expanding-button.md](examples_en/button/239-expanding-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Expanding Button (展開文字按鈕)" motion effect: A floating action button that is usually a circle with only a "+"; when the mouse hovers, the button smoothly expands to the right into a capsule shape, revealing a text label (for example "New Project"), while the plus rotates 90 degrees at the same time; the text fades in only after the expansion is halfway; when the mouse leaves, it retracts into a circle. About 0.5 seconds. (CSS: the button has overflow:hidden, using max-width to transition from the circle's width to a larger value, the text opacity is paired with a transition-delay; the plus uses rotate(90deg))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Expanding Button" motion effect: A floating action button that's normally a circle with just a “+”; on hover it smoothly expands to the right into a pill, revealing a text label (e.g. “New project”) while the plus rotates 90°; the text fades in only after it's half open; leaving collapses it back to a circle. About 0.5 s. (CSS: button overflow:hidden, max-width transitions from the circle's width to a larger value, text opacity with a transition-delay; the plus rotate(90deg))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 241 · Send Plane Button — 紙飛機送出
+### 240 · Send Plane Button — 紙飛機送出
 
-Press send, and the paper plane flies away from the button; the text changes to "Sent" and then recovers
+Press send and a paper plane flies off as the text changes to “Sent”, then restores
 
 - Component: Button (`button`)
-- Timing: Hover · Click, Switch
+- Timing: Hover & click, Switch
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Send Paper Plane Send Out Message Form Success Send Paper Plane Submit Button Success Button
+- Uses: UI interaction, App UI
+- Style / keywords: 送出 紙飛機 寄出 訊息 表單 成功 Send Paper Plane Submit Button Success 按鈕
 - Tag: GSAP timeline
-- Example text: "Send Message" (stage background: dark)
+- Example text: "SEND" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/button/241-send-plane-button.md](examples_en/button/241-send-plane-button.md)
+- Full example: [examples_en/button/240-send-plane-button.md](examples_en/button/240-send-plane-button.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Send Plane Button (紙飛機送出)" motion effect: A send button with a paper plane icon on its left: when pressed, the button first gives a light press and rebound, the text fades out to the right, and the paper plane first pulls back to build momentum, then accelerates up and to the right, flying out of the button and disappearing; next the text changes to "Sent" and slides in from the left; after about 1 second the text changes back to the original content, and the paper plane flies back to its original position from the lower left. (GSAP timeline: button scale 0.94 to 1, text x and opacity, the paper plane uses keyframes going up and to the right on x/y/rotation accelerating with power2.in, then add() switches the text content; the button's overflow:hidden clips the plane as it flies out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Send Plane Button" motion effect: A send button with a paper-plane icon on the left: when pressed, the button squishes and springs back, the text fades out to the right, and the plane pulls back before accelerating off to the upper right and out of the button; then the text changes to “Sent” and slides in from the left; after about 1 s the text returns to the original and the plane flies back into place from the lower left. (GSAP timeline: button scale 0.94→1, text x and opacity, the plane's keyframes up-right in x/y/rotation accelerating with power2.in, then add() to swap the text; button overflow:hidden so the plane is clipped as it leaves)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 287 · Social Icon Fill — 社群圖示填滿
+### 285 · Social Icon Fill — 社群圖示填滿
 
-When hovering over a round social icon, its background fills up from below, the icon swaps upward for another one, and the button floats up slightly
+Round social icons fill from bottom to top on hover as the icon swaps upward and the button lifts
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Social Icon icon Fill Footer IG Threads Social Icon Fill Hover Footer hover Hovering Hover Over
+- Uses: UI interaction
+- Style / keywords: 社群 圖示 icon 填滿 頁尾 IG Threads Social Icon Fill Hover Footer hover 懸停 滑過
 - Tag: CSS hover
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/button/287-social-icon-fill.md](examples_en/button/287-social-icon-fill.md)
+- Full example: [examples_en/button/285-social-icon-fill.md](examples_en/button/285-social-icon-fill.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Social Icon Fill (社群圖示填滿)" motion effect: A row of round social icons in the footer (thin outline border, line icons in the middle): when the mouse hovers over an icon, a solid background rises from the bottom of the circle to fill it, the original icon slides up and out, an inverted-color version of the same icon slides in from below to replace it, and the whole button floats up slightly; when moving away it reverses back. About 0.45 seconds. (CSS: circle overflow: hidden, background layer translateY(101%) → 0; two icons stacked in the same cell, one moving up and out, the other moving in from below)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Social Icon Fill" motion effect: A row of round social icons in a footer (thin outline, line icon in the middle): hovering one raises a solid fill from the bottom of the circle to fill it, the icon slides out upward and an inverted version of the same icon slides in from below to replace it, and the whole button lifts slightly; leaving reverses it. About 0.45 s. (CSS: circle overflow:hidden, fill layer translateY(101%) → 0; two icons in the same cell, one moving out the top and one in from below)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Form · Controls (control) — 17
+### 335 · Eye Follow Button — 跟隨眼睛按鈕
+
+A pair of eyes in the button follows the cursor, looks around when idle and blinks now and then
+
+- Component: Button (`button`)
+- Timing: Hover & click, Idle loop
+- Tech: GSAP
+- Uses: UI interaction, Emphasis
+- Style / keywords: 眼睛 跟隨 盯著 瞳孔 眨眼 可愛 俏皮 角色 聯絡按鈕 CTA Eyes Follow Cursor Pupil Tracking Blink Googly Eyes Playful Button
+- Tag: Eyes · CTA
+- Example text: "Get in touch" (stage background: acc)
+- Added: 2026-11-12
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/button/335-eye-follow-button.md](examples_en/button/335-eye-follow-button.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Eye Follow Button" motion effect: A pill-shaped call-to-action button: bold text on the left and two round eye whites tucked right against the right edge, each with a small pupil, with very little right padding so the eyes nearly touch the edge. The pupils turn to follow the cursor (anywhere on the page, not just over the button), catching up with a smooth ease-out, limited to about 90% of the eye white; each eye computes its direction from its own center, so they go slightly cross-eyed when the cursor is close. After the cursor has been still for a few seconds, the eyes look around on their own, occasionally glancing back to the front; they blink at random every 2 to 4.6 s (the eye whites squash vertically and spring back, about 0.2 s). Hovering the button scales it up slightly with a deeper shadow, and pressing shrinks it. (GSAP: pupils tween x, y with gsap.quickTo, about 0.55 s power3.out; direction = target point minus eye center, length = min(distance, (eye diameter − pupil diameter)/2 × 0.9); listen for pointermove on window)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 337 · Reaction Picker — 表情反應選單
+
+Hover the like button and a row of reactions pops up; hovered ones grow with a label, and the picked one flies into the button
+
+- Component: Button (`button`)
+- Timing: Hover & click, Switch
+- Tech: GSAP
+- Uses: UI interaction, App UI
+- Style / keywords: 表情 反應 按讚 心情 表情符號 社群 留言 互動 放大 彈出 Reaction Picker Emoji Like Button Social Feedback Hover Magnify Pop
+- Tag: Like · Reactions
+- Example text: "Like" (stage background: cream)
+- Added: 2026-11-23
+- Full example: [examples_en/button/337-reaction-picker.md](examples_en/button/337-reaction-picker.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Reaction Picker" motion effect: A like button under a social post (a pill button with an icon and text). After the cursor rests on it for about 0.25 s, a pill-shaped reaction bar pops up above it, with six reactions (Like, Love, Haha, Wow, Sad, Angry) springing up from below one by one from left to right with a bounce. Hovering a reaction grows it to about 1.6× and lifts it, with its neighbors growing slightly and the others shrinking slightly, like a dock, and a small dark name label appears above it. Clicking a reaction closes the bar while a copy of that reaction flies along an arc into the button's icon spot and shrinks; when it lands the button shows that reaction and its name, the text turns the accent color, and it pops with a spring. Clicking the button directly likes or unlikes; on touch devices tapping the button opens or closes the bar. About 0.35 s after the cursor leaves, the bar fades away. When idle it demos itself: open, slide from the left to a reaction, pick it, then reset after a few seconds. (GSAP: the bar fromTo autoAlpha and scale with back.out; reactions pop in with stagger 0.045 s; in flight, x uses power1.inOut and y back.in to form the arc)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 339 · Hamburger Icon Morphs — 漢堡圖示變形
+
+Four ways the three lines can morph: spin into an X, fold into a back arrow, slide out for an X, or collapse into one line; click to toggle
+
+- Component: Button (`button`)
+- Timing: Switch, Hover & click
+- Tech: CSS
+- Uses: UI interaction, App UI
+- Style / keywords: 漢堡選單 漢堡圖示 選單按鈕 三條線 變形 叉叉 關閉 返回箭頭 微互動 Hamburger Menu Icon Morph Toggle Close X Back Arrow Micro Interaction
+- Tag: Hamburger · Icon
+- Example text: "Menu Icons" (stage background: dark)
+- Added: 2026-11-23
+- Full example: [examples_en/button/339-hamburger-icon-morphs.md](examples_en/button/339-hamburger-icon-morphs.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Hamburger Icon Morphs" motion effect: A row of four round hamburger menu buttons, each with a small caption below; click to toggle open (the button fill switches to the accent color and the lines turn dark), click again to go back to three lines. Four morphs: ① Spin to X: the whole icon turns half a circle with overshoot while the top and bottom lines meet in the middle as an × and the middle line shrinks away; ② Back arrow: the top and bottom lines pivot on their left ends, fold toward the middle and shrink to half length, forming a ← with the middle line, while the whole icon spins once; ③ Slide swap: the three lines slide out to the right one after another, then two diagonal lines slide in from the left in turn to form an ×, reversing on close; ④ Collapse: the top and bottom lines spring into the middle and the three merge into one slightly shorter line. Hovering a closed button shortens the middle line. When idle, each button demonstrates in turn. (CSS: each line is position:absolute and morphs with translateY + rotate; transitions use cubic-bezier(.68,−.55,.27,1.55) for overshoot; ③ uses overflow:hidden and a different transition-delay per line)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 342 · Radial Arc Menu — 扇形選單
+
+Press the round hamburger button and it turns into an X as five icon buttons pop out along a semicircle and the arc draws in
+
+- Component: Button (`button`)
+- Timing: Switch, Hover & click
+- Tech: GSAP
+- Uses: UI interaction, App UI
+- Style / keywords: 漢堡選單 扇形選單 環形選單 圓弧 放射 彈出 圖示按鈕 快速動作 Hamburger Radial Menu Arc Menu Circular Fan Out Pop Icon Buttons Quick Actions
+- Tag: Hamburger · Radial
+- Example text: "選單" (stage background: dark — fixed text)
+- Added: 2026-11-23
+- Full example: [examples_en/button/342-radial-arc-menu.md](examples_en/button/342-radial-arc-menu.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Radial Arc Menu" motion effect: An accent-colored round hamburger button with a thin semicircular arc track above it (hidden at first). Pressing the button: it spins half a turn with overshoot and the three lines become an ×; the semicircle draws in from left to right while five white round icon buttons (home, search, saved, messages, profile) fly out of the button's center one after another (about 0.06 s apart), each spinning upright and growing from small, settling on the arc with a little bounce (spread evenly from 180° on the left to 0° on the right). Hovering an icon grows it, switches its fill to the accent color and shows a small name label above. Pressing again or clicking any icon: the icons shrink and spin back to the center starting from the last one, and the arc retracts. When idle it opens and closes on its own. (GSAP: icon i sits at x = R·cos(π·(1 − i/4)), y = −R·sin(π·(1 − i/4)), tweened from x:0, y:0, rotation:−120 with back.out(1.7); the arc is a path with pathLength=1 tweening stroke-dashoffset 1→0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 346 · Hold to Record — 按住錄音
+
+Hold the mic to record, slide left to cancel (the mic drops into a trash can), slide up to lock hands-free, and let go to send a voice message
+
+- Component: Button (`button`)
+- Timing: Drag & gesture, Hover & click
+- Tech: GSAP
+- Uses: App UI, UI interaction
+- Style / keywords: 按住錄音 語音訊息 錄音按鈕 滑動取消 鎖定 垃圾桶 聊天 通訊 手勢 Hold to Record Voice Message Slide to Cancel Lock Recording Chat Messenger Gesture
+- Tag: App · Voice
+- Example text: "Message…" (stage background: cream)
+- Added: 2026-11-24
+- Full example: [examples_en/button/346-hold-to-record.md](examples_en/button/346-hold-to-record.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Hold to Record" motion effect: The input bar at the bottom of a chat window: a text field on the left and a round microphone button on the right, with a few chat bubbles above. Holding the mic: the button springs up to about 1.55 and switches to the accent color, with a glow around it pulsing with the volume; the text field fades out and becomes a recording strip (a blinking red dot, a timer counting from 0:00 and a shimmering '‹ Slide to cancel' hint in the middle), and a lock pill with an up arrow floats above the button. Dragging left moves the button and hint left as the hint fades; past a set distance it cancels: a red trash can pops up on the left, its lid opens, a small microphone hops into it along an arc, the lid closes and the can shrinks away. Dragging up moves the lock pill up; past a set distance it locks: the shackle closes, the mic turns into a send button and you can let go and keep recording, then tap send. Releasing during recording sends it: the input bar returns and a voice message bubble (play button, bars of varying height, duration) springs up from the bottom right of the chat. When idle it takes turns demonstrating send, slide to cancel and lock. (GSAP: dragging follows one axis only, horizontal distance decides cancel and vertical distance decides lock; the trash can is one timeline: pop in → open lid → tween the mic's left while y goes up then down for an arc → close lid → shrink)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+## Form & control (control) — 19
 
 ### 141 · Toggle Switch — 開關切換
 
-As the round knob slides to the other side it stretches slightly, and the track switches state along with it
+The knob stretches as it slides across and the track switches state
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click, Switch
+- Component: Form & control (`control`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Toggle Switch switch toggle Settings iOS Round Knob App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: UI interaction, App UI
+- Style / keywords: 開關 切換 switch toggle 設定 iOS 圓鈕 App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: CSS switch
-- Example text: "Notifications" (stage background: dark)
+- Example text: "NOTIFICATIONS" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/control/141-toggle-switch.md](examples_en/control/141-toggle-switch.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Toggle Switch (開關切換)" motion effect: A toggle switch on an app settings page: when clicked, the round knob slides from one side to the other; during the slide, the knob first stretches horizontally and then shrinks back (like elastic jelly), overshooting slightly on arrival before settling into place; the track simultaneously switches to the accent color of the on state, and returns to a low-contrast state when off. About 0.35 seconds. (CSS: a button with role="switch"; the knob uses a left transition with cubic-bezier(.5,1.4,.5,1) for the overshoot, plus keyframes that widen it at 50%; remember to update aria-checked)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Toggle Switch" motion effect: A settings-page toggle in an app: on tap, the knob slides from one side to the other, stretching horizontally mid-slide and shrinking back (like springy jelly), overshooting slightly before settling; the track switches to the accent color when on and back to a low-contrast state when off. About 0.35 s. (CSS: button role="switch"; the knob transitions left with cubic-bezier(.5,1.4,.5,1) for the overshoot, plus keyframes that widen it at 50%; remember to update aria-checked)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 147 · Number Stepper — 數量步進器
 
-Tapping plus or minus gives button feedback, and the number rolls up or down to switch
+The buttons respond and the number rolls up or down
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click, Switch
+- Component: Form & control (`control`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: App Interface, UI Interaction, Numbers & Data
-- Style / keywords: Quantity Plus Minus Stepper Cart Count Stepper Counter Quantity Plus Minus Cart App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction, Numbers & data
+- Style / keywords: 數量 加減 步進器 購物車 計數 Stepper Counter Quantity Plus Minus Cart App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Stepper
-- Example text: "Quantity" (stage background: dark)
+- Example text: "QUANTITY" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/control/147-number-stepper.md](examples_en/control/147-number-stepper.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Number Stepper (數量步進器)" motion effect: A quantity selector for a shopping cart: minus and plus round buttons on the left and right, and a number in the middle; when a button is pressed, the button shrinks and switches to the accent color as feedback, and the number scrolls to switch according to direction — when increasing, the old number slides out upward and the new number slides in from below; when decreasing, the direction is reversed — about 0.3 seconds; at the upper and lower limits, the number no longer changes. (CSS: the number container has overflow:hidden; the old and new numbers each use keyframes with translateY ±100% to enter and exit, and the old element is removed when finished)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Number Stepper" motion effect: A cart quantity selector: round minus and plus buttons on either side with the number in the middle. Pressing a button shrinks it and switches it to the accent color as feedback, and the number rolls in that direction: when adding, the old number slides out the top and the new one in from below; when subtracting, the reverse; about 0.3 s. At the minimum or maximum the number stops changing. (CSS: number container overflow:hidden, old and new numbers enter/exit with translateY ±100% keyframes, remove the old element afterward)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 148 · Floating Label Input — 輸入框浮動標籤
 
-When you tap into an input, the hint text shrinks and floats up, and the underline expands from the center
+On focus the label shrinks and floats up while the underline expands from the middle
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click, Entrance
+- Component: Form & control (`control`)
+- Timing: Hover & click, Enter
 - Tech: CSS
-- Uses: App Interface, UI Interaction
-- Style / keywords: Input Form Label Floating Focus Floating Label Input Focus Form Material App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 輸入框 表單 標籤 浮動 聚焦 Floating Label Input Focus Form Material App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Floating label
-- Example text: "Email" (stage background: dark)
+- Example text: "EMAIL" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/control/148-floating-label-input.md](examples_en/control/148-floating-label-input.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Floating Label Input (輸入框浮動標籤)" motion effect: A form input normally shows only a hint label like a placeholder; when you tap in (focus), the label shrinks and floats up above the input, while the underline expands from the center out to both sides in the accent color and the cursor starts blinking; after entering content and leaving, the label stays in the small-text state above, returning to its original position only when the field is cleared. About 0.3–0.4 seconds, decelerating. (CSS: the label is absolutely positioned, using :focus-within or :not(:placeholder-shown) to change top and font-size; the underline uses transform:scaleX(0→1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Floating Label Input" motion effect: A form input that normally shows only a placeholder-like label; on focus the label shrinks and floats above the input while the underline expands from the center outward in the accent color and the caret starts blinking. After typing and leaving, the label stays small at the top, returning only when the field is cleared. About 0.3–0.4 s, ease-out. (CSS: absolutely positioned label, change top and font-size with :focus-within or :not(:placeholder-shown); the underline uses transform:scaleX(0→1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 149 · Star Rating — 星星評分
 
-When a rating is selected, the stars light up in sequence from left to right and pop
+Picking a rating lights up stars left to right with a bounce
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: App Interface, UI Interaction
-- Style / keywords: Rating Stars Review Feedback Rating Stars Review Feedback App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 評分 星星 評價 回饋 Rating Stars Review Feedback App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Rating
-- Example text: "Rate this experience" (stage background: dark)
+- Example text: "RATE YOUR EXPERIENCE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/control/149-star-rating.md](examples_en/control/149-star-rating.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Star Rating (星星評分)" motion effect: Five hollow stars: when the user taps star N, stars 1 through N fill in from left to right in sequence and each pops larger from small (about 0.08 seconds between each), while the rest stay hollow; matching text feedback appears below in sync (for example 'Very good' or 'Amazing!'). When fewer stars are selected, the extra stars turn hollow again. (CSS: toggle .on for the fill color and .pop for the pop keyframes, staggered by index using setTimeout or transition-delay; each star is a button with an aria-label)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Star Rating" motion effect: Five outlined stars; when the user picks the Nth star, stars 1 to N fill in from left to right, each springing up from small (about 0.08 s apart), while the rest stay outlined; text feedback below updates to match (e.g. “Great”, “Amazing!”). Picking fewer stars turns the extra ones back to outlines. (CSS: toggle .on for the fill and .pop bounce keyframes, staggered by index with setTimeout or transition-delay; each star is a button with an aria-label)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 151 · Shake on Error — 錯誤震動提示
 
-On an input error, the field shakes left and right and an error message slides out below
+On an input error the field shakes and an error message slides out below
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: App Interface, UI Interaction
-- Style / keywords: Error Shake Shaking Validation Password Login Form Shake Error Validation Wrong Password Login App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 錯誤 震動 搖晃 驗證 密碼 登入 表單 Shake Error Validation Wrong Password Login App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: CSS keyframes
-- Example text: "Incorrect password, please try again" (stage background: dark)
+- Example text: "WRONG PASSWORD, TRY AGAIN" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/control/151-shake-on-error.md](examples_en/control/151-shake-on-error.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shake on Error (錯誤震動提示)" motion effect: When the password is wrong at login, the input field shakes rapidly left and right a few times (like shaking its head no, about 0.45 seconds, with the amplitude growing then shrinking), the border simultaneously switches to the error color, and the error message below fades and slides in from 4px above; after the input is corrected, the border and message return to normal. (CSS: keyframes use translateX to move left and right across 10%–90%, cubic-bezier(.36,.07,.19,.97); before replaying, remove the class and trigger a reflow; it can be paired with phone vibration via navigator.vibrate)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shake on Error" motion effect: On a wrong password at login, the input shakes quickly left and right a few times (like shaking its head no, about 0.45 s, the amplitude growing then shrinking), its border switches to the error color, and an error message below fades and slides in from 4px above; correcting the input restores the border and message. (CSS: keyframes with translateX back and forth from 10% to 90%, cubic-bezier(.36,.07,.19,.97); remove the class and force a reflow before replaying; can pair with phone vibration via navigator.vibrate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 169 · Tooltip Pop — 提示框彈出
 
-When you hover over an icon, a tooltip pops up elastically from below
+Hovering an icon pops a tooltip up with a spring
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: tooltip tooltip explanation hint bubble popover hover hint hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: 提示框 tooltip 說明 小提示 氣泡 popover hover hint hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS hover
-- Example text: "Help Info Share" (stage background: dark)
+- Example text: "HELP INFO SHARE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/control/169-tooltip-pop.md](examples_en/control/169-tooltip-pop.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tooltip Pop (提示框彈出)" motion effect: A row of circular icon buttons. When the mouse moves over an icon, a tooltip with a small triangular arrow pops up above it, elastically scaling up from about 60% size and a slightly lower position, using the arrow as the origin, and moving up into place (about 0.3 seconds, with a slight overshoot); moving away fades it out and shrinks it back. (CSS: tooltip position:absolute, transform-origin set at the arrow, on hover scale(0.6) to 1 + translateY + opacity, transition cubic-bezier(.3,1.5,.5,1); remember pointer-events:none to avoid flickering)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tooltip Pop" motion effect: A row of round icon buttons; when the mouse moves onto one, a tooltip with a small triangular arrow pops up above it, springing from about 60% size and slightly lower, scaling up from the arrow into place (about 0.3 s with a slight overshoot), and fades and shrinks back on leaving. (CSS: tooltip position:absolute with transform-origin at the arrow, on hover scale(0.6)→1 + translateY + opacity, transition cubic-bezier(.3,1.5,.5,1); remember pointer-events:none to prevent flicker)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 242 · Animated Checkbox — 勾選框打勾
+### 241 · Animated Checkbox — 勾選框打勾
 
-When checked, the box gives a bounce, the checkmark is drawn as if with a pen, and the item text gets a strikethrough
+Checking pops the box, the check draws like a pen stroke and the item gets a strikethrough
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Checkbox Checkbox Check To-Do List todo Checkbox Check Animation Todo List Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 勾選框 核取方塊 打勾 待辦 清單 todo Checkbox Check Animation Todo List 表單 控制項
 - Tag: stroke-dashoffset
-- Example text: "Buy Coffee Beans Reply to Emails Tidy Desk" (stage background: dark)
+- Example text: "COFFEE EMAIL DESK" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/242-animated-checkbox.md](examples_en/control/242-animated-checkbox.md)
+- Full example: [examples_en/control/241-animated-checkbox.md](examples_en/control/241-animated-checkbox.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Animated Checkbox (勾選框打勾)" motion effect: A checkbox for a to-do list: when clicked to check it, the box first shrinks and then bounces slightly larger (about 0.4 seconds), and its background fills; the checkmark inside is drawn from bottom-left to top-right as if with a pen; the item text on the right fades and gains a strikethrough line. When unchecked, it reverses back. (CSS: hide the native checkbox and customize the box and an SVG checkmark; the checkmark path uses stroke-dasharray and stroke-dashoffset going from full length to 0; :checked plus style switching; the box bounces with a scale keyframes; keep a :focus-visible outline for keyboard users)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Animated Checkbox" motion effect: Checkboxes in a to-do list: when checked, the box shrinks and then springs a little bigger (about 0.4 s) as it fills; the check mark inside is drawn from bottom left to top right like a pen stroke; the item text on the right fades and gets a strikethrough. Unchecking reverses it. (CSS: hide the native checkbox and draw a custom box with an SVG check; the check path animates stroke-dashoffset from its full length to 0 with stroke-dasharray; :checked + styles switch, the box bounces with scale keyframes; keep a :focus-visible outline for keyboard users)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 243 · Segmented Control — 分段控制器
+### 242 · Segmented Control — 分段控制器
 
-A row of options has a slider block underneath; clicking one slides it over with a slight elasticity and changes its width
+A slider under a row of options springs over to whichever you tap and resizes
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Segmented Control Switch Tabs tabs Slider Segmented Control Tabs Pill Switcher iOS Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 分段控制 切換 頁籤 tabs 滑塊 Segmented Control Tabs Pill Switcher iOS 表單 控制項
 - Tag: CSS transition
-- Example text: "Day Week Month Year" (stage background: dark)
+- Example text: "DAY WEEK MONTH YEAR" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/243-segmented-control.md](examples_en/control/243-segmented-control.md)
+- Full example: [examples_en/control/242-segmented-control.md](examples_en/control/242-segmented-control.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Segmented Control (分段控制器)" motion effect: A capsule-shaped segmented control, for example "Day / Week / Month / Year"; beneath the current option is a solid slider block; when another option is clicked, the slider slides to the new position with a slight rebound and changes its width at the same time to fit the new option's text length; the selected text becomes a color that contrasts with the slider. About 0.45 seconds. (CSS: the slider is absolutely positioned; JS reads the clicked button's offsetLeft and offsetWidth into CSS variables, and transform:translateX(var(--x)) and width transition with cubic-bezier(.5,1.5,.5,1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Segmented Control" motion effect: A pill-shaped segmented control, e.g. “Day / Week / Month / Year”; a solid slider sits under the current option, and tapping another option slides it there with a slight bounce while resizing to fit the new label's width; the selected text switches to a color that contrasts with the slider. About 0.45 s. (CSS: the slider is absolutely positioned; JS reads the clicked button's offsetLeft and offsetWidth into CSS variables, transform:translateX(var(--x)) and width transition with cubic-bezier(.5,1.5,.5,1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 244 · Password Strength — 密碼強度條
+### 243 · Password Strength — 密碼強度條
 
-While typing a password, the strength bar below grows segment by segment, changing with strength and showing a hint
+As you type a password, strength bars grow below and a hint updates
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Password Strength Signup Validation Form Password Strength Meter Signup Validation Form Control
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 密碼 強度 註冊 驗證 表單 Password Strength Meter Signup Validation 表單 控制項
 - Tag: JS + CSS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/control/244-password-strength.md](examples_en/control/244-password-strength.md)
+- Full example: [examples_en/control/243-password-strength.md](examples_en/control/243-password-strength.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Password Strength (密碼強度條)" motion effect: Below a password input field are four strength segments: as the user types, the strength is calculated in real time (whether the length reaches 8 characters, and whether it has uppercase letters, numbers and symbols); the more conditions met, the more segments grow out from left to right; the higher the strength, the stronger the segments' visual, and the text below shows in sequence "Too Weak / Fair / Good / Very Strong"; on the right of the input is an eye button to show/hide the password; when the input is focused its border lights up. (JS: the input event calculates a score of 0-4, sets data-level and each segment's class; newly lit segments grow with a scaleX 0 to 1 keyframes)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Password Strength" motion effect: Four strength bars under a password field: as the user types, strength is calculated live (at least 8 characters, uppercase, numbers, symbols), and the more conditions are met, the more bars grow in from left to right; the stronger it is, the bolder the bars look, and the text below reads “Too weak / Fair / Good / Strong” in turn; an eye button on the right shows / hides the password, and the field's border lights up on focus. (JS: compute a score of 0–4 on input, set data-level and each bar's class; newly lit bars grow with scaleX 0→1 keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 245 · Range Slider Bubble — 滑桿數值氣泡
+### 244 · Range Slider Bubble — 滑桿數值氣泡
 
-While dragging the slider, a value bubble pops up above, moves with the handle, and shrinks back on release
+Dragging the slider pops up a value bubble that follows the handle
 
-- Component: Form · Controls (`control`)
-- Timing: Drag Gesture
+- Component: Form & control (`control`)
+- Timing: Drag & gesture
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Slider Lever Value Bubble Range Volume Range Slider Tooltip Bubble Value Input Form Control
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 滑桿 拉桿 數值 氣泡 範圍 音量 Range Slider Tooltip Bubble Value Input 表單 控制項
 - Tag: input range
-- Example text: "Volume" (stage background: dark)
+- Example text: "VOLUME" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/245-range-slider-bubble.md](examples_en/control/245-range-slider-bubble.md)
+- Full example: [examples_en/control/244-range-slider-bubble.md](examples_en/control/244-range-slider-bubble.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Range Slider Bubble (滑桿數值氣泡)" motion effect: A range slider: the portion of the track already dragged over is filled; when the handle is held or dragged, it enlarges slightly, and a value bubble with a small triangle pops up directly above it; the bubble moves horizontally with the handle and displays the number in real time; on release the bubble shrinks and fades out. (CSS: customize the track of input[type=range] and its ::-webkit-slider-thumb; the track fill uses a background linear-gradient with a CSS variable percentage; the bubble is an absolutely positioned output, with left = handle width / 2 + (track width - handle width) x percentage, popping with scale and opacity)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Range Slider Bubble" motion effect: A range slider: the part of the track already passed is filled; when the handle is held or dragged it grows slightly and a value bubble with a small triangle pops up right above it, following the handle horizontally and showing the number live; on release the bubble shrinks and fades. (CSS: style input[type=range]'s track and ::-webkit-slider-thumb; the track fill is a background linear-gradient using a percentage CSS variable; the bubble is an absolutely positioned output with left = handle width / 2 + (track width − handle width) × percentage, popping with scale and opacity)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 246 · OTP Input — 驗證碼輸入
+### 245 · OTP Input — 驗證碼輸入
 
-A four-box verification code; typing one box auto-advances to the next; the boxes jump up in sequence when correct, and the whole row shakes when wrong
+Four code boxes auto-advance; correct codes hop in turn, wrong ones shake the row
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Verification Code OTP One-Time Password SMS Login PIN Code Input Verification Auto Focus Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 驗證碼 OTP 一次性密碼 簡訊 登入 PIN Code Input Verification Auto Focus 表單 控制項
 - Tag: JS + CSS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/control/246-otp-input.md](examples_en/control/246-otp-input.md)
+- Full example: [examples_en/control/245-otp-input.md](examples_en/control/245-otp-input.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"OTP Input (驗證碼輸入)" motion effect: A four-box verification code input: each box can hold only one digit; after typing, that box gives a light bounce and focus automatically advances to the next box; pressing Backspace in an empty box returns to the previous box and clears it; once all four boxes are filled it automatically verifies: when correct, each box jumps up in sequence and its background fills; when wrong, the whole row shakes left and right and the border changes to a warning style. (JS: each box has maxLength=1 and inputMode="numeric"; the input event focuses the next box, keydown Backspace handles going back; the result triggers CSS keyframes with a class, staggering the jumps with animation-delay; on mobile the font size is at least 16px to avoid auto-zoom)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"OTP Input" motion effect: A four-box verification code input: each box takes one digit, gives a small pop and jumps to the next box after input, and pressing Backspace in an empty box goes back and clears the previous one. Once all four are filled it verifies automatically: if correct, each box hops up in turn and fills with color; if wrong, the whole row shakes left and right and the borders switch to a warning style. (JS: each box maxLength=1, inputMode="numeric", focus the next box after input, handle Backspace on keydown; results trigger CSS keyframes by class, with the hop staggered by animation-delay; keep the font size at least 16px on mobile to avoid auto-zoom)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 247 · Expanding Search — 展開搜尋框
+### 246 · Expanding Search — 展開搜尋框
 
-Usually only a round magnifier button; clicking it expands it to the left into a search box
+Normally a round magnifier button; tap to expand it left into a search box
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Search Magnifier Expand Collapse Navigation Bar Expanding Search Bar Icon Input Header Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 搜尋 放大鏡 展開 收合 導覽列 Expanding Search Bar Icon Input Header 表單 控制項
 - Tag: CSS transition
-- Example text: "Search works..." (stage background: dark)
+- Example text: "SEARCH WORK…" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/247-expanding-search.md](examples_en/control/247-expanding-search.md)
+- Full example: [examples_en/control/246-expanding-search.md](examples_en/control/246-expanding-search.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Expanding Search (展開搜尋框)" motion effect: Search in a navigation bar: usually just a round magnifier button; when clicked, the button smoothly expands to the left into a long search box (about 0.5 seconds), the text inside the input fades in only after the expansion is halfway, the magnifier rotates 90 degrees and a ring border lights up around it; when the input loses focus and has no content, it retracts back into a round button. (CSS: the container has overflow:hidden, width transitions from the round button's width to the expanded width with cubic-bezier(.6,0,.2,1); the input opacity is paired with a transition-delay; JS toggles the class and focuses the input)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Expanding Search" motion effect: Search in a nav bar: normally just a round magnifier button; when tapped it smoothly expands to the left into a long search box (about 0.5 s), the input text fades in only after it's half open, and the magnifier rotates 90° with a ring lighting up around it; when the input loses focus and is empty, it collapses back into the round button. (CSS: container overflow:hidden, width transitions from the button's width to the expanded width with cubic-bezier(.6,0,.2,1); input opacity with transition-delay; JS toggles a class and focuses the input)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 248 · Dropdown Reveal — 下拉選單展開
+### 247 · Dropdown Reveal — 下拉選單展開
 
-When a dropdown is opened, the panel pops out from the top, options slide in one after another, and the arrow flips
+Opening the dropdown pops the panel down, options slide in one by one and the arrow flips
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Dropdown Menu Expand Options Sequential Dropdown Select Menu Stagger Reveal Form Control
+- Uses: UI interaction
+- Style / keywords: 下拉選單 選單 展開 選項 依序 Dropdown Select Menu Stagger Reveal 表單 控制項
 - Tag: transition-delay
-- Example text: "Taipei Taichung Kaohsiung Hualien Tainan" (stage background: dark)
+- Example text: "LONDON PARIS TOKYO SEOUL TAIPEI" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/248-dropdown-reveal.md](examples_en/control/248-dropdown-reveal.md)
+- Full example: [examples_en/control/247-dropdown-reveal.md](examples_en/control/247-dropdown-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Dropdown Reveal (下拉選單展開)" motion effect: Dropdown menu: when the menu button is clicked, the arrow on the right flips 180 degrees, and the options panel below expands from its top edge with a slight bounce (scaleY 0.6 → 1, fading in), with the options inside sliding down and fading in one after another (each spaced about 0.05 seconds apart); when hovering over an option, its background lights up faintly; after a selection, the panel collapses and the button displays the selected value. (CSS: panel transform-origin: top, transition using cubic-bezier(.3,1.3,.5,1); each option sets --i, and on expansion transition-delay: calc(var(--i) × 0.05s))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Dropdown Reveal" motion effect: A dropdown menu: when the menu button is tapped, the arrow on the right flips 180° and the options panel below opens from its top edge with a slight bounce (scaleY 0.6 → 1, fading in), while the options inside slide down and fade in one after another (about 0.05 s apart); hovering an option lights its background faintly; choosing one closes the panel and shows the selected value on the button. (CSS: panel transform-origin:top with a cubic-bezier(.3,1.3,.5,1) transition; each option sets --i, with transition-delay: calc(var(--i) × 0.05s) when opening)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 249 · Tag Input — 標籤輸入
+### 248 · Tag Input — 標籤輸入
 
-Type text and press Enter to turn it into a popping tag; press × or Backspace and the tag shrinks away
+Typed text becomes a popping tag on Enter; × or Backspace shrinks it away
 
-- Component: Form · Controls (`control`)
-- Timing: Entrance, Exit
+- Component: Form & control (`control`)
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Tag tag chip Input Keywords Interests Tag Input Chips Token Field Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 標籤 tag chip 輸入 關鍵字 興趣 Tag Input Chips Token Field 表單 控制項
 - Tag: JS + CSS
-- Example text: "Design Motion Frontend Illustration Branding" (stage background: dark)
+- Example text: "DESIGN MOTION FRONTEND ILLUSTRATION BRAND" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/249-tag-input.md](examples_en/control/249-tag-input.md)
+- Full example: [examples_en/control/248-tag-input.md](examples_en/control/248-tag-input.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tag Input (標籤輸入)" motion effect: Tag input field: after the user types text and presses Enter (or a comma), the text becomes a capsule tag, enlarging from 0 with a bounce to appear in front of the input cursor; each tag has a × button on its right side, and when clicked — or when Backspace is pressed in an empty input — the last tag shrinks and fades out and the content behind it smoothly moves up to fill the gap; when the whole field is focused, its border lights up. (JS: keydown handles Enter / comma / Backspace, new elements are inserted before the input; CSS keyframes: entrance scale 0→1 using cubic-bezier(.3,1.6,.5,1), exit scale→0 using a negative margin-right to collapse, and the element is removed after animationend)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tag Input" motion effect: A tag input: after typing, pressing Enter (or a comma) turns the text into a pill tag that springs in from 0 just before the input caret; each tag has an × on the right, and clicking it or pressing Backspace in an empty input shrinks and fades the last tag while the content after it closes the gap smoothly; the whole field's border lights up on focus. (JS: keydown handles Enter / comma / Backspace, inserting new elements before the input; CSS keyframes: enter scale 0→1 with cubic-bezier(.3,1.6,.5,1), exit scale→0 collapsing with a negative margin-right, remove the element on animationend)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 250 · Liquid Radio — 水滴單選
+### 249 · Liquid Radio — 水滴單選
 
-When switching radio options, the selected dot stretches into a droplet, slides to the new option, then bounces back into a circle
+Switching radios stretches the selected dot into a drop that slides over and springs round
 
-- Component: Form · Controls (`control`)
+- Component: Form & control (`control`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Radio radio Options Droplet Liquid Stretch Liquid Radio Button Gooey Morph Form Control
+- Uses: UI interaction
+- Style / keywords: 單選 radio 選項 水滴 液態 拉伸 Liquid Radio Button Gooey Morph 表單 控制項
 - Tag: GSAP elastic
-- Example text: "Standard Shipping Express Delivery Store Pickup" (stage background: dark)
+- Example text: "STANDARD EXPRESS PICKUP" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/control/250-liquid-radio.md](examples_en/control/250-liquid-radio.md)
+- Full example: [examples_en/control/249-liquid-radio.md](examples_en/control/249-liquid-radio.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Liquid Radio (水滴單選)" motion effect: A set of vertically arranged radio options, where the selected dot is a separate solid small circle: when switching options, the small circle is first stretched into a vertically elongated droplet shape, slides in a straight line to the center of the new option's circle, and on arrival recovers into a circle with an elastic wobble, flowing over like a liquid; the selected outer ring changes style at the same time. (GSAP timeline: first scaleY 2.2 / scaleX 0.7, while tweening y to the new position with power3.inOut, finally scaleX/scaleY back to 1 using elastic.out(1.2,0.5); the native radio is hidden but keyboard operation is retained)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Liquid Radio" motion effect: A vertical group of radio options where the selected dot is a separate small solid circle: when switching, the dot first stretches into a vertical teardrop, slides in a straight line to the center of the new option's circle, and wobbles elastically back into a circle on arrival, flowing over like liquid; the selected outer ring changes style at the same time. (GSAP timeline: first scaleY 2.2 / scaleX 0.7 while tweening y to the new position with power3.inOut, then scaleX/scaleY back to 1 with elastic.out(1.2,0.5); the native radios are hidden but keep keyboard support)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 251 · File Drop Upload — 拖放上傳
+### 250 · File Drop Upload — 拖放上傳
 
-When a file is dragged into the area, the border lights up and the icon floats up; after dropping, a file row appears and a checkmark pops in once the progress bar finishes
+Dragging a file in lights up the border; on drop a file row appears and the progress bar ends with a check
 
-- Component: Form · Controls (`control`)
-- Timing: Drag Gesture, Switch
+- Component: Form & control (`control`)
+- Timing: Drag & gesture, Switch
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Upload File Drag-and-Drop Dragging Progress Bar Drag Drop File Upload Dropzone Progress Form Control
+- Uses: UI interaction, App UI
+- Style / keywords: 上傳 檔案 拖放 拖曳 進度條 Drag Drop File Upload Dropzone Progress 表單 控制項
 - Tag: GSAP timeline
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/control/251-file-drop-upload.md](examples_en/control/251-file-drop-upload.md)
+- Full example: [examples_en/control/250-file-drop-upload.md](examples_en/control/250-file-drop-upload.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"File Drop Upload (拖放上傳)" motion effect: File drag-and-drop upload area: in the middle of a dashed border there is an upload icon and “Drag files here”; when a file is dragged over the area, the border becomes solid, the background lights up faintly, and the icon floats upward; after dropping, the area bounces lightly, a file information row (file name + progress bar) pops in from below at the bottom, the progress bar fills in about 1.3 seconds, a checkmark icon pops in on the right, and after staying for one second the file row moves up and fades out. Clicking the area also lets you select files. (JS: dragenter/dragover add a class, drop reads the file name; GSAP timeline chains the bounce, the file row entrance, the progress bar scaleX 0→1, and the checkmark with back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"File Drop Upload" motion effect: A drag-and-drop upload area: an upload icon and “Drag files here” in the middle of a dashed frame; when a file is dragged over, the border turns solid, the background lights up faintly and the icon floats up; on drop the area gives a small bounce, a file row (file name + progress bar) pops up from below, the progress bar fills in about 1.3 s, a check icon pops in on the right, and after a second the file row slides up and fades. Clicking the area also opens a file picker. (JS: add a class on dragenter/dragover and read the file name on drop; a GSAP timeline chains the bounce, the file row entrance, the progress bar scaleX 0→1 and the check with back.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 291 · Table Crosshair Highlight — 表格十字高亮
+### 289 · Table Crosshair Highlight — 表格十字高亮
 
-When you hover over a cell in a table, its entire row and column light up faintly, and that cell enlarges to stand out
+Hovering a table cell faintly lights its row and column and enlarges the cell
 
-- Component: Form · Controls (`control`)
-- Timing: Hover · Click
+- Component: Form & control (`control`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Numbers & Data, UI Interaction
-- Style / keywords: Table Data Row Column Highlight Crosshair Table Row Column Highlight Crosshair Hover Data hover Hover Mouseover
+- Uses: Numbers & data, UI interaction
+- Style / keywords: 表格 資料 列 欄 高亮 十字 Table Row Column Highlight Crosshair Hover Data hover 懸停 滑過
 - Tag: JS + CSS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/control/291-table-crosshair-highlight.md](examples_en/control/291-table-crosshair-highlight.md)
+- Full example: [examples_en/control/289-table-crosshair-highlight.md](examples_en/control/289-table-crosshair-highlight.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Table Crosshair Highlight (表格十字高亮)" motion effect: A data table: when the mouse hovers over a cell, the entire row and column containing that cell light up faintly to form a cross, and the cell being pointed at fills with an accent background color, its text becomes bold and it enlarges slightly, so you can quickly cross-check the row heading and column heading; as you move to other cells the cross moves with it, and when you leave the table everything resets. (JS: on pointerover, find the td's cellIndex and its containing tr, and add a class to each; CSS: .row and .col use a very faint translucent background color, the pointed-at cell uses the accent background color + scale(1.12), transition 0.25 seconds)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Table Crosshair Highlight" motion effect: A data table: hovering a cell faintly lights its entire row and column into a crosshair, and the pointed cell fills with the accent color, its text bolds and grows slightly, making it quick to match row and column headers; moving to another cell moves the crosshair, and leaving the table restores everything. (JS: on pointerover find the td's cellIndex and its tr, and add classes; CSS: .row and .col use a very faint semi-transparent background, the pointed cell an accent background + scale(1.12), transition 0.25 s)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Cards · Groups (card) — 39
+### 336 · Rotary Knob — 旋鈕調整
+
+Drag the knob to any angle; the ticks light up with the value as the number smoothly follows
+
+- Component: Form & control (`control`)
+- Timing: Drag & gesture, Hover & click
+- Tech: CSS
+- Uses: UI interaction, App UI
+- Style / keywords: 旋鈕 調整鈕 音量 數值 刻度 擬物 硬體 混音台 Rotary Knob Dial Volume Control Skeuomorphic Ticks Value Drag
+- Tag: Knob · Control
+- Example text: "VOLUME" (stage background: dark)
+- Added: 2026-11-23
+- Full example: [examples_en/control/336-rotary-knob.md](examples_en/control/336-rotary-knob.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Rotary Knob" motion effect: A skeuomorphic round knob: a thin knurled ring around the edge, a slightly recessed cap in the middle and a small glowing indicator dot on top; around the knob is a ring of 31 ticks running from −135° at the bottom left to 135° at the bottom right, leaving a 90° gap at the bottom, with the current value and a small label below. Press the knob (or anywhere on the tick ring) and drag around it, and the knob turns to the pointer's angle, mapped to 0–100; dragging through the bottom gap stops at the nearer end so it never jumps from 100 to 0. The displayed value catches up to the target with a smooth ease-out, and ticks light up from the start to the current value with a slight glow. Hovering the knob scales it up slightly and pressing shrinks it slightly. After a few idle seconds it turns to a random value on its own as a demo. (Angle = atan2(dx, −dy), with straight up as 0° and clockwise positive; each tick is placed on the arc with rotate and transform-origin at the center)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 345 · Picker Wheel — 滾輪選擇器
+
+A 3D drum like the iOS time picker: drag it and it spins with inertia, then snaps to an option with the center one sharpest
+
+- Component: Form & control (`control`)
+- Timing: Drag & gesture, Switch
+- Tech: GSAP
+- Uses: App UI, UI interaction
+- Style / keywords: 滾輪選擇器 時間選擇器 日期選擇器 滾筒 3D 慣性 吸附 iOS Picker Wheel Time Picker Date Picker Drum Inertia Snap Scroll Select
+- Tag: App · Picker
+- Example text: "Remind me at" (stage background: acc)
+- Added: 2026-11-24
+- Full example: [examples_en/control/345-picker-wheel.md](examples_en/control/345-picker-wheel.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Picker Wheel" motion effect: A dark card with a small label at the top left and the currently selected time in large accent-colored type at the top right; below are three 3D drum columns (hour, minute in steps of 5, AM/PM). Each column's options sit on a cylinder 20° apart: the center one faces the viewer with the brightest, boldest text, and options above and below tilt away, dim and fade out; a faint rounded selection band runs across the middle and the top and bottom edges fade out with a gradient mask. Dragging any column up or down turns its drum; on release it keeps spinning with inertia based on the flick speed, then slows and snaps to the nearest option; tapping an option above or below spins straight to it. Hours and minutes loop endlessly while AM/PM has only two options and resists being dragged past the ends. The time at the top updates live as the drums turn. When idle the three columns spin to a random time one after another. (Each option's transform: translateZ(R) rotateX(−angle) translateZ(−R), with R = row height ÷ (2·tan 10°) and perspective on the column; on release the target = round(position + velocity × 0.18), tweened with GSAP power3.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+## Card & group (card) — 45
 
 ### 091 · Flip Layout — 版面重排
 
-Smoothly rearranges between a grid and a single row
+Smoothly rearranges between a grid and a row
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
+- Uses: UI interaction, Transition
 - Style / keywords: 
 - Tag: Flip
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/card/091-flip-layout.md](examples_en/card/091-flip-layout.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flip Layout (版面重排)" motion effect: 8 blocks switch between two layouts — a "4×2 grid" and "a single row" — while their order is randomly shuffled at the same time; each block smoothly slides to its new position and new size. (GSAP: Flip.getState to record → change the class and DOM order → Flip.from to tween)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flip Layout" motion effect: 8 tiles switch between a 4×2 grid and a single row while their order is shuffled at random, each tile gliding smoothly to its new position and size. (GSAP: Flip.getState to record → change class and DOM order → Flip.from to animate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 097 · Drag & Toss — 拖曳甩動
 
-Cards can be dragged and tossed with inertia
+Cards you can drag and toss with inertia
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture
+- Component: Card & group (`card`)
+- Timing: Drag & gesture
 - Tech: GSAP
-- Uses: UI Interaction
+- Uses: UI interaction
 - Style / keywords: 
-- Tag: Draggable·Inertia
-- Example text: "Try Dragging" (stage background: acc)
+- Tag: Draggable · Inertia
+- Example text: "DRAG ME" (stage background: acc)
 - Added: 2026-10-16
 - Full example: [examples_en/card/097-drag-toss.md](examples_en/card/097-drag-toss.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Drag & Toss (拖曳甩動)" motion effect: Several cards can be dragged with the mouse or a finger; on release they glide with inertia according to the toss velocity, decelerating and bouncing back at the boundaries, and the card being dragged floats to the top layer. (GSAP: Draggable.create { bounds, inertia:true, edgeResistance }, requires InertiaPlugin)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Drag & Toss" motion effect: A few cards can be dragged with a mouse or finger; on release they glide with inertia based on throw speed, slowing and bouncing back at the edges, and the card being dragged comes to the top. (GSAP: Draggable.create { bounds, inertia:true, edgeResistance }, requires InertiaPlugin)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 098 · Card Deal — 發牌展開
 
-Cards are dealt from the bottom and unfold into a fan
+Cards are dealt from the bottom into a fan
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Exit
+- Component: Card & group (`card`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: Transitions, UI Interaction
+- Uses: Transition, UI interaction
 - Style / keywords: 
-- Tag: Timeline·Stagger
-- Example text: "Spring Summer Autumn Winter Snow" (stage background: dark)
+- Tag: Timeline · Stagger
+- Example text: "ABCDE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/098-card-deal.md](examples_en/card/098-card-deal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Card Deal (發牌展開)" motion effect: 5 cards are dealt in sequence from the bottom of the screen, unfolding into an angled fan with a slight rebound, and after a pause they are gathered back to the bottom, starting from the last card. (GSAP: timeline + stagger, xPercent / rotation use function values (i)=>(i-2)*115)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Card Deal" motion effect: 5 cards are dealt one after another from the bottom of the screen, spreading into an angled fan with a slight bounce; after a pause they retract to the bottom starting from the last card. (GSAP: timeline + stagger, xPercent / rotation as function values (i)=>(i-2)*115)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 104 · Staggered Card Reveal — 卡片依序浮現
 
-A group of cards floats up in sequence from top-left to bottom-right, going from blurry to clear
+Cards rise in diagonally from top-left, blur to sharp
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Exit
+- Component: Card & group (`card`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
-- Style / keywords: Card Group List Entrance In Sequence Staggered Emerge Fade In Stagger Fade Up Grid Reveal List Entrance
+- Uses: UI interaction, Transition
+- Style / keywords: 卡片 群組 列表 進場 依序 錯開 浮現 淡入 Stagger Fade Up Grid Reveal List Entrance
 - Tag: Grid stagger
-- Example text: "Brand Website App Poster Packaging Illustration" (stage background: dark)
+- Example text: "BRAND WEB APP POSTER PACKAGING ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/104-staggered-card-reveal.md](examples_en/card/104-staggered-card-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Staggered Card Reveal (卡片依序浮現)" motion effect: Work cards in 3 columns × 2 rows (a thumbnail on top, a title and two lines of text below); on entrance, each card floats up from a state 30px below, at 95% size, blurred and transparent, becoming clear, in a sequence staggered diagonally from top-left to bottom-right (about 0.6 seconds in total); the thumbnail, title and text lines inside each card then catch up one by one with a slight extra delay; after a pause, they fade out upward in reverse, starting from the last card. Ease-out (power3.out). (GSAP: stagger { grid:[2,3], from:"start", amount:0.6 }, fromTo y / opacity / scale / filter:blur; on a real site, pair this with ScrollTrigger so it plays when scrolled into view, or use ScrollTrigger.batch to bring lists in in batches)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Staggered Card Reveal" motion effect: A 3-column × 2-row set of portfolio cards (thumbnail on top, title and two text lines below). On entrance, each card rises from 30px below, 95% scale, blurred and transparent, into sharp focus, staggered diagonally from top-left to bottom-right (about 0.6 s total); the thumbnail, title and text lines inside each card follow with a slight delay. After a pause they fade out upward in reverse, starting from the last card. Ease-out (power3.out). (GSAP: stagger { grid:[2,3], from:"start", amount:0.6 }, fromTo y / opacity / scale / filter:blur; on a real site combine with ScrollTrigger to play on scroll, or ScrollTrigger.batch to bring a list in batches)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 112 · Hover Lift Card — 卡片浮起
 
-On hover the card lifts and its shadow deepens, and the thumbnail zooms inside its frame
+On hover the card lifts, the shadow deepens and the thumbnail zooms
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Card hover Lift Shadow Thumbnail Zoom Hover Lift Card Shadow Zoom Portfolio Product
+- Uses: UI interaction
+- Style / keywords: 卡片 hover 浮起 陰影 縮圖 放大 Hover Lift Card Shadow Zoom 作品集 商品
 - Tag: CSS hover
-- Example text: "Brand Website Illustration" (stage background: dark)
+- Example text: "BRAND WEB ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/112-hover-lift-card.md](examples_en/card/112-hover-lift-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Lift Card (卡片浮起)" motion effect: A row of work cards (a thumbnail on top, a title and a line of text below). When the mouse moves over a card, the card lifts up a little and a deeper, larger shadow appears, and the thumbnail slowly zooms to about 1.15× inside its original frame (the frame stays the same, the image is cropped); when the mouse leaves, it smoothly returns to its original position. About 0.45–0.6 seconds, ease-out. (CSS: the card transitions transform and box-shadow, on :hover translateY(-8px); the thumbnail's frame has overflow:hidden, and the inner image uses transform:scale(1.14))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Lift Card" motion effect: A row of portfolio cards (thumbnail on top, title and a text line below). When the mouse moves over a card, it lifts slightly with a deeper, larger shadow, and the thumbnail slowly zooms to about 1.15× inside its frame (the frame stays, the image is cropped); on leaving it smoothly returns. About 0.45–0.6 s, ease-out. (CSS: cards transition transform and box-shadow, translateY(-8px) on :hover; thumbnail frame overflow:hidden, inner image transform:scale(1.14))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 113 · Spotlight Card — 光暈邊框卡片
 
-As the cursor passes, the card's border and interior are lit by a pool of light
+A glow lights up card borders and insides as the cursor passes
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Card Glow Border Spotlight Cursor Glow Spotlight Card Glow Border Linear Vercel
+- Uses: UI interaction
+- Style / keywords: 卡片 光暈 邊框 聚光 游標 發光 Spotlight Card Glow Border Linear Vercel
 - Tag: radial-gradient
-- Example text: "Design Development Marketing" (stage background: dark)
+- Example text: "DESIGN BUILD MARKETING" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/113-spotlight-card.md](examples_en/card/113-spotlight-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Spotlight Card (光暈邊框卡片)" motion effect: A row of understated cards: when the cursor moves near a card, the stretch of the card's border closest to the cursor is lit by a pool of light (in the accent color), and inside the card there is also a very faint glow following the cursor; the light only illuminates the area near the cursor and gets darker the farther away it is, so the edges of neighboring cards can also be seen faintly lit at the same time. (How it works: on mousemove, calculate the cursor's coordinates relative to each card and write them into --x and --y; ::before uses radial-gradient(circle at var(--x) var(--y)) with mask-composite to show only the border ring, and ::after creates the soft interior glow)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Spotlight Card" motion effect: A row of understated cards; as the cursor moves near them, the part of each card's border closest to the cursor is lit by a glow (accent color), and a very faint glow follows the cursor inside the card too. The light only reaches near the cursor and gets darker with distance, so you can see the edges of neighboring cards lit slightly at the same time. (How: on mousemove compute the cursor position relative to each card and write --x, --y; ::before uses radial-gradient(circle at var(--x) var(--y)) with mask-composite to show only the border ring, ::after adds the inner glow)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 114 · Skeleton Shimmer — 骨架載入
 
-A skeleton is shown before the content loads; after a sheen sweeps across, the real content fades in
+A skeleton shows while loading, then shimmers into real content
 
-- Component: Cards · Groups (`card`)
-- Timing: Loop · Idle, Entrance
+- Component: Card & group (`card`)
+- Timing: Idle loop, Enter
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Skeleton Loading Reading Placeholder Skeleton Loading Shimmer Placeholder Loader
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 骨架 載入 讀取 佔位 Skeleton Loading Shimmer Placeholder Loader
 - Tag: Skeleton
-- Example text: "Let's Design Motion Together" (stage background: dark)
+- Example text: "LET'S DESIGN MOTION" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/114-skeleton-shimmer.md](examples_en/card/114-skeleton-shimmer.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Skeleton Shimmer (骨架載入)" motion effect: While the data is loading, the card first shows a low-contrast skeleton: a circular avatar, two text bars of different lengths, and a large image area, with a soft highlight continuously sweeping across the skeleton from left to right; when loading completes, the skeleton fades out, and the real avatar, title, time and image fade in while sliding slightly upward into place. (CSS: the skeleton elements use a linear-gradient highlight band + background-size:300%, with keyframes moving the background-position; when loading completes, a class is switched so the skeleton goes to opacity 0 and the content to opacity 1 + a translateY transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Skeleton Shimmer" motion effect: While data loads, the card shows a low-contrast skeleton first: a round avatar, two text bars of different lengths and a large image block, with a soft shine sweeping continuously across from left to right. When loading finishes, the skeleton fades out and the real avatar, title, time and image fade in, sliding up slightly into place. (CSS: skeleton elements use a linear-gradient shine with background-size:300% and keyframes moving background-position; on load switch a class so the skeleton goes to opacity 0 and the content to opacity 1 with a translateY transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 118 · Toast Stack — 通知堆疊
 
-Notifications pop in and stack from the bottom-right corner in sequence, then slide out and disappear after a few seconds
+Notifications pop in and stack at the bottom right, then slide away
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Exit
+- Component: Card & group (`card`)
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Notification Prompt Message Toast Pop-up Toast Notification Snackbar Alert Stack
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 通知 提示 訊息 吐司 彈出 Toast Notification Snackbar Alert Stack
 - Tag: Toast
-- Example text: "Changes Saved" (stage background: dark)
+- Example text: "CHANGES SAVED" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/118-toast-stack.md](examples_en/card/118-toast-stack.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Toast Stack (通知堆疊)" motion effect: When an operation completes, a notification pops up in the bottom-right corner of the screen (a checkmark in a circle icon on the left, a message in the middle, a "just now" time on the right), entering from below with a slight scale and elastic feel; a new notification stacks below, pushing the old ones up; at most 3 are shown at the same time, and each one slides out to the right and fades away after about 3.4 seconds, with the remaining notifications smoothly moving up to fill the gap. (CSS + JS: the notification wrapper uses display:grid + grid-template-rows 1fr→0fr to collapse the height so filling the gap is smooth; entrance uses keyframes translateY + scale; for exit, add an .out class and then remove the element)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Toast Stack" motion effect: When an action completes, a notification pops up at the bottom right (a round check icon on the left, the message in the middle, “just now” on the right), entering from below with a springy scale; new notifications stack below and push older ones up. Up to 3 show at once; each slides out to the right and fades after about 3.4 s, and the rest move smoothly into place. (CSS + JS: the notification wrapper uses display:grid with grid-template-rows 1fr→0fr to collapse its height so the reflow is smooth; entrance uses translateY + scale keyframes; on exit add an .out class, then remove the element)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 129 · Connected Steps — 步驟依序連接
 
-After the connector line between step cards draws across, the next step appears
+The connector line draws across before the next step appears
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Steps Process 1 2 3 Connector Line Tutorial Checkout Onboarding Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 步驟 流程 1 2 3 連接線 教學 結帳 Onboarding 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Steps
-- Example text: "Choose a Plan Enter Details Complete Payment" (stage background: dark)
+- Example text: "CHOOSE DETAILS PAY" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/129-connected-steps.md](examples_en/card/129-connected-steps.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Connected Steps (步驟依序連接)" motion effect: Three step cards arranged horizontally (numbers 01, 02, 03 + a heading + one line of description). On entry, the first card fades in from about 14px below, then a thin connector line draws from left to right to the second card, which only then fades in, then the line draws to the third card, which fades in; the rhythm is steady, so users clearly understand 'what to do first, then what.' (GSAP: a timeline chained in sequence; cards fromTo y:14 / opacity:0, connector lines scaleX 0→1 with transform-origin on the left, ease power1.inOut / power2.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Connected Steps" motion effect: Three step cards in a row (numbers 01, 02, 03 + a title + a description line). On entrance the first card fades in from about 14px below, then a thin connector line draws from left to right to the second card, which then fades in, then another line draws to the third card and it fades in. A steady rhythm that makes “what to do first, then next” clear. (GSAP: a timeline chaining these in order, cards fromTo y:14 / opacity:0, connectors scaleX 0→1 with transform-origin on the left, ease power1.inOut / power2.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 132 · Zigzag Cascade — 左右交錯淡入
 
-Figure-and-text rows appear alternating left and right, the gaze moving down in a Z pattern
+Image-and-text rows alternate sides, leading the eye in a zigzag
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Image and Text List Left and Right Alternating Z Shape Downward Intro Features Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction
+- Style / keywords: 圖文 列表 左右 交錯 Z 字 往下 介紹 特色 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Zigzag
-- Example text: "About Work Services Contact" (stage background: dark)
+- Example text: "ABOUT WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/132-zigzag-cascade.md](examples_en/card/132-zigzag-cascade.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Zigzag Cascade (左右交錯淡入)" motion effect: Figure-and-text rows stacked vertically, alternating left and right (first row image left / text right, second row image right / text left, and so on). On entry they appear top to bottom in sequence, each row gently sliding in about 20px inward from its own side and fading in, spaced about 0.35 seconds apart, about 0.9 seconds per row, easing out smoothly, so the gaze reads downward in a Z pattern. (GSAP: fromTo x alternating ±20 by index / opacity:0, stagger 0.35, ease power2.out; on a real site, ScrollTrigger.batch can be used so each row appears only when scrolled to)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Zigzag Cascade" motion effect: Rows of image and text stacked vertically, alternating sides (first row image left / text right, second row image right / text left, and so on). On entrance they appear top to bottom, each row sliding gently inward about 20px from its own side and fading in, about 0.35 s apart and 0.9 s each with a smooth ease-out, so the eye reads down in a Z pattern. (GSAP: fromTo x alternating ±20 by index / opacity:0, stagger 0.35, ease power2.out; on a real site use ScrollTrigger.batch so each row appears as it scrolls in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 145 · Swipe to Delete — 滑動刪除
 
-Swiping a list item left reveals delete; swiping all the way collapses and removes it
+Swipe a list item left to reveal delete; swipe all the way to remove it
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture, Exit
+- Component: Card & group (`card`)
+- Timing: Drag & gesture, Exit
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Swipe Delete Swipe Left List Gesture Collapse Swipe Delete Gesture List Dismiss App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 滑動 刪除 左滑 列表 手勢 收合 Swipe Delete Gesture List Dismiss App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Draggable
-- Example text: "Meeting Reminder Billing Notice New Message" (stage background: dark)
+- Example text: "MEETING BILL MESSAGE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/145-swipe-to-delete.md](examples_en/card/145-swipe-to-delete.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Swipe to Delete (滑動刪除)" motion effect: List items can be swiped left with a finger, revealing a warning-colored 'Delete' button behind the item; if released with less than half the distance swiped, it springs back into place; if released past the threshold (about 30%), the item slides entirely off the screen to the left, then that row's height collapses to 0 and the items below smoothly move up to fill in. (GSAP: Draggable type:"x", restricted to leftward only, edgeResistance 0.8; onRelease, judge the threshold, then xPercent:-100, then tween height to 0; on mobile, set touch-action:pan-y so vertical scrolling is not affected)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Swipe to Delete" motion effect: List items can be swiped left with a finger, revealing a warning-colored “Delete” button behind; releasing before halfway springs back, while releasing past a threshold (about 30%) sends the item sliding off to the left, then the row's height collapses to 0 and the items below move up smoothly. (GSAP: Draggable type:"x" limited to leftward movement, edgeResistance 0.8; onRelease checks the threshold, then xPercent:-100 and tween height to 0; set touch-action:pan-y on mobile so vertical scrolling still works)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 154 · Sticky Stacking Cards — 黏著堆疊卡片
 
-Cards scroll up one by one and stack over each other, while the one below shrinks and darkens
+Cards scroll up and stack, the one underneath shrinking and dimming
 
-- Component: Cards · Groups (`card`)
-- Timing: Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects
-- Style / keywords: Cards Stacking Sticky sticky Stacked Service Intro Stacking Cards Sticky Stack Deck Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
-- Tag: Sticky·scrub
-- Example text: "Research Design Develop Launch" (stage background: dark)
+- Uses: UI interaction, Scroll effect
+- Style / keywords: 卡片 堆疊 黏著 sticky 疊起來 服務介紹 Stacking Cards Sticky Stack Deck 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
+- Tag: Sticky · scrub
+- Example text: "RESEARCH DESIGN BUILD LAUNCH" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/154-sticky-stacking-cards.md](examples_en/card/154-sticky-stacking-cards.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sticky Stacking Cards (黏著堆疊卡片)" motion effect: A set of large cards arranged in sequence; when each card scrolls to near the top of the screen it sticks (each card's resting position is offset slightly further down, so the edge of the previous card is visible); when the next card scrolls up and stacks on top of it, the covered card simultaneously shrinks to about 90% and darkens, creating the depth of a stack of cards; scrolling back restores it. (CSS position:sticky + top increasing by index; with GSAP, each card gets a ScrollTrigger that scrubs its scale and brightness over the range 'from the next card entering the viewport to its reaching the top')
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sticky Stacking Cards" motion effect: A set of large cards stacked down the page; each one sticks when it scrolls near the top (each stopping slightly lower so the previous card's edge shows), and when the next card scrolls up over it, the covered card shrinks to about 90% and darkens, creating the depth of a stack of cards; scrolling back restores them. (CSS position:sticky with top increasing by index; GSAP one ScrollTrigger per card, scrubbing scale and brightness over the range from the next card entering the viewport to reaching the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 155 · Count Up on Scroll — 數據捲到才計數
 
-Numbers only start counting up from zero when the data section scrolls into view
+Numbers count up from zero only when the stats section scrolls into view
 
-- Component: Cards · Groups (`card`)
-- Timing: Scroll-triggered, Entrance
+- Component: Card & group (`card`)
+- Timing: On scroll, Enter
 - Tech: GSAP
-- Uses: Numbers & Data, Scroll Effects
-- Style / keywords: Data Statistics Count Numbers Results KPI Count Up Stats Numbers On Scroll Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Numbers & data, Scroll effect
+- Style / keywords: 數據 統計 計數 數字 成果 KPI Count Up Stats Numbers On Scroll 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger
-- Example text: "Projects Completed Client Satisfaction Average Rating" (stage background: dark)
+- Example text: "PROJECTS SATISFACTION RATING" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/card/155-count-up-on-scroll.md](examples_en/card/155-count-up-on-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Count Up on Scroll (數據捲到才計數)" motion effect: A results-data section in the middle of the page (three cells: a number + a label). When scrolled to the point where the data section is about 80% into the viewport, the three cells fade in from below in sequence while the numbers count up from 0 to their target values at the same time (for example 128, 99%, 4.9, decimals allowed), about 1.6 seconds, decelerating; scrolling back up out of view resets it, so it plays again the next time it is scrolled to (or plays only once). (GSAP: ScrollTrigger.create { start:"top 80%", onEnter, onLeaveBack }; the number tweens an object value + onUpdate, using toFixed to control the number of decimal places)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Count Up on Scroll" motion effect: A results section mid-page (three cells: number + caption). When it scrolls to about 80% of the viewport, the three cells fade in from below in turn while the numbers count up from 0 to their targets (e.g. 128, 99%, 4.9, decimals allowed), about 1.6 s with ease-out; scrolling back up resets them so they play again next time (or play only once). (GSAP: ScrollTrigger.create { start:"top 80%", onEnter, onLeaveBack }, numbers tween a value on an object + onUpdate, toFixed for decimals)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 164 · Flip Card — 卡片 3D 翻面
 
-Hovering over a card flips it in 3D to its back, showing more information
+Hovering a card flips it in 3D to show more info on the back
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Card Flip Turnover Front and Back 3D flip card hover Back Side Hover Mouse Enter Hover Interaction
+- Uses: UI interaction
+- Style / keywords: 卡片 翻轉 翻面 正反面 3D flip card hover back side hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS 3D
-- Example text: "Brand Website Illustration" (stage background: dark)
+- Example text: "BRAND WEB ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/164-flip-card.md](examples_en/card/164-flip-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flip Card (卡片 3D 翻面)" motion effect: A row of project cards, with the hero visual and heading on the front; when the mouse moves in, the card flips 180 degrees in 3D around the vertical axis to the back, which shows action text such as 'View Project →', with a slight overshoot bounce to the flip; moving out flips it back to the front. About 0.7 seconds. (CSS: the outer layer has perspective, the inner layer transform-style:preserve-3d + a transition on transform, rotateY(180deg) on hover; both faces have backface-visibility:hidden, and the back face is pre-rotated rotateY(180deg))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flip Card" motion effect: A row of portfolio cards with the key visual and title on the front; on mouse enter the card flips 180° in 3D around its vertical axis to the back, which shows a call to action such as “View project →”, with a slight overshoot; on leave it flips back. About 0.7 s. (CSS: perspective on the outer layer, the inner layer transform-style:preserve-3d + transition transform, rotateY(180deg) on hover; both faces backface-visibility:hidden, the back pre-rotated rotateY(180deg))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 180 · Scratch Reveal — 刮刮樂揭示
 
-Use the cursor or a finger to scratch off the surface layer and reveal the content underneath
+Scratch off the top layer with the cursor or a finger to reveal what's underneath
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture
+- Component: Card & group (`card`)
+- Timing: Drag & gesture
 - Tech: Canvas
-- Uses: UI Interaction, Emphasis, App Interface
-- Style / keywords: scratch card scratch off reveal prize draw coupon gamification Scratch Card Reveal Lottery Coupon Gamification Canvas particles particles requestAnimationFrame interactive background
+- Uses: UI interaction, Emphasis, App UI
+- Style / keywords: 刮刮樂 刮開 揭曉 抽獎 優惠券 遊戲化 Scratch Card Reveal Lottery Coupon Gamification Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas erase
-- Example text: "Free Shipping Coupon" (stage background: dark)
+- Example text: "FREE SHIPPING" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/180-scratch-reveal.md](examples_en/card/180-scratch-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scratch Reveal (刮刮樂揭示)" motion effect: The card is covered with a surface layer with a metallic gradient texture and the words 'scratch to see'. Wherever the user holds down the mouse or drags a finger, it is scratched away (a thick brush with a round tip), revealing the prize or offer content underneath; when the scratched area exceeds about half, the remaining surface layer automatically fades out for a full reveal. Suitable for prize draws, coupons and event pages. (Canvas 2D: the surface layer is drawn on a canvas, while dragging use globalCompositeOperation = "destination-out" to draw lines along the path and erase; periodically sample the transparent proportion of getImageData to judge whether to reveal; set touch-action:none on mobile)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scratch Reveal" motion effect: A card covered in a top layer with a metallic gradient texture and the words “Scratch to reveal”; wherever the user drags with the mouse held down or a finger gets scratched off (a thick round brush), revealing the prize or coupon underneath; once more than about half is scratched, the rest of the layer fades out for a full reveal. Good for prize draws, coupons and campaign pages. (Canvas 2D: draw the top layer on a canvas and erase along the drag path with globalCompositeOperation = "destination-out"; periodically sample the transparent ratio with getImageData to decide when to reveal; set touch-action:none on mobile)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 187 · Scrapbook — 剪貼簿
 
-Photos, tape, stickers and a title are pasted on one by one at slight angles
+Photos, tape, stickers and a title are stuck on one by one at an angle
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: scrapbook collage journal photo sticker tape Scrapbook Collage Sticker Photo Journal Canva style Canva Scrapbook scrapbook presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 剪貼簿 拼貼 手帳 照片 貼紙 膠帶 Scrapbook Collage Sticker Photo Journal Canva 風格 Canva Scrapbook 剪貼簿 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "My Summer" (stage background: cream)
+- Example text: "MY SUMMER" (stage background: cream)
 - Added: 2026-10-17
 - Full example: [examples_en/card/187-scrapbook.md](examples_en/card/187-scrapbook.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scrapbook (剪貼簿)" motion effect: A layout like a journal collage: two Polaroid photos, a strip of washi tape, a round sticker and a hand-lettered-style title are 'pasted' on one by one in sequence — each element drops quickly from a slightly larger, somewhat higher position, with its own small tilt angle, and bounces slightly when it lands (about 0.5 seconds, at intervals of about 0.28 seconds), then after a pause they all fade out together. Warm, handmade feel. (CSS: each element sets its own rotation angle and delay with CSS variables, keyframes translateY(-30%) scale(1.25) to scale(.95) to 1, keeping rotate(var(--r)))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scrapbook" motion effect: A scrapbook-style layout: two instant photos, a strip of washi tape, a round sticker and a handwritten-style title are “stuck on” one at a time; each drops quickly from slightly larger and higher, each tilted at its own small angle, with a small bounce when it lands (about 0.5 s, about 0.28 s apart); after a pause they fade out together. Warm and handmade. (CSS: each element sets its own rotation and delay with CSS variables, keyframes translateY(-30%) scale(1.25) → scale(.95) → 1 while keeping rotate(var(--r)))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 212 · Focus Carousel — 焦點卡片輪播
 
-The middle card is enlarged and clear, the sides are smaller and faded, switch left and right
+The middle card is large and sharp, the sides smaller and faded, switching left and right
 
-- Component: Cards · Groups (`card`)
-- Timing: Switch, Loop · Idle
+- Component: Card & group (`card`)
+- Timing: Switch, Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Carousel carousel slider Focus Center Enlarge coverflow Works Carousel Image Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 輪播 carousel slider 焦點 中間放大 coverflow 作品 輪播圖 卡片 群組
 - Tag: CSS transition
-- Example text: "Brand Website Illustration Packaging Photography" (stage background: dark)
+- Example text: "BRAND WEB ILLUSTRATION PACKAGING PHOTO" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/212-focus-carousel.md](examples_en/card/212-focus-carousel.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Focus Carousel (焦點卡片輪播)" motion effect: A set of cards arranged horizontally as a carousel; the current card is centered, largest, and fully clear, the adjacent cards on the left and right shrink to about 82% and become semi-transparent, and cards further out are smaller and fainter still; when switching, all cards slide smoothly together to their new positions and change size (about 0.6 seconds, ease-in-out); below are left and right arrows and dot indicators (the current dot is elongated); it can autoplay, and clicking a side card can switch directly to it. (CSS: each card sets translateX, scale, opacity and z-index according to its distance from the current index, with a transition; when out of range, take the nearest looping direction)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Focus Carousel" motion effect: Cards arranged horizontally in a carousel: the current card is centered, largest and fully clear; the neighbors on either side shrink to about 82% and turn semi-transparent, and those farther out are smaller and fainter still. On switching, all cards glide together to their new positions and sizes (about 0.6 s, ease-in-out); left/right arrows and dot indicators sit below (the current dot elongated). It can autoplay, and clicking a side card switches straight to it. (CSS: set each card's translateX, scale, opacity and z-index from its distance to the current index, with transitions; beyond the range use the nearest looping direction)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 213 · Swipe Card Stack — 左右滑卡
 
-The top card can be dragged and flung out, and the next one moves up to take its place
+Drag and toss the top card away and the next one moves up
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture, Exit
+- Component: Card & group (`card`)
+- Timing: Drag & gesture, Exit
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Swipe Cards Swipe Left Right Dating Tinder Card Stack Fling Swipe Cards Stack Like Dislike Cards Group
+- Uses: UI interaction, App UI
+- Style / keywords: 滑卡 左滑右滑 交友 Tinder 卡片堆疊 甩出 Swipe Cards Stack Like Dislike 卡片 群組
 - Tag: Draggable
-- Example text: "Tokyo Kyoto Seoul Tainan" (stage background: dark)
+- Example text: "TOKYO KYOTO SEOUL TAINAN" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/213-swipe-card-stack.md](examples_en/card/213-swipe-card-stack.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Swipe Card Stack (左右滑卡)" motion effect: A stack of cards; the top card can be dragged with a finger or mouse, and while dragging the card tilts following the horizontal displacement; when dragged right, a "Like" stamp fades in at the top-left corner, and when dragged left, a "Skip" stamp fades in at the top-right; on release, if it exceeds the threshold it accelerates and is flung off-screen in that direction, and the cards below move up in order to fill in and scale up; if it does not exceed the threshold it springs back to its original position. (GSAP Draggable: onDrag sets rotation and stamp opacity based on x, onRelease checks the threshold then tweens it off-screen, then moves that card to the bottom layer and rearranges the whole stack)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Swipe Card Stack" motion effect: A stack of cards where the top card can be dragged with a finger or mouse, tilting with its horizontal offset; dragging right shows a “Like” stamp at the top left and dragging left shows “Skip” at the top right. On release past a threshold, it accelerates off the screen in that direction and the cards below move up and grow into place; otherwise it springs back. (GSAP Draggable: onDrag sets rotation and stamp opacity from x, onRelease checks the threshold and tweens it off-screen, then moves that card to the bottom and rearranges the stack)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 214 · Stack Fan Out — 疊卡散開
 
-A stack of slightly skewed cards fans out into a row to both sides on hover
+A slightly messy stack of cards fans out into a row on hover
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Stacked Cards Fan Out Fan Shape Expand Portfolio Stack Spread Fan Cards Hover Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 疊卡 散開 扇形 展開 作品集 Stack Spread Fan Cards Hover 卡片 群組
 - Tag: CSS hover
-- Example text: "Planning Design Development Testing Launch" (stage background: dark)
+- Example text: "PLAN DESIGN BUILD TEST LAUNCH" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/214-stack-fan-out.md](examples_en/card/214-stack-fan-out.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Stack Fan Out (疊卡散開)" motion effect: Five cards stacked in a pile, each skewed at a slightly different angle; when the mouse moves over the stack, the cards fan out to the left and right around the middle card into a fan-shaped row (the further out, the larger the angle and the more they droop slightly downward), with a slight elastic rebound; when the mouse leaves, they gather back into a stack. About 0.6 seconds. (CSS: each card uses the CSS variable --i (-2 to 2) to calculate translateX, rotate and translateY; on hover larger coefficients are used, with transition cubic-bezier(.3,1.3,.5,1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Stack Fan Out" motion effect: Five cards in a stack, each tilted at a slightly different angle; when the mouse moves over the stack, the cards fan out left and right from the middle card into a row (outer cards at bigger angles and drooping slightly) with a springy bounce; leaving gathers them back into a stack. About 0.6 s. (CSS: each card uses a CSS variable --i (-2 to 2) to compute translateX, rotate and translateY, with bigger factors on hover, transition cubic-bezier(.3,1.3,.5,1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 215 · Pricing Toggle — 價格方案切換
 
-When switching between monthly and yearly payment, each plan's price rolls to update, and the recommended plan stands out
+Switching monthly / yearly rolls each plan's price, with the featured plan standing out
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction
-- Style / keywords: Price Plans Subscription Monthly Yearly Pricing Table Pricing Table Plans Toggle Monthly Yearly SaaS Cards Group
+- Uses: Numbers & data, UI interaction
+- Style / keywords: 價格 方案 訂閱 月付 年付 定價表 Pricing Table Plans Toggle Monthly Yearly SaaS 卡片 群組
 - Tag: GSAP
-- Example text: "Basic Professional Enterprise" (stage background: dark)
+- Example text: "BASIC PRO ENTERPRISE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/215-pricing-toggle.md](examples_en/card/215-pricing-toggle.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pricing Toggle (價格方案切換)" motion effect: At the top of a pricing page there is a "Monthly / Yearly" toggle capsule; when clicked, the slider slides to the other side; the price numbers on the three plan cards roll and accumulate from the old value to the new value (about 0.6 seconds), the unit changes to "/month" or "/year" in sync, and each card gently floats up and settles back down in sequence; the recommended plan in the middle is enlarged by default and given a border and a "Recommended" label. (GSAP: tween a numeric object value and write it in onUpdate; stagger the cards' y yoyo with a delay based on index; the toggle capsule uses a CSS transform transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pricing Toggle" motion effect: A pricing page with a “Monthly / Yearly” pill switch at the top whose slider moves across on click; the price on each of the three plan cards rolls from the old value to the new one (about 0.6 s), the unit changes to “/mo” or “/yr”, and each card lifts gently and settles in turn; the middle featured plan is enlarged by default with a border and a “Recommended” badge. (GSAP: numbers tween a value on an object + onUpdate; card y yoyo staggered by index with delay; the pill switch uses a CSS transform transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 216 · Card Expand Detail — 卡片展開詳情
 
-Clicking a card smoothly enlarges it into a detail panel while the other cards fade out
+Clicking a card smoothly expands it into a detail panel as the others fade
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
-- Style / keywords: Cards Expand Details Enlarge Shared Element shared element transition Expand Detail Flip Cards Group
+- Uses: UI interaction, Transition
+- Style / keywords: 卡片 展開 詳情 放大 共享元素 shared element transition Expand Detail Flip 卡片 群組
 - Tag: Flip
-- Example text: "Work 1 Work 2 Work 3 Work 4" (stage background: dark)
+- Example text: "ALPHA BETA GAMMA DELTA" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/216-card-expand-detail.md](examples_en/card/216-card-expand-detail.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Card Expand Detail (卡片展開詳情)" motion effect: A row of work cards; when one is clicked, it smoothly enlarges from its original position and size into a detail panel that fills the whole area (large image on the left, title and description on the right), while the other cards fade out at the same time; the text inside the detail fades in in sequence around the completion of the enlargement; clicking again shrinks it back to its original position and the other cards fade back in. About 0.6 seconds, ease-in-out. (GSAP Flip: use Flip.getState to record all cards, then toggle the enlarged card's class (changing it to absolute positioning that fills the container with a new layout), then Flip.from to tween, with nested:true so inner elements transform along with it)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Card Expand Detail" motion effect: A row of portfolio cards; clicking one smoothly expands it from its position and size into a detail panel filling the whole area (large image on the left, title and description on the right) while the other cards fade out; the text inside fades in around the end of the expansion. Clicking again shrinks it back and the other cards fade back in. About 0.6 s, ease-in-out. (GSAP Flip: Flip.getState to record all cards → toggle the expanded card's class (absolutely positioned to fill the container with the new layout) → Flip.from, with nested:true so inner elements transform too)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 217 · Infinite Card Wall — 無限捲動卡片牆
 
-Two rows of cards move infinitely in opposite directions, and pause when the mouse moves over them
+Two rows of cards move endlessly in opposite directions and pause on hover
 
-- Component: Cards · Groups (`card`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Card & group (`card`)
+- Timing: Idle loop, Hover & click
 - Tech: CSS
-- Uses: Background Decoration, Numbers & Data
-- Style / keywords: Marquee Card Wall Testimonials Clients Logo Wall Infinite Infinite Marquee Testimonials Logo Wall Cards Group
+- Uses: Background decor, Numbers & data
+- Style / keywords: 跑馬燈 卡片牆 評價 客戶 Logo 牆 無限 Infinite Marquee Testimonials Logo Wall 卡片 群組
 - Tag: CSS marquee
-- Example text: "Designer Engineer Marketer Founder" (stage background: dark)
+- Example text: "DESIGNER ENGINEER MARKETER FOUNDER" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/217-infinite-card-wall.md](examples_en/card/217-infinite-card-wall.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Infinite Card Wall (無限捲動卡片牆)" motion effect: Two rows of testimonial or client cards move horizontally in an infinite loop, the top row to the left and the bottom row to the right, at a slow, steady speed; when the mouse moves over the card wall both rows pause for easy reading, and continue when it moves away. Suitable for client testimonials and partner logo walls. (CSS: each row's content is duplicated twice on the same track, and keyframes translateX(0 to -50%) linear infinite achieves a seamless loop; the reverse row uses animation-direction:reverse; on :hover, animation-play-state:paused)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Infinite Card Wall" motion effect: Two rows of testimonial or client cards loop endlessly sideways, the top row left and the bottom row right, at a slow, steady speed; hovering the card wall pauses both rows for easy reading and they resume on leaving. Good for testimonials or partner logo walls. (CSS: duplicate each row's content on one track and animate translateX(0 → -50%) linear infinite for a seamless loop, with animation-direction:reverse for the opposite row; animation-play-state:paused on :hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 218 · Testimonial Slider — 評論輪播
 
-The quote fades out and moves up to switch to the next one, avatars switch along with it, and a progress bar keeps time
+The quote fades up to the next one as avatars switch and a progress bar times it
 
-- Component: Cards · Groups (`card`)
-- Timing: Switch, Loop · Idle
+- Component: Card & group (`card`)
+- Timing: Switch, Idle loop
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Testimonials Recommendations Client Testimonials Carousel Quote Testimonial Review Quote Slider Carousel Cards Group
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 評論 推薦 客戶見證 輪播 引言 Testimonial Review Quote Slider Carousel 卡片 群組
 - Tag: GSAP
-- Example text: "Ms. Wang Mr. Chen Designer Lin" (stage background: dark)
+- Example text: "EMMA DAVID SOPHIE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/218-testimonial-slider.md](examples_en/card/218-testimonial-slider.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Testimonial Slider (評論輪播)" motion effect: A client testimonial carousel: in the center is a large quote and attribution, with a row of circular avatars and a progress bar below; about every 2.6 seconds, the current quote fades out upward and the next one fades in and slides up from below, the corresponding avatar enlarges and gains a ring while the other avatars shrink and fade, and the progress bar restarts filling from 0 to keep time; clicking an avatar switches directly to that testimonial. (GSAP: tween the y and opacity of the old and new quotes separately; the progress bar goes scaleX 0 to 1 with ease none, with a duration equal to the auto-switch interval)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Testimonial Slider" motion effect: A testimonial carousel: a large quote with attribution in the middle, with a row of round avatars and a progress bar below; about every 2.6 s the current quote fades out upward and the next fades in sliding up, the matching avatar grows with a ring while the others shrink and fade, and the progress bar refills from 0 as a timer; clicking an avatar switches straight to that quote. (GSAP: old and new quotes each tween y and opacity; progress bar scaleX 0→1, ease none, with the same duration as the autoplay interval)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 219 · Masonry Cascade — 瀑布流依序落下
 
-Masonry cards of varying heights fall into place row by row with a slight rotation
+Masonry cards of varying heights drop into place row by row with a slight tilt
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Masonry masonry Pinterest Gallery Entrance Fall Masonry Grid Cascade Gallery Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 瀑布流 masonry Pinterest 圖庫 進場 落下 Masonry Grid Cascade Gallery 卡片 群組
 - Tag: Stagger
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/card/219-masonry-cascade.md](examples_en/card/219-masonry-cascade.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Masonry Cascade (瀑布流依序落下)" motion effect: A Masonry gallery entrance: cards in three columns of varying heights, in reading order from top to bottom and left to right, fall one by one from about 30px above with a slight random rotation and fade in, with a slight rebound as they settle (interval about 0.09 seconds), so the whole gallery looks as if it is being placed piece by piece. (GSAP: after sorting by each card's row and column index, stagger 0.09, fromTo y:-30 / opacity:0 / rotation:random(-6,6) back to zero, ease back.out(1.4); on a real site, layout can be done with CSS columns or a masonry library)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Masonry Cascade" motion effect: A masonry gallery entrance: three columns of cards with varying heights drop one by one from about 30px above in reading order (top to bottom, left to right), each with a slight random rotation and fading in, bouncing a little as it lands (about 0.09 s apart), as if the gallery were laid out piece by piece. (GSAP: sort cards by row and column index, then stagger 0.09, fromTo y:-30 / opacity:0 / rotation:random(-6,6) → 0, ease back.out(1.4); on a real site lay it out with CSS columns or a masonry library)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 220 · Focus Dim Siblings — 聚焦淡化其他
 
-When hovering over a card it lifts up, while the other cards fade and shrink
+Hovering a card lifts it while the others fade and shrink
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Focus Dim Other Cards hover Highlight Focus Dim Siblings Highlight Spotlight Cards Group
+- Uses: UI interaction
+- Style / keywords: 聚焦 淡化 其他卡片 hover 突顯 Focus Dim Siblings Highlight Spotlight 卡片 群組
 - Tag: :has()
-- Example text: "Beginner Advanced Master Team" (stage background: dark)
+- Example text: "STARTER PRO MASTER TEAM" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/220-focus-dim-siblings.md](examples_en/card/220-focus-dim-siblings.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Focus Dim Siblings (聚焦淡化其他)" motion effect: A row of cards; when the mouse moves over one card, it lifts slightly and enlarges to 1.04x, while the other cards simultaneously fade, blur slightly, desaturate and shrink to 95%, focusing attention on the current card; when the mouse leaves the whole row, everything returns to normal. About 0.45 seconds, decelerating. (CSS: when the container is :hover, .card:not(:hover) gets reduced opacity, filter:blur(1px) saturate(.6) and scale(.95); the hovered card gets translateY + scale; :has() can be used to support keyboard focus)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Focus Dim Siblings" motion effect: A row of cards; when the mouse moves onto one, it lifts slightly and scales to 1.04× while the other cards fade, blur slightly, desaturate and shrink to 95%, focusing attention on the current one; leaving the row restores everything. About 0.45 s, ease-out. (CSS: on container :hover, lower opacity on .card:not(:hover) and add filter:blur(1px) saturate(.6) and scale(.95); the hovered card gets translateY + scale; :has() can support keyboard focus)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 221 · Add to Cart Fly — 加入購物車飛入
 
-Click add to cart, and the product thumbnail flies in an arc into the cart while the count jumps
+Add to cart sends the product thumbnail flying in an arc into the cart
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, App Interface, Emphasis
-- Style / keywords: Cart Add E-commerce Fly In Parabola Feedback Add To Cart Fly Ecommerce Shop Feedback Cards Group
+- Uses: UI interaction, App UI, Emphasis
+- Style / keywords: 購物車 加入 電商 飛入 拋物線 回饋 Add To Cart Fly Ecommerce Shop Feedback 卡片 群組
 - Tag: GSAP arc
-- Example text: "Handmade Ceramic Cup" (stage background: dark)
+- Example text: "HANDMADE MUG" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/card/221-add-to-cart-fly.md](examples_en/card/221-add-to-cart-fly.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Add to Cart Fly (加入購物車飛入)" motion effect: When the "Add to Cart" button on a product card is pressed, the button gives a light press feedback, a copy of the product thumbnail flies along a parabolic arc to the cart icon at the top right, gradually shrinking during flight; on arrival the cart bounces and enlarges once, and the count badge in the corner increments by 1 and pops out. About 0.75 seconds, giving the user clear "added" feedback. (GSAP: tween the flying element's x with power1.in and y with back.in separately to form an arc, while scaling from 1 to 0.15; on completion remove the element and update the badge, with the badge scale using back.out(3))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Add to Cart Fly" motion effect: When “Add to cart” is pressed on a product card, the button gives press feedback, and a copy of the product thumbnail flies along a parabolic arc to the cart icon at the top right, shrinking as it goes; on arrival the cart bounces up and its count badge +1 pops. About 0.75 s, giving clear “added” feedback. (GSAP: tween the flying element's x with power1.in and y with back.in separately to form the arc, with scale 1→0.15; remove it when done and update the badge, whose scale uses back.out(3))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 272 · Scroll Flip Card — 捲動翻轉卡片
+### 270 · Scroll Flip Card — 捲動翻轉卡片
 
-When scrolling down, a card flips in 3D to its back, while enlarging slightly
+As you scroll, the card flips in 3D to its back while growing slightly
 
-- Component: Cards · Groups (`card`)
-- Timing: Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, UI Interaction
-- Style / keywords: Flip Flip Over 3D Card Front and Back Scroll Scroll Flip Card 3D RotateY Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, UI interaction
+- Style / keywords: 翻轉 翻面 3D 卡片 正反面 捲動 Scroll Flip Card 3D RotateY 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "Back Story" (stage background: dark)
+- Example text: "THE STORY BEHIND" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/card/272-scroll-flip-card.md](examples_en/card/272-scroll-flip-card.md)
+- Full example: [examples_en/card/270-scroll-flip-card.md](examples_en/card/270-scroll-flip-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Flip Card (捲動翻轉卡片)" motion effect: A card is located in the center of the screen, its front an image and its back text (the back uses an accent color): when the user scrolls down, the card flips in 3D along the vertical axis by 180 degrees according to scroll progress, while enlarging from 0.85 times to 1 times; halfway through scrolling it is exactly side-on to the viewer, and when scrolling is complete the back is fully displayed; scrolling back flips it back to the front. (GSAP ScrollTrigger scrub: the container is pinned or sticky, timeline fromTo rotationY 0 → 180; the parent sets perspective, the card transform-style: preserve-3d, both front and back faces backface-visibility: hidden, the back pre-rotated rotateY(180deg))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Flip Card" motion effect: A card in the center of the screen with an image on the front and text on the back (the back in the accent color): as the user scrolls down, the card flips 180° in 3D around its vertical axis with scroll progress while growing from 0.85× to 1×; halfway through it's edge-on to the viewer, and at the end the back is fully shown; scrolling back flips it to the front. (GSAP ScrollTrigger scrub: container pinned or sticky, timeline fromTo rotationY 0 → 180; perspective on the parent, the card transform-style:preserve-3d, both faces backface-visibility:hidden, the back pre-rotated rotateY(180deg))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 278 · Scroll Fan Out — 捲動扇形展開
+### 276 · Scroll Fan Out — 捲動扇形展開
 
-Cards stacked together spread out into a fan with scrolling
+Stacked cards fan out like a hand fan as you scroll
 
-- Component: Cards · Groups (`card`)
-- Timing: Scroll-triggered
+- Component: Card & group (`card`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Fan Spread Cards Stacked Cards Works Scroll Scroll Fan Out Cards Spread Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 扇形 展開 卡片 疊卡 作品 捲動 Scroll Fan Out Cards Spread 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "Seaside Forest Night Sky Afternoon City" (stage background: dark)
+- Example text: "BEACH FOREST NIGHT AFTERNOON CITY" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/card/278-scroll-fan-out.md](examples_en/card/278-scroll-fan-out.md)
+- Full example: [examples_en/card/276-scroll-fan-out.md](examples_en/card/276-scroll-fan-out.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Fan Out (捲動扇形展開)" motion effect: Five image cards start neatly stacked in a pile; when the user scrolls down, the cards, pivoting on a point below their bottom, spread out to the left and right like opening a fan: the middle card does not move, the outer cards rotate at larger angles (each differing by about 14 degrees), while displacing to both sides and downward; scrolling back retracts them into a stack. (GSAP ScrollTrigger scrub: card transform-origin: 50% 120%, fromTo rotation / x / y calculated with a function according to index (i − middle index))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Fan Out" motion effect: Five image cards start neatly stacked; as the user scrolls down, they open left and right like a hand fan around a point below their bottom edge: the middle card stays put while outer cards rotate more (about 14° apart each) and shift outward and down; scrolling back closes them into a stack. (GSAP ScrollTrigger scrub: cards transform-origin: 50% 120%, fromTo rotation / x / y computed from the index (i − middle index))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 286 · Card Info Slide Up — 資訊面板滑上
+### 284 · Card Info Slide Up — 資訊面板滑上
 
-Image cards normally only show a title; on hover an information panel slides up from the bottom, while the image moves up and enlarges
+An image card shows only its title until hovered, when an info panel slides up and the image rises and zooms
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Card Information Panel Slide Up Description Work Card Info Slide Up Overlay Details Hover hover Hovering Hover Over
+- Uses: UI interaction
+- Style / keywords: 卡片 資訊 面板 滑上 說明 作品 Card Info Slide Up Overlay Details Hover hover 懸停 滑過
 - Tag: CSS hover
-- Example text: "Seaside Forest Night Sky" (stage background: dark)
+- Example text: "BEACH FOREST NIGHT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/286-card-info-slide-up.md](examples_en/card/286-card-info-slide-up.md)
+- Full example: [examples_en/card/284-card-info-slide-up.md](examples_en/card/284-card-info-slide-up.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Card Info Slide Up (資訊面板滑上)" motion effect: A row of vertical image cards, normally only a title bar is exposed at the bottom of the card; when the mouse hovers, the translucent frosted information panel at the bottom slides all the way up, displaying the title, a short description, and a “View →” link, while the image behind it moves up slightly and enlarges; when moving away the panel slides back leaving only the title. About 0.5 seconds. (CSS: panel transform: translateY(calc(100% − title bar height)), on :hover translateY(0); the panel uses a translucent background + backdrop-filter: blur; the image scale 1.08 + translateY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Card Info Slide Up" motion effect: A row of portrait image cards showing only a title bar at the bottom; on hover a semi-transparent frosted info panel slides all the way up from the bottom, showing the title, a short description and a “View →” link, while the image behind moves up slightly and zooms in; leaving slides the panel back down to just the title. About 0.5 s. (CSS: panel transform: translateY(calc(100% − title bar height)), translateY(0) on :hover; the panel uses a semi-transparent background + backdrop-filter:blur; the image scale 1.08 + translateY)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 289 · Holographic Card — 全息閃卡
+### 287 · Holographic Card — 全息閃卡
 
-A collectible card tilts in 3D following the cursor, and the iridescent foil shine and reflections on its surface flow with the angle
+A collectible card tilts in 3D with the cursor as holographic foil and glare shift with the angle
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, UI Interaction
-- Style / keywords: Holographic Foil Card Iridescent Foil Card Game Pokemon Tilt Reflection Holographic Foil Card Tilt Glare Shiny Trading Card hover Hovering Hover Over
+- Uses: Headline & hero, UI interaction
+- Style / keywords: 全息 閃卡 炫彩 箔 卡牌 寶可夢 傾斜 反光 Holographic Foil Card Tilt Glare Shiny Trading Card hover 懸停 滑過
 - Tag: mix-blend-mode
 - Example text: "HOLO" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/289-holographic-card.md](examples_en/card/289-holographic-card.md)
+- Full example: [examples_en/card/287-holographic-card.md](examples_en/card/287-holographic-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Holographic Card (全息閃卡)" motion effect: A collectible card (an image above, a title and number below) tilts in 3D space following the cursor (up to about 13 degrees); the card's surface has a layer of iridescent holographic foil shine, the foil shine position follows the cursor movement, the more it tilts the more obvious the foil shine, and there is also a soft reflection following the cursor position; when the cursor leaves the card straightens and the foil shine fades. (CSS + JS: mousemove calculates the cursor's relative position on the card 0~1, sets rotateX/rotateY and CSS variables --px, --py; the foil layer is iridescent stripes of repeating-linear-gradient, mix-blend-mode: color-dodge, background-position using --px/--py; the reflection layer is a radial-gradient overlaid with overlay; the parent sets perspective)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Holographic Card" motion effect: A collectible card (image on top, title and number below) tilts in 3D space with the cursor (up to about 13°); its surface has a layer of iridescent holographic foil whose position follows the cursor and gets more visible the more it tilts, plus a soft glare following the cursor; when the cursor leaves the card straightens and the foil fades. (CSS + JS: on mousemove compute the cursor's relative position on the card from 0 to 1, set rotateX/rotateY and CSS variables --px, --py; the foil layer is iridescent repeating-linear-gradient stripes with mix-blend-mode:color-dodge and background-position from --px/--py; the glare is a radial-gradient with overlay; perspective on the parent)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 302 · Drag to Reorder — 拖曳排序清單
+### 299 · Drag to Reorder — 拖曳排序清單
 
-Drag a row up or down, the other rows automatically make way, and on release it springs back into place and the numbering updates
+Drag a row up or down and the others make way; it springs into place and numbers update
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture
+- Component: Card & group (`card`)
+- Timing: Drag & gesture
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Drag Sorting Reorder List To-do sortable Drag Reorder List Sortable Cards Group
+- Uses: UI interaction, App UI
+- Style / keywords: 拖曳 排序 重新排列 清單 待辦 sortable Drag Reorder List Sortable 卡片 群組
 - Tag: Draggable
-- Example text: "Planning Design Development Launch" (stage background: dark)
+- Example text: "PLAN DESIGN BUILD LAUNCH" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/302-drag-to-reorder.md](examples_en/card/302-drag-to-reorder.md)
+- Full example: [examples_en/card/299-drag-to-reorder.md](examples_en/card/299-drag-to-reorder.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Drag to Reorder (拖曳排序清單)" motion effect: A list that can be reordered by dragging, each row with a drag handle on the left and a sequence number on the right: when you press and hold a row it enlarges slightly and lifts up (deeper shadow and outline), and can be dragged up and down; as you drag past the positions of other rows, the rows you pass smoothly move up or down to make way; on release, the dragged row lands in its new position with a bit of elasticity, and all the numbers update to the new order. (GSAP Draggable type:"y": while dragging, compute the target index from y ÷ row height, change the array order and tween the other rows to index × row height; on release, align with back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Drag to Reorder" motion effect: A sortable list with a drag handle on the left of each row and its order number on the right: pressing a row lifts it slightly larger (deeper shadow and border) so it can be dragged up or down; as it passes other rows, they smoothly move up or down to make room; on release the dragged row drops into its new place with a little spring and all numbers update to the new order. (GSAP Draggable type:"y": while dragging compute the target index from y ÷ row height, reorder the array and tween the other rows to index × row height; snap with back.out on release)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 304 · Selectable Cards — 多選卡片
+### 300 · Selectable Cards — 多選卡片
 
-When you click a card to select it, an outline and a checkmark appear, and an action bar reading "N selected" pops up at the bottom
+Selecting cards shows a border and check, and an “N selected” action bar pops up at the bottom
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Select Multi-select Check Cards Action Bar Selectable Cards Multi Select Checkbox Action Bar Cards Group
+- Uses: UI interaction, App UI
+- Style / keywords: 選取 多選 勾選 卡片 操作列 Selectable Cards Multi Select Checkbox Action Bar 卡片 群組
 - Tag: JS + CSS
-- Example text: "Seaside Mountains Night Sky Afternoon" (stage background: dark)
+- Example text: "BEACH FOREST NIGHT AFTERNOON" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/304-selectable-cards.md](examples_en/card/304-selectable-cards.md)
+- Full example: [examples_en/card/300-selectable-cards.md](examples_en/card/300-selectable-cards.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Selectable Cards (多選卡片)" motion effect: A row of multi-selectable image cards: when you click a card, an accent-colored outline appears around the card and it shrinks slightly, the image enlarges slightly inside the frame, and the circular checkbox in the top-right corner fills in and draws a checkmark (with a bounce-back); as long as anything is selected, a capsule-shaped action bar pops up from the bottom of the screen, showing "N selected" (the number rolls up and down when it changes) and a "Next →" button; when everything is deselected, the action bar slides back and hides. (JS toggles aria-pressed, CSS changes the outline, scale and the checkmark's stroke-dashoffset based on [aria-pressed=true]; the action bar uses translateY and opacity transitions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Selectable Cards" motion effect: A row of multi-select image cards: tapping a card adds an accent border around it and shrinks it slightly, the image zooms a little inside its frame, and the round checkbox at the top right fills and draws a check (with a bounce); whenever anything is selected, a pill-shaped action bar pops up from the bottom of the screen showing “N selected” (the number rolls when it changes) and a “Next →” button; deselecting everything slides the bar back out of view. (JS toggles aria-pressed; CSS changes the border, scale and the check's stroke-dashoffset by [aria-pressed=true]; the bar transitions translateY and opacity)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 305 · Border Spotlight Grid — 邊框聚光網格
+### 301 · Border Spotlight Grid — 邊框聚光網格
 
-As the cursor moves among a group of cards, the borders and interiors of the cards near it are lit up by a pool of light
+As the cursor moves among cards, nearby card borders and insides light up
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Border Spotlight Glow Grid Feature Introduction SaaS Linear Border Spotlight Glow Grid Feature Cards Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 邊框 聚光 光暈 網格 功能介紹 SaaS Linear Border Spotlight Glow Grid Feature Cards 卡片 群組
 - Tag: radial-gradient
-- Example text: "Speed Security Collaboration Integration Analytics Support" (stage background: dark)
+- Example text: "SPEED SECURITY TEAMWORK INTEGRATIONS ANALYTICS SUPPORT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/305-border-spotlight-grid.md](examples_en/card/305-border-spotlight-grid.md)
+- Full example: [examples_en/card/301-border-spotlight-grid.md](examples_en/card/301-border-spotlight-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Border Spotlight Grid (邊框聚光網格)" motion effect: A set of cards in a feature-introduction section arranged in a grid, each card's border a fine ring: as the cursor moves within the whole section, each card draws a soft pool of light at "the cursor's position relative to itself", so the borders of cards close to the cursor are lit up in the accent color and their interiors also carry a faint glow, while cards farther away barely light up at all; as the cursor moves between cards, the light naturally crosses the borders of neighboring cards. (CSS: the card's outer layer uses 1px of padding as the border, with background radial-gradient(circle at var(--x) var(--y), accent color, transparent); the inner layer uses another, fainter radial-gradient; on mousemove over the container, JS computes the relative coordinates for each card and writes them into --x and --y)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Border Spotlight Grid" motion effect: A grid of cards in a features section, each with a thin border: as the cursor moves within the whole area, every card paints a soft glow at the cursor's position relative to itself, so the borders of cards near the cursor light up in the accent color with a faint glow inside, while cards farther away barely light up; moving between cards, the light naturally crosses the borders of neighboring cards. (CSS: the card's outer layer uses 1px padding as the border, background radial-gradient(circle at var(--x) var(--y), accent color, transparent); the inner layer another fainter radial-gradient; JS computes each card's relative coordinates on the container's mousemove and writes --x, --y)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 306 · 3D Ring Carousel — 3D 環形輪播
+### 302 · 3D Ring Carousel — 3D 環形輪播
 
-Cards form a ring and slowly rotate in 3D space, and can be dragged left and right with the mouse to spin them
+Cards form a ring that slowly rotates in 3D and can be dragged left and right
 
-- Component: Cards · Groups (`card`)
-- Timing: Loop · Idle, Drag Gesture
+- Component: Card & group (`card`)
+- Timing: Idle loop, Drag & gesture
 - Tech: GSAP
-- Uses: Headline · Hero, UI Interaction
-- Style / keywords: 3D Ring Carousel Carousel Ring Ring Carousel 3D Rotate Gallery Drag Cards Group
+- Uses: Headline & hero, UI interaction
+- Style / keywords: 3D 環形 旋轉木馬 輪播 圓環 Ring Carousel 3D Rotate Gallery Drag 卡片 群組
 - Tag: GSAP 3D
-- Example text: "Seaside Mountains Night Sky Afternoon City Forest Lakeside Desert" (stage background: dark)
+- Example text: "BEACH FOREST NIGHT AFTERNOON CITY WOODS LAKE DESERT" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/306-3d-ring-carousel.md](examples_en/card/306-3d-ring-carousel.md)
+- Full example: [examples_en/card/302-3d-ring-carousel.md](examples_en/card/302-3d-ring-carousel.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"3D Ring Carousel (3D 環形輪播)" motion effect: Eight image cards form a ring in 3D space, and the whole ring slowly rotates on its own at about 24 seconds per revolution; cards at the front are larger and nearer, cards at the back are smaller and farther, and cards facing away from the viewer are hidden; the user can press and drag left and right to rotate the ring, and on release it continues rotating on its own from the current angle. (CSS 3D: perspective on the container, transform-style:preserve-3d on the ring, each card rotateY(i × 360/N) translateZ(radius), backface-visibility:hidden; GSAP loops the ring's rotationY, and Draggable pauses it while dragging and sets the angle from the displacement)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"3D Ring Carousel" motion effect: Eight image cards form a ring in 3D space that slowly rotates about once every 24 s, cards in front bigger and closer, cards behind smaller and farther, with cards facing away hidden; the user can press and drag left and right to turn the ring, and on release it keeps rotating from the current angle. (CSS 3D: perspective on the container, the ring transform-style:preserve-3d, each card rotateY(i × 360/N) translateZ(radius) with backface-visibility:hidden; GSAP loops the ring's rotationY, pausing while Draggable sets the angle from the drag offset)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 307 · Memory Match — 翻牌配對遊戲
+### 303 · Memory Match — 翻牌配對遊戲
 
-Click two cards to flip them over; if they match they stay and bounce, if not they flip back
+Flip two cards; matches stay up with a pop, mismatches flip back
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Card Flip Matching Memory Game Mini-game Interactive Memory Match Card Game Flip Pairs Cards Group
+- Uses: UI interaction, App UI
+- Style / keywords: 翻牌 配對 記憶 遊戲 小遊戲 互動 Memory Match Card Game Flip Pairs 卡片 群組
 - Tag: JS + CSS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/card/307-memory-match.md](examples_en/card/307-memory-match.md)
+- Full example: [examples_en/card/303-memory-match.md](examples_en/card/303-memory-match.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Memory Match (翻牌配對遊戲)" motion effect: A 4 × 2 card-flipping memory mini-game: all the cards start face down, and clicking one flips it in 3D to show the pattern on its front; after two cards are flipped, if the patterns are the same, both stay face up, their background turns into the accent color and they bounce; if they differ, after lingering about 0.8 seconds both flip back face down together; text below shows the matching progress, and after all pairs are matched successfully it shows celebratory text, shuffles and starts again. (CSS: cards use transform-style:preserve-3d, front and back faces use backface-visibility:hidden, and .on applies rotateY(180deg); JS manages the flipped cards and the match checking)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Memory Match" motion effect: A 4 × 2 memory card game: all cards start face down, and tapping one flips it in 3D to show its picture; after two are flipped, if they match they stay face up, turn the accent color and pop; if not, after about 0.8 s both flip back down; text below shows match progress, and once all are matched a celebration message appears and the deck reshuffles. (CSS: cards transform-style:preserve-3d, both faces backface-visibility:hidden, rotateY(180deg) when .on; JS manages flipped cards and matching)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 308 · Stat Cards — 數據儀表卡片
+### 304 · Stat Cards — 數據儀表卡片
 
-Three stat cards float up in sequence, the numbers count up, a mini line chart draws itself, and the growth rates fade in
+Three stat cards rise in turn as numbers count up, sparklines draw and growth rates fade in
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction
-- Style / keywords: Dashboard Data Statistics KPI Line Chart sparkline Admin Dashboard Stat Cards KPI Sparkline Count Up Cards Group
+- Uses: Numbers & data, UI interaction
+- Style / keywords: 儀表板 數據 統計 KPI 折線 sparkline 後台 Dashboard Stat Cards KPI Sparkline Count Up 卡片 群組
 - Tag: GSAP timeline
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/card/308-stat-cards.md](examples_en/card/308-stat-cards.md)
+- Full example: [examples_en/card/304-stat-cards.md](examples_en/card/304-stat-cards.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Stat Cards (數據儀表卡片)" motion effect: Three stat cards on an admin dashboard (revenue, orders, conversion rate): on entry they float up and fade in from below in sequence (about 0.12 seconds apart), the large number in each card counts up from 0 to its target value (including thousands separators and decimals), the mini line chart below draws itself from left to right, and finally the growth percentage fades in from the left. (GSAP timeline: cards from y:30, opacity:0, with stagger; numbers use an object tween + onUpdate formatting; the line chart's polyline uses DrawSVG 0% → 100% (or stroke-dashoffset))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Stat Cards" motion effect: Three stat cards on a dashboard (revenue, orders, conversion rate): on entrance they rise and fade in from below in turn (about 0.12 s apart), the big number in each counts up from 0 to its target (with thousands separators and decimals), the sparkline below draws from left to right, and finally the growth percentage fades in from the left. (GSAP timeline: cards from y:30, opacity:0, stagger; numbers via an object tween + onUpdate formatting; the sparkline polyline with DrawSVG 0% → 100% (or stroke-dashoffset))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 309 · Page Flip Book — 翻頁書
+### 305 · Page Flip Book — 翻頁書
 
-Click a page and it flips in 3D to the left around the spine as its axis; after flipping through them all, they flip back together to the first page
+Tap a page to flip it left around the spine in 3D, then all pages flip back to the start
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Page Flip Book Pages Magazine Catalog E-book Page Flip Book Magazine Catalog 3D Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 翻頁 書本 書頁 雜誌 型錄 電子書 Page Flip Book Magazine Catalog 3D 卡片 群組
 - Tag: GSAP 3D
-- Example text: "Prologue Journey Encounter Epilogue" (stage background: dark)
+- Example text: "PROLOGUE JOURNEY MEETING EPILOGUE" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/309-page-flip-book.md](examples_en/card/309-page-flip-book.md)
+- Full example: [examples_en/card/305-page-flip-book.md](examples_en/card/305-page-flip-book.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Page Flip Book (翻頁書)" motion effect: Like a book: on the right is a stack of pages, each page's front has an image and a page number; when clicked, the topmost page flips to the left in 3D space around the spine on its left side as its axis (about 0.9 seconds, ease-in-out), and halfway through the flip you can see the page's 3D angle; after flipping over, it shows that page's back; after flipping through them page by page, all the pages quickly flip back in sequence to the first page. (CSS 3D: each page uses transform-origin:left, transform-style:preserve-3d, front and back faces use backface-visibility:hidden, and the back uses rotateY(180deg); GSAP tweens rotationY 0 → −180, and adjusts the z-index during the flip so flipped pages stack on top)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Page Flip Book" motion effect: Like a book: a stack of pages on the right, each with an image and page number on the front; tapping flips the top page left around the spine on the left in 3D space (about 0.9 s, ease-in-out), showing the page's angle halfway through and its back once turned; after flipping through every page, all pages quickly flip back to the first one in turn. (CSS 3D: each page transform-origin:left, transform-style:preserve-3d, both faces backface-visibility:hidden with the back rotateY(180deg); GSAP tweens rotationY 0 → −180, adjusting z-index while flipping so turned pages stack on top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 310 · Stack to Grid — 照片堆展開
+### 306 · Stack to Grid — 照片堆展開
 
-A scattered stack of photos smoothly arranges into a tidy grid with one click, and stacks back up with another click
+A messy pile of photos arranges into a neat grid on tap, and back into a pile
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Photos Stack Spread Out Grid Album Organize Photo Pile Stack To Grid Spread Flip Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 照片 堆疊 展開 網格 相簿 整理 Photo Pile Stack To Grid Spread Flip 卡片 群組
 - Tag: Flip
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/card/310-stack-to-grid.md](examples_en/card/310-stack-to-grid.md)
+- Full example: [examples_en/card/306-stack-to-grid.md](examples_en/card/306-stack-to-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Stack to Grid (照片堆展開)" motion effect: A scattered stack of photos (each with a wide border, randomly tilted at different angles, stacked in the center): when clicked, the photos fly one after another (about 0.04 seconds apart) smoothly into a tidy 3 × 2 grid position and straighten up; click again and they fly from the grid back into a scattered stack. About 0.7 seconds, ease-in-out. (GSAP Flip: Flip.getState(photos) → switch the container's class (from absolutely-positioned stacking to a grid layout, rotate reset to zero) → Flip.from(state, {absolute:true, stagger:.04}))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Stack to Grid" motion effect: A messy pile of photos (each with wide borders, tilted at random angles, stacked in the center): tapping sends the photos one after another (about 0.04 s apart) gliding into a neat 3 × 2 grid and straightening out; tapping again flies them back into a messy pile. About 0.7 s, ease-in-out. (GSAP Flip: Flip.getState(photos) → switch the container's class (from an absolutely positioned pile to a grid layout with rotation reset) → Flip.from(state, {absolute:true, stagger:.04}))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 311 · Folding Card — 對折邀請卡
+### 307 · Folding Card — 對折邀請卡
 
-Like a physical card, the cover opens in 3D around its left edge as its axis, revealing the image and text inside
+Like a real card, the cover opens in 3D from the left to reveal an image and text inside
 
-- Component: Cards · Groups (`card`)
+- Component: Card & group (`card`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Card Folded Invitation Card Greeting Card Open 3D Folding Greeting Invitation Card Open Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 卡片 對折 邀請卡 賀卡 打開 3D Folding Greeting Invitation Card Open 卡片 群組
 - Tag: GSAP 3D
 - Example text: "YOU ARE INVITED" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/card/311-folding-card.md](examples_en/card/311-folding-card.md)
+- Full example: [examples_en/card/307-folding-card.md](examples_en/card/307-folding-card.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Folding Card (對折邀請卡)" motion effect: A folded invitation card: at first you only see the cover (accent-colored background, a large heading and "Click to open"); when clicked, the cover flips open 180 degrees to the left in 3D space around its left side as its axis (about 0.9 seconds); the back of the cover is an image, and the right side reveals the invitation text and date on the card's inner page; at the same time the whole card shifts to the right so the opened whole stays centered; click again to close it. (CSS 3D: perspective on the container; the cover uses transform-origin:left, preserve-3d, front and back faces use backface-visibility:hidden, and the back uses rotateY(180deg); a GSAP timeline simultaneously tweens the cover's rotationY 0 → −180 and the card's xPercent 0 → 50, toggling play / reverse)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Folding Card" motion effect: A folded invitation card: at first only the cover shows (accent background, big title and “Tap to open”); tapping opens the cover 180° to the left around its left edge in 3D (about 0.9 s); the inside of the cover is an image and the right side reveals the invitation text and date; the whole card shifts right at the same time so it stays centered once open; tapping again closes it. (CSS 3D: perspective on the container; the cover transform-origin:left, preserve-3d, front and back backface-visibility:hidden with the back rotateY(180deg); a GSAP timeline tweens the cover rotationY 0 → −180 and the card xPercent 0 → 50 together, toggling play / reverse)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Images · Media (media) — 21
+### 329 · Lanyard Badge — 掛繩識別證
+
+A badge on a lanyard swings down; grab and fling it, and fast flings flip it to the back
+
+- Component: Card & group (`card`)
+- Timing: Enter, Drag & gesture
+- Tech: Canvas
+- Uses: Headline & hero, UI interaction
+- Style / keywords: 掛繩 識別證 名牌 工作證 通行證 擺盪 繩子 物理 拖曳 甩動 翻面 Lanyard Badge ID Card Pass Rope Swing Physics Drag Verlet Canvas
+- Tag: Canvas Verlet
+- Example text: "HANNAH" (stage background: dark)
+- Added: 2026-10-31
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/card/329-lanyard-badge.md](examples_en/card/329-lanyard-badge.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Lanyard Badge" motion effect: An ID badge on a lanyard is flung in from the top of the screen, swings like a pendulum and slowly comes to rest in the middle. The front has an avatar, a name, “VISITOR PASS” and a barcode, with a metal clip and hole at the top. Visitors can grab the badge and drag or fling it sideways; the cord pulls taut and slackens and the badge swings with it; the faster the horizontal fling, the more the badge spins around its vertical axis, showing its back (a big “PASS”) past halfway. When idle it gets a gentle nudge now and then. (Canvas 2D + Verlet: the cord is a chain of particles that only resist stretching, fixed at the top; the badge's swing angle comes from its top and bottom particles; the flip angle is a spring driven by horizontal speed, scaleX = cos(angle))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 330 · Sticker Peel — 撕貼紙
+
+The nearest corner of a sticker peels up toward the cursor; tap to rip it off and slap on a new one
+
+- Component: Card & group (`card`)
+- Timing: Hover & click, Idle loop
+- Tech: GSAP
+- Uses: Emphasis, UI interaction
+- Style / keywords: 貼紙 撕開 翻角 捲角 背膠 撕下 貼上 Sticker Peel Corner Curl Fold Flap Clip Path 互動 懸停 點擊
+- Tag: clip-path
+- Example text: "HELLO!" (stage background: cream)
+- Added: 2026-10-31
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/card/330-sticker-peel.md](examples_en/card/330-sticker-peel.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Sticker Peel" motion effect: A rounded sticker with a thick border, one corner lifted slightly and gently rising and falling at rest; when the cursor moves onto it, the corner nearest the cursor peels up toward the cursor, revealing the adhesive back, with shading and a highlight along the fold and the peeled part casting a shadow on the sticker; when the cursor leaves the corner slowly sticks back down. Tapping rips the whole sticker off from that corner and sends it flying toward the opposite corner, then a new sticker in a different style slaps on from enlarged and transparent with a bounce and a small random angle. (JS geometry: the fold line is the perpendicular bisector of the line between the corner and the cursor; clip-path polygon cuts out the remaining sticker, and the folded part is mirrored across the fold line and drawn as the back; GSAP handles the rip-off and slap-on animations)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 332 · Liquid Glass Flip Card — 液態玻璃翻牌
+
+A frosted glass card flips from the side the cursor enters, with a light sweep and prismatic edges, springing back
+
+- Component: Card & group (`card`)
+- Timing: Hover & click, Switch
+- Tech: GSAP
+- Uses: UI interaction, Emphasis
+- Style / keywords: 液態玻璃 毛玻璃 霧面 玻璃擬態 翻牌 翻面 3D 稜鏡 折射 光帶 Liquid Glass Glassmorphism Frosted Flip Card 3D Reveal Prism Refraction Hover Edge Aware
+- Tag: 3D · Glass
+- Example text: "Crafted with light" (stage background: dark)
+- Added: 2026-11-11
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/card/332-liquid-glass-flip-card.md](examples_en/card/332-liquid-glass-flip-card.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Liquid Glass Flip Card" motion effect: A portrait frosted-glass card on a landscape background: the background seen through the card is blurred and slightly magnified, like looking through thick glass; a thin ring of prismatic color runs around the edge and a soft highlight on the surface follows the cursor. The front has a small label at top left, a flip icon at top right and a title at the bottom; the back has description text and a button. The card flips in 3D toward whichever side the cursor enters from (around the vertical axis from the left or right, the horizontal axis from the top or bottom); while flipping a diagonal light band sweeps across, the prismatic edge rotates with it, and the shadow underneath narrows when edge-on. Moving over the card tilts it slightly, and leaving flips it back to the front with a springy motion. On touch devices, tap to flip. When idle it flips on its own from a random direction every few seconds. (GSAP: rotateX / rotateY tweened with elastic.out, direction from the entry point's dx, dy relative to the card's center; instead of backdrop-filter, the glass is an aligned copy of the background inside the card with blur, saturate and scale as a lens, so it doesn't break in 3D; the prismatic border uses a conic-gradient with mask-composite to keep only the edge)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 333 · Card File Testimonials — 檔案抽屜推薦卡
+
+Testimonials as index cards in a drawer: the chosen one is pulled out; tap tabs to switch, drag down to file it
+
+- Component: Card & group (`card`)
+- Timing: Enter, Switch, Hover & click, Drag & gesture
+- Tech: GSAP
+- Uses: UI interaction, Emphasis
+- Style / keywords: 檔案抽屜 卡片櫃 索引卡 標籤 推薦語 客戶評價 見證 輪播 歸檔 抽出 拖曳 Card File Drawer Index Card Tabs Testimonial Review Carousel Archive Docket Drag to File Spring
+- Tag: Drawer · Testimonials
+- Example text: "Kickoff took ten minutes" (stage background: cream)
+- Added: 2026-11-12
+- Source: [Framer Marketplace](https://framer.com/m/Docket-bUiXTw.js@Ng9fXttlL2B8cqH3aiFf)
+- Full example: [examples_en/card/333-card-file-testimonials.md](examples_en/card/333-card-file-testimonials.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Card File Testimonials" motion effect: A wooden card drawer holding a stack of testimonial index cards: each card has a small tab on its top edge (with the person's name and number), the tabs alternating between left, center and right positions so every tab is visible while filed; the drawer front has a metal label holder and handle, with side panels holding the cards in. The selected card is pulled out and rests above the drawer, fully showing its number, company, star rating, quote (key words highlighted), a divider, avatar initials, name and title, with a deeper shadow; the rest are filed in order, each further one lower and further forward. On entrance the drawer fades up first, the cards spring in from below in turn, then the selected card is pulled out. Hovering a filed card makes it peek up a little; tapping swaps it out and files the previous one back in. The pulled-out card can be dragged up and down (with damping): dragging down past a distance or flicking fast enough files it and shows the next, dragging up shows the previous, and anything less springs back. When idle it switches to the next card every few seconds, pausing while the cursor is over it. (GSAP: each card tweens translateY with power3.out over about 0.8 s, a near critically damped spring feel; entrance stagger 0.07 s; the pulled-out card has the highest z-index, and the drawer front and side panels sit above the cards to hide the filed parts)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 334 · Bento Testimonial Wall — Bento 評價牆
+
+Testimonial cards in a bento layout morph to new positions on each page, with highlighted quotes and counting numbers
+
+- Component: Card & group (`card`)
+- Timing: Switch, Idle loop, Hover & click
+- Tech: GSAP
+- Uses: UI interaction, Emphasis, Numbers & data
+- Style / keywords: Bento 便當盒 評價 推薦 見證 客戶回饋 社會證明 輪播 換頁 變形 螢光筆 數字 Testimonial Review Social Proof Bento Grid Carousel Layout Morph Highlight Counter
+- Tag: Layout morph
+- Example text: "WHAT CLIENTS SAY" (stage background: cream)
+- Added: 2026-11-12
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/card/334-bento-testimonial-wall.md](examples_en/card/334-bento-testimonial-wall.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Bento Testimonial Wall" motion effect: A testimonials section: at the top left a small label and title; at the top right a row of overlapping small avatars, an average score (counting from 0 to 4.9), stars and the total number of reviews. Below, five bento cards of different sizes: quote cards (avatar, name with a verified check, stars, quote, attribution), stat cards (a big number counting from 0 to its target, with a caption) and photo cards (full-bleed photo, darkened by a gradient at the bottom, text over the photo). Each card's quote has a key sentence that gets swept by a highlighter from left to right when it appears. Every few seconds it pages automatically: all card content fades out upward in turn, then the five cards morph and move together into a new bento layout (e.g. two on top and three below → one tall card on the left and four on the right), changing background colors too; the new content fades up in turn and the key sentences are highlighted again. At the bottom, a page number, elongating indicator dots and left/right arrows allow manual switching; hovering a card lifts it slightly with a soft glow following the cursor, and the autoplay pauses while the cursor is over the section. (GSAP: cards absolutely positioned, tweening left / top / width / height in percentages for the layout morph, slightly staggered; the highlighter is a linear-gradient background on mark, backgroundSize 0% → 100%; numbers via an object tween writing onUpdate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 343 · Long-press Quick Menu — 長按快速選單
+
+Long-press a list row: it presses down, then lifts and grows as the background blurs and a quick action menu pops out beside it
+
+- Component: Card & group (`card`)
+- Timing: Hover & click, Switch
+- Tech: GSAP
+- Uses: App UI, UI interaction
+- Style / keywords: 長按 快速選單 情境選單 觸感觸控 右鍵選單 浮起 模糊背景 App 手勢 Long Press Context Menu Haptic Touch Quick Actions Peek Blur Backdrop Mobile Gesture
+- Tag: App · Long press
+- Example text: "Messages" (stage background: cream)
+- Added: 2026-11-24
+- Full example: [examples_en/card/343-long-press-quick-menu.md](examples_en/card/343-long-press-quick-menu.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Long-press Quick Menu" motion effect: A message list on a phone screen (avatar, name, last message, time). When a finger holds a row, the row slowly shrinks to 0.96 over about 0.45 s as if pressed; when time is up it springs up to 1.04, becomes a white rounded card with a shadow and lifts, while the rest of the screen gets a blurred, dimmed overlay. Below the lifted row (or above it for rows near the bottom) a rounded quick action menu pops out from the corner nearest the row (Reply, Pin, Mark as read, and a red Delete, each with a line icon on the right), scaling from 0.3 to full size with a bounce while the options fade in one after another. Tapping an option briefly darkens it, then everything closes; tapping the blurred background also closes it: the menu shrinks and fades, the background clears and the row settles back. Releasing before 0.45 s only gives a small rebound. When idle it demonstrates a long-press on its own. (GSAP: the press is scale 0.96 with power1.in; the lift uses back.out(3); the menu's transform-origin sits at the corner near the row with back.out(1.5); the backdrop is backdrop-filter blur plus a translucent fill)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+## Image & media (media) — 24
 
 ### 105 · Tilt Parallax Image — 3D 傾斜視差圖片
 
-On hover the image tilts in 3D following the cursor, with layered parallax scenery, a glare, and a caption sliding out
+On hover the image tilts in 3D with layered parallax, a glare and a sliding caption
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Image Photo hover Hover 3D Tilt Parallax Glare Tilt Parallax Glare Image Hover Card
-- Tag: quickTo·3D
-- Example text: "Mountain Mist Sunset" (stage background: dark)
+- Uses: UI interaction, Emphasis
+- Style / keywords: 圖片 照片 hover 懸停 3D 傾斜 視差 反光 Tilt Parallax Glare Image Hover Card
+- Tag: quickTo · 3D
+- Example text: "MIST SUNSET" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/media/105-tilt-parallax-image.md](examples_en/media/105-tilt-parallax-image.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tilt Parallax Image (3D 傾斜視差圖片)" motion effect: An image card: when the mouse moves over the image, the whole image tilts in 3D in the direction of the cursor position (up to about ±10 degrees) and scales up slightly; the far, middle and near scenery inside the image shift in the opposite direction at different rates, forming parallax depth; a soft glare follows the cursor; at the same time, the caption text at the bottom (a small label + a title) slides up from below. When the mouse leaves, everything smoothly returns upright and the caption retracts. (GSAP: gsap.quickTo controls rotationX / rotationY / scale, the parent layer has perspective set; each layer is displaced with quickTo at a different coefficient; the glare uses a radial-gradient positioned with the CSS variables --gx and --gy; the caption uses a transform transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tilt Parallax Image" motion effect: An image card that tilts in 3D toward the cursor as the mouse moves over it (up to about ±10°) and scales up slightly; the background, mid-ground and foreground layers inside the image shift in the opposite direction for parallax depth; a soft glare follows the cursor; and a caption at the bottom (small label + title) slides up from below. On leaving, everything eases back flat and the caption retracts. (GSAP: gsap.quickTo for rotationX / rotationY / scale with perspective on the parent; each layer offset by quickTo with a different factor; the glare is a radial-gradient positioned with CSS variables --gx, --gy; the caption uses a transform transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 115 · Image Clip Reveal — 圖片遮罩揭示
 
-The image is uncovered from bottom to top, while scaling down from enlarged to its original size
+The image is revealed from bottom to top while zooming back to size
 
-- Component: Images · Media (`media`)
-- Timing: Entrance, Exit
+- Component: Image & media (`media`)
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: Image Photo Mask Reveal Entrance clip-path Image Reveal Mask Wipe Zoom
+- Uses: Transition, Headline & hero
+- Style / keywords: 圖片 照片 遮罩 揭示 進場 clip-path Image Reveal Mask Wipe Zoom
 - Tag: clip-path
-- Example text: "" (stage background: cream, fixed text)
+- Example text: "" (stage background: cream — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/media/115-image-clip-reveal.md](examples_en/media/115-image-clip-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Image Clip Reveal (圖片遮罩揭示)" motion effect: When the image enters, its frame is uncovered from bottom to top like a curtain, while the picture inside the frame slowly scales down from about 1.35× to its original size, creating the layers of "uncovering + camera pulling back"; after a pause, it is then gathered up and disappears from bottom to top. The uncovering takes about 1.2 seconds, ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: the frame uses clip-path:inset() keyframes from inset(100% 0 0 0) to inset(0); the inner image uses transform:scale 1.35→1; on a real site, this can be played only when scrolled into view)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Image Clip Reveal" motion effect: On entrance, the frame is revealed from bottom to top like a curtain while the image inside slowly shrinks from about 1.35× back to its normal size, layering a “reveal + camera pull-back”; after a pause it closes upward and disappears. The reveal takes about 1.2 s, ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: the frame animates clip-path:inset() keyframes from inset(100% 0 0 0) to inset(0); the inner image transform:scale 1.35→1; on a real site trigger it when scrolled into view)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 116 · Before / After Slider — 前後對比滑桿
 
-Drag the handle in the middle to compare the difference between two images, left and right
+Drag the middle handle to compare two images
 
-- Component: Images · Media (`media`)
-- Timing: Drag Gesture, Hover · Click
+- Component: Image & media (`media`)
+- Timing: Drag & gesture, Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Image Comparison Contrast Before and After Slider Drag Before After Compare Slider Image Comparison
-- Tag: clip-path·Drag
-- Example text: "" (stage background: dark, fixed text)
+- Uses: UI interaction
+- Style / keywords: 圖片 比較 對比 前後 滑桿 拖曳 Before After Compare Slider Image Comparison
+- Tag: clip-path · Drag
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/media/116-before-after-slider.md](examples_en/media/116-before-after-slider.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Before / After Slider (前後對比滑桿)" motion effect: Two images of the same size overlap, with a straight line and a circular handle (with left and right arrows) in the middle, BEFORE marked in the top-left corner and AFTER in the top-right; when the handle is dragged, the dividing line moves left and right with it, the left side showing the original image and the right side the edited image, making the differences easy to compare; when not operated, it can sway slowly left and right to hint that it is draggable. (How it works: the upper image uses clip-path:inset(0 0 0 var(--p)), on pointerdown/pointermove the cursor's proportion inside the frame is calculated and written into --p; the handle uses setPointerCapture to ensure dragging continues even when dragged outside the frame; on mobile, set touch-action:pan-y)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Before / After Slider" motion effect: Two images of the same size overlap, with a vertical line and a round handle (with left/right arrows) in the middle, labeled BEFORE at top left and AFTER at top right. Dragging the handle moves the divider left and right, showing the original on the left and the edited image on the right for easy comparison; when idle it can sway slowly to hint that it's draggable. (How: the top image uses clip-path:inset(0 0 0 var(--p)), pointerdown/pointermove compute the cursor's ratio within the frame and write --p; the handle uses setPointerCapture so dragging continues outside the frame; set touch-action:pan-y on mobile)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 131 · Soft Mask Reveal — 柔邊遮罩揭示
 
-An image is revealed from left to right by a soft gradient edge
+An image is revealed left to right by a soft gradient edge
 
-- Component: Images · Media (`media`)
-- Timing: Entrance
+- Component: Image & media (`media`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Transitions
-- Style / keywords: Image Photo Mask Soft Edge Gradient Reveal Feather Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: Headline & hero, Transition
+- Style / keywords: 圖片 照片 遮罩 柔邊 漸層 揭示 羽化 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Soft mask
-- Example text: "" (stage background: cream, fixed text)
+- Example text: "" (stage background: cream — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/media/131-soft-mask-reveal.md](examples_en/media/131-soft-mask-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Soft Mask Reveal (柔邊遮罩揭示)" motion effect: When an image enters, a gradient mask with a feathered edge slowly sweeps from left to right, softly revealing the image (not a hard straight cut), while the image slowly settles back to its original size and position from 1.08x, slightly left of place, over about 1.9–2.3 seconds, easing out smoothly — quieter and more refined than a hard-edged mask. (CSS + GSAP: the outer frame uses mask:linear-gradient(90deg, #000 var(--p), transparent calc(var(--p) + 25%)); use GSAP to tween --p from -25 to 100; the inner image scale 1.08→1, x -8→0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Soft Mask Reveal" motion effect: On entrance, a gradient mask with a feathered edge slowly sweeps from left to right, revealing the image softly (not a hard straight cut), while the image eases from 1.08× and slightly left back to its normal size and position, about 1.9–2.3 s with a smooth ease-out; quieter and more refined than a hard-edged mask. (CSS + GSAP: the frame uses mask:linear-gradient(90deg, #000 var(--p), transparent calc(var(--p) + 25%)), with GSAP tweening --p from -25 to 100; the inner image scale 1.08→1, x -8→0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 153 · Scroll Zoom to Full — 捲動放大全幅圖片
 
-A small image zooms with scrolling until it fills the screen, then a heading appears
+A small image zooms to fill the screen as you scroll, then a title appears
 
-- Component: Images · Media (`media`)
-- Timing: Scroll-triggered
+- Component: Image & media (`media`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Headline · Hero, Scroll Effects, Transitions
-- Style / keywords: Image Zoom Full-bleed Full Screen Expand Zoom Image Expand Full Screen Fullbleed Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Headline & hero, Scroll effect, Transition
+- Style / keywords: 圖片 放大 全幅 全螢幕 展開 Zoom Image Expand Full Screen Fullbleed 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
-- Example text: "Into the Scenery" (stage background: dark)
+- Example text: "STEP INSIDE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/media/153-scroll-zoom-to-full.md](examples_en/media/153-scroll-zoom-to-full.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Zoom to Full (捲動放大全幅圖片)" motion effect: A small image with rounded corners at the center of the screen (about 40% wide) gradually enlarges as you scroll down until it fills the whole screen; its corners simultaneously shrink to square corners, and the image content slowly scales back from 1.3x to its original size (so it does not look blurry when enlarged); late in the enlargement, a heading fades in from below, overlaid on the image; scrolling back reverses everything. (GSAP: a timeline bound to ScrollTrigger scrub:true, with the section pinned or sticky; tween width / height / borderRadius and the inner layer's scale; clip-path inset can also be used)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Zoom to Full" motion effect: A small rounded image in the middle of the screen (about 40% wide) gradually grows to fill the whole screen as you scroll, its corners squaring off at the same time, while the image content eases from 1.3× back to its normal size (so it doesn't look soft when enlarged); late in the zoom a title fades in from below over the image. Everything reverses when scrolling back. (GSAP: a timeline bound to ScrollTrigger scrub:true with the section pinned or sticky; tween width / height / borderRadius and the inner scale; clip-path inset works too)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 158 · Image Parallax in Frame — 圖框內視差
 
-An image moves inside its frame more slowly than the scroll, creating depth
+Images move slower than the scroll inside their frames, adding depth
 
-- Component: Images · Media (`media`)
-- Timing: Scroll-triggered
+- Component: Image & media (`media`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Image Parallax Frame Photo Depth Image Parallax Frame Inner Parallax Gallery Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 圖片 視差 圖框 照片 景深 Image Parallax Frame Inner Parallax Gallery 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/media/158-image-parallax-in-frame.md](examples_en/media/158-image-parallax-in-frame.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Image Parallax in Frame (圖框內視差)" motion effect: A column of images arranged top to bottom, each image in a fixed frame that crops the overflow, with the image itself somewhat taller than the frame; when scrolling, the image displaces in reverse inside the frame at a slower speed (from about +12% to −12%), looking like scenery outside a window and giving more depth than scrolling as one whole block; there is a short caption below each image. (GSAP: the frame has overflow:hidden, the inner image is about 128% tall; each image gets its own ScrollTrigger, start "top bottom", end "bottom top", scrubbing yPercent -12→12)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Image Parallax in Frame" motion effect: A column of images, each in a fixed frame that crops the overflow, with the image a bit taller than the frame; while scrolling, each image shifts the opposite way inside its frame at a slower speed (from about −12% to +12%), like scenery outside a window, adding more depth than scrolling as one block; a short caption sits under each image. (GSAP: frame overflow:hidden, inner image about 128% tall, one ScrollTrigger per image with start "top bottom", end "bottom top", scrub yPercent -12→12)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 165 · Circle to Card Image — 圖片圓形展開
 
-A circular thumbnail expands on hover into a tall rounded card and a title fades in
+Round thumbnails expand into tall rounded cards on hover and show a title
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: image circle expand thumbnail avatar team image shape expand circle hover hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 圖片 圓形 展開 縮圖 頭像 團隊 image shape expand circle hover hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS hover
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/media/165-circle-to-card-image.md](examples_en/media/165-circle-to-card-image.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circle to Card Image (圖片圓形展開)" motion effect: A row of circular image thumbnails. When the mouse moves over one, the circle smoothly becomes a taller portrait rounded rectangle (growing downward at the same time), the image content scales back from 1.18x to its original size, revealing more of the picture, and the title below fades in; moving away restores the circle. About 0.55 seconds, ease-out. Suitable for team members or work categories. (CSS: outer frame border-radius 50% to a small rounded corner, height transitions in sync; inner image transform: scale 1.18 to 1; title opacity / translateY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circle to Card Image" motion effect: A row of round image thumbnails; when the mouse moves over one, the circle smoothly becomes a taller rounded rectangle (growing downward), the image eases from 1.18× back to normal size to show more of the picture, and a title fades in below; leaving restores the circle. About 0.55 s, ease-out. Good for team members or work categories. (CSS: the frame transitions border-radius 50%→small radius and height together; the inner image transform:scale 1.18→1; the title uses opacity / translateY)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 168 · Expanding Panels — 展開式圖片面板
 
-A row of narrow image panels; the hovered panel expands wider and shows its title
+A row of narrow image panels; the hovered one widens and shows a title
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: image panel expand accordion album gallery accordion expanding panels flex hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 圖片 面板 展開 手風琴 相簿 gallery accordion expanding panels flex hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS flex
-- Example text: "Mountains Flowers Night Sky Sunset Coast" (stage background: dark)
+- Example text: "FOREST FLOWERS NIGHT SUNSET COAST" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/media/168-expanding-panels.md](examples_en/media/168-expanding-panels.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Expanding Panels (展開式圖片面板)" motion effect: A row of equally wide vertical-strip image panels. When the mouse moves over one panel, it smoothly expands to about 4 times the width of the others, the other panels narrow in sync, and after the expansion completes the title at the bottom-left of that panel fades in; moving to another panel hands off smoothly. About 0.6 seconds, ease-out. Suitable for work categories or gallery entrances. (CSS: container display:flex, each panel flex:1, on hover flex:4, transition flex; images use object-fit:cover to avoid distortion; title gets a transition-delay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Expanding Panels" motion effect: A row of equal-width vertical image panels; when the mouse moves onto one, it smoothly expands to about 4× the width of the others while they narrow in sync, and once expanded a title fades in at its bottom left; moving to another panel hands off smoothly. About 0.6 s, ease-out. Good for work categories or gallery entry points. (CSS: container display:flex, each panel flex:1, flex:4 on hover with transition flex; images use object-fit:cover to avoid distortion; the title has a transition-delay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 184 · Pan — 平移
 
-An image slides in quickly from the side with motion blur, pauses, then slides out the other side
+An image swipes in from the side with motion blur, holds, then exits the other way
 
-- Component: Images · Media (`media`)
-- Timing: Entrance, Exit
+- Component: Image & media (`media`)
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: pan slide in slide out motion blur transition Pan Slide Motion Blur Transition Canva style Canva Pan pan presentation social post animation
+- Uses: Transition, Headline & hero
+- Style / keywords: 平移 滑入 滑出 動態模糊 轉場 Pan Slide Motion Blur Transition Canva 風格 Canva Pan 平移 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Travel Diary" (stage background: dark)
+- Example text: "TRAVEL DIARY" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/media/184-pan.md](examples_en/media/184-pan.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pan (平移)" motion effect: An image card slides in quickly from outside the left edge of the screen (about 0.6 seconds, fast then slow), with a slight motion blur while it slides, then stays clear once in place; finally it accelerates out to the right, again with blur. Like a fast camera pan, suitable for photo switching or transitions. (CSS: keyframes translateX(-140%) to 0 to 140%, with filter:blur appearing during the movement segments, cubic-bezier(.7,0,.2,1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pan" motion effect: An image card swipes in quickly from off-screen left (about 0.6 s, fast then slow) with a bit of motion blur while moving, holding sharp once in place; then it accelerates out to the right with blur. Like a fast camera pan, good for photo switches or transitions. (CSS: keyframes translateX(-140%)→0→140%, with filter:blur during the moving segments, cubic-bezier(.7,0,.2,1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 191 · Ken Burns — 緩慢推鏡
 
-An image continuously zooms in slowly and pans slightly, like a documentary push-in
+The image slowly zooms and pans, like a documentary push-in
 
-- Component: Images · Media (`media`)
-- Timing: Loop · Idle
+- Component: Image & media (`media`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: push-in slow zoom pan photo documentary Ken Burns Slow Zoom Pan Photo Canva style Canva Photo Zoom photo zoom presentation social post animation
+- Uses: Headline & hero, Background decor
+- Style / keywords: 推鏡 慢速 放大 平移 相片 紀錄片 Ken Burns Slow Zoom Pan Photo Canva 風格 Canva Photo Zoom 相片放大 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "Coastline" (stage background: dark)
+- Example text: "COASTLINE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/media/191-ken-burns.md](examples_en/media/191-ken-burns.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Ken Burns (緩慢推鏡)" motion effect: A photo zooms in very slowly inside a fixed frame (over about 9 seconds, to 1.22x) while panning slightly to one side at the same time, then slowly retreats back, cycling back and forth, like a documentary push-in on a still photo, giving a static image a sense of life; the title on the image stays still. (CSS: outer frame overflow:hidden, inner image keyframes scale(1) to scale(1.22) translate(-4%, 2%), ease-in-out, alternate infinite, transform-origin set near the subject)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Ken Burns" motion effect: Inside a fixed frame, a photo zooms in very slowly (to 1.22× over about 9 s) while panning slightly to one side, then slowly eases back, looping back and forth like a documentary push-in on a still photo, bringing a static image to life; the title over the image stays still. (CSS: frame overflow:hidden, inner image keyframes scale(1)→scale(1.22) translate(-4%, 2%), ease-in-out, alternate infinite, transform-origin near the subject)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 262 · Hover Zoom in Frame — 框內微放大
+### 260 · Hover Zoom in Frame — 框內微放大
 
-When hovering over an image, the image slowly zooms in slightly within a fixed frame, and the title floats up from the bottom
+Hovering an image zooms it slowly inside a fixed frame as the title rises from the bottom
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: hover Enlarge Zoom Image Zoom Inside Frame Fixed Frame overflow hidden Portfolio Product Image Image Zoom Hover Scale Thumbnail Gallery Image Media
+- Uses: UI interaction
+- Style / keywords: hover 放大 縮放 圖片放大 框內 固定框 overflow hidden 作品集 商品圖 Image Zoom Hover Scale Thumbnail Gallery 圖片 媒體
 - Tag: CSS hover
-- Example text: "Seaside Forest City" (stage background: dark)
+- Example text: "BEACH FOREST CITY" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/262-hover-zoom-in-frame.md](examples_en/media/262-hover-zoom-in-frame.md)
+- Full example: [examples_en/media/260-hover-zoom-in-frame.md](examples_en/media/260-hover-zoom-in-frame.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Zoom in Frame (框內微放大)" motion effect: A row of image cards, each image placed in a fixed-size, rounded frame (overflow: hidden): when the mouse hovers, the frame size does not change, and the image inside slowly enlarges to 1.1 times over about 0.8 seconds with a decelerating curve; the title bar at the bottom of the frame (with a gradient background from transparent to translucent) simultaneously moves up slightly from below and becomes completely clear; when moving away, the image slowly shrinks back. (CSS: container overflow: hidden; img sets transition: transform .8s cubic-bezier(.2,.7,.2,1), and when the container is :hover the img has transform: scale(1.1); the title's translateY and opacity transition together)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Zoom in Frame" motion effect: A row of image cards, each image in a fixed-size rounded frame (overflow:hidden): on hover the frame stays the same size while the image slowly zooms to 1.1× over about 0.8 s with an ease-out curve; the title bar at the bottom (on a transparent-to-semi-opaque gradient) rises slightly and becomes fully clear; leaving eases the image back. (CSS: container overflow:hidden; img transition: transform .8s cubic-bezier(.2,.7,.2,1), img transform:scale(1.1) on container :hover; the title transitions translateY and opacity together)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 263 · Hover Zoom & Pan — 滑過放大檢視
+### 261 · Hover Zoom & Pan — 滑過放大檢視
 
-Hover over an image to zoom in two times, with the enlarged position following the cursor to view product details
+Hovering zooms the image 2× with the zoom point following the cursor, for product details
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Zoom View Details Product Image Ecommerce Follow Cursor Pan Zoom Pan Hover Product Detail Ecommerce Image Media
+- Uses: UI interaction
+- Style / keywords: 放大 檢視 細節 商品圖 電商 跟隨游標 平移 Zoom Pan Hover Product Detail Ecommerce 圖片 媒體
 - Tag: transform-origin
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/media/263-hover-zoom-pan.md](examples_en/media/263-hover-zoom-pan.md)
+- Full example: [examples_en/media/261-hover-zoom-pan.md](examples_en/media/261-hover-zoom-pan.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Zoom & Pan (滑過放大檢視)" motion effect: A large product image: when the mouse moves into the image, the image smoothly enlarges to about 2.2 times within the original frame, and the center point of enlargement follows the cursor position — moving the cursor to the upper left shows the upper-left details, and moving it to the lower right shows the lower-right details; when the mouse leaves it shrinks back to the original size. There is a small hint “Hover to see details” in the lower right corner, which fades out when zoomed. (JS + CSS: on mousemove, set transform-origin to the cursor's percentage position in the image, the container scales to scale(2.2) on :hover with a 0.5 second transition; container overflow: hidden, cursor: zoom-in)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Zoom & Pan" motion effect: A large product image: when the mouse enters, the image smoothly zooms to about 2.2× inside its frame, and the zoom center follows the cursor, so moving to the top left shows top-left detail and moving to the bottom right shows bottom-right detail; leaving shrinks it back. A small “Hover for details” hint at the bottom right fades out while zoomed. (JS + CSS: on mousemove set transform-origin to the cursor's percentage position in the image, scale(2.2) on container :hover with a 0.5 s transition; container overflow:hidden, cursor:zoom-in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 264 · Saturate on Hover — 低飽和喚醒
+### 262 · Saturate on Hover — 低飽和喚醒
 
-Images are normally low-saturation and slightly dark, and on hover regain vividness and enlarge slightly
+Images are dim and desaturated until hovered, then turn vivid and zoom slightly
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Grayscale Desaturate Saturation Awaken Filter Portfolio Team Photos Grayscale Saturate Filter Hover Team Image Media
+- Uses: UI interaction
+- Style / keywords: 灰階 去色 飽和度 喚醒 濾鏡 作品集 團隊照片 Grayscale Saturate Filter Hover Team 圖片 媒體
 - Tag: CSS filter
-- Example text: "Spring Summer Autumn" (stage background: dark)
+- Example text: "SPRING SUMMER FALL" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/264-saturate-on-hover.md](examples_en/media/264-saturate-on-hover.md)
+- Full example: [examples_en/media/262-saturate-on-hover.md](examples_en/media/262-saturate-on-hover.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Saturate on Hover (低飽和喚醒)" motion effect: A row of team or work photos, normally presented in low saturation and slightly dark so the whole row looks quiet and unified; when the mouse hovers over one, that photo regains its full saturation and brightness within about 0.6 seconds and enlarges slightly within the frame to 1.05 times, and the name label at the bottom floats up. (CSS: img defaults to filter: grayscale(.9) brightness(.8), on :hover filter: none and scale(1.05), with filter and transform transitioning together)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Saturate on Hover" motion effect: A row of team or portfolio photos shown desaturated and slightly dark so the row looks quiet and unified; hovering one restores its full saturation and brightness in about 0.6 s, zooms it slightly to 1.05× inside its frame, and a name label floats up from the bottom. (CSS: img filter: grayscale(.9) brightness(.8) by default, filter:none and scale(1.05) on :hover, transitioning filter and transform together)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 265 · Image Swap on Hover — 商品圖切換
+### 263 · Image Swap on Hover — 商品圖切換
 
-When hovering over an e-commerce product card, it switches to a second-angle photo, and the dots below switch along with it
+A product card swaps to a second-angle photo on hover, with dots switching below
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click, Switch
+- Component: Image & media (`media`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Product Ecommerce Second Image Image Swap Switch Image Swap Hover Product Card Ecommerce Second Image Image Media
+- Uses: UI interaction
+- Style / keywords: 商品 電商 第二張圖 換圖 切換 Image Swap Hover Product Card Ecommerce Second Image 圖片 媒體
 - Tag: CSS hover
-- Example text: "Linen Shirt" (stage background: dark)
+- Example text: "LINEN SHIRT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/265-image-swap-on-hover.md](examples_en/media/265-image-swap-on-hover.md)
+- Full example: [examples_en/media/263-image-swap-on-hover.md](examples_en/media/263-image-swap-on-hover.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Image Swap on Hover (商品圖切換)" motion effect: E-commerce product card: above is the main product image, and when the mouse hovers over the card, a second photo (for example a worn or back-angle view) fades in and shrinks back from 1.08 times to the original size, while the main image simultaneously fades out and enlarges slightly, forming a soft image swap; the two small dot indicators below the image switch along to show which image is current; the product name and price are displayed below the card. (CSS: the two images are stacked absolutely positioned in the same frame, on :hover their opacity and scale are exchanged, transition about 0.5–0.7 seconds)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Image Swap on Hover" motion effect: An e-commerce product card: the main product image on top; on hover the second photo (e.g. styled or back view) fades in and eases from 1.08× back to normal size while the main image fades out and zooms slightly, for a soft image swap; two small dot indicators under the image switch to show which photo is showing; the product name and price sit below. (CSS: both images absolutely positioned in the same frame, swapping opacity and scale on :hover with a transition of about 0.5–0.7 s)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 266 · Hover to Play Video — 滑過預覽影片
+### 264 · Hover to Play Video — 滑過預覽影片
 
-A video thumbnail is normally still; on hover the play button shrinks and disappears, the picture starts playing, and the progress bar advances
+A still video thumbnail plays on hover as the play button shrinks away and a progress bar moves
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Video Preview Autoplay Thumbnail Play Button YouTube Video Preview Hover Play Thumbnail Image Media
+- Uses: UI interaction
+- Style / keywords: 影片 預覽 自動播放 縮圖 播放鍵 YouTube Video Preview Hover Play Thumbnail 圖片 媒體
 - Tag: CSS hover
-- Example text: "Travel Journal" (stage background: dark)
+- Example text: "TRAVEL LOG" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/266-hover-to-play-video.md](examples_en/media/266-hover-to-play-video.md)
+- Full example: [examples_en/media/264-hover-to-play-video.md](examples_en/media/264-hover-to-play-video.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover to Play Video (滑過預覽影片)" motion effect: Video thumbnail card: normally the picture is slightly dark and still, with a round play button in the middle and the duration shown in the lower right corner; when the mouse hovers, the play button shrinks and fades out, the picture brightens and starts playing (in the demo a slow push-in is used instead), and a progress bar appears at the bottom and starts advancing; when moving away it pauses and returns to the still state. (Implementation: on hover call video.play(), on leave pause() and reset currentTime to zero; the play button transitions with scale and opacity; the video is set to muted and playsinline so it can autoplay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover to Play Video" motion effect: A video thumbnail card: normally slightly dark and still, with a round play button in the middle and the duration at the bottom right; on hover the play button shrinks and fades, the picture brightens and starts playing (shown here with a slow push-in), and a progress bar appears at the bottom and starts moving; leaving pauses it and returns to the still state. (Implementation: call video.play() on hover and pause() on leave, resetting currentTime to 0; the play button transitions scale and opacity; the video needs muted and playsinline to autoplay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 267 · Lightbox Zoom — 點圖放大燈箱
+### 265 · Lightbox Zoom — 點圖放大燈箱
 
-Click a thumbnail and it smoothly enlarges from its original position to the center of the screen, with the background darkening; click again and it shrinks back
+Tap a thumbnail and it zooms smoothly from its spot to the center as the background dims
 
-- Component: Images · Media (`media`)
+- Component: Image & media (`media`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Transitions
-- Style / keywords: Lightbox lightbox Zoom Image View Album Modal Zoom Gallery Photo Viewer Flip Image Media
+- Uses: UI interaction, Transition
+- Style / keywords: 燈箱 lightbox 放大 圖片檢視 相簿 Modal Zoom Gallery Photo Viewer Flip 圖片 媒體
 - Tag: Flip
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/media/267-lightbox-zoom.md](examples_en/media/267-lightbox-zoom.md)
+- Full example: [examples_en/media/265-lightbox-zoom.md](examples_en/media/265-lightbox-zoom.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Lightbox Zoom (點圖放大燈箱)" motion effect: A row of square thumbnails; when clicking any one, that image smoothly enlarges from its original position and size to a large size in the center of the screen (about 0.55 seconds, easing in and out), while a translucent overlay is laid behind it darkening the other content; clicking the large image or the overlay makes the image smoothly shrink back to its original position in the thumbnail row and the overlay fade out. (GSAP Flip: Flip.getState records the thumbnail → add the “enlarged” class (changed to absolute positioning centered, larger size) → Flip.from tweens it; reverse when collapsing; the overlay uses an opacity transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Lightbox Zoom" motion effect: A row of square thumbnails; tapping one smoothly enlarges it from its position and size to a large size in the center of the screen (about 0.55 s, ease-in-out), while a semi-transparent overlay dims everything else behind it; tapping the large image or the overlay shrinks it smoothly back to its spot in the thumbnail row and fades the overlay. (GSAP Flip: Flip.getState to record the thumbnail → add an “expanded” class (absolutely positioned, centered and larger) → Flip.from; reverse to close; the overlay uses an opacity transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 268 · Thumbnail Gallery — 縮圖列相簿
+### 266 · Thumbnail Gallery — 縮圖列相簿
 
-Click a thumbnail below and the large image pushes in from the side to change, shrinking back slightly, while the indicator bar slides to the current thumbnail
+Tap a thumbnail and the big image pushes in from the side and settles, the indicator sliding to it
 
-- Component: Images · Media (`media`)
-- Timing: Switch, Loop · Idle
+- Component: Image & media (`media`)
+- Timing: Switch, Idle loop
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Album Thumbnails Large Image Product Images Carousel Gallery Thumbnails Slider Product Images Carousel Image Media
+- Uses: UI interaction
+- Style / keywords: 相簿 縮圖 大圖 商品圖 輪播 Gallery Thumbnails Slider Product Images Carousel 圖片 媒體
 - Tag: GSAP
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/media/268-thumbnail-gallery.md](examples_en/media/268-thumbnail-gallery.md)
+- Full example: [examples_en/media/266-thumbnail-gallery.md](examples_en/media/266-thumbnail-gallery.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Thumbnail Gallery (縮圖列相簿)" motion effect: Product album: one large image above and a row of thumbnails below; when clicking a thumbnail, the new large image pushes in from the corresponding direction (from the right when clicking forward, from the left when clicking backward), the old image moves out slightly in the opposite direction, and inside the new image it simultaneously shrinks slowly back from 1.25 times to the original size, adding a sense of depth; in the thumbnail row the current one becomes fully opaque and the others translucent, and an indicator bar below slides and aligns to the current thumbnail; it can also auto-play as a carousel. (GSAP: the new image fromTo xPercent ±100 → 0, the old image to xPercent ∓30, power3.inOut 0.6 seconds; the indicator bar transitions with CSS transform and width)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Thumbnail Gallery" motion effect: A product gallery: a large image on top and a row of thumbnails below; tapping a thumbnail pushes the new large image in from the matching direction (from the right when going forward, the left when going back) while the old one moves out slightly the other way, and the new image eases from 1.25× back to normal size for depth; the current thumbnail becomes fully opaque and the others semi-transparent, and an indicator bar below slides to line up with it; it can also autoplay. (GSAP: new image fromTo xPercent ±100 → 0, old image to xPercent ∓30, power3.inOut 0.6 s; the indicator uses CSS transform and width transitions)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 269 · Slice Transition — 切片轉場
+### 267 · Slice Transition — 切片轉場
 
-An image is cut into vertical strips that slide away in sequence, one up and one down, revealing the next image
+The image is cut into strips that slide away up and down to reveal the next one
 
-- Component: Images · Media (`media`)
-- Timing: Switch, Loop · Idle
+- Component: Image & media (`media`)
+- Timing: Switch, Idle loop
 - Tech: GSAP
-- Uses: Transitions, Headline · Hero
-- Style / keywords: Slice Vertical Strips Transition Image Change Blinds Slice Strips Image Transition Slideshow Venetian Image Media
+- Uses: Transition, Headline & hero
+- Style / keywords: 切片 直條 轉場 換圖 百葉窗 Slice Strips Image Transition Slideshow Venetian 圖片 媒體
 - Tag: GSAP stagger
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/media/269-slice-transition.md](examples_en/media/269-slice-transition.md)
+- Full example: [examples_en/media/267-slice-transition.md](examples_en/media/267-slice-transition.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Slice Transition (切片轉場)" motion effect: An image carousel transition: the current image is cut into 6 equal-width vertical strips, and when changing to the next image, these strips in sequence (each spaced about 0.06 seconds apart) slide out of the screen alternating one up and one down, revealing the next image underneath, while the next image simultaneously shrinks slowly back from 1.15 times to the original size. (Implementation: each vertical strip is an overflow: hidden container, with the same image inside shifted left by “strip width × index” so that assembled they form a complete image; GSAP applies yPercent ±110 to all strips, stagger 0.06, power3.in)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Slice Transition" motion effect: A carousel transition: the current image is cut into 6 equal vertical strips; on switching, the strips slide off the screen in sequence (about 0.06 s apart), alternating up and down, revealing the next image underneath, which slowly eases from 1.15× back to normal size. (Implementation: each strip is an overflow:hidden container holding the same image shifted left by strip width × index so they piece together into one image; GSAP tweens all strips yPercent ±110 with stagger 0.06, power3.in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 270 · Photo Stack Shuffle — 拍立得洗牌
+### 268 · Photo Stack Shuffle — 拍立得洗牌
 
-A stack of slightly crooked Polaroid photos; click and the top one is pulled out and tucked back to the bottom
+A slightly messy stack of instant photos; tap to pull the top one out and tuck it at the bottom
 
-- Component: Images · Media (`media`)
+- Component: Image & media (`media`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Polaroid Photo Stack Shuffle Album Polaroid Photo Stack Shuffle Deck Image Media
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 拍立得 照片 堆疊 洗牌 相簿 Polaroid Photo Stack Shuffle Deck 圖片 媒體
 - Tag: GSAP timeline
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/media/270-photo-stack-shuffle.md](examples_en/media/270-photo-stack-shuffle.md)
+- Full example: [examples_en/media/268-photo-stack-shuffle.md](examples_en/media/268-photo-stack-shuffle.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Photo Stack Shuffle (拍立得洗牌)" motion effect: A stack of Polaroid-style photos (with a wide border all around and a small caption written in the wider space at the bottom), each slightly crooked at a different angle and stacked together; when clicked, the top one is pulled out to the right and rotated, then returns to the very bottom of the stack, while the other photos simultaneously adjust their positions and angles to fill in, forming a shuffle effect that can be clicked repeatedly. (GSAP timeline: the top one x +120%, rotation 18 → adjust z-index to place it at the bottom → return to the stack position; each photo sets rotation and small x/y offsets according to stacking order)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Photo Stack Shuffle" motion effect: A stack of instant-photo-style pictures (wide borders all around, a small caption on the wider bottom edge), each tilted at a slightly different angle; tapping pulls the top photo out to the right with a rotation, then returns it to the bottom of the stack while the others shift position and angle to fill in, like shuffling, and you can keep tapping. (GSAP timeline: top photo x +120%, rotation 18 → change z-index to send it to the bottom → back to the stack position; each photo gets a rotation and small x/y offsets by its stack order)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 271 · Glitch Image — 故障錯位圖片
+### 269 · Glitch Image — 故障錯位圖片
 
-On hover, an image splits into two color layers offset left and right, flickering in segments like a bad signal
+On hover the image splits into offset color channels and flickers in strips like a bad signal
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Glitch glitch Offset Color Version Signal Cyberpunk Glitch Image RGB Split Distortion Cyberpunk Image Media
+- Uses: UI interaction, Emphasis
+- Style / keywords: 故障 glitch 錯位 色版 訊號 賽博 Glitch Image RGB Split Distortion Cyberpunk 圖片 媒體
 - Tag: CSS clip-path
 - Example text: "SIGNAL" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/271-glitch-image.md](examples_en/media/271-glitch-image.md)
+- Full example: [examples_en/media/269-glitch-image.md](examples_en/media/269-glitch-image.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Glitch Image (故障錯位圖片)" motion effect: When the mouse hovers over an image it triggers a glitch effect: the image overlays two copies in different color versions, stacked on the original with a “screen” blend mode, each offset left and right by a few percent, using clip-path to show only random horizontal bands, flickering and jumping rapidly; the original image itself also jitters slightly left and right; the title text in the middle shows two color edges offset left and right; when moving away it returns to normal. (CSS: the two copies use filter: sepia + saturate + hue-rotate to make different color versions, mix-blend-mode: screen; keyframes combined with steps() change transform and clip-path: inset(...))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Glitch Image" motion effect: Hovering an image triggers a glitch: two copies in different color channels sit over the original with a “screen” blend mode, each shifted a few percent left or right, showing only random horizontal bands via clip-path that jump and flicker rapidly; the original itself jitters slightly side to side, and the title in the middle shows two offset colored edges; leaving restores it. (CSS: the copies use filter:sepia + saturate + hue-rotate for different channels with mix-blend-mode:screen; keyframes with steps() change transform and clip-path: inset(...))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 275 · Scroll Velocity Skew — 捲動速度傾斜
+### 273 · Scroll Velocity Skew — 捲動速度傾斜
 
-An image list skews with speed when scrolling fast, and returns to straight when it stops
+An image list skews with scroll speed and straightens when you stop
 
-- Component: Images · Media (`media`)
-- Timing: Scroll-triggered
+- Component: Image & media (`media`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, UI Interaction
-- Style / keywords: Tilt Skew Velocity Inertia skew Scroll Scroll Velocity Skew Images List Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, UI interaction
+- Style / keywords: 傾斜 歪斜 速度 慣性 skew 捲動 Scroll Velocity Skew Images List 捲動觸發 ScrollTrigger
 - Tag: getVelocity
-- Example text: "Mountain Sea City Forest" (stage background: dark)
+- Example text: "PEAK SEA CITY WOODS" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/media/275-scroll-velocity-skew.md](examples_en/media/275-scroll-velocity-skew.md)
+- Full example: [examples_en/media/273-scroll-velocity-skew.md](examples_en/media/273-scroll-velocity-skew.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Velocity Skew (捲動速度傾斜)" motion effect: A scrollable row of image cards, normally arranged neatly; when the user scrolls quickly, all cards skew vertically (skewY) according to scroll speed, the faster the scroll the more the skew, the direction following the scroll direction, up to about 12 degrees; when scrolling slows or stops it smoothly returns to straight, bringing out inertia and a sense of speed. (GSAP: in ScrollTrigger.create's onUpdate, get self.getVelocity(), convert it to an angle and clamp it, and use gsap.quickTo(element, "skewY", {duration: .5, ease: "power3.out"}) to set it smoothly)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Velocity Skew" motion effect: A scrollable column of image cards, neatly aligned at rest; when the user scrolls fast, all cards skew vertically (skewY) with scroll speed, more the faster they scroll, in the scroll direction, up to about 12°; as scrolling slows or stops they smoothly straighten out, conveying inertia and speed. (GSAP: in ScrollTrigger.create's onUpdate read self.getVelocity(), convert it to an angle and clamp it, then set it smoothly with gsap.quickTo(element, "skewY", {duration:.5, ease:"power3.out"}))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Shapes · SVG (shape) — 35
+### 331 · Crumpled Paper Reveal — 揉紙攤開
+
+A crumpled paper ball spins open into a flat poster with faint creases, then crumples back
+
+- Component: Image & media (`media`)
+- Timing: Enter, Idle loop
+- Tech: Canvas
+- Uses: Headline & hero, Transition
+- Style / keywords: 揉紙 紙團 皺紙 攤開 展開 摺痕 海報 圖片揭示 Crumpled Paper Unfold Reveal Crease Wrinkle Mesh Texture Mapping Canvas 3D
+- Tag: Canvas mesh
+- Example text: "MEMORY" (stage background: dark)
+- Added: 2026-10-31
+- Source: [Framer Marketplace](https://www.framer.com/marketplace/components/)
+- Full example: [examples_en/media/331-crumpled-paper-reveal.md](examples_en/media/331-crumpled-paper-reveal.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Crumpled Paper Reveal" motion effect: An image (or poster) starts crumpled into a paper ball that spins as it unfolds from the center outward, finally settling flat with a slight bounce, though faint crease shading remains on the surface; after a pause it crumples back into a ball from the edges, looping; tapping replays it. In the ball state you can see the paper's back and its light and shadow, and the shadow underneath grows from a small lump to the size of the whole sheet. (Canvas 2D: split the image into a triangle mesh, texture each cell with an affine setTransform + clip; each vertex has a crumpled position, depth z and flat position, interpolated by progress with rotation; sort triangles by average depth and shade by normal versus light direction, drawing the paper-back color when facing away)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 338 · Vinyl Turntable — 黑膠唱盤
+
+Press play and the record spins up as the tonearm swings on and moves inward; pause and it spins down as the arm returns
+
+- Component: Image & media (`media`)
+- Timing: Switch, Idle loop
+- Tech: GSAP
+- Uses: UI interaction, App UI
+- Style / keywords: 黑膠 唱片 唱盤 唱臂 音樂播放器 復古 擬物 旋轉 播放 暫停 Vinyl Record Turntable Tonearm Music Player Retro Skeuomorphic Spin Play Pause
+- Tag: Music · Playback
+- Example text: "Side A" (stage background: dark)
+- Added: 2026-11-23
+- Full example: [examples_en/media/338-vinyl-turntable.md](examples_en/media/338-vinyl-turntable.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Vinyl Turntable" motion effect: A retro turntable seen from above: on a wood-grain body, the platter and vinyl record on the left (fine concentric grooves, a round center label with the track title and 33⅓ RPM), a metal tonearm at the top right (counterweight at the back, pivot, headshell at the front), and on the right a small NOW PLAYING label, play time, four bouncing equalizer bars and a progress bar, with a round play button at the bottom right. Press play (or tap the record): the record speeds up from 0 to about 1.8 s per turn, the tonearm swings from its rest onto the outer edge of the record and then slowly moves inward with playback progress, the time and progress bar advance, the equalizer starts bouncing, and the play button becomes a pause icon. Press pause: the record slowly spins down and stops, the tonearm swings back to its rest and the equalizer freezes. The glare on the record stays fixed, so you can see the grooves moving as it turns. When idle it plays for a few seconds, pauses briefly and continues. (GSAP: the record is a rotation +=360 repeat −1 tween whose timeScale is tweened 0 ↔ 1 to speed up and slow down; the tonearm rotates around its pivot and, while playing, moves between two angles according to progress)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 344 · Swipe Down to Dismiss — 下滑關閉全螢幕檢視
+
+Tap a thumbnail to open it full screen; drag down and the photo shrinks with your finger as the backdrop fades, then flies back to its thumbnail
+
+- Component: Image & media (`media`)
+- Timing: Drag & gesture, Switch
+- Tech: GSAP
+- Uses: App UI, UI interaction
+- Style / keywords: 下滑關閉 全螢幕檢視 相片檢視 燈箱 拖曳 手勢 縮圖展開 飛回 共用元素 Swipe to Dismiss Drag Down Close Fullscreen Viewer Lightbox Photo Gesture Shared Element
+- Tag: App · Dismiss
+- Example text: "Photos" (stage background: dark)
+- Added: 2026-11-24
+- Full example: [examples_en/media/344-swipe-down-to-dismiss.md](examples_en/media/344-swipe-down-to-dismiss.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Swipe Down to Dismiss" motion effect: A phone photo album with three columns of square thumbnails. Tapping a thumbnail: it smoothly grows from its own position and size into a full-width photo centered vertically, its rounded corners squaring off, while the background turns solid black and a small handle with a 'Drag down to close' hint appears below. Holding the photo and dragging down: it follows the finger (with some sideways movement too), shrinking the farther it goes (down to about 0.6) while the black background grows transparent to reveal the album beneath; dragging up meets strong resistance. On release, if it moved more than about 15% of the screen height or was flicked down fast enough, the photo flies from its current position and size back to its original thumbnail spot with small rounded corners as the background fades out; otherwise it bounces back to full screen and the background returns to black. When idle it demonstrates on its own: open one, drag down, close. (GSAP: opening and closing both tween the photo's left, top, width and height between the thumbnail and the target; while dragging it follows with x, y and scale, and before closing the current on-screen rect is converted back into left, top, width and height before tweening)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+## Shape & SVG (shape) — 35
 
 ### 088 · Draw Highlight — 手繪圈重點
 
-A hand-drawn circle and underline are drawn in
+A hand-drawn circle and underline draw in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: DrawSVG
-- Example text: "Key Point Here" (stage background: cream)
+- Example text: "KEY POINT" (stage background: cream)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/088-draw-highlight.md](examples_en/shape/088-draw-highlight.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Draw Highlight (手繪圈重點)" motion effect: A hand-drawn-style line draws a circle around the key text, then draws an underline beneath it; after a pause, the lines retract in the direction of their starting point, with round line caps. (GSAP: DrawSVGPlugin, drawSVG "0%"→"100%", then to "100% 100%")
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Draw Highlight" motion effect: A hand-drawn-looking line draws a circle around the key text, then an underline is drawn beneath it; after a pause the lines retract from their starting ends, with round line caps. (GSAP: DrawSVGPlugin, drawSVG "0%"→"100%", then to "100% 100%")
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 089 · Shape Morph — 形狀變形
 
 Circle, star, heart and cloud morph into each other
 
-- Component: Shapes · SVG (`shape`)
+- Component: Shape & SVG (`shape`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Logo · Brand, Transitions
+- Uses: Logo & brand, Transition
 - Style / keywords: 
 - Tag: MorphSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/089-shape-morph.md](examples_en/shape/089-shape-morph.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shape Morph (形狀變形)" motion effect: A block of color smoothly morphs between a circle, a star, a heart and a cloud, changing to a different color with each morph, while the whole thing rotates slowly. (GSAP: MorphSVGPlugin, morphSVG switches the paths, ease expo.inOut)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shape Morph" motion effect: A blob of color morphs smoothly between a circle, star, heart and cloud, changing color with each morph while the whole shape slowly rotates. (GSAP: MorphSVGPlugin, morphSVG between paths, ease expo.inOut)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 090 · Path Flight — 路徑飛行
 
-A paper plane flies along a curve, turning as it goes
+A paper plane flies along a curve and turns
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Background Decoration
+- Uses: Background decor
 - Style / keywords: 
 - Tag: MotionPath
-- Example text: "" (stage background: acc, fixed text)
+- Example text: "" (stage background: acc — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/090-path-flight.md](examples_en/shape/090-path-flight.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Path Flight (路徑飛行)" motion effect: A paper plane flies across the screen along a dashed curve with a loop, its nose turning to follow the path's direction, and starts over after it flies off-screen. (GSAP: MotionPathPlugin, path/align specify the SVG path, autoRotate:true)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Path Flight" motion effect: A paper plane flies across the screen along a dashed curve with a loop, its nose turning to follow the path; it restarts after leaving the screen. (GSAP: MotionPathPlugin, path/align set to an SVG path, autoRotate:true)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 133 · Draw Your SVG — 上傳 SVG 描繪
 
-Upload your own line SVG and watch it drawn stroke by stroke, as if by a pen
+Upload your own line SVG and watch it drawn stroke by stroke
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Logo · Brand, Emphasis
-- Style / keywords: SVG Upload Custom Line Stroke Hand-drawn Stroke Logo Illustration Line Drawing Stroke Draw Upload Custom
-- Tag: DrawSVG·Upload
-- Example text: "" (stage background: cream, fixed text)
+- Uses: Logo & brand, Emphasis
+- Style / keywords: SVG 上傳 自訂 線條 描邊 手繪 筆畫 Logo 插畫 Line Drawing Stroke Draw Upload Custom
+- Tag: DrawSVG · Upload
+- Example text: "" (stage background: cream — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/133-draw-your-svg.md](examples_en/shape/133-draw-your-svg.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Draw Your SVG (上傳 SVG 描繪)" motion effect: Turn the line SVG I provide (pasted after these instructions) into a 'drawn with a pen' entrance: each path is traced one after another in its original drawing order, with each stroke's drawing time allocated by length (longer lines draw longer, shorter ones quicker), the strokes slightly overlapping as they connect, about 3 seconds overall, ease-in-out; after finishing, it can hold then fade out and replay, or play only once. All shapes are changed to stroke only, no fill, with round line caps and joins. (GSAP: DrawSVGPlugin; for each path / line / polyline / circle, fromTo drawSVG "0%"→"100%" in sequence, with duration calculated in proportion to getTotalLength(); pure CSS can also do this with stroke-dasharray + stroke-dashoffset)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Draw Your SVG" motion effect: Turn the line SVG I provide (pasted after this description) into a “drawn by pen” entrance: each path is traced stroke after stroke in its original drawing order, with each stroke's duration based on its length (longer lines take longer, short ones are quicker) and slight overlaps between strokes; about 3 s in total, ease-in-out. When finished it can hold and fade out to replay, or play just once. All shapes become stroke-only with no fill, with round line caps and joins. (GSAP: DrawSVGPlugin, fromTo drawSVG "0%"→"100%" on each path / line / polyline / circle in turn, durations proportional to getTotalLength(); pure CSS can also do it with stroke-dasharray + stroke-dashoffset)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 134 · Signature Writing — 手寫簽名
 
-A pen tip writes along a signature path, finishing with an underline
+A pen tip writes along a signature path, then adds an underline
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: Signature Handwriting Cursive Writing Pen Tip Signature Handwriting Cursive Pen Write On
-- Tag: DrawSVG·MotionPath
-- Example text: "" (stage background: cream, fixed text)
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: 簽名 手寫 草寫 書寫 筆尖 Signature Handwriting Cursive Pen Write On
+- Tag: DrawSVG · MotionPath
+- Example text: "" (stage background: cream — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/134-signature-writing.md](examples_en/shape/134-signature-writing.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Signature Writing (手寫簽名)" motion effect: A cursive signature line path is slowly written out starting from where the pen first touches, with a small round pen tip following at the very front of the path, as if someone is really writing (about 2.6 seconds, ease-in-out); once the signature is finished, the pen tip disappears and a slightly curved underline is quickly drawn underneath to finish. Suited to a portfolio hero or brand signature. (GSAP: DrawSVGPlugin draws the signature path while MotionPathPlugin moves the pen-tip dot along the same path, with identical timing and ease for both; the signature must be a single-stroke outline path, not outlined letterforms)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Signature Writing" motion effect: A cursive signature path is slowly written out from its first stroke, with a small dot pen tip moving at the leading end as if someone were really writing (about 2.6 s, ease-in-out); when the signature is done, the pen tip disappears and a slightly curved underline is quickly swept underneath to finish. Good for a portfolio hero or a brand signature. (GSAP: DrawSVGPlugin draws the signature path while MotionPathPlugin moves the pen dot along the same path, with the same duration and ease; the signature must be a single stroked path, not outlined text)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 135 · Line Illustration Draw — 線條插畫逐筆描繪
 
-A line illustration is drawn stroke by stroke, then the main subject softly appears
+A line illustration is drawn stroke by stroke, then the subject softly fills in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Illustration Line Illustration Stroke by Stroke Drawing Hand-drawn Diagram Line Art Illustration Draw Sketch
+- Uses: Headline & hero, Background decor
+- Style / keywords: 插畫 線條插畫 逐筆 描繪 手繪 圖解 Line Art Illustration Draw Sketch
 - Tag: DrawSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/135-line-illustration-draw.md](examples_en/shape/135-line-illustration-draw.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Illustration Draw (線條插畫逐筆描繪)" motion effect: A line illustration made of multiple lines (for example, a cup of coffee giving off steam: the saucer, cup body, handle, and three wisps of steam) is traced one stroke at a time in order from bottom to top, from the main subject to the details, about 0.9 seconds per stroke with about 0.32 seconds between strokes; once all are drawn, the main subject is softly given a layer of translucent fill, and the steam lines drift gently up and down once. Quiet overall, with a handmade feel. (GSAP: DrawSVGPlugin staggers the drawing across the paths; the fill uses another path of the same shape fading in from opacity 0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Illustration Draw" motion effect: A line illustration made of many strokes (e.g. a steaming cup of coffee: saucer, cup, handle, three wisps of steam) is traced stroke by stroke from bottom to top and from the main subject to the details, about 0.9 s per stroke and 0.32 s apart; once everything is drawn, the main subject gets a soft semi-transparent fill and the steam lines drift gently up and down once. Quiet with a handmade feel. (GSAP: DrawSVGPlugin with a stagger across the paths; the fill is another path of the same shape fading in from opacity 0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 136 · Icon Stroke Redraw — 圖示描邊 hover
 
-Hovering over a line icon redraws its strokes and lifts it slightly
+Hovering a line icon redraws its strokes and lifts it slightly
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Hover · Click
+- Component: Shape & SVG (`shape`)
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Icon icon Line Icon hover Redraw Stroke Menu Navigation Icon Stroke Draw Hover Menu
+- Uses: UI interaction
+- Style / keywords: 圖示 icon 線條圖示 hover 重繪 描邊 選單 導覽 Icon Stroke Draw Hover Menu
 - Tag: DrawSVG hover
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/136-icon-stroke-redraw.md](examples_en/shape/136-icon-stroke-redraw.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Icon Stroke Redraw (圖示描邊 hover)" motion effect: A row of line icons (home, search, heart, notifications), each placed inside a rounded-corner square frame; when the mouse moves over an icon, that icon's lines are redrawn from the beginning (about 0.7 seconds, multiple strokes staggered by 0.12 seconds), the frame border and the lines simultaneously switch to the accent color, and the icon lifts slightly by 6px and returns. (GSAP: on pointerenter, for that icon's path / circle elements, fromTo drawSVG "0%"→"100%", with overwrite:true to avoid conflicts when hovering across quickly)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Icon Stroke Redraw" motion effect: A row of line icons (home, search, heart, bell), each in a rounded square; when the mouse moves over an icon, its lines are redrawn from the start (about 0.7 s, multiple strokes staggered by 0.12 s), the square's border and the lines switch to the accent color, and the icon lifts 6px and settles back. (GSAP: on pointerenter fromTo drawSVG "0%"→"100%" on that icon's path / circle, with overwrite:true so fast hovers don't conflict)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 137 · Flowing Connectors — 流程連線流動
 
-Dashed connectors between nodes keep flowing, with small dots traveling along the lines
+Dashed lines flow between nodes as dots travel along them
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, Background Decoration
-- Style / keywords: Flowchart Architecture Diagram Node Connector Dashed Line Flow Data Flow Flow Diagram Connector Dashed Line Data Flow
+- Uses: Numbers & data, Background decor
+- Style / keywords: 流程圖 架構圖 節點 連線 虛線 流動 資料流 Flow Diagram Connector Dashed Line Data Flow
 - Tag: stroke-dashoffset
-- Example text: "User Frontend Backend Database" (stage background: dark)
+- Example text: "USER FRONTEND BACKEND DATABASE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/137-flowing-connectors.md](examples_en/shape/137-flowing-connectors.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flowing Connectors (流程連線流動)" motion effect: In a flowchart or system architecture diagram, the nodes (circles + labels underneath) are connected with smooth curves; the connectors are dashed lines whose dashes keep moving in the direction of the data flow, and small dots also travel back and forth along each connector, expressing that data is flowing; the speed is steady and loops without stopping. (CSS: set stroke-dasharray on the paths and use keyframes to continuously change stroke-dashoffset; the small dots use SVG animateMotion or CSS offset-path to move along the same path, each with an offset start time)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flowing Connectors" motion effect: In a flowchart or system diagram, nodes (a circle + a label below) are linked by smooth curves; the links are dashed and the dashes keep moving in the direction of data flow, while small dots travel back and forth along each link to show data moving. Steady speed, looping forever. (CSS: set stroke-dasharray on the paths and keep changing stroke-dashoffset with keyframes; the dots move along the same paths with SVG animateMotion or CSS offset-path, each with a staggered start)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 138 · Wave Divider — 波浪分隔線
 
-Multiple wave layers at the bottom of a section flow slowly at different speeds
+Layered waves at the bottom of a section flow slowly at different speeds
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Transitions
-- Style / keywords: Wave Divider Section Separator Water Wave Ocean Wave Wave Divider Section Separator Liquid
+- Uses: Background decor, Transition
+- Style / keywords: 波浪 分隔線 區塊分隔 水波 海浪 Wave Divider Section Separator Liquid
 - Tag: SVG wave
-- Example text: "Wave Divider" (stage background: dark)
+- Example text: "WAVES" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/138-wave-divider.md](examples_en/shape/138-wave-divider.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Wave Divider (波浪分隔線)" motion effect: A wave shape separates two sections. The wave is made of 3 layers — the back layer paler and taller, the front layer more solid and lower — and the three layers flow slowly left and right at different speeds (about 6, 9, and 13 seconds per cycle), in not entirely the same direction, creating a sense of depth like water, looping seamlessly. (CSS: each layer is an SVG path 200% wide containing two full wavelengths, using a linear infinite animation of translateX(0 → -50%) for seamlessness; different layers are given different animation-duration and direction)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Wave Divider" motion effect: Two sections are divided by a wave shape made of 3 layers: the back layers lighter and taller, the front more solid and lower. The layers drift slowly sideways at different speeds (about 6, 9 and 13 s per loop) and not all in the same direction, creating a sense of depth like water, looping seamlessly. (CSS: each layer is a 200%-wide SVG path containing two full wavelengths, animated with an infinite linear translateX(0 → -50%) for a seamless loop; give each layer its own animation-duration and direction)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 139 · Circular Progress — 圓環進度
 
-A ring draws to a specified percentage while the number in the middle counts up in sync
+A ring draws to a set percentage while the number counts up
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: Progress Ring Percentage Gauge Data Statistics Progress Ring Donut Percentage Gauge Stats
+- Uses: Numbers & data
+- Style / keywords: 進度 圓環 百分比 儀表 數據 統計 Progress Ring Donut Percentage Gauge Stats
 - Tag: DrawSVG
-- Example text: "Project Completion" (stage background: dark)
+- Example text: "PROJECT PROGRESS" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/139-circular-progress.md](examples_en/shape/139-circular-progress.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circular Progress (圓環進度)" motion effect: A circular progress chart, with a low-contrast track ring underneath. On entry, the progress arc starts at the very top and draws clockwise to a specified percentage (for example 78%), with a rounded line cap; the percentage number in the middle counts up in sync from 0 to 78%, with small text underneath labeling the item's name; about 1.8 seconds, ease-in-out, stopping at the result. (GSAP: DrawSVGPlugin drawSVG "0%"→"0% 78%", the SVG as a whole rotate(-90deg) so the start point is at the top; the number tweens an object value + onUpdate to write it in, with the same timing and ease as the arc)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circular Progress" motion effect: A circular progress chart over a low-contrast track: on entrance the progress arc draws clockwise from the top to a set percentage (e.g. 78%) with round line caps, while the percentage in the middle counts up from 0 to 78% in sync, with the item name in small text below; about 1.8 s, ease-in-out, stopping on the result. (GSAP: DrawSVGPlugin drawSVG "0%"→"0% 78%", the whole SVG rotated -90deg so it starts at the top; the number tweens a value on an object + onUpdate, with the same duration and ease as the arc)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 140 · Success Checkmark — 打勾完成
 
-A circle is drawn first, then a checkmark pops, and finally a success message appears
+Draws a circle, ticks a check with a little pop, then shows a success message
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Success Complete Checkmark Tick Confirm Submit Payment State Success Check Done Confirm Tick
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 成功 完成 打勾 勾選 確認 送出 付款 狀態 Success Check Done Confirm Tick
 - Tag: DrawSVG
-- Example text: "Payment Successful" (stage background: dark)
+- Example text: "PAYMENT SUCCESSFUL" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/140-success-checkmark.md](examples_en/shape/140-success-checkmark.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Success Checkmark (打勾完成)" motion effect: The success state after submitting or completing payment: first a circle is drawn (about 0.8 seconds), then a checkmark is quickly drawn inside the circle (about 0.45 seconds); the instant the check finishes, the whole icon pops slightly bigger by 8% and back, while the 'Payment Successful' text below fades in from 8px below. Clean, clear, and reassuring. (GSAP: DrawSVGPlugin draws the circle and the check path in sequence; the icon scale 1→1.08 yoyo; the text fromTo y:8 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Success Checkmark" motion effect: A success state after submitting or paying: first a circle is drawn (about 0.8 s), then a check mark is swept quickly inside it (about 0.45 s); the moment the check finishes, the whole icon pops up 8% and back, while the “Payment successful” text fades in from 8px below. Clean, clear and reassuring. (GSAP: DrawSVGPlugin draws the circle and the check path in turn; the icon scales 1→1.08 with yoyo; the text fromTo y:8 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 157 · Scroll Draw Path — 捲動繪製路徑
 
-A curve draws its way down with scrolling, connecting each section
+A curve draws itself as you scroll, linking the sections
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Numbers & Data
-- Style / keywords: Path Curve Line Drawing Timeline Journey Story Scroll Path Draw SVG Line Journey Story Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Scroll effect, Numbers & data
+- Style / keywords: 路徑 曲線 線條 繪製 時間軸 旅程 故事 Scroll Path Draw SVG Line Journey Story 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: DrawSVG scrub
-- Example text: "Start Explore Grow Arrive" (stage background: dark)
+- Example text: "START EXPLORE GROW ARRIVE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/shape/157-scroll-draw-path.md](examples_en/shape/157-scroll-draw-path.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Draw Path (捲動繪製路徑)" motion effect: In the page background there is a curve winding left and right through the whole stretch of content, with a very faint track underneath it first; as you scroll down, the accent-colored line draws along the track, drawing as far as you have scrolled, and retracts when you scroll back; several nodes along the line (dots + headings) fade in alternately from both sides as the line approaches. Suited to brand stories, journeys, and history introductions. (GSAP: DrawSVGPlugin drawSVG 0%→100% bound to ScrollTrigger scrub; the SVG is the same height as the content, preserveAspectRatio:none; each node fades in with its own toggleActions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Draw Path" motion effect: A curve winds left and right through the whole page behind the content, over a very faint guide track; as you scroll down, an accent-colored line draws along the track, drawn as far as you've scrolled and retracting when you scroll back; a few nodes along the line (dot + title) fade in alternately from either side as the line approaches. Good for brand stories, journeys and timelines. (GSAP: DrawSVGPlugin drawSVG 0%→100% bound to ScrollTrigger scrub; the SVG is as tall as the content with preserveAspectRatio:none; nodes fade in with their own toggleActions)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 192 · Logo Build Reveal — Logo 組合登場
 
-The logo's circle, square and dot are drawn and assembled in sequence, then the brand name slides out
+A logo's circle, square and dot draw and assemble, then the brand name slides out
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Logo · Brand, Headline · Hero
-- Style / keywords: Logo logo brand opening assemble draw Logo Reveal Brand Intro Build SVG graphic
+- Uses: Logo & brand, Headline & hero
+- Style / keywords: Logo 標誌 品牌 開場 組合 描繪 Logo Reveal Brand Intro Build SVG 圖形
 - Tag: DrawSVG
 - Example text: "STUDIO" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/192-logo-build-reveal.md](examples_en/shape/192-logo-build-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Logo Build Reveal (Logo 組合登場)" motion effect: A brand logo assembles and enters in sequence: the outer circle is drawn first (about 0.9 seconds), then the square in the middle, rotated 45 degrees, is stroked and filled with an accent color, the center dot pops out from 0 and scales up, and finally the brand name slides in from 12px to the left and fades in; after a pause the whole fades out. Suitable for a website opening or a video intro. (GSAP: DrawSVGPlugin draws the circle and rect in sequence, fill-opacity 0 to 1; the dot's scale uses back.out(3); text fromTo x:-12 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Logo Build Reveal" motion effect: A brand logo assembles in sequence: first the outer circle is drawn (about 0.9 s), then a square rotated 45° in the middle is outlined and filled with the accent color, a center dot pops up from 0, and finally the brand name slides in 12px from the left and fades in; after a pause everything fades out. Good for a website intro or video opener. (GSAP: DrawSVGPlugin draws the circle and rect in turn, fill-opacity 0→1; the dot's scale uses back.out(3); the text fromTo x:-12 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 193 · Audio Waveform — 音訊波形
 
-A row of bars jumps randomly like an audio waveform
+A row of bars bounces randomly like an audio waveform
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction, App Interface
-- Style / keywords: audio waveform music player equalizer Podcast Audio Waveform Equalizer Visualizer SVG graphic
+- Uses: Numbers & data, UI interaction, App UI
+- Style / keywords: 音訊 波形 音樂 播放器 等化器 Podcast Audio Waveform Equalizer Visualizer SVG 圖形
 - Tag: SVG bars
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/193-audio-waveform.md](examples_en/shape/193-audio-waveform.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Audio Waveform (音訊波形)" motion effect: A waveform in an audio player: a row of thin, rounded bars stretches up and down with the center line as a baseline, each bar's height is random, their speeds differ slightly and they keep changing, like sound being played; there is a circular play button on the left, and the time is shown on the right. (GSAP: tween all rects with scaleY:"random(.12,1)", duration:"random(.22,.5)", repeat:-1, yoyo:true, repeatRefresh:true so each repeat picks new random numbers, transformOrigin centered)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Audio Waveform" motion effect: A waveform in an audio player: a row of thin rounded bars stretch up and down from a center line, each with a random height and slightly different speed that keeps changing, like sound playing; a round play button on the left and the time on the right. (GSAP: tween all rects scaleY:"random(.12,1)", duration:"random(.22,.5)", repeat:-1, yoyo:true, repeatRefresh:true so each repeat picks new random values, transformOrigin center)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 194 · Flowing Gradient Stroke — 漸層光流線條
 
-A gradient flows continuously along a line, and a point of light travels around the line
+A gradient keeps flowing along a line while a spark travels around it
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: gradient line flow light point comet infinity symbol Gradient Stroke Flow Comet Infinity Loop SVG graphic
+- Uses: Background decor, Logo & brand
+- Style / keywords: 漸層 線條 流動 光點 彗星 無限符號 Gradient Stroke Flow Comet Infinity Loop SVG 圖形
 - Tag: SVG gradient
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/194-flowing-gradient-stroke.md](examples_en/shape/194-flowing-gradient-stroke.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flowing Gradient Stroke (漸層光流線條)" motion effect: A closed, infinity-symbol-shaped curve. The line itself is a multicolored gradient, and the gradient flows continuously along the direction of the line; at the same time a small, bright point of light travels around the line like a comet, with a slight glow. Suitable for brand decoration or a tech-feel background. (SVG: linearGradient set to gradientUnits="userSpaceOnUse", spreadMethod="repeat", animate the gradientTransform translation with animateTransform; for the point of light use a second identical path with a stroke-dasharray of one short solid segment, and change stroke-dashoffset with keyframes)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flowing Gradient Stroke" motion effect: A closed infinity-shaped curve whose stroke is a multi-color gradient that keeps flowing along the line, while a short bright spark travels around it like a comet with a slight glow. Good for brand decoration or a tech background. (SVG: linearGradient with gradientUnits="userSpaceOnUse" and spreadMethod="repeat", moving gradientTransform with animateTransform; the spark is a second copy of the path with stroke-dasharray set to one short dash and keyframes changing stroke-dashoffset)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 195 · Liquid Fill Icon — 液體填充圖示
 
-The liquid surface inside an icon rises slowly with waves, and the percentage increases in sync
+Liquid with waves slowly rises inside an icon as a percentage counts up
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, UI Interaction, App Interface
-- Style / keywords: liquid fill wave progress percentage loading Liquid Fill Wave Progress Loading Icon SVG graphic
+- Uses: Numbers & data, UI interaction, App UI
+- Style / keywords: 液體 填充 波浪 進度 百分比 載入 Liquid Fill Wave Progress Loading Icon SVG 圖形
 - Tag: SVG clipPath
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/195-liquid-fill-icon.md](examples_en/shape/195-liquid-fill-icon.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Liquid Fill Icon (液體填充圖示)" motion effect: A heart-shaped icon. The liquid inside flows with two layers of waves crossing each other, and the liquid surface slowly rises from the bottom until it fills up, while the percentage number in the center increases in sync from 0% to 100%; outside the liquid surface, the icon's outline is retained. Can be used for upload progress or a goal completion rate. (SVG: use clipPath to constrain the waves inside the icon shape; the wave path is two wavelengths wide, CSS translateX loops seamlessly; the liquid surface height is controlled by a GSAP tween of the outer g's y, and the number tweens in sync)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Liquid Fill Icon" motion effect: A heart-shaped icon whose liquid has two layers of waves flowing past each other; the liquid level slowly rises from the bottom until full while the percentage in the center counts from 0% to 100%; the icon's outline remains above the liquid. Useful for upload progress or goal completion. (SVG: a clipPath keeps the waves inside the icon shape; the wave path is two wavelengths wide and loops seamlessly with CSS translateX; GSAP controls the liquid level via the outer g's y, with the number tweened in sync)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 196 · Radar Sweep — 雷達掃描
 
-A scanning fan sector keeps circling, and dots light up where it sweeps past
+A scanning sector keeps sweeping, lighting up blips as it passes
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, Background Decoration
-- Style / keywords: radar scan search positioning tech map Radar Scan Sweep Ping Search Tech SVG graphic
+- Uses: Numbers & data, Background decor
+- Style / keywords: 雷達 掃描 搜尋 定位 科技 地圖 Radar Scan Sweep Ping Search Tech SVG 圖形
 - Tag: SVG radar
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/196-radar-sweep.md](examples_en/shape/196-radar-sweep.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Radar Sweep (雷達掃描)" motion effect: A radar screen: several concentric circles and crosshairs, and a translucent fan-shaped scanning sector rotates continuously clockwise (about 3 seconds per revolution). Where the scan line passes, dots light up and briefly grow larger, then gradually fade out, lighting up again when the next revolution sweeps past. Suitable for searching, positioning, and tech-style dashboards. (SVG + CSS: the fan-shaped path is placed in a g and rotated around the center; each dot's animation-delay is calculated from its angle as the time the scan line arrives)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Radar Sweep" motion effect: A radar screen: a few concentric circles and crosshairs, with a semi-transparent scanning sector sweeping clockwise continuously (about 3 s per turn); where the sweep line passes, blips light up and briefly grow, then gradually fade until the next sweep. Good for searching, location or tech dashboards. (SVG + CSS: the sector path sits in a g rotated around the center; each blip's animation-delay is its angle converted into the time the sweep line reaches it)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 197 · Line Chart Draw — 折線圖繪製
 
-A line chart is drawn from left to right, data points pop out in sequence, and the area below fades in
+A line draws left to right, data points pop in turn and the area below fades in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: line chart chart data growth trend Dashboard Line Chart Graph Data Visualization SVG graphic
+- Uses: Numbers & data
+- Style / keywords: 折線圖 圖表 數據 成長 趨勢 Dashboard Line Chart Graph Data Visualization SVG 圖形
 - Tag: DrawSVG
-- Example text: "Monthly Revenue Growth" (stage background: dark)
+- Example text: "MONTHLY REVENUE" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/197-line-chart-draw.md](examples_en/shape/197-line-chart-draw.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Line Chart Draw (折線圖繪製)" motion effect: Line chart entrance: there are faint horizontal grid lines in the background, and the line is drawn from left to right (about 1.6 seconds). Each data point pops out from 0 in sequence as the line passes it, and when the line reaches its later section, the area below the line fades in with a gradient, and finally a growth value label floats up above the endpoint. (GSAP: DrawSVGPlugin draws the line path; the data points' stagger time = drawing time / number of points; the area uses the same path, closed along the bottom edge and filled with a gradient fading from top to bottom; on a real website it can be played when scrolled to, paired with ScrollTrigger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Line Chart Draw" motion effect: A line chart entrance: faint horizontal gridlines in the background, the line draws from left to right (about 1.6 s), each data point pops up from 0 as the line passes it, and late in the draw the area under the line fades in with a gradient; finally a growth value label floats up above the end point. (GSAP: DrawSVGPlugin draws the line path; the points' stagger = draw time ÷ number of points; the area is the same path closed along the bottom, filled with a gradient fading from top to bottom; on a real site play it with ScrollTrigger when scrolled into view)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 198 · Bar Chart Grow — 長條圖成長
 
-Bars grow upward from the bottom in sequence with a slight rebound, and the values accumulate in sync
+Bars grow up one by one with a slight bounce as values count up
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: bar chart column chart chart data statistics Dashboard Bar Chart Column Graph Data SVG graphic
+- Uses: Numbers & data
+- Style / keywords: 長條圖 柱狀圖 圖表 數據 統計 Dashboard Bar Chart Column Graph Data SVG 圖形
 - Tag: Stagger
-- Example text: "Monthly Page Views" (stage background: dark)
+- Example text: "MONTHLY VIEWS" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/198-bar-chart-grow.md](examples_en/shape/198-bar-chart-grow.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bar Chart Grow (長條圖成長)" motion effect: Bar chart entrance: each bar grows upward from the baseline in sequence (0.1 seconds apart) with a slight overshoot and rebound, while the value at the top of the bar accumulates from 0 to the actual number at the same time, with month labels shown below. Suitable for reports and results pages. (GSAP: the bars' transform-origin is at the bottom, fromTo scaleY 0 to 1, ease back.out(1.6); the values tween an object value + onUpdate; it can be played when scrolled to, paired with ScrollTrigger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bar Chart Grow" motion effect: A bar chart entrance: bars grow up from the baseline one after another (0.1 s apart) with a slight overshoot and bounce, while the value on top of each bar counts up from 0 to the real number, with month labels below. Good for reports and results pages. (GSAP: bars with transform-origin at the bottom, fromTo scaleY 0→1, ease back.out(1.6); values tween a number on an object + onUpdate; can play with ScrollTrigger when scrolled into view)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 199 · Donut Chart Segments — 圓餅圖分段
 
-A donut chart is drawn segment by segment, and the legend slides in in sequence
+A donut chart draws segment by segment as the legend slides in
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: Numbers & Data
-- Style / keywords: pie chart donut chart donut proportion chart data Donut Pie Chart Segments Data SVG graphic
+- Uses: Numbers & data
+- Style / keywords: 圓餅圖 環圈圖 甜甜圈圖 比例 圖表 數據 Donut Pie Chart Segments Data SVG 圖形
 - Tag: DrawSVG
-- Example text: "Traffic Sources" (stage background: dark)
+- Example text: "TRAFFIC SOURCES" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/199-donut-chart-segments.md](examples_en/shape/199-donut-chart-segments.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Donut Chart Segments (圓餅圖分段)" motion effect: Donut chart entrance: starting from the very top, the arc segment of the first category is drawn clockwise, then the next segment continues drawing from the previous segment's endpoint, completing the whole circle in sequence, with small gaps kept between segments and each segment in a different category color; the center shows the total and title, and the legend on the right slides in from the right in sequence. (GSAP: each segment is a full circle, drawn to the specified section with DrawSVGPlugin's drawSVG "start% start%" to "start% end%"; the SVG is rotate(-90deg) so the starting point is at the top)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Donut Chart Segments" motion effect: A donut chart entrance: starting from the top, the first category's arc draws clockwise, then the next segment continues from where the previous one ended, completing the circle in turn with small gaps between segments, each in its own category color; the total and title sit in the center, and the legend slides in from the right item by item. (GSAP: each segment is a full circle, drawn over its range with DrawSVGPlugin's drawSVG "start% start%" → "start% end%"; the SVG is rotated -90deg so it starts at the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 200 · Geometric Loader — 幾何載入動畫
 
-A circle, square and triangle bounce and flip in sequence as a loading indicator
+A circle, square and triangle bounce and flip in turn as a loading indicator
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: loading reading loading waiting geometric bounce Loader Spinner Geometric Shapes Bounce SVG graphic
+- Uses: UI interaction, App UI
+- Style / keywords: 載入 讀取 loading 等待 幾何 彈跳 Loader Spinner Geometric Shapes Bounce SVG 圖形
 - Tag: CSS keyframes
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/200-geometric-loader.md](examples_en/shape/200-geometric-loader.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Geometric Loader (幾何載入動畫)" motion effect: A loading indicator: three outlined geometric shapes (circle, square, triangle) in a row. In sequence, like a wave, they first squash down to build up energy, jump up and flip 360 degrees, then squash and rebound when they land, playing in a loop — more characterful than an ordinary spinner icon. (CSS: a single set of keyframes includes scale squashing, translateY jumping, and rotate flipping, with the three shapes staggered by 0.18 seconds using animation-delay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Geometric Loader" motion effect: A loading indicator: three outlined shapes (circle, square, triangle) in a row, each in turn like a wave squashing to build up, jumping and flipping 360°, then squashing again on landing, looping; more personality than a typical spinner. (CSS: one set of keyframes combining a scale squash, translateY jump and rotate flip, with the three shapes staggered by 0.18 s via animation-delay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 201 · Turbulence Distortion — SVG 濾鏡水波扭曲
 
-Text continuously ripples and distorts as if seen through a water surface
+Text keeps rippling and warping as if seen through water
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: filter distortion water ripple liquid heat haze psychedelic SVG Filter Turbulence Displacement Distortion Liquid SVG graphic
+- Uses: Headline & hero, Background decor
+- Style / keywords: 濾鏡 扭曲 水波 液態 熱浪 迷幻 SVG Filter Turbulence Displacement Distortion Liquid SVG 圖形
 - Tag: feTurbulence
-- Example text: "Rippled Distortion" (stage background: dark)
+- Example text: "WARP" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/shape/201-turbulence-distortion.md](examples_en/shape/201-turbulence-distortion.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Turbulence Distortion (SVG 濾鏡水波扭曲)" motion effect: A large title continuously ripples and distorts as if seen through a water surface or a heat haze. The distortion's texture and intensity change slowly; the text remains legible but has a liquid, psychedelic feel. (SVG filter: feTurbulence generates noise, feDisplacementMap displaces the source image according to the noise, use animate to cycle baseFrequency and scale between values; apply it to HTML elements with CSS filter:url(#id); watch performance, and avoid applying it to large areas or many elements)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Turbulence Distortion" motion effect: A big headline keeps rippling and warping as if seen through water or heat haze, with the distortion texture and strength changing slowly; the text stays readable but feels liquid and psychedelic. (SVG filter: feTurbulence generates noise and feDisplacementMap offsets the source by it, with animate cycling baseFrequency and scale; apply it to HTML elements with CSS filter:url(#id); mind performance and avoid using it on large areas or many elements)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 273 · Scroll Rotating Cube — 捲動旋轉立方體
+### 271 · Scroll Rotating Cube — 捲動旋轉立方體
 
-A 3D cube rotates with scrolling, each face written with a different keyword
+A 3D cube rotates as you scroll, with a different keyword on each face
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Cube 3D Rotation Block cube Scroll Scroll Rotate Cube Faces Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 立方體 3D 旋轉 方塊 cube 捲動 Scroll Rotate Cube Faces 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "Design Develop Motion Brand Strategy Test" (stage background: dark)
+- Example text: "DESIGN BUILD MOTION BRAND STRATEGY TEST" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/shape/273-scroll-rotating-cube.md](examples_en/shape/273-scroll-rotating-cube.md)
+- Full example: [examples_en/shape/271-scroll-rotating-cube.md](examples_en/shape/271-scroll-rotating-cube.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Rotating Cube (捲動旋轉立方體)" motion effect: In the center of the screen is a 3D cube, its six faces each written with a keyword and using a different theme color: as the user scrolls down, the cube tilts slightly down (rotateX −20 degrees) and rotates around the vertical axis, turning 270 degrees according to scroll progress so each face turns in sequence to face front. (GSAP ScrollTrigger scrub: the cube has transform-style: preserve-3d, its six faces are composed with rotateY / rotateX ± 90 degrees plus translateZ(half the side length); scrolling tweens rotationY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Rotating Cube" motion effect: A 3D cube in the center of the screen with a keyword on each of its six faces, each face in a different theme color: as the user scrolls down, the cube is viewed slightly from above (rotateX −20°) and rotates around its vertical axis, turning 270° over the scroll so each face comes to the front in turn. (GSAP ScrollTrigger scrub: the cube transform-style:preserve-3d, six faces built with rotateY / rotateX ± 90° plus translateZ(half the edge length); tween rotationY on scroll)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 277 · Scroll Shape Morph — 捲動形狀變形
+### 275 · Scroll Shape Morph — 捲動形狀變形
 
-A shape morphs in sequence with scrolling into a star, a heart, and a square, rotating as it morphs
+A shape morphs into a star, heart and square as you scroll, rotating as it goes
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Scroll-triggered
+- Component: Shape & SVG (`shape`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Emphasis
-- Style / keywords: Morph Shape morph Star Heart SVG Scroll Scroll Shape Morph Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Emphasis
+- Style / keywords: 變形 形狀 morph 星星 愛心 SVG 捲動 Scroll Shape Morph 捲動觸發 ScrollTrigger
 - Tag: MorphSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/shape/277-scroll-shape-morph.md](examples_en/shape/277-scroll-shape-morph.md)
+- Full example: [examples_en/shape/275-scroll-shape-morph.md](examples_en/shape/275-scroll-shape-morph.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Shape Morph (捲動形狀變形)" motion effect: In the center of the screen is a solid circular SVG shape, and as the user scrolls down it smoothly morphs in sequence into a five-pointed star, a heart, and a rounded square, rotating 90 degrees with each morph; the morph progress is fully controlled by scrolling, and scrolling back morphs it in reverse. (GSAP MorphSVGPlugin + ScrollTrigger scrub: the timeline in sequence does to(path, {morphSVG: the d of the next shape, rotation: "+=90", transformOrigin: "50% 50%"}))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Shape Morph" motion effect: A solid round SVG shape in the center; as the user scrolls down it smoothly morphs into a five-pointed star, a heart, then a rounded square, rotating 90° with each morph; the morph progress is fully controlled by scroll and reverses when scrolling back. (GSAP MorphSVGPlugin + ScrollTrigger scrub: a timeline of to(path, {morphSVG: the next shape's d, rotation:"+=90", transformOrigin:"50% 50%"}))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 285 · Icon Micro-animations — 圖示微動畫
+### 283 · Icon Micro-animations — 圖示微動畫
 
-On hovering over icons, each performs a small action matching its meaning: a bell shakes, a heart jumps, a gear turns, a trash can lifts its lid
+Hovering icons makes each do a fitting little move: the bell rings, heart beats, gear turns, bin opens
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Hover · Click
+- Component: Shape & SVG (`shape`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Icon icon Micro-animation Bell Heart Gear Trash Can Icon Micro Animation Bell Heart Gear Trash Hover hover Hovering Hover Over
+- Uses: UI interaction, App UI
+- Style / keywords: 圖示 icon 微動畫 鈴鐺 愛心 齒輪 垃圾桶 Icon Micro Animation Bell Heart Gear Trash Hover hover 懸停 滑過
 - Tag: CSS keyframes
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-20
-- Full example: [examples_en/shape/285-icon-micro-animations.md](examples_en/shape/285-icon-micro-animations.md)
+- Full example: [examples_en/shape/283-icon-micro-animations.md](examples_en/shape/283-icon-micro-animations.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Icon Micro-animations (圖示微動畫)" motion effect: A row of function icon buttons (notifications, favorites, settings, delete); when the mouse hovers, the icon's background lights up, and each performs a micro-animation matching its meaning: the bell shakes left and right a few times pivoting on its top, then stops; the heart fills and jumps once; the gear's teeth rotate 90 degrees with a little bounce; the trash can's lid lifts open at an angle pivoting on its left end. It makes the interface livelier without being distracting. (CSS: specific parts of the SVG icons set transform-origin (remember transform-box: fill-box for elements inside SVG), on :hover apply each one's keyframes or transform transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Icon Micro-animations" motion effect: A row of feature icon buttons (notifications, favorite, settings, delete): on hover the icon's background lights up and each does a fitting micro-animation: the bell swings side to side from its top a few times and stops; the heart fills and beats once; the gear's teeth turn 90° with a slight bounce; the bin's lid tips open from its left end. Adds life to the interface without distracting. (CSS: set transform-origin on specific parts of the SVG icons (remember transform-box:fill-box for elements inside SVG), applying their own keyframes or transform transitions on :hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 322 · Map Route — 地圖路線導航
+### 318 · Map Route — 地圖路線導航
 
-Map pins drop down in sequence on a map, a route is drawn from the start point to the end point, and a small dot advances along the route
+Map pins drop in turn, a route draws from start to end and a dot travels along it
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, Headline · Hero
-- Style / keywords: Map Route Navigation Pin Location Journey Delivery Logistics Map Route Path Pin Delivery Journey Graphics SVG
+- Uses: Numbers & data, Headline & hero
+- Style / keywords: 地圖 路線 導航 地標 定位 旅程 外送 物流 Map Route Path Pin Delivery Journey 圖形 SVG
 - Tag: MotionPath
-- Example text: "Taipei Taichung Kaohsiung" (stage background: dark)
+- Example text: "TAIPEI TAICHUNG KAOHSIUNG" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/322-map-route.md](examples_en/shape/322-map-route.md)
+- Full example: [examples_en/shape/318-map-route.md](examples_en/shape/318-map-route.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Map Route (地圖路線導航)" motion effect: A simplified map background (faint landmass outlines and latitude/longitude grid lines), on which three map pins drop down from above in sequence and bounce to a stop, each labeled with a place name below it; then a route is drawn from the start point along a curved path all the way to the end point (about 2.2 seconds), while a small dot with a halo advances along the route; on reaching the end point, the end-point pin bounces once. (GSAP: the pins from y:-30 + bounce.out with stagger; the route uses DrawSVG 0% → 100%; the small dot uses MotionPathPlugin to move along the same path, with a duration matching the line drawing; beneath it there is also a faint dashed line indicating the full route)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Map Route" motion effect: A simplified map background (faint land outlines and a lat/long grid) with three map pins dropping from above in turn and bouncing to rest, each labeled with a place name below; then a route draws along a curved path from start to end (about 2.2 s) while a small dot with a halo travels along it; on reaching the end, the final pin gives a pop. (GSAP: pins from y:-30 + bounce.out with stagger; the route DrawSVG 0% → 100%; the dot moves along the same path with MotionPathPlugin, with the same duration as the draw; a faint dashed line underneath shows the full route)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 323 · Analog Clock — 即時時鐘
+### 319 · Analog Clock — 即時時鐘
 
-An analog clock showing the current time, whose second hand ticks one mark each second with a slight bounce-back
+An analog clock showing the current time; the second hand ticks each second with a slight rebound
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Numbers & Data, UI Interaction
-- Style / keywords: Clock Hands Second Hand Real-time Time Clock Analog Watch Time Real-time Graphics SVG
+- Uses: Numbers & data, UI interaction
+- Style / keywords: 時鐘 指針 秒針 即時 時間 Clock Analog Watch Time Real-time 圖形 SVG
 - Tag: JS rAF
-- Example text: "Current Time" (stage background: dark)
+- Example text: "CURRENT TIME" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/323-analog-clock.md](examples_en/shape/323-analog-clock.md)
+- Full example: [examples_en/shape/319-analog-clock.md](examples_en/shape/319-analog-clock.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Analog Clock (即時時鐘)" motion effect: An analog clock showing the actual current time: the dial has 60 tick marks (every 5th one thicker and longer), the hour and minute hands move continuously and smoothly, and the second hand, in the accent color, ticks one mark every second, slightly overshooting within about 0.15 seconds as it ticks and then bouncing back into place, like a real mechanical watch. (JS requestAnimationFrame: read the hours, minutes, seconds and milliseconds from Date and compute each hand's angle; second hand angle = (seconds − 1 + bounce-back curve(milliseconds/150)) × 6 degrees; SVG lines use transform rotate)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Analog Clock" motion effect: An analog clock showing the real current time: the face has 60 tick marks (every 5th thicker and longer), the hour and minute hands move continuously and smoothly, and the second hand in the accent color ticks once per second, overshooting slightly and springing back within about 0.15 s, like a real mechanical watch. (JS requestAnimationFrame: read hours, minutes, seconds and milliseconds from Date to compute each hand's angle; second hand angle = (seconds − 1 + rebound curve(ms/150)) × 6°; SVG lines with transform rotate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 324 · Animated Weather Icons — 天氣圖示動畫
+### 320 · Animated Weather Icons — 天氣圖示動畫
 
-A sunny sun slowly rotates, clouds drift, raindrops fall, and lightning flashes
+The sun slowly turns, clouds drift, raindrops fall and lightning flashes
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: UI Interaction, App Interface, Numbers & Data
-- Style / keywords: Weather Icons Sun Cloud Rain Lightning icon Weather Icons Animated Sun Cloud Rain Thunder Graphics SVG
+- Uses: UI interaction, App UI, Numbers & data
+- Style / keywords: 天氣 圖示 太陽 雲 雨 閃電 icon Weather Icons Animated Sun Cloud Rain Thunder 圖形 SVG
 - Tag: CSS keyframes
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/324-animated-weather-icons.md](examples_en/shape/324-animated-weather-icons.md)
+- Full example: [examples_en/shape/320-animated-weather-icons.md](examples_en/shape/320-animated-weather-icons.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Animated Weather Icons (天氣圖示動畫)" motion effect: A set of weather icon cards: in the sunny one, the sun and its rays slowly rotate on their own; in the cloudy one, the clouds drift gently left and right; in the rainy one, raindrops continuously fall from below the cloud at staggered times and fade out; in the thunderstorm one, the lightning is dim most of the time and occasionally flashes twice quickly. The weather name is labeled below each icon. (SVG + CSS keyframes: the sun rotates, one revolution in 10 seconds; the clouds move back and forth with translateX; the raindrops use translateY + opacity with staggered animation-delay; the lightning flickers using keyframes with steps(1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Animated Weather Icons" motion effect: A set of weather icon cards: the sunny sun and its rays rotate slowly; the cloudy clouds drift gently side to side; the rainy raindrops keep falling from under the cloud at staggered times and fade out; the storm's lightning stays dim most of the time and occasionally flashes twice quickly. Each icon is labeled below. (SVG + CSS keyframes: sun rotate 10 s per turn; clouds translateX back and forth; raindrops translateY + opacity with staggered animation-delay; lightning flickers with steps(1) keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 325 · Marching Ants Selection — 選取框螞蟻線
+### 321 · Marching Ants Selection — 選取框螞蟻線
 
-The lines of a dashed selection box flow continuously, there are handles at its four corners, and the size figures update in real time as the box changes size
+A dashed selection box with flowing lines and corner handles; its size label updates live
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Selection Box Dashed Line Marching Ants Handles Design Tool Figma Marching Ants Selection Box Handles Graphics SVG
+- Uses: UI interaction, Emphasis
+- Style / keywords: 選取框 虛線 螞蟻線 控制點 設計工具 Figma Marching Ants Selection Box Handles 圖形 SVG
 - Tag: stroke-dashoffset
-- Example text: "Design Tool" (stage background: dark)
+- Example text: "DESIGN TOOL" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/325-marching-ants-selection.md](examples_en/shape/325-marching-ants-selection.md)
+- Full example: [examples_en/shape/321-marching-ants-selection.md](examples_en/shape/321-marching-ants-selection.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Marching Ants Selection (選取框螞蟻線)" motion effect: A selection box like those in design tools: a dashed rectangle frames the content, the dashes flow continuously in the same direction (commonly called marching ants), and there are square handles at the four corners; the selection box's size changes smoothly between two sizes, and the size label below it (width × height) updates its figures in real time along with it. (SVG rect: stroke-dasharray 6 5, with keyframes looping stroke-dashoffset from 0 to −11 infinitely; the box's width/height are changed with CSS keyframes; JS periodically reads the size and updates the label)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Marching Ants Selection" motion effect: Like a selection box in a design tool: a dashed rectangle surrounds the content, its dashes flowing continuously in one direction (“marching ants”), with square handles at the four corners; the box smoothly changes between two sizes and the size label below (width × height) updates its numbers live. (SVG rect: stroke-dasharray 6 5, keyframes looping stroke-dashoffset from 0 to −11; the box's width/height change with CSS keyframes; JS reads the size periodically to update the label)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 326 · Organic Blob — 有機流動色塊
+### 322 · Organic Blob — 有機流動色塊
 
-An irregular, soft blob keeps slowly morphing, with another fainter shadow layer behind it
+A soft, irregular blob keeps slowly changing shape, with a faint shadow behind it
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero, Emphasis
-- Style / keywords: Organic Blob Spot Flowing Morphing Liquid Blob Organic Shape Morph Liquid Graphics SVG
+- Uses: Background decor, Headline & hero, Emphasis
+- Style / keywords: 有機 色塊 斑點 流動 變形 液態 Blob Organic Shape Morph Liquid 圖形 SVG
 - Tag: JS + SVG
 - Example text: "Blob" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/326-organic-blob.md](examples_en/shape/326-organic-blob.md)
+- Full example: [examples_en/shape/322-organic-blob.md](examples_en/shape/322-organic-blob.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Organic Blob (有機流動色塊)" motion effect: An organic, irregular blob (like soft liquid or jelly) whose edges are driven by multiple sets of sine waves at different frequencies, continuously and slowly morphing and never repeating; behind it there is also a slightly larger, fainter shadow layer in the same color morphing at a different rhythm, adding depth; text is placed in the center of the blob. (JS requestAnimationFrame: take 8 control points distributed around a circle, radius = base + the sum of several sin(time + index × phase) values, and use Catmull-Rom to convert them into a smooth cubic Bézier curve written into the path's d)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Organic Blob" motion effect: An organic, irregular blob (like soft liquid or jelly) whose edges are driven by several sine waves of different frequencies, so it keeps slowly changing shape and never repeats; behind it a slightly larger, fainter shadow of the same color morphs to a different rhythm for depth; text sits in the middle of the blob. (JS requestAnimationFrame: 8 control points around a circle, radius = base + sum of several sin(time + index × phase), converted to a smooth cubic Bézier curve with Catmull-Rom and written to the path's d)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 327 · Badge Unlock — 成就徽章解鎖
+### 323 · Badge Unlock — 成就徽章解鎖
 
-A hexagonal badge's outline is drawn, a star shrinks from large and stamps onto it, and rays radiate all around
+A hexagon badge outline draws, a star shrinks down onto it and rays burst around it
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Emphasis, App Interface
-- Style / keywords: Badge Achievement Unlock Reward Gamification Badge Achievement Unlock Reward Gamification Graphics SVG
+- Uses: Emphasis, App UI
+- Style / keywords: 徽章 成就 解鎖 獎勵 遊戲化 Badge Achievement Unlock Reward Gamification 圖形 SVG
 - Tag: DrawSVG
-- Example text: "7-day login streak" (stage background: dark)
+- Example text: "7-DAY STREAK" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/327-badge-unlock.md](examples_en/shape/327-badge-unlock.md)
+- Full example: [examples_en/shape/323-badge-unlock.md](examples_en/shape/323-badge-unlock.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Badge Unlock (成就徽章解鎖)" motion effect: A badge animation for when an achievement is earned: the outline of the hexagonal badge is first drawn in one stroke along its edges, then its interior fades in to fill it; a star quickly shrinks from a very large, rotating, transparent state down to the center of the badge with a bounce-back, like stamping it on; at the same time, a ring of short rays around the badge shoots rapidly outward from the inside and disappears, and the badge as a whole bounces lightly once; the achievement name and the words "Achievement unlocked" below emerge in sequence. (GSAP timeline: DrawSVG draws the outline → fillOpacity → the star fromTo scale 3 → 1, rotation −60 → 0, back.out → the rays DrawSVG "0% 0%" → "0% 100%" → "100% 100%")
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Badge Unlock" motion effect: A badge animation for an achievement: the hexagonal badge's outline is first drawn along its edges in one stroke, then the inside fades in to fill; a star drops quickly from huge, spinning and transparent down onto the center of the badge with a bounce, like a stamp; at the same time a ring of short rays shoots outward around the badge and vanishes, and the whole badge pops; then the achievement name and “Achievement unlocked” float up below in turn. (GSAP timeline: DrawSVG for the outline → fillOpacity → star fromTo scale 3 → 1, rotation −60 → 0, back.out → rays DrawSVG "0% 0%" → "0% 100%" → "100% 100%")
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 328 · ECG Heartbeat Line — 心電圖線條
+### 324 · ECG Heartbeat Line — 心電圖線條
 
-An ECG waveform is drawn from left to right, a glowing cursor dot advances along the line, and the heart-rate figure beside it pulses
+An ECG waveform draws left to right as a glowing dot leads it and the heart rate ticks
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Numbers & Data, App Interface
-- Style / keywords: ECG Heartbeat Waveform Health Medical Monitoring ECG Heartbeat Pulse Monitor Health Graphics SVG
+- Uses: Numbers & data, App UI
+- Style / keywords: 心電圖 心跳 波形 健康 醫療 監測 ECG Heartbeat Pulse Monitor Health 圖形 SVG
 - Tag: DrawSVG
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/328-ecg-heartbeat-line.md](examples_en/shape/328-ecg-heartbeat-line.md)
+- Full example: [examples_en/shape/324-ecg-heartbeat-line.md](examples_en/shape/324-ecg-heartbeat-line.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"ECG Heartbeat Line (心電圖線條)" motion effect: An ECG display for a medical or health app: on a dark screen with fine grid lines, a glowing ECG waveform (flat line, small wave, the sharp QRS wave, T wave, repeating) is drawn from left to right, and a glowing cursor dot advances along with the drawing front; after drawing to the end, the line begins disappearing from the left side and is redrawn; the top-right shows a heart-rate figure (occasionally varying slightly) and a heart beating regularly. (GSAP: DrawSVG "0% 0%" → "0% 100%" to draw it out, then to "100% 100%" to make it disappear; the cursor dot uses MotionPathPlugin along the same path; the heart uses scale yoyo)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"ECG Heartbeat Line" motion effect: An ECG display in a medical or health app: on a dark screen with a fine grid, a glowing ECG waveform (flat line, small wave, sharp QRS spike, T wave, repeating) draws from left to right with a glowing cursor dot at its leading edge; when it reaches the end the line disappears from the left and redraws; the top right shows a heart rate number (changing slightly now and then) and a steadily beating heart. (GSAP: DrawSVG "0% 0%" → "0% 100%" to draw, then to "100% 100%" to disappear; the cursor dot follows the same path with MotionPathPlugin; the heart scale yoyo)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 329 · Growing Plant — 樹枝生長
+### 325 · Growing Plant — 樹枝生長
 
-The trunk grows first, then branches split off, and finally the leaves emerge one by one
+The trunk grows first, then branches split off, and finally leaves sprout one by one
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance
+- Component: Shape & SVG (`shape`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Logo · Brand
-- Style / keywords: Tree Growing Plant Branches Leaves Growth Sustainability Growing Tree Plant Branches Leaves Growth Graphics SVG
+- Uses: Headline & hero, Logo & brand
+- Style / keywords: 樹 生長 植物 枝條 葉子 成長 永續 Growing Tree Plant Branches Leaves Growth 圖形 SVG
 - Tag: DrawSVG
-- Example text: "Growing Slowly" (stage background: dark)
+- Example text: "GROWING SLOWLY" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/329-growing-plant.md](examples_en/shape/329-growing-plant.md)
+- Full example: [examples_en/shape/325-growing-plant.md](examples_en/shape/325-growing-plant.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Growing Plant (樹枝生長)" motion effect: A tree grows from the bottom up: first the ground line and the main trunk are drawn (about 0.8 seconds), then branches to the left and right grow out in sequence, followed by finer twigs; after the branches are drawn, leaves pop out one by one from the ends of the branches in random order (enlarging from 0 to 1, with a bounce-back); finally text emerges below. Suitable for brand stories, growth or sustainability themes. (GSAP timeline: each branch is an SVG path, drawn in sequence with DrawSVG 0% → 100%; the leaves use scale 0 → 1, transform-origin at the leaf stem, stagger from:"random")
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Growing Plant" motion effect: A tree grows from the bottom up: first the ground line and trunk are drawn (about 0.8 s), then branches grow out left and right in turn, then finer twigs; once the branches are drawn, leaves pop out from the branch tips one by one in random order (scaling from 0 to 1 with a bounce); finally the text below fades in. Good for brand stories, growth or sustainability themes. (GSAP timeline: each branch is an SVG path drawn in turn with DrawSVG 0% → 100%; leaves scale 0 → 1 with transform-origin at the stem, stagger from:"random")
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 330 · Gear Train — 齒輪連動
+### 326 · Gear Train — 齒輪連動
 
-Three gears of different sizes mesh together, driving each other at different speeds according to their tooth-count ratio
+Three gears of different sizes mesh and drive each other at speeds set by their tooth counts
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Loop · Idle
+- Component: Shape & SVG (`shape`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Background Decoration, Numbers & Data
-- Style / keywords: Gears Linked Mechanism Running Settings System Gears Cogs Mechanism Rotation Settings Graphics SVG
+- Uses: Background decor, Numbers & data
+- Style / keywords: 齒輪 連動 機械 運轉 設定 系統 Gears Cogs Mechanism Rotation Settings 圖形 SVG
 - Tag: GSAP
-- Example text: "System Running" (stage background: dark)
+- Example text: "SYSTEM RUNNING" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/330-gear-train.md](examples_en/shape/330-gear-train.md)
+- Full example: [examples_en/shape/326-gear-train.md](examples_en/shape/326-gear-train.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gear Train (齒輪連動)" motion effect: Three gears of different sizes and tooth counts mesh with each other: the largest gear rotates clockwise at a fixed speed, and the two smaller gears meshing with it rotate counterclockwise at higher speeds according to their tooth-count ratio (the one with fewer teeth turns faster), with tooth aligned to tooth and no clipping, like a mechanical system in operation; suitable for "processing", settings or system-status screens. (SVG: generate each gear's outline path programmatically from its radius and tooth count; GSAP loops each gear's rotation infinitely, with a small gear's angular velocity = the large gear × (large tooth count ÷ small tooth count), in the opposite direction, and sets the initial phase so the teeth align)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gear Train" motion effect: Three meshing gears with different sizes and tooth counts: the largest turns clockwise at a steady speed, and the two smaller gears meshed with it turn counterclockwise faster according to their tooth ratios (fewer teeth turn faster), with teeth lining up without overlapping, like a mechanical system at work; good for “processing”, settings or system status screens. (SVG: generate each gear's outline path in code from its radius and tooth count; GSAP loops each gear's rotation forever, small gear angular speed = large gear × (large teeth ÷ small teeth) in the opposite direction, with an initial phase so the teeth align)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 331 · Fingerprint Scan — 指紋掃描解鎖
+### 327 · Fingerprint Scan — 指紋掃描解鎖
 
-Fingerprint ridges are drawn ring by ring, a scanning light bar sweeps up and down, and after success the frame glows and a checkmark appears
+Fingerprint ridges draw ring by ring, a scan bar sweeps, then the frame glows with a check
 
-- Component: Shapes · SVG (`shape`)
-- Timing: Entrance, Switch
+- Component: Shape & SVG (`shape`)
+- Timing: Enter, Switch
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Fingerprint Scan Unlock Biometric Verification Login Fingerprint Scan Biometric Unlock Auth Graphics SVG
+- Uses: App UI, UI interaction
+- Style / keywords: 指紋 掃描 解鎖 生物辨識 驗證 登入 Fingerprint Scan Biometric Unlock Auth 圖形 SVG
 - Tag: DrawSVG
-- Example text: "Verified" (stage background: dark)
+- Example text: "VERIFIED" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/shape/331-fingerprint-scan.md](examples_en/shape/331-fingerprint-scan.md)
+- Full example: [examples_en/shape/327-fingerprint-scan.md](examples_en/shape/327-fingerprint-scan.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Fingerprint Scan (指紋掃描解鎖)" motion effect: A phone fingerprint-unlock screen: in a rounded-square sensing area, the fingerprint's curved ridges are drawn in sequence ring by ring from the inside out; then a glowing scanning light bar sweeps from top to bottom and back from bottom to top, and the text below shows "Scanning…"; after the scan completes, the fingerprint ridges fade, a thick checkmark is quickly drawn, the sensing area's frame emits a glow, and the text changes to "Verified". (GSAP timeline: the fingerprint arcs are drawn with DrawSVG stagger; the scanning bar top 0% → 100% yoyo; on completion, add a class to make the frame's box-shadow glow, and the checkmark DrawSVG 0% → 100%)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Fingerprint Scan" motion effect: A phone fingerprint unlock screen: inside a rounded-square sensor area, the fingerprint's arc ridges draw ring by ring from the inside out; then a glowing scan bar sweeps from top to bottom and back up while the text below reads “Scanning…”; when done, the ridges fade, a thick check draws quickly, the sensor's frame gives off a glow and the text changes to “Verified”. (GSAP timeline: fingerprint arcs drawn with DrawSVG and stagger; scan bar top 0% → 100% yoyo; on completion add a class for a glowing box-shadow on the frame, check DrawSVG 0% → 100%)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Background · Ambience (bg) — 36
+## Background (bg) — 36
 
 ### 011 · Letter Rain — 文字雨
 
-Text falls like rain
+Letters fall like rain
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Fantasy · Background
-- Example text: "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ" (stage background: cream, fixed text)
+- Example text: "天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜" (stage background: cream — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/011-letter-rain.md](examples_en/bg/011-letter-rain.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Rain (文字雨)" motion effect: The entire block's background is covered with vertical columns of kana text falling continuously from top to bottom like rain, each column at a different speed (about 3–5 seconds to fall), a few columns in an accent color and the rest in low-contrast tones, for a fantastical background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Rain" motion effect: The whole block's background is filled with vertical columns of kana characters falling continuously like rain, each column at its own speed (about 3–5 s to fall); a few columns use the accent color and the rest a low-contrast tone. A fantasy background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 022 · Word Pulse Grid — 脈動格子
 
-A grid of text expands with a wave
+A grid of text swells in waves
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Background · Rhythm
-- Example text: "Pulse" (stage background: acc, fixed text)
+- Example text: "M" (stage background: acc — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/022-word-pulse-grid.md](examples_en/bg/022-word-pulse-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Word Pulse Grid (脈動格子)" motion effect: The same character is arranged in an 8×4 grid, expanding in sequence in rings from the center outward, brightening, then shrinking and dimming again, forming a pulsing ripple. About 1.8 seconds per wave, with a rhythmic background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Word Pulse Grid" motion effect: The same character is arranged in an 8×4 grid; ring by ring from the center outward, characters grow and brighten, then shrink and dim, forming a pulsing ripple. About 1.8 s per wave, a rhythmic background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 030 · Checker Words — 棋盤翻轉
 
-Checkerboard text flips in a wave
+A checkerboard of text flips in a wave
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
+- Uses: Background decor
+- Style / keywords: 流動背景
 - Tag: Pattern · Background
-- Example text: "Text" (stage background: acc, fixed text)
+- Example text: "M" (stage background: acc — fixed text)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/030-checker-words.md](examples_en/bg/030-checker-words.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Checker Words (棋盤翻轉)" motion effect: The same character is arranged in a 10×4 checkerboard grid, with dark and light blocks alternating, flipping around the Y axis in sequence from top-left to bottom-right, forming a diagonal tile-flipping wave. About 2.6 seconds per cycle, with a patterned background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Checker Words" motion effect: The same character fills a 10×4 checkerboard of alternating dark and light squares, flipping around the Y axis from top-left to bottom-right to form a diagonal wave of flipping tiles. About 2.6 s per loop, a patterned background.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 048 · Huge Text Scroll — 巨字滑過
 
-Huge text crosses the screen, one fast and one slow
+Huge text crosses the screen, fast and slow
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Background·Distant View
-- Example text: "Night in Taipei" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Background · Distant
+- Example text: "NIGHT CITY" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/048-huge-text-scroll.md](examples_en/bg/048-huge-text-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Huge Text Scroll (巨字滑過)" motion effect: Text at an oversized scale (larger than the frame) continuously drifts slowly from right to left across the frame, while a thin strip at the bottom carries small text sliding faster in the opposite direction. The large text takes about 9 seconds per cycle, giving a distant background feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Huge Text Scroll" motion effect: Huge text (bigger than the screen) keeps crossing slowly from right to left, while a thin band at the bottom carries small text sliding faster in the opposite direction. About 9 s per loop for the big text, a distant background feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 049 · Vertical Typography — 直書逆走
 
 Vertical text flows in opposite directions
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Eastern·Stillness and Motion
-- Example text: "Silence" (stage background: acc)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: East Asian · Still & motion
+- Example text: "SILENCE" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/049-vertical-typography.md](examples_en/bg/049-vertical-typography.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Vertical Typography (直書逆走)" motion effect: Multiple columns of vertical text, thick and thin columns alternating, adjacent columns flowing in opposite directions — one up, one down — in a serif (Mincho) typeface. The large columns are slow (about 11 seconds), the small columns fast (about 6 seconds), an Eastern sense of stillness and motion.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Vertical Typography" motion effect: Several columns of vertical text alternate between wide and narrow, with neighboring columns flowing in opposite directions, one up and one down, in a serif face. Wide columns move slowly (about 11 s), narrow ones fast (about 6 s), an East Asian mix of stillness and motion.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 050 · Diagonal Text Bands — 斜線帶
 
-Diagonal bands, text running in reverse
+Diagonal bands with text running both ways
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Transitions
-- Style / keywords: Flowing Background
-- Tag: Transition·Playful
-- Example text: "Before Dawn" (stage background: dark)
+- Uses: Background decor, Transition
+- Style / keywords: 流動背景
+- Tag: Transition · Playful
+- Example text: "BEFORE DAWN" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/050-diagonal-text-bands.md](examples_en/bg/050-diagonal-text-bands.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Diagonal Text Bands (斜線帶)" motion effect: Two diagonal text bands cross through the frame, distinguished by different background colors, the repeated text on the bands continuously sliding in opposite directions, the bands casting shadows. About 7–9 seconds per cycle, with a playful transition feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Diagonal Text Bands" motion effect: Two diagonal bands of text cross the screen, each on a different background color, with repeated text sliding continuously in opposite directions; the bands cast shadows. About 7–9 s per loop, a playful transition.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 051 · Text Ribbon — 緞帶
 
 Text flows along a wavy line
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Decoration·Soundtrack Feel
-- Example text: "Move to the Beat" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Decor · Musical
+- Example text: "FEEL THE BEAT" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/051-text-ribbon.md](examples_en/bg/051-text-ribbon.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Ribbon (緞帶)" motion effect: A wide, semi-transparent wavy ribbon crosses the frame, and text continuously flows forward along the wavy curve. It flows through a segment in about 2.4 seconds, with a decorative, musical rhythm.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Ribbon" motion effect: A wide, semi-transparent wavy ribbon crosses the screen while text keeps flowing along its curve. About 2.4 s per segment, decorative with a musical rhythm.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 052 · Marquee — 跑馬燈
 
-Bands with different fonts and speeds layered together
+Stacked bands with different fonts and speeds
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Numbers & Data
-- Style / keywords: Flowing Background
-- Tag: Announcement·Street
-- Example text: "Limited Sale New Arrivals Pre-order Last Day" (stage background: acc)
+- Uses: Background decor, Numbers & data
+- Style / keywords: 流動背景
+- Tag: Notice · Street
+- Example text: "SALE NEW PREORDER LAST" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/052-marquee.md](examples_en/bg/052-marquee.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Marquee (跑馬燈)" motion effect: Four horizontal marquee bands layered together, each with a different font, font size, speed, and direction, with thin divider lines between the bands. Speeds vary from 5–11 seconds per cycle, like a street bulletin board.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Marquee" motion effect: Four horizontal marquees are stacked, each with a different font, size, speed and direction, separated by thin dividers. Speeds range from 5 to 11 s per loop, like a street signboard.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 053 · Parallax Columns — 直書三層
 
-Three layers of vertical text flowing together
+Three layers of vertical text flow together
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Night·Eastern
-- Example text: "Rainy Night Street Lights" (stage background: cream)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Night · East Asian
+- Example text: "RAIN STREET LAMP" (stage background: cream)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/053-parallax-columns.md](examples_en/bg/053-parallax-columns.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Parallax Columns (直書三層)" motion effect: Three layers of vertical text flowing vertically: the back layer is small, very faint, and fast; the middle layer is semi-transparent at medium speed; the front layer is large, opaque, and slow, creating a parallax depth of field, in a serif (Mincho) typeface. A nighttime Eastern feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Parallax Columns" motion effect: Three layers of vertical text flow vertically: the back layer is small, faint and fast; the middle layer semi-transparent at medium speed; the front layer large, opaque and slow, creating depth parallax, in a serif face. A night-time East Asian feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 054 · Tape Cross — 封鎖膠帶
 
-Taped text crossed into an X
+Tapes with text cross in an X
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Emphasis, Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Warning·Street
-- Example text: "No Entry" (stage background: dark)
+- Uses: Emphasis, Background decor
+- Style / keywords: 流動背景
+- Tag: Warning · Street
+- Example text: "DO NOT ENTER" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/054-tape-cross.md](examples_en/bg/054-tape-cross.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tape Cross (封鎖膠帶)" motion effect: Two caution tapes with thick borders cross into an X shape, the repeated text on the tapes sliding in opposite directions, with shadows. About 6–8 seconds per cycle, with a warning, cordoned-off feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tape Cross" motion effect: Two caution tapes with thick top and bottom edges cross in an X, with repeated text sliding in opposite directions along them, casting shadows. About 6–8 s per loop, a warning / cordoned-off feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 056 · Text Corridor — 文字走廊
 
-Floor and walls are all text, moving forward all the way
+Floor and walls covered in text, moving forward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: 3D Spatial Rotation
-- Tag: Immersive·MV
-- Example text: "Forward" (stage background: acc)
+- Uses: Background decor, Headline & hero
+- Style / keywords: 3D 空間旋轉
+- Tag: Immersive · MV
+- Example text: "FORWARD" (stage background: acc)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/056-text-corridor.md](examples_en/bg/056-text-corridor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Text Corridor (文字走廊)" motion effect: A corridor in 3D perspective, its floor, ceiling, and left and right walls all covered in repeated text, the text continuously flowing toward the viewer, with a dark gradient at the vanishing point in the center. About 6 seconds per cycle, an immersive forward-moving feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Text Corridor" motion effect: A corridor in 3D perspective with the floor, ceiling and both walls covered in repeated text that keeps flowing toward the viewer, with a dark gradient at the vanishing point. About 6 s per loop, an immersive sense of moving forward.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 069 · Outline Text — 空心字
 
-Hollow text fills up line by line
+Outlined text fills in line by line
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration
-- Style / keywords: Flowing Background
-- Tag: Texture·MV
-- Example text: "Storm and Fury" (stage background: dark)
+- Uses: Background decor
+- Style / keywords: 流動背景
+- Tag: Texture · MV
+- Example text: "STORM" (stage background: dark)
 - Added: 2026-10-15
 - Full example: [examples_en/bg/069-outline-text.md](examples_en/bg/069-outline-text.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Outline Text (空心字)" motion effect: The frame is covered with multiple lines of repeated outlined hollow text, each line slowly shifting horizontally in a different direction, and filling with color line by line from top to bottom before returning to hollow. About 3.2 seconds per cycle, with a textured MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Outline Text" motion effect: The screen is covered in rows of repeated outlined text, each row drifting slowly in a different direction; from top to bottom, rows fill in with color one at a time and then go back to outlines. About 3.2 s per loop, a textured music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 082 · Grid Stagger — 格狀擴散
 
-Cells scale in waves outward from the center
+A grid scales in waves from the center outward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Background Decoration
+- Uses: Background decor
 - Style / keywords: 
 - Tag: Grid stagger
-- Example text: "Motion" (stage background: acc)
+- Example text: "M" (stage background: acc)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/082-grid-stagger.md](examples_en/bg/082-grid-stagger.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Grid Stagger (格狀擴散)" motion effect: The same character is arranged in a 10×5 grid, shrinking, rotating, and fading in waves outward from the center, then enlarging and rotating back inward from the edges, forming a ripple. (GSAP: stagger { grid: [5,10], from: "center" / "edges", amount: 1 })
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Grid Stagger" motion effect: The same character fills a 10×5 grid; wave after wave from the center outward, the cells shrink, rotate and fade, then grow and rotate back in from the edges, forming ripples. (GSAP: stagger { grid:[5,10], from:"center" / "edges", amount:1 })
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 099 · Confetti Burst — 彩紙爆發
 
 A burst of confetti affected by gravity
 
-- Component: Background · Ambience (`bg`)
-- Timing: Entrance
+- Component: Background (`bg`)
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: Physics2D
-- Example text: "Congrats" (stage background: dark)
+- Example text: "YAY!" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/099-confetti-burst.md](examples_en/bg/099-confetti-burst.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Confetti Burst (彩紙爆發)" motion effect: As the text elastically scales up, a large handful of paper pieces bursts out from below; the pieces fall in gravity-driven parabolas, rotating and fading out toward the end, once every 2 seconds. (GSAP: Physics2DPlugin velocity / angle / gravity, randomized with random)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Confetti Burst" motion effect: As the text pops up elastically, a big handful of confetti bursts out from below, falling in parabolic arcs under gravity, spinning and fading out at the end, every 2 seconds. (GSAP: Physics2DPlugin velocity / angle / gravity, with random values)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 100 · Velocity Marquee — 滾輪加速跑馬燈
 
-The wheel or dragging speeds up the marquee and tilts it
+Scroll or drag to speed up and skew the marquee
 
-- Component: Background · Ambience (`bg`)
-- Timing: Scroll-triggered, Drag Gesture
+- Component: Background (`bg`)
+- Timing: On scroll, Drag & gesture
 - Tech: GSAP
-- Uses: Background Decoration, UI Interaction
+- Uses: Background decor, UI interaction
 - Style / keywords: 
 - Tag: Observer
-- Example text: "Scroll to Speed Up" (stage background: acc)
+- Example text: "SCROLL FASTER" (stage background: acc)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/100-velocity-marquee.md](examples_en/bg/100-velocity-marquee.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Velocity Marquee (滾輪加速跑馬燈)" motion effect: Two lines of infinite marquee (one solid, one hollow outline, running in opposite directions); when the user scrolls the wheel or drags, they speed up and tilt according to the direction, and after stopping they slowly return to their original speed. (GSAP: Observer obtains velocityY, adjusting tween.timeScale and skewX)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Velocity Marquee" motion effect: Two infinite marquee rows (one solid, one outlined, moving in opposite directions) speed up and skew in the scroll direction when the user scrolls the wheel or drags, then slowly return to normal speed. (GSAP: Observer for velocityY, adjusting tween.timeScale and skewX)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 106 · Aurora Gradient — 流動光暈漸層
 
-Several blurred glows drift and blend slowly, flowing like an aurora
+Blurry glows drift and blend like an aurora
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Background Aurora Gradient Glow Aurora Mesh Gradient Blob Glow Hero Background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 背景 極光 漸層 光暈 Aurora Mesh Gradient Blob Glow Hero 背景
 - Tag: CSS blur
 - Example text: "Aurora" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/106-aurora-gradient.md](examples_en/bg/106-aurora-gradient.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Aurora Gradient (流動光暈漸層)" motion effect: In a Hero section background, place 3–4 large circular glows that overlap and blend into each other after heavy blurring, each slowly drifting, scaling up and down and swaying back and forth at a different speed (about 9–16 seconds), forming a gradient that keeps flowing like an aurora; the foreground title stays clear and readable. (CSS: each glow is a large circle + filter:blur + mix-blend-mode:screen, each set to a different animation-duration and a negative animation-delay, with animation-direction:alternate)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Aurora Gradient" motion effect: The hero background has 3–4 large round glows, heavily blurred so they overlap and blend; each drifts slowly at its own speed (about 9–16 s), growing, shrinking and swaying back and forth, forming a gradient that keeps flowing like an aurora, while the headline in front stays clear and readable. (CSS: each glow is a large circle with filter:blur + mix-blend-mode:screen, each with its own animation-duration and a negative animation-delay, animation-direction:alternate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 107 · Spotlight Grid — 聚光網格
 
-A fine grid-line background, with the grid lines near the cursor lit up with a soft glow
+A faint grid lights up with a soft glow near the cursor
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Background Decoration, UI Interaction
-- Style / keywords: Background Grid Grid Lines Spotlight Cursor Glow Spotlight Grid Pattern Cursor Glow SaaS
+- Uses: Background decor, UI interaction
+- Style / keywords: 背景 網格 格線 聚光 游標 光暈 Spotlight Grid Pattern Cursor Glow SaaS
 - Tag: CSS mask
 - Example text: "Spotlight" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/107-spotlight-grid.md](examples_en/bg/107-spotlight-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Spotlight Grid (聚光網格)" motion effect: The background of the whole section is a faint fine grid; the ring of grid lines around the cursor's position lights up in the accent color, with a soft glow, the lit area following the cursor and fading out naturally at the edges; when the cursor leaves, the lit area disappears. (How it works: two identical grid-line background layers, the upper layer in the accent color, then mask:radial-gradient(circle at var(--mx) var(--my)) reveals only the area near the cursor; --mx and --my are updated on mousemove)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Spotlight Grid" motion effect: The whole section's background is a faint thin grid; the grid lines in a circle around the cursor light up in the accent color with a soft glow, the lit area following the cursor and fading out naturally at the edges; it disappears when the cursor leaves. (How: two identical grid backgrounds, the top one in the accent color, masked with mask:radial-gradient(circle at var(--mx) var(--my)) so only the area near the cursor shows; update CSS variables --mx, --my on mousemove)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 108 · Particle Network — 粒子連線
 
-Floating particles automatically connect when close; the cursor attracts nearby particles
+Floating particles link up when close, and the cursor attracts them
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Background Particles Connecting Lines Network Constellation Particles Network Constellation particles.js Canvas
+- Uses: Background decor, Headline & hero
+- Style / keywords: 背景 粒子 連線 網路 星座 Particles Network Constellation particles.js Canvas
 - Tag: Canvas 2D
 - Example text: "Network" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/108-particle-network.md](examples_en/bg/108-particle-network.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Particle Network (粒子連線)" motion effect: Dozens of small particles in the background drift slowly and randomly, bouncing off the boundaries; when two particles are close enough they automatically connect with a line — the closer they are, the clearer the line, the farther, the fainter; when the cursor moves in, nearby particles are gently drawn toward it and connect to it, forming an effect like a constellation network. The foreground title stays clear. (Canvas 2D: requestAnimationFrame updates the positions every frame, lines are drawn by computing pairwise distances with opacity adjusted by distance; note the canvas size should be set according to devicePixelRatio)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Particle Network" motion effect: Dozens of small particles drift slowly at random in the background, bouncing off the edges; when two particles are close enough a line connects them, clearer when closer and fainter when farther. When the cursor moves in, nearby particles are gently pulled toward it and link to it, like a constellation network. The foreground headline stays clear. (Canvas 2D: update positions every requestAnimationFrame, compute pairwise distances to draw lines with opacity based on distance; size the canvas for devicePixelRatio)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 160 · Section Theme Switch — 章節主題切換
 
-When scrolled to different sections, the whole page's background and text scheme switch along with it
+The whole page's background and text colors switch with each chapter
 
-- Component: Background · Ambience (`bg`)
-- Timing: Scroll-triggered, Switch
+- Component: Background (`bg`)
+- Timing: On scroll, Switch
 - Tech: GSAP
-- Uses: Background Decoration, Scroll Effects, Transitions
-- Style / keywords: Background Theme Switch Section Block Section Theme Background Change On Scroll Chapters Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Background decor, Scroll effect, Transition
+- Style / keywords: 背景 主題 切換 章節 區塊 Section Theme Background Change On Scroll Chapters 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger toggle
-- Example text: "Prologue Philosophy Work Contact" (stage background: dark)
+- Example text: "PROLOGUE VISION WORK CONTACT" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/bg/160-section-theme-switch.md](examples_en/bg/160-section-theme-switch.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Section Theme Switch (章節主題切換)" motion effect: The page is divided into several sections, each with its own background and text color theme; when a section scrolls to the middle line of the screen, the whole page's background and text smoothly transition over about 0.6 seconds to that section's theme, and scrolling back switches back to the previous one, so each chapter has a clear mood change. (GSAP: one ScrollTrigger per section, start "top 50%", end "bottom 50%", switching CSS variables or a class onToggle; CSS adds a transition to background / color)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Section Theme Switch" motion effect: The page is divided into chapters, each with its own background and text color theme; when a chapter reaches the middle of the screen, the whole page's background and text transition smoothly to that theme in about 0.6 s, switching back to the previous one when scrolling up, so each chapter has a distinct change of mood. (GSAP: one ScrollTrigger per chapter with start "top 50%", end "bottom 50%", switching CSS variables or a class onToggle; CSS transitions background / color)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 172 · Warp Speed — 星空穿越
 
-Stars fly outward from the center into streaks of light; hovering speeds them up
+Stars fly out from the center as streaks of light, speeding up when the cursor enters
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: starfield stars warp space light speed tunnel Starfield Warp Hyperspace Space Canvas particles particles requestAnimationFrame interactive background
+- Uses: Headline & hero, Background decor
+- Style / keywords: 星空 星星 穿越 太空 光速 隧道 Starfield Warp Hyperspace Space Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas 3D
-- Example text: "Warp Ahead" (stage background: dark)
+- Example text: "WARP SPEED" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/172-warp-speed.md](examples_en/bg/172-warp-speed.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Warp Speed (星空穿越)" motion effect: The Hero background is a field of stars flying toward the camera: each star starts near the center of the screen, gets brighter and larger as it approaches the viewer, and pulls out short radial streaks of light, like a spaceship accelerating through space; when the cursor moves into the section, the speed smoothly increases, and the vanishing point shifts slightly toward the cursor direction, returning slowly to cruising speed after it leaves. The foreground title stays clear. (Canvas 2D: each star has x, y, z, z decreases each frame, projected coordinates = center + x/z × focal length, draw a line from the previous frame's projected position to this frame's; cover the screen with a translucent background color to create afterimages)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Warp Speed" motion effect: A hero background of stars flying toward the camera: each star starts near the center of the screen and gets brighter and bigger as it approaches, stretching into short radial streaks like a spaceship jumping to warp; when the cursor enters, the speed ramps up smoothly and the vanishing point shifts slightly toward the cursor, easing back to cruising speed when it leaves. The headline in front stays clear. (Canvas 2D: each star has x, y, z; z decreases each frame, projected position = center + x/z × focal length, draw a line from last frame's projected position to this frame's; cover the canvas with a semi-transparent fill each frame for trails)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 173 · Flow Field — 流場線條
 
-Hundreds of fine lines flow slowly along an invisible current; the cursor stirs the flow
+Thousands of fine lines flow along invisible currents, and the cursor stirs them
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: flow field current lines generative art organic Flow Field Generative Art Perlin Noise Lines Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 流場 氣流 線條 生成藝術 有機 Flow Field Generative Art Perlin Noise Lines Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas trails
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/173-flow-field.md](examples_en/bg/173-flow-field.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flow Field (流場線條)" motion effect: The background is filled with hundreds of invisible small particles. Each particle advances according to the 'flow direction' at its location (determined by smoothly varying noise or trigonometric functions, and changing slowly over time) and leaves a very fine trail. The trails fade out gradually, and the whole flows continuously like patterns of wind or water; the flow direction near the cursor is twisted, forming a stirred vortex. (Canvas 2D: each frame first cover the screen with a low-opacity background color to create trails, then let each particle advance a small step according to angle = f(x, y, t) and draw a line; particles respawn when their lifespan ends or they go out of bounds; simplex noise can be used to make the flow field more natural)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flow Field" motion effect: The background is filled with hundreds of invisible tiny particles, each moving according to the “flow direction” at its position (from smoothly varying noise or trig functions that slowly change over time) and leaving a very fine trail that slowly fades, so the whole thing looks like a constantly flowing texture of wind or water; near the cursor the flow is twisted, forming stirred-up eddies. (Canvas 2D: each frame cover the canvas with a low-opacity fill for trails, then move each particle a short step along angle = f(x, y, t) and draw a line; respawn particles when their life ends or they leave the canvas; simplex noise makes the field look more natural)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 174 · Falling Petals — 飄落花瓣
 
-Petals drift down slowly while rotating; the cursor passing by blows them away
+Petals drift down spinning, and the cursor blows them away
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: petals sakura falling snow weather season Petals Sakura Snow Weather Falling Particles Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 花瓣 櫻花 飄落 下雪 天氣 季節 Petals Sakura Snow Weather Falling Particles Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas particles
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/174-falling-petals.md](examples_en/bg/174-falling-petals.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Falling Petals (飄落花瓣)" motion effect: Dozens of petals drift slowly down from the top of the background. Each sways side to side, flips over (simulating a flip with scaling) and rotates individually, with slightly different speeds and sizes; when the cursor passes by, it blows nearby petals away according to its movement direction and speed, after which the petals slowly return to their natural falling. It can also be swapped for weather particles such as snowflakes or raindrops. (Canvas 2D: each petal has a position, velocity, angle and sway phase; cursor velocity = the difference between this frame's and the previous frame's coordinates, petals within range receive a push according to distance, which then decays gradually; when a petal falls past the bottom of the screen it returns to the top and respawns)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Falling Petals" motion effect: Dozens of petals drift slowly down from the top of the background, each swaying side to side, flipping (scale is used to fake turning over) and spinning, with slightly varied speeds and sizes; when the cursor passes, nearby petals are blown away according to its direction and speed, then gradually return to falling naturally. Can be swapped for snowflakes, raindrops or other weather particles. (Canvas 2D: each petal has a position, velocity, angle and sway phase; cursor velocity = the difference between this frame's and last frame's position, petals within range get a push based on distance that decays over time; petals that fall off the bottom respawn at the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 175 · Matrix Rain — 數字雨
 
-Columns of characters fall like rain, with afterimage trails
+Columns of characters fall like rain with trailing afterglow
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: Canvas
-- Uses: Background Decoration
-- Style / keywords: matrix rain hacker code characters matrix tech Matrix Code Rain Hacker Digital Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor
+- Style / keywords: 數字雨 駭客 程式碼 字元 矩陣 科技 Matrix Code Rain Hacker Digital Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas text
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/175-matrix-rain.md](examples_en/bg/175-matrix-rain.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Matrix Rain (數字雨)" motion effect: The whole section is filled with columns of characters falling down (katakana, numbers, English), each column at a consistent speed with a different starting point. The frontmost character is brightest, and the characters behind it gradually dim, pulling out a trail; after falling to the bottom, it randomly returns to the top and starts again. Tech, hacker feel. (Canvas 2D: number of columns = width / font size, each column records its current y; about every 55ms cover the whole screen once with a translucent background color, then draw a random character at each column's current position, y moves down one cell, and resets randomly after exceeding the screen)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Matrix Rain" motion effect: The whole area fills with columns of falling characters (katakana, numbers, Latin letters), each column at the same speed but a different starting point; the leading character is brightest and the ones behind it darken into a trail; on reaching the bottom, a column restarts from the top at random. A tech / hacker feel. (Canvas 2D: number of columns = width ÷ font size, each column tracks its current y; about every 55ms cover the whole canvas with a semi-transparent fill, then draw a random character at each column's position and move y down one row, resetting randomly once off-screen)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 176 · Metaballs — 融合球
 
-Several spheres float and move; when they get close, they stick together like liquid
+Floating blobs stick together like liquid when they get close
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: metaballs liquid goo organic lava lamp Metaballs Liquid Blob Gooey Lava Lamp Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 融合球 液體 黏液 有機 熔岩燈 Metaballs Liquid Blob Gooey Lava Lamp Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas field
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/176-metaballs.md](examples_en/bg/176-metaballs.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Metaballs (融合球)" motion effect: Several spheres of different sizes float slowly in the background and bounce off the boundaries. When two spheres come close, their edges smoothly stick together like liquid, pulling out a connecting neck, and break apart again when they separate; one of the spheres follows the cursor, so you can go and 'stick' to the other spheres. An organic feel like a lava lamp. (Canvas: on a low-resolution grid, calculate each cell's field strength Σ r²/d², fill with color where it exceeds a threshold and soften the edges for a smooth transition, then scale up and draw to the canvas; or use the gooey technique with a CSS filter blur + contrast)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Metaballs" motion effect: A few blobs of different sizes float slowly in the background, bouncing off the edges; when two get close their edges merge smoothly like liquid, stretching a connecting neck, and break apart again when they separate; one blob follows the cursor so you can “stick” it to the others. An organic lava-lamp feel. (Canvas: on a low-resolution grid compute each cell's field strength Σ r²/d², fill cells above a threshold with soft edges, then draw it scaled up; or use the CSS filter blur + contrast “gooey” trick)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 178 · Magnetic Dot Grid — 磁力點陣
 
-A full screen of small dots; as the cursor passes, they are pushed away and grow larger
+A full grid of dots is pushed away and grows as the cursor passes
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, UI Interaction
-- Style / keywords: dot grid dots grid magnetic repel interactive background Dot Grid Repel Magnetic Interactive Background Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, UI interaction
+- Style / keywords: 點陣 圓點 網格 磁力 排斥 互動背景 Dot Grid Repel Magnetic Interactive Background Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas spring
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/178-magnetic-dot-grid.md](examples_en/bg/178-magnetic-dot-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnetic Dot Grid (磁力點陣)" motion effect: The background is a neat arrangement of fine dots. When the cursor moves, nearby dots are pushed outward and become larger and switch to an accent color — the closer they are, the farther they are pushed — and after it leaves they return to their original positions with a spring-like motion, forming a dent that flows with the cursor. A low-key background with a strong sense of interaction. (Canvas 2D: each dot records its original position, target position = original position + direction away from the cursor × influence coefficient, use velocity + damping for spring rebound; size and opacity are interpolated according to distance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnetic Dot Grid" motion effect: The background is a neat grid of tiny dots; as the cursor moves, nearby dots are pushed outward, grow and switch to the accent color, the closer the farther, then spring back into place after it leaves, forming a dent that follows the cursor. Subtle but very interactive. (Canvas 2D: each dot stores its original position; target = original + direction away from cursor × influence factor, with velocity + damping for a spring return; size and opacity interpolated by distance)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 179 · Water Ripple — 水波漣漪
 
-Wherever the cursor glides or clicks, the screen ripples like a water surface
+Where the cursor passes or clicks, the surface ripples like water
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: water ripples water surface ripples refraction Water Ripple Wave Refraction Liquid Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 水波 漣漪 水面 波紋 折射 Water Ripple Wave Refraction Liquid Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas pixels
-- Example text: "Water Surface" (stage background: dark)
+- Example text: "WATER" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/179-water-ripple.md](examples_en/bg/179-water-ripple.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Water Ripple (水波漣漪)" motion effect: The whole section is like a sheet of water. As the cursor glides over it, it creates small ripples along its path; clicking creates larger ripples. The ripples spread outward, interfere with each other and gradually calm down, and the graphics and text beneath the water surface are refractively distorted along with the ripples; when there is no interaction, a drop of water occasionally falls automatically. (Canvas: on a low resolution, use two height buffers to run the classic water ripple algorithm next = (average of the four neighbors × 2 − prev) × damping; when drawing, offset the sampling of the base image's pixels according to the height gradient, then scale up to the canvas)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Water Ripple" motion effect: The whole area acts like a water surface: moving the cursor leaves small ripples along its path and clicking makes a bigger one; the ripples spread outward, interfere with each other and gradually settle, and the text and images under the water refract and distort with them; when idle, an occasional drop falls on its own. (Canvas: the classic water algorithm on two low-resolution height buffers, next = (average of four neighbors × 2 − prev) × damping; when drawing, offset the sampling of the base image by the height gradient, then scale up to the canvas)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 181 · Fireworks — 煙火
 
-Fireworks rise to the clicked position and burst; they launch automatically when there is no interaction
+Fireworks rise to where you click and burst; they launch on their own when idle
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click, Loop · Idle
+- Component: Background (`bg`)
+- Timing: Hover & click, Idle loop
 - Tech: Canvas
-- Uses: Emphasis, Background Decoration
-- Style / keywords: fireworks celebration explosion particles event festival Fireworks Celebration Particles Explosion Click Canvas particles particles requestAnimationFrame interactive background
+- Uses: Emphasis, Background decor
+- Style / keywords: 煙火 慶祝 爆炸 粒子 活動 節慶 Fireworks Celebration Particles Explosion Click Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas particles
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 - Full example: [examples_en/bg/181-fireworks.md](examples_en/bg/181-fireworks.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Fireworks (煙火)" motion effect: A night-sky background. When you click any position, a firework is launched from the bottom of the screen, rises to the clicked spot, and upon arrival bursts into dozens of sparks. The sparks scatter in all directions, fall under gravity, slow down due to drag and gradually fade out, leaving brief trails; when there is no interaction, they launch automatically at random. Suitable for event pages and completion celebrations. (Canvas 2D: the rocket rises with ease-out interpolation, on explosion an array of particles is created, each frame the velocity (× drag, + gravity) and lifespan are updated; each frame the screen is covered with a translucent background color for trails)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Fireworks" motion effect: A night-sky background: clicking anywhere launches a firework from the bottom of the screen up to the click point, where it bursts into dozens of sparks that scatter, fall under gravity, slow with drag and gradually fade, leaving brief trails; when idle, fireworks launch randomly on their own. Good for campaign pages and completion celebrations. (Canvas 2D: rockets rise with ease-out interpolation; on burst create a particle array, each frame updating velocity (× drag, + gravity) and lifetime; cover the canvas with a semi-transparent fill each frame for trails)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 222 · Grain Gradient — 顆粒漸層
 
-A soft, large gradient flows slowly, with a layer of fine, flickering film grain on top
+Soft, large gradients flow slowly under a layer of fine jittering film grain
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Grain Noise Film Grain Gradient Texture Grain Noise Film Gradient Texture Mesh Gradient mesh gradient Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 顆粒 雜訊 底片 噪點 漸層 質感 Grain Noise Film Gradient Texture 網格漸層 mesh gradient 背景 氛圍
 - Tag: SVG noise
 - Example text: "Grain" (stage background: dark)
 - Added: 2026-10-19
 - Full example: [examples_en/bg/222-grain-gradient.md](examples_en/bg/222-grain-gradient.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Grain Gradient (顆粒漸層)" motion effect: A Hero background of three large, soft-edged gradient glows that slowly move in an interlaced pattern and drift back and forth on a cycle of about 12 seconds; on top is a layer of very fine film grain (noise) texture, with the grain flickering several times per second, giving the image an analog print-like texture, while the foreground title stays clear. (CSS: multiple radial-gradients layered in the same background, with keyframes animating background-position; the grain layer uses noise generated by SVG feTurbulence as its background-image, with mix-blend-mode:overlay and low opacity, using steps() keyframes with random displacement to create the flicker)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Grain Gradient" motion effect: A hero background of three large soft-edged gradient glows that drift slowly past each other on a cycle of about 12 s; on top sits a very fine film-grain (noise) texture that jitters several times a second, giving an analog print feel, while the headline in front stays clear. (CSS: several radial-gradients in one background with keyframes animating background-position; the grain layer uses noise from SVG feTurbulence as a background-image with mix-blend-mode:overlay at low opacity, randomly offset with steps() keyframes for the jitter)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 223 · Retro Grid Horizon — 復古透視網格
 
-A striped sunset above the horizon, and a perspective grid floor continuously advancing forward
+A striped sunset on the horizon over a perspective grid floor that keeps moving forward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Retro Synthwave synthwave vaporwave Perspective Grid Floor Horizon Sunset 80s Retro Grid Horizon Perspective Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 復古 合成波 synthwave vaporwave 透視 網格 地板 地平線 夕陽 80年代 Retro Grid Horizon Perspective 背景 氛圍
 - Tag: CSS 3D
 - Example text: "RETRO WAVE" (stage background: dark)
 - Added: 2026-10-19
 - Full example: [examples_en/bg/223-retro-grid-horizon.md](examples_en/bg/223-retro-grid-horizon.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Retro Grid Horizon (復古透視網格)" motion effect: An 80s synthwave-style background: in the middle of the screen is a horizon line; above it is a circular sunset whose lower half is cut by horizontal stripes, with a soft glow; below is a perspective-tilted grid floor whose grid lines continuously advance toward the viewer and fade out in the distance, creating a feeling of endlessly driving forward; the title floats above the sunset with a slight glow. (CSS: the floor is two sets of linear-gradient grid lines, with transform:perspective + rotateX(72deg), and keyframes advancing background-position by one grid length for a seamless loop; the far end fades out with a mask; the sunset stripes use a repeating-linear-gradient mask)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Retro Grid Horizon" motion effect: An 80s synthwave background: a horizon line across the middle with a round sunset above it, its lower half cut by horizontal stripes and softly glowing; below is a perspective-tilted grid floor whose lines keep advancing toward the viewer and fade in the distance, like driving forward forever; the title floats above the sun with a slight glow. (CSS: the floor is two sets of linear-gradient grid lines with transform:perspective + rotateX(72deg), keyframes moving background-position by one grid cell for a seamless loop; the far end fades with a mask; the sun's stripes use a repeating-linear-gradient mask)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 224 · Bokeh Lights — 散景光點
 
-Soft-focus light spots of different sizes slowly float upward, fading in and out
+Soft-focus light spots of various sizes drift up and fade in and out
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Bokeh Light Spots Soft Focus Bubbles Floating Rise Dreamy Bokeh Lights Bubbles Floating Blur Background Atmosphere
+- Uses: Background decor, Headline & hero
+- Style / keywords: 散景 光點 柔焦 泡泡 漂浮 上飄 夢幻 Bokeh Lights Bubbles Floating Blur 背景 氛圍
 - Tag: CSS blur
 - Example text: "Bokeh" (stage background: dark)
 - Added: 2026-10-19
 - Full example: [examples_en/bg/224-bokeh-lights.md](examples_en/bg/224-bokeh-lights.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bokeh Lights (散景光點)" motion effect: In the background float more than ten circular light spots of different sizes with a soft-focus blur; each slowly floats upward from below at a different speed (about 7-14 seconds), drifting slightly left and right along the way, fading in as it appears and fading out near the top, each with different opacity, creating a dreamy, warm atmosphere; the title in the center stays clear. (CSS: each light spot uses CSS variables to set its size, horizontal position, duration, negative animation-delay and offset, with filter:blur, and keyframes control translate and opacity)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bokeh Lights" motion effect: A dozen or so round soft-focus light spots of various sizes float in the background, each drifting up from below at its own speed (about 7–14 s), swaying slightly sideways, fading in as it appears and out near the top, each at a different opacity, for a dreamy, warm mood; the title in the middle stays clear. (CSS: each spot sets its size, horizontal position, duration, negative animation-delay and sway via CSS variables, with filter:blur and keyframes for translate and opacity)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 226 · Pulse Rings — 同心圓擴散
+### 225 · Pulse Rings — 同心圓擴散
 
-A center point pulses regularly, and rings expand outward one after another and fade out
+A center dot pulses as rings spread out and fade
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Emphasis, App Interface
-- Style / keywords: Concentric Circles Expand Pulse Radar Sound Waves Live Location Signal Pulse Rings Ripple Radar Signal Live Background Atmosphere
+- Uses: Background decor, Emphasis, App UI
+- Style / keywords: 同心圓 擴散 脈動 雷達 聲波 直播 定位 訊號 Pulse Rings Ripple Radar Signal Live 背景 氛圍
 - Tag: CSS keyframes
 - Example text: "Live" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/226-pulse-rings.md](examples_en/bg/226-pulse-rings.md)
+- Full example: [examples_en/bg/225-pulse-rings.md](examples_en/bg/225-pulse-rings.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pulse Rings (同心圓擴散)" motion effect: At the center of the screen is a solid dot that gently pulses regularly; from its position, thin rings continuously expand outward one after another, growing larger and gradually fading away, with multiple rings offset in time to form continuous ripples, like radar, sound waves, or a "live" signal; a short label can be placed on the center dot. (CSS: 3-4 rings share the same keyframes: scale 0.15 to 1.25, opacity 0.9 to 0, evenly offset with negative animation-delay; the center dot uses another scale keyframes)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pulse Rings" motion effect: A solid dot in the center pulses gently and steadily, while thin rings keep spreading out from it, growing and fading away; several rings staggered in time form continuous ripples, like radar, sound waves or a “live” signal; a short label can sit on the center dot. (CSS: 3–4 rings share one keyframes: scale 0.15 → 1.25, opacity 0.9 → 0, evenly staggered with negative animation-delay; the center dot uses a separate scale keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 227 · Sunburst Rays — 旋轉光芒
+### 226 · Sunburst Rays — 旋轉光芒
 
-Radial rays slowly rotate behind the title, brightest at the center and fading outward
+Radiating rays slowly rotate behind the headline, brightest at the center
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis, Background Decoration
-- Style / keywords: Rays Radiate Sunlight Rotating Celebration Award Prize Draw Sunburst Rays Rotating God Rays Conic Background Atmosphere
+- Uses: Headline & hero, Emphasis, Background decor
+- Style / keywords: 光芒 放射 太陽光 旋轉 慶祝 得獎 抽獎 Sunburst Rays Rotating God Rays Conic 背景 氛圍
 - Tag: conic-gradient
 - Example text: "WINNER" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/227-sunburst-rays.md](examples_en/bg/227-sunburst-rays.md)
+- Full example: [examples_en/bg/226-sunburst-rays.md](examples_en/bg/226-sunburst-rays.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sunburst Rays (旋轉光芒)" motion effect: Behind the title is a ring of ray stripes radiating outward from the center; the whole ring slowly rotates at a speed of about 30 seconds per revolution, brightest at the center and gradually blending into the background outward, like the spotlight effect of an award, prize draw, or celebration scene. (CSS: repeating-conic-gradient draws the radial stripes and is enlarged beyond the container, keyframes rotate 360deg linear infinite; a radial-gradient layer on top makes the center bright and the edges dark)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sunburst Rays" motion effect: Behind the headline, a ring of light rays radiates from the center and slowly rotates about once every 30 s, brightest in the middle and blending into the background toward the edges, like the spotlight on an award, prize-draw or celebration screen. (CSS: a repeating-conic-gradient draws the radial stripes, scaled beyond the container, keyframes rotate 360deg linear infinite; a radial-gradient layer on top keeps the center bright and edges dark)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 228 · Twinkling Sky — 閃爍星空
+### 227 · Twinkling Sky — 閃爍星空
 
-Stars all over the sky twinkle individually, a meteor occasionally streaks past, and the starry sky shifts with slight parallax as the cursor moves
+Stars twinkle on their own, a meteor occasionally streaks by, and the sky shifts with the cursor
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Starry Sky Stars Twinkle Meteor Night Sky Universe Parallax Twinkling Stars Night Sky Shooting Star Canvas particles requestAnimationFrame Interactive Background Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 星空 星星 閃爍 流星 夜空 宇宙 視差 Twinkling Stars Night Sky Shooting Star Canvas particles requestAnimationFrame 互動背景 背景 氛圍
 - Tag: Canvas 2D
-- Example text: "Good Night" (stage background: dark)
+- Example text: "GOOD NIGHT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/228-twinkling-sky.md](examples_en/bg/228-twinkling-sky.md)
+- Full example: [examples_en/bg/227-twinkling-sky.md](examples_en/bg/227-twinkling-sky.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Twinkling Sky (閃爍星空)" motion effect: A night-sky background: darker at the top with a soft glow lower down, filled with more than two hundred stars of different sizes and brightness, each twinkling slowly at its own speed and phase; when the brightest few reach peak brightness, fine cross-shaped sparkles appear; every few seconds a meteor streaks from the upper right diagonally down to the lower left, trailing a fading tail; when the cursor moves, the starry sky makes reverse parallax shifts of different magnitudes depending on the stars' depths. (Canvas 2D: each star records its position, radius, depth, twinkle frequency and phase, with brightness = sin(time x frequency + phase); meteors are line segments drawn with createLinearGradient; parallax displacement is smoothed with lerp)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Twinkling Sky" motion effect: A night-sky background, darker at the top with a soft glow toward the bottom, full of 200+ stars of different sizes and brightness, each twinkling slowly at its own speed and phase; the brightest few show a tiny cross-shaped sparkle at their peak. Every few seconds a meteor streaks diagonally from top right to bottom left with a fading tail. When the cursor moves, the sky shifts in reverse parallax by different amounts depending on each star's depth. (Canvas 2D: each star stores position, radius, depth, twinkle frequency and phase, brightness = sin(time × frequency + phase); meteors are line segments drawn with createLinearGradient; parallax offset smoothed with lerp)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 229 · Depth Parallax — 景深視差圖層
+### 228 · Depth Parallax — 景深視差圖層
 
-Three layers of graphics, front, middle and back, move in reverse following the cursor at different magnitudes according to distance, creating a sense of depth
+Three layers of shapes move opposite the cursor by different amounts for depth
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Parallax Depth Layers Three-Dimensional Mouse Cursor Mouse Parallax Depth Layers 3D Hero Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 視差 景深 圖層 立體 滑鼠 游標 Mouse Parallax Depth Layers 3D Hero 背景 氛圍
 - Tag: JS parallax
 - Example text: "Depth" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/229-depth-parallax.md](examples_en/bg/229-depth-parallax.md)
+- Full example: [examples_en/bg/228-depth-parallax.md](examples_en/bg/228-depth-parallax.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Depth Parallax (景深視差圖層)" motion effect: A Hero background made of three layers of decorative graphics: the far layer is a blurred large circle, the middle layer is a rounded square, and the front layer is a hollow ring, with the title sandwiched between the middle and front layers; when the cursor moves inside the section, each layer moves in the opposite direction from the cursor, with layers closer to the viewer moving more (for example far layer 15%, middle layer 45%, front layer 100%), and the title moves only slightly, creating a three-dimensional sense of depth, with smooth delayed following in the movement. (JS: mousemove calculates the cursor's ratio relative to the center, -0.5 to 0.5; each layer's translate = -ratio x that layer's coefficient, smoothed with a CSS transition or lerp)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Depth Parallax" motion effect: A hero background made of three layers of decorative shapes: blurred large circles at the back, rounded squares in the middle and outlined rings in front, with the headline between the middle and front layers. As the cursor moves in the area, each layer moves opposite the cursor, nearer layers moving more (e.g. back 15%, middle 45%, front 100%), while the headline moves only slightly, creating a 3D sense of depth with smooth, lagging follow. (JS: on mousemove compute the cursor's position relative to the center as -0.5 to 0.5, each layer translate = -ratio × its factor, smoothed with a CSS transition or lerp)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 230 · Wavy Lines — 起伏線條
+### 229 · Wavy Lines — 起伏線條
 
-A whole field of fine lines undulates like fabric, and the places the cursor passes are gently arched up
+A sheet of fine lines undulates like fabric and lifts where the cursor passes
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Lines Waves Undulate Fabric Terrain Contour Lines Wavy Lines Wave Field Terrain Canvas Interactive Background requestAnimationFrame Background Atmosphere
+- Uses: Headline & hero, Background decor
+- Style / keywords: 線條 波浪 起伏 布料 地形 等高線 Wavy Lines Wave Field Terrain Canvas 互動背景 requestAnimationFrame 背景 氛圍
 - Tag: Canvas 2D
 - Example text: "Flow" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/230-wavy-lines.md](examples_en/bg/230-wavy-lines.md)
+- Full example: [examples_en/bg/229-wavy-lines.md](examples_en/bg/229-wavy-lines.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Wavy Lines (起伏線條)" motion effect: The entire background is about 26 horizontal fine lines, each undulating from the superposition of two sets of sine waves of different frequencies and flowing slowly over time, with adjacent lines slightly offset in phase, so the whole field looks like flowing fabric or terrain lines; among them, every few lines are accented with a thicker, brighter line; where the cursor passes, nearby lines are smoothly arched upward, and recover after it leaves. (Canvas 2D: each line takes 80 points, y = baseline + sin(x*f1 + t + j*phase) * A1 + sin(x*f2 - t + j*phase) * A2, minus a Gaussian function centered on the cursor times height)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Wavy Lines" motion effect: The whole background is about 26 thin horizontal lines, each undulating from two sine waves of different frequencies added together and slowly flowing over time, with neighboring lines slightly out of phase, so the sheet looks like flowing fabric or contour lines; every few lines a thicker, brighter line adds accent. Where the cursor passes, nearby lines bulge smoothly upward and settle back after it leaves. (Canvas 2D: 80 points per line, y = base + sin(x×f1 + t + j×phase) × A1 + sin(x×f2 − t + j×phase) × A2, minus a Gaussian centered on the cursor × height)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 231 · Floating Shapes — 漂浮幾何
+### 230 · Floating Shapes — 漂浮幾何
 
-Geometric shapes such as circles, squares, triangles and rings randomly float and rotate slowly in the background
+Circles, squares, triangles and rings float and rotate randomly in the background
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Entrance
+- Component: Background (`bg`)
+- Timing: Idle loop, Enter
 - Tech: GSAP
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Floating Geometric Shapes Random Decoration Background Floating Shapes Geometric Random Decoration Background Atmosphere
+- Uses: Background decor, Headline & hero
+- Style / keywords: 漂浮 幾何 圖形 隨機 裝飾 背景 Floating Shapes Geometric Random Decoration 背景 氛圍
 - Tag: repeatRefresh
 - Example text: "Shapes" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/bg/231-floating-shapes.md](examples_en/bg/231-floating-shapes.md)
+- Full example: [examples_en/bg/230-floating-shapes.md](examples_en/bg/230-floating-shapes.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Floating Shapes (漂浮幾何)" motion effect: More than ten simple geometric shapes are scattered in the background: solid circles, rounded squares, triangles, hollow rings and crosses, of different sizes; on entrance each appears in sequence with an elastic scale-up, after which each shape continuously drifts slowly in a random direction and rotates, choosing a new random target on each round trip, looking natural and non-repetitive; the title sits in the middle. (GSAP: for each shape, gsap.to on x / y / rotation uses "random(-40,40)" strings, with duration random(3,6), ease sine.inOut, repeat:-1, yoyo:true, repeatRefresh:true; entrance with gsap.from scale:0 paired with back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Floating Shapes" motion effect: A dozen or so simple geometric shapes are scattered across the background: solid circles, rounded squares, triangles, outlined rings and crosses of various sizes. On entrance they pop in one by one with a spring; afterward each keeps drifting slowly in a random direction while rotating, picking a new random target on every back-and-forth so it looks natural and never repeats; the headline sits in the middle. (GSAP: each shape gsap.to x / y / rotation with "random(-40,40)" strings, duration random(3,6), ease sine.inOut, repeat:-1, yoyo:true, repeatRefresh:true; entrance gsap.from scale:0 with back.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Layout · Pages (layout) — 37
+## Layout & page (layout) — 40
 
 ### 092 · Scroll Reveal — 捲動揭示
 
-Fades in when scrolled to, with the progress bar in sync
+Fades in on scroll with a synced progress bar
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects
+- Uses: Scroll effect
 - Style / keywords: 
 - Tag: ScrollTrigger
-- Example text: "Scroll Reveal" (stage background: dark)
+- Example text: "SCROLL REVEAL" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/092-scroll-reveal.md](examples_en/layout/092-scroll-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Reveal (捲動揭示)" motion effect: In a scrollable region, the progress bar at the top fills in proportion to scrolling; each paragraph of text fades in from the left when it is scrolled to 85% of the viewport, and fades out again when scrolling back up. (GSAP: ScrollTrigger toggleActions "play none none reverse", the progress bar uses scrub:true)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Reveal" motion effect: In a scrollable area, a progress bar at the top fills with the scroll position, and each block of text fades in from the left when it reaches 85% of the viewport, fading back out when scrolling back up. (GSAP: ScrollTrigger toggleActions "play none none reverse", progress bar with scrub:true)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 093 · Horizontal Scroll — 橫向捲動
 
-Scroll down, and the content slides left
+Scroll down and the content slides left
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects
+- Uses: Scroll effect
 - Style / keywords: 
 - Tag: ScrollTrigger scrub
-- Example text: "Horizontal Scroll Showcase Works" (stage background: dark)
+- Example text: "SIDEWAYS SCROLL SHOW WORK" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/093-horizontal-scroll.md](examples_en/layout/093-horizontal-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Horizontal Scroll (橫向捲動)" motion effect: When scrolling down, a whole row of work cards instead slides horizontally to the left, so that scrolling to the very bottom lands exactly on the last card, like a horizontal portfolio showcase. (GSAP: ScrollTrigger pin (or sticky) + scrub, the x travel distance = track width − viewport width)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Horizontal Scroll" motion effect: Scrolling down moves a row of portfolio cards sideways to the left, reaching the last card exactly at the end, like a horizontal portfolio showcase. (GSAP: ScrollTrigger pin (or sticky) + scrub, x distance = track width − viewport width)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 094 · Parallax Layers — 視差圖層
 
-Far, middle and near layers move at different speeds
+Background, middle and foreground move at different speeds
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Background Decoration
+- Uses: Scroll effect, Background decor
 - Style / keywords: 
 - Tag: ScrollTrigger scrub
-- Example text: "Parallax" (stage background: dark)
+- Example text: "PARALLAX" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/094-parallax-layers.md](examples_en/layout/094-parallax-layers.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Parallax Layers (視差圖層)" motion effect: When scrolling, large background text in the far layer, dots in the middle layer and the title in the near layer move up and down at different speeds — the near layer fastest, the far layer slowest — creating depth-of-field parallax. (GSAP: one timeline bound to a ScrollTrigger with scrub, the three layers each set to a different yPercent range)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Parallax Layers" motion effect: While scrolling, big background text, mid-ground dots and a foreground headline move vertically at different speeds, fastest in front and slowest behind, creating depth parallax. (GSAP: one timeline bound to ScrollTrigger scrub, each of the three layers with its own yPercent range)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 101 · Scroll Spy Dot Nav — 捲動導覽點
 
-Side navigation dots light up with scrolling; click one to jump to that section
+Side dots light up as you scroll; tap to jump to a section
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered, Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: On scroll, Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects
-- Style / keywords: Scroll Navigation Side Navigation Dots Anchor Navigation Page Progress Navigation Scroll Spy Navigation Dot Navigation
+- Uses: UI interaction, Scroll effect
+- Style / keywords: 捲動導覽 側邊導覽點 錨點導覽 頁面進度導覽 Scroll Spy Navigation Dot Navigation
 - Tag: ScrollTrigger
-- Example text: "About Works Services Contact" (stage background: dark)
+- Example text: "ABOUT WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/101-scroll-spy-dot-nav.md](examples_en/layout/101-scroll-spy-dot-nav.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scroll Spy Dot Nav (捲動導覽點)" motion effect: Scroll navigation / side navigation dots (Scroll Spy / Dot Navigation, also called anchor navigation or page progress navigation): a row of small dots is fixed on the right side of the page, each dot corresponding to one section; whichever section is scrolled to, its corresponding dot enlarges and fills with the accent color, with a pill label showing that section's name floating out beside it; between the dots there is a thin track, and the progress bar inside the track grows downward in proportion to the whole page's scrolling; clicking any dot smoothly scrolls to that section, and hovering the mouse over a dot also shows its name. The sections alternate between light and dark background shades. (GSAP: one ScrollTrigger per section, start "top center", end "bottom center", onToggle toggles active; the progress bar uses scaleY with scrub:true; clicking uses gsap.to(scroller,{scrollTop}) or ScrollToPlugin)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scroll Spy Dot Nav" motion effect: Scroll spy / dot navigation (also called anchor navigation or page progress nav): a column of small dots is fixed on the right side of the page, one per section; as you scroll into a section its dot grows and fills with the accent color, and a pill label with the section name pops out beside it. A thin track runs between the dots with a progress bar growing down it with overall scroll. Clicking a dot smoothly scrolls to that section, and hovering a dot also shows its name. Sections alternate between darker and lighter backgrounds. (GSAP: one ScrollTrigger per section, start "top center", end "bottom center", onToggle to switch active; progress bar scaleY with scrub:true; clicks use gsap.to(scroller,{scrollTop}) or ScrollToPlugin)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 117 · Shrinking Sticky Header — 導覽列捲動縮小
 
-When scrolling down, the navigation bar gets shorter, the Logo shrinks, and a frosted-glass background is added
+On scroll, the nav bar shrinks, the logo gets smaller and frosted glass appears
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: CSS
-- Uses: Scroll Effects, UI Interaction
-- Style / keywords: Navigation Bar Header Menu header navbar Scroll Shrink Sticky Frosted Glass Sticky Shrink Header On Scroll
+- Uses: Scroll effect, UI interaction
+- Style / keywords: 導覽列 頁首 選單 header navbar 捲動 縮小 黏著 毛玻璃 Sticky Shrink Header On Scroll
 - Tag: Sticky
 - Example text: "LOGO" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/117-shrinking-sticky-header.md](examples_en/layout/117-shrinking-sticky-header.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shrinking Sticky Header (導覽列捲動縮小)" motion effect: The header navigation bar is fixed at the very top (sticky). At the top of the page the navigation bar is taller, the Logo is larger and the background is transparent; as soon as you scroll down past a certain distance, the navigation bar smoothly becomes shorter, the Logo shrinks, and a translucent frosted-glass background and a faint shadow appear; scrolling back to the top restores the original state. About a 0.35-second transition. (How it works: listen to scroll, and add a .shrink class when scrollY exceeds a certain value; CSS transitions padding, font-size, background and box-shadow, with the background using backdrop-filter:blur)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shrinking Sticky Header" motion effect: The header nav is fixed at the top (sticky). At the top of the page it is taller with a larger logo and a transparent background; once you scroll down a little, it smoothly gets shorter, the logo shrinks, and a semi-transparent frosted-glass background with a faint shadow appears, restoring when you scroll back to the top. About a 0.35 s transition. (How: listen to scroll and add a .shrink class when scrollY passes a threshold; CSS transitions padding, font-size, background and box-shadow, with backdrop-filter:blur for the background)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 125 · Gentle Fade Up — 柔和上浮
 
-Elements in a section gently appear from top to bottom in reading order
+Elements fade gently up in reading order
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance
+- Component: Layout & page (`layout`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Section Paragraph Heading Rise Fade In Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva Style Canva Rise Rise
+- Uses: Headline & hero
+- Style / keywords: 區塊 段落 標題 上浮 淡入 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy Canva 風格 Canva Rise 上升
 - Tag: Fade up
-- Example text: "Let design tell the story" (stage background: dark)
+- Example text: "LET DESIGN TELL STORIES" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/125-gentle-fade-up.md](examples_en/layout/125-gentle-fade-up.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gentle Fade Up (柔和上浮)" motion effect: When a content section (kicker, main heading, two lines of body copy, and a button) enters, each element gently rises from about 18px below and fully transparent and fades in, following top-to-bottom reading order, with about 0.14 seconds between elements, about 0.9 seconds each, easing out smoothly (power2.out), with no bounce and no scaling, so the eye is naturally led from the heading to the button. (GSAP: fromTo y:18 / opacity:0 → y:0 / opacity:1, stagger 0.14; on a real site, pair it with ScrollTrigger to play once when the section enters the viewport)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gentle Fade Up" motion effect: When a content block (eyebrow, headline, two lines of body text, button) enters, each element floats gently up from about 18px below and fades in from fully transparent, in top-to-bottom reading order, about 0.14 s apart and about 0.9 s each with a smooth ease-out (power2.out). No bounce or scaling, so the eye is led naturally from the headline to the button. (GSAP: fromTo y:18 / opacity:0 → y:0 / opacity:1, stagger 0.14; on a real site play it once with ScrollTrigger when the block enters the viewport)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 127 · Timeline Draw — 時間軸延伸
 
-A line extends downward, and each step appears as the line reaches it
+A line extends downward, revealing each step it reaches
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: Enter, On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Timeline Process Steps Journey Line Extend Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 時間軸 流程 步驟 歷程 線條 延伸 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Timeline
-- Example text: "Discovery Concepts Design Launch" (stage background: dark)
+- Example text: "BRIEF IDEAS DESIGN LAUNCH" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/127-timeline-draw.md](examples_en/layout/127-timeline-draw.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Timeline Draw (時間軸延伸)" motion effect: A vertical timeline: a thin line on the left slowly extends downward from the top (about 2.4 seconds, ease-in-out); whenever the line extends to a node, that node's dot, heading, and description row gently slide in and fade in from about 10px to the left, letting the eye follow the line all the way down through the process. (GSAP: the line scaleY 0→1, with transform-origin at the top; each node does fromTo x:-10 / opacity:0 at its corresponding time point; on a real site, ScrollTrigger scrub can be used so the line's length follows scroll progress)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Timeline Draw" motion effect: A vertical timeline: a thin line on the left slowly extends down from the top (about 2.4 s, ease-in-out), and each time it reaches a node, that node's dot, title and description line slide in gently from about 10px to the left and fade in, so the eye follows the line down through the whole process. (GSAP: line scaleY 0→1 with transform-origin at the top; each node fromTo x:-10 / opacity:0 at its matching time; on a real site use ScrollTrigger scrub so the line length follows scroll progress)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 128 · Z-pattern Reveal — Z 字閱讀動線
 
-A homepage layout appears in sequence following a Z-pattern reading order
+A homepage layout appears in Z-pattern reading order
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance
+- Component: Layout & page (`layout`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero
-- Style / keywords: Homepage Hero Layout Z Shape F Shape Reading Pattern Logo Navigation Image Action Button Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: Headline & hero
+- Style / keywords: 首頁 Hero 版面 Z 字 F 字 閱讀模式 Logo 導覽 圖片 行動按鈕 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Z-pattern
-- Example text: "Let the flow happen naturally" (stage background: dark)
+- Example text: "NATURAL FLOW" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/128-z-pattern-reveal.md](examples_en/layout/128-z-pattern-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Z-pattern Reveal (Z 字閱讀動線)" motion effect: When a homepage hero enters, the elements fade in and rise in sequence following a Z-pattern reading path: logo at top left → navigation menu at top right → main heading and body copy on the left → hero image on the right → call-to-action button at bottom left → secondary link at bottom right. Each element is spaced about 0.4 seconds apart, rising gently from about 12px below, with an even rhythm and no exaggerated displacement, so the user's gaze moves in the designed order. (The thin lines in the preview only illustrate the Z path and are not needed on a real site. GSAP: arrange the elements in an array in reading order, fromTo y:12 / opacity:0, stagger 0.42, ease power2.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Z-pattern Reveal" motion effect: When the homepage hero enters, elements fade and rise in the order of a Z-shaped reading path: top-left logo → top-right nav menu → headline and body on the left → hero image on the right → call-to-action button at bottom left → secondary link at bottom right. Each element is about 0.4 s apart and floats up gently from about 12px below, with an even rhythm and no exaggerated movement, so the user's eye moves in the designed order. (The thin line in the preview only illustrates the Z path and isn't needed on a real site. GSAP: order the elements by reading order, fromTo y:12 / opacity:0, stagger 0.42, ease power2.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 142 · Pull to Refresh — 下拉重新整理
 
-Pull a list down, a spinning icon appears, and on release it loads and springs back
+Pull the list down, a spinner appears, release to load and spring back
 
-- Component: Layout · Pages (`layout`)
-- Timing: Drag Gesture
+- Component: Layout & page (`layout`)
+- Timing: Drag & gesture
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Pull Down Refresh Reload List Gesture Pull Refresh Spinner Gesture App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 下拉 重新整理 刷新 列表 手勢 Pull Refresh Spinner Gesture App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Pull to refresh
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/142-pull-to-refresh.md](examples_en/layout/142-pull-to-refresh.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Pull to Refresh (下拉重新整理)" motion effect: When you pull down at the top of a mobile list page, the list follows the finger downward (the further you pull, the greater the resistance), and a circular loading icon is revealed above; the icon's rotation angle increases with the pull distance. On release, the icon keeps spinning to indicate loading; when loading finishes, the list smoothly springs back to the top, and the newest item is briefly highlighted before fading back. (GSAP: get the pull distance from the gesture using Draggable or Observer and multiply it by a damping coefficient; on release, a timeline: spinner rotation → list y back to 0 (power3.out) → the new item's background fades out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Pull to Refresh" motion effect: On a mobile list page, pulling down from the top moves the list with the finger (with increasing resistance), revealing a round loading icon above whose rotation increases with the pull distance; on release the icon keeps spinning while loading, then the list springs smoothly back to the top and the newest item briefly highlights before fading back. (GSAP: get the pull distance with Draggable or Observer and multiply by a damping factor; on release a timeline: spinner rotation → list y back to 0 (power3.out) → new item's background fades)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 143 · Bottom Sheet — 底部抽屜
 
-The background dims and a menu slides up from the bottom with a little spring
+The background dims and a sheet slides up from the bottom with a little spring
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Exit
+- Component: Layout & page (`layout`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Bottom Sheet Bottom Menu Popup Share Action Menu Bottom Sheet Action Sheet Drawer Modal App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 底部抽屜 底部選單 彈出 分享 動作選單 Bottom Sheet Action Sheet Drawer Modal App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Bottom sheet
-- Example text: "Share to" (stage background: dark)
+- Example text: "SHARE TO" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/143-bottom-sheet.md](examples_en/layout/143-bottom-sheet.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bottom Sheet (底部抽屜)" motion effect: After tapping an action such as 'Share,' the screen gets a translucent overlay that gradually darkens, and a menu panel slides up from the bottom of the screen with a slight bounce (about 0.6 seconds). The panel has a small handle at its top, and the options inside fade in in sequence from 8px below; on close, the panel slides quickly down and out (about 0.35 seconds, accelerating) and the overlay fades out. (GSAP: panel yPercent 100→0, ease back.out(1.1); options stagger 0.06; closing uses power2.in; in a real app, the user can drag the handle down to close it)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bottom Sheet" motion effect: After an action such as “Share”, a semi-transparent overlay gradually dims the screen and a menu panel slides up from the bottom with a slight bounce (about 0.6 s); a small grab handle sits at the top of the panel, and the options inside fade in from 8px below one after another. On close, the panel slides down quickly (about 0.35 s, accelerating) and the overlay fades out. (GSAP: panel yPercent 100→0, ease back.out(1.1); options stagger 0.06; close with power2.in; a real app can let users drag the handle down to close)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 144 · Tab Bar Indicator — 底部導覽列切換
 
-When a tab is tapped, the pill indicator stretches and slides to the new position, and the icon pops
+Tapping a tab stretches the pill indicator over to it and pops the icon
 
-- Component: Layout · Pages (`layout`)
-- Timing: Switch, Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Switch, Hover & click
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Bottom Navigation Bar Tabs tab bar Navigation Indicator Switch Bottom Navigation Indicator Gooey App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 底部導覽列 分頁 tab bar 導覽 指示器 切換 Bottom Navigation Indicator Gooey App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Tab bar
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/144-tab-bar-indicator.md](examples_en/layout/144-tab-bar-indicator.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tab Bar Indicator (底部導覽列切換)" motion effect: An app's pill-shaped bottom navigation bar has 4 icons, with a pill indicator under the current tab; when another tab is tapped, the indicator first stretches toward the target, covering both the old and new positions at once (about 0.18 seconds), then contracts onto the new tab (about 0.34 seconds, decelerating), flowing across like liquid; the new tab's icon simultaneously pops back from 0.7x to its original size, contrasting with the indicator. (GSAP: a two-stage timeline changes the indicator's x and width; the icon scale uses back.out(3))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tab Bar Indicator" motion effect: A pill-shaped bottom nav bar with 4 icons and a pill indicator under the current tab; when another tab is tapped, the indicator first stretches toward the target, covering both old and new positions (about 0.18 s), then contracts onto the new tab (about 0.34 s, ease-out), flowing over like liquid; the new tab's icon springs back from 0.7× to full size, contrasting with the indicator. (GSAP: a two-step timeline changing the indicator's x and width; icon scale uses back.out(3))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 150 · Splash to Home — 啟動頁轉場
 
-The launch logo pops out and breathes, then zooms through the screen into the home page
+A launch logo pops and breathes, then zooms through into the home screen
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance
+- Component: Layout & page (`layout`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: App Interface, Transitions, Logo · Brand
-- Style / keywords: Splash Screen Opening splash Loading Logo Home Transition Launch Screen Intro Zoom Through App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, Transition, Logo & brand
+- Style / keywords: 啟動頁 開場 splash 載入 Logo 首頁 轉場 Launch Screen Intro Zoom Through App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Splash
 - Example text: "M" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/150-splash-to-home.md](examples_en/layout/150-splash-to-home.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Splash to Home (啟動頁轉場)" motion effect: When the app opens, the logo in the center of the screen pops out from small (back.out) and breathes gently once; then the logo accelerates and zooms until it fills the whole screen and fades out, as if passing through the logo into the app, while the home content underneath (hero card, list) fades in and rises in sequence from top to bottom. The whole sequence is about 2 seconds, ending on the home screen. (GSAP: timeline: logo scale 0.6→1 → yoyo 1.06 → scale 14 (power3.in) + the splash layer opacity 0 → home elements stagger fromTo y:10 / opacity:0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Splash to Home" motion effect: When the app opens, the logo in the middle pops up from small (back.out) and breathes once; then it accelerates and scales up to fill the whole screen while fading, as if passing through the logo into the app, while the home content underneath (hero card, list) fades and rises in from top to bottom. About 2 s in total, ending on the home screen. (GSAP: timeline: logo scale 0.6→1 → yoyo 1.06 → scale 14 (power3.in) + splash layer opacity 0 → home elements stagger fromTo y:10 / opacity:0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 156 · Hide Header on Scroll — 往下捲隱藏導覽列
 
-The navigation bar hides when scrolling down and slides out immediately when scrolling back up
+The nav hides when you scroll down and slides back the moment you scroll up
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects, App Interface
-- Style / keywords: Navigation Bar Header Menu header navbar Hide Show Direction Headroom Hide On Scroll Down Show On Scroll Up Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: UI interaction, Scroll effect, App UI
+- Style / keywords: 導覽列 頁首 選單 header navbar 隱藏 顯示 方向 Headroom Hide On Scroll Down Show On Scroll Up 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger direction
 - Example text: "LOGO" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/156-hide-header-on-scroll.md](examples_en/layout/156-hide-header-on-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hide Header on Scroll (往下捲隱藏導覽列)" motion effect: The header navigation bar is fixed at the top; when the user scrolls down (reading content), the navigation bar slides up out of the screen to make room; as soon as they scroll up (looking for the menu), it immediately slides back in from the top, and it is always shown at the very top; about 0.35 seconds, decelerating. Very common on mobile. (How to: compare the current and previous scrollY to judge direction, or use ScrollTrigger's self.direction; toggle a class so the header uses translateY(-100%), with a transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hide Header on Scroll" motion effect: The header nav is fixed at the top; when the user scrolls down (reading), it slides up out of view to make room, and as soon as they scroll up (looking for the menu) it slides right back in from the top; it's always shown at the very top. About 0.35 s, ease-out. Very common on mobile. (How: compare the current and previous scrollY to get the direction, or use ScrollTrigger's self.direction; toggle a class that sets the header to translateY(-100%), with a transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 161 · Circle Reveal Transition — 圓形擴張轉場
 
-When scrolling, a circular mask expands from the center, revealing the next chapter
+A circular mask grows from the center as you scroll, revealing the next chapter
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered, Switch
+- Component: Layout & page (`layout`)
+- Timing: On scroll, Switch
 - Tech: GSAP
-- Uses: Transitions, Scroll Effects
-- Style / keywords: Transition Circle Mask Expand Reveal Section Circle Reveal Clip Path Transition Section Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Transition, Scroll effect
+- Style / keywords: 轉場 圓形 遮罩 擴張 揭開 章節 Circle Reveal Clip Path Transition Section 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: clip-path scrub
-- Example text: "Chapter Two" (stage background: dark)
+- Example text: "CHAPTER TWO" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/layout/161-circle-reveal-transition.md](examples_en/layout/161-circle-reveal-transition.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circle Reveal Transition (圓形擴張轉場)" motion effect: A transition between two sections: when scrolling, the next section appears from the center of the screen through a circular mask; the circle expands with scroll progress from 0 until it covers the whole screen, while the previous section's heading slowly shrinks and fades and the next section's heading scales back from 1.2x to its original size; scrolling back shrinks the circle back. (GSAP: a timeline bound to ScrollTrigger scrub, with the section pinned or sticky; tween clipPath "circle(0% at 50% 50%)" → "circle(75% at 50% 50%)")
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circle Reveal Transition" motion effect: A transition between two chapters: as you scroll, the next chapter appears from the center through a circular mask that grows with scroll progress from 0 until it covers the screen, while the previous chapter's title slowly shrinks and fades and the next title eases from 1.2× back to normal size; scrolling back shrinks the circle again. (GSAP: a timeline bound to ScrollTrigger scrub with the section pinned or sticky; tween clipPath "circle(0% at 50% 50%)" → "circle(75% at 50% 50%)")
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 167 · Sliding Nav Highlight — 選單滑塊跟隨
 
-When you hover over a menu item, a background pill slider follows to that item
+Hovering menu items slides a pill highlight to that item
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: menu navigation slider pill highlight follow nav pill hover indicator tabs hover hover mouse-enter hover-over interaction
+- Uses: UI interaction, App UI
+- Style / keywords: 選單 導覽 滑塊 膠囊 highlight 跟隨 nav pill hover indicator tabs hover 懸停 滑鼠移入 滑過 互動
 - Tag: CSS + JS
-- Example text: "Home Work Services Articles Contact" (stage background: dark)
+- Example text: "HOME WORK SERVICES BLOG CONTACT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/167-sliding-nav-highlight.md](examples_en/layout/167-sliding-nav-highlight.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sliding Nav Highlight (選單滑塊跟隨)" motion effect: A pill-shaped navigation bar. When the mouse moves over an item, a pill background slider smoothly slides over from its original position and changes width to fit that item, and the text simultaneously switches to a color that contrasts with the slider; when the mouse leaves the whole menu, the slider returns to the item for the current page. About 0.4 seconds, with a slight overshoot. (How to: on pointerenter, read the item's offsetLeft and offsetWidth, set the slider's translateX and width, transition cubic-bezier(.2,.9,.3,1.1))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sliding Nav Highlight" motion effect: A pill-shaped nav bar; when the mouse moves onto an item, a pill-shaped background slider glides over from its current position and resizes to fit that item, while the text switches to a color that contrasts with the slider; when the mouse leaves the whole menu, the slider returns to the current page's item. About 0.4 s with a tiny overshoot. (How: on pointerenter read the item's offsetLeft and offsetWidth and set the slider's translateX and width, transition cubic-bezier(.2,.9,.3,1.1))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 202 · Curtain Page Transition — 頁面轉場簾幕
 
-When switching pages, three curtains fall in sequence to cover the screen, then retract downward to reveal the new page
+On page change three curtains drop to cover, then pull down to reveal the new page
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Transitions
-- Style / keywords: page transition page change curtain mask SPA routing Page Transition Curtain Wipe Router layout page web structure
+- Uses: Transition
+- Style / keywords: 頁面轉場 換頁 簾幕 遮罩 SPA 路由 Page Transition Curtain Wipe Router 版面 頁面 網頁結構
 - Tag: Timeline
-- Example text: "Home Work About" (stage background: dark)
+- Example text: "HOME WORK ABOUT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/202-curtain-page-transition.md](examples_en/layout/202-curtain-page-transition.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Curtain Page Transition (頁面轉場簾幕)" motion effect: When a navigation click switches the page, three vertical strip curtains fall from the top in sequence (about 0.08 seconds apart) to cover the whole screen — at this moment the page behind is replaced with the new page — then the three curtains retract downward in sequence, and the new page's title and content blocks fade in and float up from top to bottom. The whole sequence takes about 1.4 seconds, giving page changes a complete sense of rhythm. (GSAP: curtains yPercent -101 to 0 to 101, stagger 0.08, ease power3.inOut; switch the content in the callback between the two segments; for an SPA it can be paired with Barba.js or a framework's route transition hooks)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Curtain Page Transition" motion effect: When a nav link is clicked, three vertical curtain panels drop from the top one after another (about 0.08 s apart) to cover the screen; the new page is swapped in behind them, then the three curtains pull away downward in turn and the new page's title and content blocks fade up from top to bottom. About 1.4 s in total, giving page changes a full rhythm. (GSAP: curtains yPercent -101→0→101, stagger 0.08, ease power3.inOut; switch content in a callback between the two halves; SPAs can pair it with Barba.js or the framework's route transition hooks)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 203 · Hamburger Menu Reveal — 漢堡選單展開
 
-Three lines transform into an X, and a fullscreen menu expands in a circle from the button
+Three lines turn into an X as a full-screen menu expands in a circle from the button
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click, Switch
+- Component: Layout & page (`layout`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: hamburger menu menu fullscreen navigation mobile X Hamburger Menu Overlay Fullscreen Nav Toggle layout page web structure
+- Uses: UI interaction, App UI
+- Style / keywords: 漢堡選單 選單 全螢幕 導覽 手機版 叉叉 Hamburger Menu Overlay Fullscreen Nav Toggle 版面 頁面 網頁結構
 - Tag: clip-path
-- Example text: "Home Work Services Contact" (stage background: dark)
+- Example text: "HOME WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/203-hamburger-menu-reveal.md](examples_en/layout/203-hamburger-menu-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hamburger Menu Reveal (漢堡選單展開)" motion effect: When the hamburger menu button at the top-right is clicked, the three lines transform into an X (the top and bottom lines rotate ±45 degrees and move to the middle, the middle line shortens and fades out), while the fullscreen menu expands with a circular mask centered on the button's position, and the menu items slide in from below and fade in, top to bottom in sequence (about 0.07 seconds apart); clicking again collapses it in reverse. About 0.6 seconds, ease in and out. (CSS: toggle an open class; menu layer clip-path:circle(0% at the button position) to circle(150%); the lines transition top and rotate; the items' transition-delay increases by index)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hamburger Menu Reveal" motion effect: Clicking the hamburger button at the top right morphs its three lines into an X (top and bottom lines rotate ±45° and move to the middle, the middle one shrinks and fades), while a full-screen menu expands from the button's position with a circular mask and the menu items slide up and fade in from top to bottom (about 0.07 s apart); clicking again reverses it. About 0.6 s, ease-in-out. (CSS: toggle an open class; the menu layer goes clip-path:circle(0% at button position) → circle(150%); lines transition top and rotate; items have transition-delay increasing by index)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 204 · Push Side Drawer — 側邊抽屜推移
 
-When the menu opens, the whole content page shrinks and pushes to the right, revealing the menu underneath
+Opening the menu shrinks the page and pushes it right to reveal the menu underneath
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click, Switch
+- Component: Layout & page (`layout`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: side menu drawer push shrink off-canvas mobile Side Drawer Push Menu Off Canvas Scale layout page web structure
+- Uses: UI interaction, App UI
+- Style / keywords: 側邊選單 抽屜 推移 縮小 off-canvas 手機 Side Drawer Push Menu Off Canvas Scale 版面 頁面 網頁結構
 - Tag: CSS transform
-- Example text: "Home Work Services Contact" (stage background: dark)
+- Example text: "HOME WORK SERVICES CONTACT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/204-push-side-drawer.md](examples_en/layout/204-push-side-drawer.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Push Side Drawer (側邊抽屜推移)" motion effect: When the hamburger icon is clicked, the current content page is pushed to the right as a whole and shrinks to about 86%, with rounded corners and a shadow added, pushed open like a card, revealing the menu hidden underneath, and the menu items slide in from the left and fade in, in sequence; clicking again slides the content page back to cover the menu. About 0.55 seconds, ease in and out. (CSS: content layer transform:translateX(38%) scale(.86), transform-origin at the middle of the left side, border-radius transitions along with it; the menu items are staggered with transition-delay)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Push Side Drawer" motion effect: Clicking the hamburger icon pushes the current page to the right and shrinks it to about 86%, adding rounded corners and a shadow as if it were a card pushed aside, revealing the menu hidden underneath, whose items slide in from the left one by one and fade in; clicking again slides the page back over the menu. About 0.55 s, ease-in-out. (CSS: the content layer transform:translateX(38%) scale(.86) with transform-origin at the left middle, transitioning border-radius too; menu items staggered with transition-delay)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 205 · Modal Dialog — 彈出視窗
 
-The background blurs and darkens, and a window pops out elastically from a slightly smaller, lower position
+The background blurs and dims as a dialog springs up from slightly smaller and lower
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Exit
+- Component: Layout & page (`layout`)
+- Timing: Enter, Exit
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: popup dialog window confirm modal dialog popup background blur Overlay layout page web structure
+- Uses: UI interaction, App UI
+- Style / keywords: 彈窗 對話框 視窗 確認 modal dialog popup 背景模糊 Overlay 版面 頁面 網頁結構
 - Tag: CSS transition
-- Example text: "Ready to submit?" (stage background: dark)
+- Example text: "SEND IT NOW?" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/205-modal-dialog.md](examples_en/layout/205-modal-dialog.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Modal Dialog (彈出視窗)" motion effect: After a button is clicked, the background gets a translucent mask and a slight blur (fading in over about 0.35 seconds), and a dialog floats elastically to the exact center from 90% size and a position slightly below center, with a slight overshoot; the content includes a title, a description, and Cancel / Confirm buttons; clicking the mask or either button fades the dialog out and shrinks it back, and the mask fades out. (CSS: toggle an open class; mask opacity + backdrop-filter:blur; dialog transform:translate(-50%,-40%) scale(.9) to translate(-50%,-50%) scale(1), transition cubic-bezier(.3,1.4,.5,1); remember to handle focus and closing with the Esc key)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Modal Dialog" motion effect: After a button is clicked, a semi-transparent overlay with a slight blur covers the background (fading in over about 0.35 s), and a dialog springs up from 90% size and slightly below center to the middle with a slight overshoot, containing a title, a description and Cancel / Confirm buttons; clicking the overlay or either button fades and shrinks the dialog away and fades the overlay out. (CSS: toggle an open class; overlay opacity + backdrop-filter:blur; the dialog transform:translate(-50%,-40%) scale(.9) → translate(-50%,-50%) scale(1), transition cubic-bezier(.3,1.4,.5,1); remember focus handling and closing with Esc)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 206 · Accordion FAQ — 手風琴問答
 
-When a question is clicked, its answer area smoothly expands, the plus turns into an X, and the other questions collapse at the same time
+Opening a question smoothly expands the answer and turns + into ×, closing the others
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click, Switch
+- Component: Layout & page (`layout`)
+- Timing: Hover & click, Switch
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data
-- Style / keywords: Accordion FAQ Expand Collapse Fold Accordion Collapse Expand Details Layout Page Web Structure
+- Uses: UI interaction, Numbers & data
+- Style / keywords: 手風琴 常見問題 FAQ 展開 收合 摺疊 Accordion Collapse Expand Details 版面 頁面 網頁結構
 - Tag: grid-template-rows
-- Example text: "How do I order? How is shipping calculated? Can I return items?" (stage background: dark)
+- Example text: "Ordering? Shipping? Returns?" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/206-accordion-faq.md](examples_en/layout/206-accordion-faq.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Accordion FAQ (手風琴問答)" motion effect: A FAQ list, with a plus icon on the right of each question; when one question is opened, the height of its answer area smoothly expands from 0 to the content height (not an instant jump), the plus rotates 135 degrees to become an X at the same time, and any other expanded questions collapse in sync, so only one is open at a time. About 0.45 seconds, ease-in-out. (CSS: the answer wrapper uses display:grid with a transition on grid-template-rows: 0fr to 1fr, and the inner layer has overflow:hidden; the plus is made of two lines and rotated; details/summary with JS can also be used)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Accordion FAQ" motion effect: An FAQ list with a plus sign to the right of each question; opening one smoothly expands the answer's height from 0 to its content height (instead of popping in instantly) while the plus rotates 135° into an ×, and any other open question collapses at the same time, so only one is open at once. About 0.45 s, ease-in-out. (CSS: the answer wrapper display:grid with a grid-template-rows:0fr → 1fr transition, inner overflow:hidden; the plus is two lines rotated; details/summary with JS also works)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 207 · Directional Tabs — 分頁標籤切換
 
-The underline indicator slides to the new tab, and the content alternates sliding left or right depending on the switch direction
+The underline slides to the new tab and content slides in the direction of the switch
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Pagination Tab Label tab Switch Direction Content Tabs Directional Slide Indicator Layout Page Web Structure
+- Uses: UI interaction, App UI
+- Style / keywords: 分頁 頁籤 標籤 tab 切換 方向 內容 Tabs Directional Slide Indicator 版面 頁面 網頁結構
 - Tag: GSAP
-- Example text: "Design Development Marketing" (stage background: dark)
+- Example text: "DESIGN BUILD MARKETING" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/207-directional-tabs.md](examples_en/layout/207-directional-tabs.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Directional Tabs (分頁標籤切換)" motion effect: A set of tabs; when another tab is clicked, the underline indicator below the tabs smoothly slides to the new tab and adjusts to its width; the content area slides according to the switch direction - when switching to a tab on the right, the old content slides out to the left and fades out, and the new content slides in from the right and fades in, and the opposite when switching left, so the user feels the before-and-after order of the tabs. About 0.45 seconds. (GSAP: compare the old and new indexes to decide the direction d, tween the old content to xPercent -30 x d and fade it out before removing it, bring the new content in from xPercent 30 x d; set the indicator's transform and width using offsetLeft / offsetWidth)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Directional Tabs" motion effect: A set of tabs; selecting another tab slides the underline indicator smoothly to it and resizes it to the tab's width, while the content slides in the direction of the switch: moving to a tab on the right, the old content slides out left and fades while the new content slides in from the right; moving left does the opposite, so users sense the tabs' order. About 0.45 s. (GSAP: compare old and new indexes for direction d, the old content goes to xPercent -30×d and fades before removal, the new content comes from xPercent 30×d; the indicator uses offsetLeft / offsetWidth for transform and width)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 208 · Filterable Grid — 作品篩選重排
 
-When switching categories, works that do not match shrink away and disappear, while the other works smoothly move to fill the gaps
+Switching categories shrinks away items that don't match as the rest smoothly fill in
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Filter Category Portfolio Grid Rearrange Fill Filter Grid Portfolio Isotope Reflow Flip Layout Page Web Structure
+- Uses: UI interaction
+- Style / keywords: 篩選 分類 作品集 格狀 重排 補位 Filter Grid Portfolio Isotope Reflow Flip 版面 頁面 網頁結構
 - Tag: Flip
-- Example text: "Brand Website Illustration" (stage background: dark)
+- Example text: "BRAND WEB ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/208-filterable-grid.md](examples_en/layout/208-filterable-grid.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Filterable Grid (作品篩選重排)" motion effect: A portfolio with category labels at the top (All / Brand / Website / Illustration); when a category is clicked, works that do not match shrink and fade out, works that match smoothly move from their original positions to new layout positions to fill the gaps, and works that reappear scale up from small and fade in; the selected category label switches to an emphasized state. About 0.6 seconds. (GSAP: use Flip.getState to record all cards, then switch display, then Flip.from, with absolute:true and onEnter / onLeave handling the scale and fade in/out for entering and leaving items)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Filterable Grid" motion effect: Category tabs above a portfolio (All / Brand / Web / Illustration); choosing a category shrinks and fades the items that don't match while the matching items glide from their old positions into the new layout to fill the gaps, and reappearing items grow and fade in; the selected tab switches to its active state. About 0.6 s. (GSAP: Flip.getState to record all cards → toggle display → Flip.from with absolute:true, using onEnter / onLeave for the scale-and-fade in and out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 209 · Bento Grid Expand — Bento 格局展開
 
-Hover over one cell of the bento grid and that cell grows while the other cells yield space in sync
+Hovering a cell of a bento grid enlarges it while the others make room
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Bento Lunch Box Grid Mesh Expand Enlarge Feature Introduction Bento Grid Expand Hover Feature Layout Page Web Structure
+- Uses: UI interaction, Headline & hero
+- Style / keywords: Bento 便當盒 格局 網格 展開 放大 特色介紹 Bento Grid Expand Hover Feature 版面 頁面 網頁結構
 - Tag: CSS grid
-- Example text: "Design Development Strategy Brand Data Community" (stage background: dark)
+- Example text: "DESIGN BUILD STRATEGY BRAND DATA SOCIAL" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/209-bento-grid-expand.md](examples_en/layout/209-bento-grid-expand.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bento Grid Expand (Bento 格局展開)" motion effect: A Bento (lunch-box style) 3x2 grid; when the mouse moves over a cell, the column and row containing that cell enlarge (column width about 2.4x, row height about 1.8x), the other cells shrink in sync to yield space, the whole grid smoothly redistributes, and the title in the enlarged cell also grows in sync; when the mouse leaves, it returns to even sizes. About 0.55 seconds, ease-in-out. (CSS: the container's grid-template-columns / rows use fr values; on hover, JS rewrites the fr values of the target column and row, and a transition is added to grid-template-columns and grid-template-rows)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bento Grid Expand" motion effect: A 3×2 bento-box grid; when the mouse moves over a cell, its column and row grow (column about 2.4× wider, row about 1.8× taller) while the other cells shrink to make room and the whole grid redistributes smoothly, with the enlarged cell's title growing too; leaving restores even sizes. About 0.55 s, ease-in-out. (CSS: container grid-template-columns / rows in fr units, JS rewrites the target column and row's fr on hover, with transitions on grid-template-columns and grid-template-rows)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 210 · Split Screen Scroll — 左右分割捲動
 
-The text on the right scrolls down, while the fixed image on the left switches to match the corresponding section
+As text scrolls on the right, the pinned image on the left switches to match
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Split Screen Left Right Two Columns Fixed Image Switch Storytelling Split Screen Sticky Image Scrollytelling Layout Page Web Structure
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 分割畫面 左右 雙欄 固定 圖片切換 說故事 Split Screen Sticky Image Scrollytelling 版面 頁面 網頁結構
 - Tag: Sticky · ScrollTrigger
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/210-split-screen-scroll.md](examples_en/layout/210-split-screen-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Screen Scroll (左右分割捲動)" motion effect: The screen is split into left and right columns: the left column is a fixed (sticky) large-image area, and the right column is text chapters that can be scrolled section by section; whenever a chapter on the right scrolls to the middle of the screen, the image on the left cross-fades into the image for the corresponding chapter and shrinks back from a slightly enlarged state to its original size, creating a synchronized image-and-text storytelling experience. (CSS position:sticky + GSAP ScrollTrigger: each chapter has start "top 55%" and end "bottom 55%", and onToggle switches the active class of the corresponding image on the left; images use transitions on opacity and scale)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Screen Scroll" motion effect: The screen is split into two columns: the left is a pinned (sticky) large image area and the right holds scrolling text chapters; whenever a chapter on the right reaches the middle of the screen, the left image cross-fades to that chapter's image and eases from slightly enlarged back to normal size, creating a synchronized image-and-text storytelling experience. (CSS position:sticky + GSAP ScrollTrigger: each chapter start "top 55%", end "bottom 55%", onToggle switching the active class of its image on the left; images transition opacity and scale)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 211 · Back to Top Progress — 回到頂部進度環
 
-After scrolling, a button floats in at the bottom right, its outer ring shows reading progress, and clicking it returns to the top
+After scrolling, a button with a reading-progress ring appears; tap to go back to top
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered, Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: On scroll, Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Scroll Effects
-- Style / keywords: Back To Top Top Progress Ring Reading Progress Scroll Progress Back To Top Scroll Progress Ring Button Layout Page Web Structure
+- Uses: UI interaction, Scroll effect
+- Style / keywords: 回到頂部 頂端 進度環 閱讀進度 捲動進度 Back To Top Scroll Progress Ring Button 版面 頁面 網頁結構
 - Tag: DrawSVG scrub
-- Example text: "Reading Progress" (stage background: dark)
+- Example text: "READING PROGRESS" (stage background: dark)
 - Added: 2026-10-17
 - Full example: [examples_en/layout/211-back-to-top-progress.md](examples_en/layout/211-back-to-top-progress.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Back to Top Progress (回到頂部進度環)" motion effect: On a long article page, after scrolling down past a short distance, a circular button at the bottom right elastically scales in from 0; around the button is a progress ring that is drawn full according to the scroll proportion of the whole page (clockwise from the very top), with an upward arrow in the middle; when clicked, the page smoothly scrolls back to the top, and near the top the button shrinks and disappears. (GSAP: DrawSVGPlugin bound to a ScrollTrigger with scrub draws the progress ring, onUpdate toggles visibility based on progress; on click use gsap.to(window, {scrollTo:0}) or window.scrollTo({top:0, behavior:"smooth"}))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Back to Top Progress" motion effect: After scrolling a little way down a long article, a round button springs up from 0 at the bottom right; its outer ring is a progress ring that fills with overall scroll (clockwise from the top), with an up arrow in the middle; clicking smoothly scrolls the page back to the top, and the button shrinks away near the top. (GSAP: DrawSVGPlugin bound to ScrollTrigger scrub draws the ring, onUpdate toggles visibility by progress; the click uses gsap.to(window,{scrollTo:0}) or window.scrollTo({top:0,behavior:"smooth"}))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 281 · Split Doors Reveal — 對開門轉場
+### 279 · Split Doors Reveal — 對開門轉場
 
-The whole screen is cut down the middle into left and right doors that pull open to the sides with scrolling, revealing the next section
+The screen splits into two doors down the middle that slide apart as you scroll
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Transitions
-- Style / keywords: Double Doors Opening Pull Open Split Transition Reveal Split Doors Curtain Reveal Scroll Transition Scroll Trigger ScrollTrigger
+- Uses: Scroll effect, Transition
+- Style / keywords: 對開 開門 拉開 分割 轉場 揭開 Split Doors Curtain Reveal Scroll Transition 捲動觸發 ScrollTrigger
 - Tag: ScrollTrigger
-- Example text: "Welcome" (stage background: dark)
+- Example text: "WELCOME" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/layout/281-split-doors-reveal.md](examples_en/layout/281-split-doors-reveal.md)
+- Full example: [examples_en/layout/279-split-doors-reveal.md](examples_en/layout/279-split-doors-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Split Doors Reveal (對開門轉場)" motion effect: A transition between two sections of content: the previous section is a full screen of an accent color, with a huge character in the middle; when the user scrolls down, this screen is cut vertically from the exact center into left and right doors (the big character is also cut in half along with it), and the two doors slide open to the left and right sides according to scroll progress, revealing the next section behind, while the next section simultaneously enlarges from 0.8 times and becomes clear. (GSAP ScrollTrigger scrub: two blocks each 50% wide with overflow: hidden on the left and right, inside each placing one copy of the same big character at 200% width (the left aligned left, the right aligned right) so it looks like the same character; the timeline moves the two doors to xPercent −100 / 100)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Split Doors Reveal" motion effect: A transition between two sections: the first is a full accent-colored screen with a giant word in the middle; as the user scrolls down, the screen splits vertically down the center into left and right doors (the big word split in half too), which slide apart with scroll progress, revealing the next section behind, which grows from 0.8× and sharpens. (GSAP ScrollTrigger scrub: two 50%-wide overflow:hidden blocks, each holding a 200%-wide copy of the same big word (aligned left in one and right in the other) so they look like one word; the timeline moves the doors xPercent −100 / 100)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 284 · List Row Fill — 清單列滑入填滿
+### 282 · List Row Fill — 清單列滑入填滿
 
-When hovering over a list row, the background color brushes in from the left, the text makes way to the right, and an arrow slides out
+Hovering a list row brushes in a fill from the left as the text shifts and an arrow slides out
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: List Rows Service Items Menu Background Fill Arrow List Row Hover Fill Sweep Arrow Services Menu hover Hovering Hover Over
+- Uses: UI interaction
+- Style / keywords: 清單 列表 服務項目 選單 底色 填滿 箭頭 List Row Hover Fill Sweep Arrow Services Menu hover 懸停 滑過
 - Tag: CSS hover
-- Example text: "Brand Identity Website Design Motion Graphics Packaging Design" (stage background: dark)
+- Example text: "BRANDING WEB MOTION PACKAGING" (stage background: dark)
 - Added: 2026-10-20
-- Full example: [examples_en/layout/284-list-row-fill.md](examples_en/layout/284-list-row-fill.md)
+- Full example: [examples_en/layout/282-list-row-fill.md](examples_en/layout/282-list-row-fill.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"List Row Fill (清單列滑入填滿)" motion effect: A list of service items, each row with a number, an item name, and an arrow on the right, with thin divider lines between rows: when the mouse hovers over a row, a solid background color brushes in from the left to fill the whole row, the item name moves a little to the right to make way, the arrow on the right slides in from the left and appears, and the text color inverts to stay readable; when moving away the background color retracts to the right. About 0.5 seconds. (CSS: inside each row an absolutely positioned background layer transform: scaleX(0), on hover scaleX(1) with transform-origin from left; on leave transform-origin changes to right, forming “in from the left, out to the right”)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"List Row Fill" motion effect: A list of services, each row with a number, a service name and an arrow on the right, separated by thin dividers: hovering a row brushes a solid fill in from the left to cover it, the name shifts right a bit to make room, the arrow slides in from the left, and the text color inverts to stay readable; leaving sweeps the fill out to the right. About 0.5 s. (CSS: each row has an absolutely positioned fill layer with transform:scaleX(0), scaleX(1) on hover with transform-origin left; on leave transform-origin switches to right, for “in from the left, out to the right”)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 312 · Top Loading Bar — 頂部載入進度條
+### 308 · Top Loading Bar — 頂部載入進度條
 
-When changing pages, a thin line at the top of the page quickly runs halfway, crawls slowly, then rushes to the end and disappears once loaded, and the content then emerges in sequence
+On page change a thin bar races halfway, creeps, then dashes to the end as content appears
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Switch
+- Component: Layout & page (`layout`)
+- Timing: Enter, Switch
 - Tech: GSAP
-- Uses: Transitions, UI Interaction
-- Style / keywords: Loading Progress Bar Top Page Change NProgress YouTube Loading Bar Page Load Progress Layout Page
+- Uses: Transition, UI interaction
+- Style / keywords: 載入 進度條 頂部 換頁 NProgress YouTube Loading Bar Page Load Progress 版面 頁面
 - Tag: GSAP
-- Example text: "Article Title" (stage background: dark)
+- Example text: "ARTICLE TITLE" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/312-top-loading-bar.md](examples_en/layout/312-top-loading-bar.md)
+- Full example: [examples_en/layout/308-top-loading-bar.md](examples_en/layout/308-top-loading-bar.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Top Loading Bar (頂部載入進度條)" motion effect: When the site changes pages or loads content, a thin accent-colored progress bar (with a slight glow) appears at the very top of the page: it first quickly runs to about 30%, then slowly crawls to about 70% (giving the feeling of "loading"), and when loading completes it quickly rushes to 100% and fades out; at the same time the page content (heading, paragraphs, cards) fades in and floats up in sequence from below. (GSAP timeline: the progress bar uses transform-origin:left, scaleX 0 → .3 (power2.out) → .7 (slower) → 1 (fast), then opacity 0; the content fades in with stagger)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Top Loading Bar" motion effect: When the site changes pages or loads content, a thin accent progress bar (with a slight glow) appears at the very top: it quickly runs to about 30%, then slowly creeps to about 70% (feeling like “loading”), and when loading finishes it dashes to 100% and fades out; meanwhile the page content (title, paragraphs, cards) fades up from below in turn. (GSAP timeline: progress bar transform-origin:left, scaleX 0 → .3 (power2.out) → .7 (slower) → 1 (fast), then opacity 0; content staggered fade-in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 313 · Step Progress — 步驟進度條
+### 309 · Step Progress — 步驟進度條
 
-Step dots above a multi-step form: completed ones get a checkmark, the current step enlarges, and the connecting line fills along with it
+Step dots above a multi-step form: done steps check off, the current one grows and the line fills
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Steps Progress Multi-step Form Checkout Wizard Stepper Multi Step Form Wizard Progress Checkout Layout Page
+- Uses: UI interaction, App UI
+- Style / keywords: 步驟 進度 多步驟 表單 結帳 精靈 Stepper Multi Step Form Wizard Progress Checkout 版面 頁面
 - Tag: CSS transition
-- Example text: "Account Details Payment Done" (stage background: dark)
+- Example text: "ACCOUNT DETAILS PAYMENT DONE" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/313-step-progress.md](examples_en/layout/313-step-progress.md)
+- Full example: [examples_en/layout/309-step-progress.md](examples_en/layout/309-step-progress.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Step Progress (步驟進度條)" motion effect: A step indicator above a multi-step form (for example sign-up or checkout): a row of circular step numbers connected by a line; the dots of completed steps fill in and a checkmark appears with a bounce-back, the current step's outer ring lights up and it enlarges slightly, and steps not yet reached stay faint; the filled length of the connecting line smoothly extends along with the steps; below there are "Previous / Next" buttons. (CSS: the connecting line's inner layer uses transform:scaleX(current index / (total − 1)), transition 0.5 seconds; steps switch styles with .done / .on classes, and the checkmark uses keyframes from scale 0 → 1)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Step Progress" motion effect: A step indicator above a multi-step form (e.g. sign-up or checkout): a row of round step numbers joined by a line; completed steps fill in and show a check that springs in, the current step's ring lights up and grows slightly, and upcoming steps stay faint; the connector's fill length extends smoothly with the steps; “Back / Next” buttons sit below. (CSS: the connector's inner layer transform:scaleX(current index / (total − 1)) with a 0.5 s transition; steps switch styles with .done / .on classes, the check uses scale 0 → 1 keyframes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 314 · Mega Menu — 大型下拉選單
+### 310 · Mega Menu — 大型下拉選單
 
-When you hover over a navigation bar item, a large multi-column menu expands below it, and each column slides in in sequence
+Hovering a nav item opens a big multi-column menu below, the columns sliding in turn
 
-- Component: Layout · Pages (`layout`)
-- Timing: Hover · Click
+- Component: Layout & page (`layout`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Mega Menu Dropdown Navigation Bar Multi-column mega menu Dropdown Navigation Header Layout Page
+- Uses: UI interaction
+- Style / keywords: 大型選單 下拉 導覽列 多欄 mega menu Dropdown Navigation Header 版面 頁面
 - Tag: CSS transition
-- Example text: "Brand Design Web Development Motion Video Social Media Case Studies Design Guide" (stage background: dark)
+- Example text: "BRANDING WEB MOTION SOCIAL CASES GUIDES" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/314-mega-menu.md](examples_en/layout/314-mega-menu.md)
+- Full example: [examples_en/layout/310-mega-menu.md](examples_en/layout/310-mega-menu.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Mega Menu (大型下拉選單)" motion effect: A website navigation bar: when the mouse moves over "Products", a large, wide menu panel expands below it (sliding down from slightly higher up and fading in); inside, the panel is divided into three columns: two columns are link lists with small icons, and one column is a featured image card; the three columns slide up and in in sequence (about 0.06 seconds apart); when the mouse leaves the navigation area, the panel collapses. (CSS: by default the panel has opacity 0, translateY(−8px), pointer-events:none, restored when the parent has :hover or .open; each column is given a transition-delay to create the sequential appearance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Mega Menu" motion effect: A site nav bar: when the mouse moves onto “Products”, a full-width large menu panel opens below it (sliding down from slightly above and fading in), split into three columns: two lists of links with small icons and one featured image card; the three columns slide up in turn (about 0.06 s apart); leaving the nav area closes the panel. (CSS: the panel defaults to opacity 0, translateY(−8px), pointer-events:none and restores on parent :hover or .open; each column has a transition-delay so they appear in order)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 315 · Push Navigation — 推入換頁
+### 311 · Push Navigation — 推入換頁
 
-Click a list item and the new page pushes in from the right while the old page retreats to the left and darkens; pressing back reverses it
+Tapping a list item pushes a new page in from the right as the old one recedes left; back reverses it
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: Transitions, App Interface
-- Style / keywords: Push In Page Change Back Navigation iOS Stack Push Pop Navigation Stack Page Transition App Layout Page
+- Uses: Transition, App UI
+- Style / keywords: 推入 換頁 返回 導覽 iOS 堆疊 Push Pop Navigation Stack Page Transition App 版面 頁面
 - Tag: GSAP
-- Example text: "Settings Notifications Privacy About" (stage background: dark)
+- Example text: "SETTINGS NOTIFICATIONS PRIVACY ABOUT" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/315-push-navigation.md](examples_en/layout/315-push-navigation.md)
+- Full example: [examples_en/layout/311-push-navigation.md](examples_en/layout/311-push-navigation.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Push Navigation (推入換頁)" motion effect: Simulate an app's page-stack navigation: when you click an item in the list, the detail page pushes in as a full page from the right (with a shadow on its left side), while the original list page simultaneously moves about 30% to the left and darkens, as if covered over by the new page; clicking "‹ Back" in the top-left reverses it: the detail page exits to the right, and the list page moves back into place and regains its brightness. About 0.5 seconds, ease-in-out. (GSAP: the new page xPercent 100 → 0, the old page xPercent 0 → −30 with filter: brightness(.6); the reverse when going back)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Push Navigation" motion effect: Simulated app page-stack navigation: tapping an item in a list pushes a detail page in from the right (with a shadow on its left), while the list page moves left about 30% and darkens as if covered by the new page; tapping “‹ Back” at the top left reverses it: the detail page exits to the right and the list page moves back and brightens. About 0.5 s, ease-in-out. (GSAP: new page xPercent 100 → 0, old page xPercent 0 → −30 with filter: brightness(.6); the reverse on back)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 316 · Empty State — 空狀態插畫
+### 312 · Empty State — 空狀態插畫
 
-When there are no search results, an empty box bounces down, its lid flips open and a question mark pops out, and the text and button appear in sequence
+With no results, an empty box drops and bounces, its lid pops open with a question mark, then text and a button appear
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance
+- Component: Layout & page (`layout`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Empty State No Results Not Found 404 Illustration Empty State No Results Illustration Layout Page
+- Uses: UI interaction, App UI
+- Style / keywords: 空狀態 無結果 找不到 404 插畫 Empty State No Results Illustration 版面 頁面
 - Tag: GSAP timeline
-- Example text: "No matching effects found" (stage background: dark)
+- Example text: "NO MATCHING EFFECTS" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/316-empty-state.md](examples_en/layout/316-empty-state.md)
+- Full example: [examples_en/layout/312-empty-state.md](examples_en/layout/312-empty-state.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Empty State (空狀態插畫)" motion effect: An empty state for when a search has no results or a list is empty: a simple box illustration drops from above and bounces to a stop, then the box's lid flips open around one corner as its axis, and a question mark emerges from inside and floats gently up and down; the heading, description text and "Browse all" button below fade in and move up in sequence; afterwards the lid closes and the question mark disappears. It keeps the blank screen from feeling cold and guides the next step. (GSAP timeline: the illustration from y:-20 with ease bounce.out → the lid rotation −28 with back.out → the question mark from scale 0 → the text fades in with stagger → the question mark floats with yoyo)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Empty State" motion effect: An empty state for no search results or an empty list: a simple box illustration drops from above and bounces to rest, then the lid tips open from one corner and a question mark pops out and floats gently up and down; the title, description and “Browse all” button below fade up in turn; later the lid closes and the question mark disappears. Keeps a blank screen from feeling cold and guides the next step. (GSAP timeline: illustration from y:-20 ease bounce.out → lid rotation −28 back.out → question mark from scale 0 → text staggered fade-in → question mark yoyo float)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 317 · Cookie Banner — Cookie 同意橫幅
+### 313 · Cookie Banner — Cookie 同意橫幅
 
-A cookie consent card pops up at the bottom, the cookie icon wiggles; after pressing a button it shrinks back and slides away
+A cookie consent card pops up at the bottom with a wobbling cookie, then slides away after a button press
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Exit
+- Component: Layout & page (`layout`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: UI Interaction
-- Style / keywords: Cookie Consent Banner Privacy GDPR Notice Consent Banner Privacy Notice Layout Page
+- Uses: UI interaction
+- Style / keywords: Cookie 同意 橫幅 隱私 GDPR 提示 Consent Banner Privacy Notice 版面 頁面
 - Tag: GSAP
-- Example text: "This site uses cookies" (stage background: dark)
+- Example text: "THIS SITE USES COOKIES" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/317-cookie-banner.md](examples_en/layout/317-cookie-banner.md)
+- Full example: [examples_en/layout/313-cookie-banner.md](examples_en/layout/313-cookie-banner.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Cookie Banner (Cookie 同意橫幅)" motion effect: A cookie consent card at the bottom of the website: when entering the page, the card slides up from below with a bounce-back, and the cookie icon on the left elastically straightens and enlarges from a small, tilted state; inside the card there is a heading, a brief description and two buttons (Essential only / Accept all); when either button is pressed, the button presses down lightly, and the card then slides down and out and fades away. (GSAP: the card fromTo yPercent 140 → 0, ease back.out(1.4); the icon rotation −40 → 0, scale .4 → 1, ease elastic.out; on close, yPercent → 140, power3.in)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Cookie Banner" motion effect: A cookie consent card at the bottom of a site: on page load it slides up from below with a bounce, and the cookie icon on the left springs from small and tilted to upright and full size; the card has a title, a short description and two buttons (Essential only / Accept all); pressing either button gives a small press, then the card slides down and fades out. (GSAP: card fromTo yPercent 140 → 0, ease back.out(1.4); icon rotation −40 → 0, scale .4 → 1, ease elastic.out; on close yPercent → 140, power3.in)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 318 · Speed Dial FAB — 浮動按鈕展開選單
+### 314 · Speed Dial FAB — 浮動按鈕展開選單
 
-When the "+" button in the bottom-right corner is clicked it turns into a "×", and several small action buttons and labels pop out above it in sequence
+The “+” button at bottom right turns into “×” as small action buttons and labels pop up above it
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Floating Button FAB Expand Quick Actions Speed Dial Floating Action Button Menu Layout Page
+- Uses: UI interaction, App UI
+- Style / keywords: 浮動按鈕 FAB 展開 快捷 動作 Speed Dial Floating Action Button Menu 版面 頁面
 - Tag: CSS transition
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/318-speed-dial-fab.md](examples_en/layout/318-speed-dial-fab.md)
+- Full example: [examples_en/layout/314-speed-dial-fab.md](examples_en/layout/314-speed-dial-fab.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Speed Dial FAB (浮動按鈕展開選單)" motion effect: A circular floating action button (+) in the bottom-right corner of the screen: when clicked, the button rotates 135 degrees into a ×, a translucent overlay covers the background, and three small circular action buttons pop out above it from bottom to top in sequence, each with a text label on its left (for example New note, Take a photo, Share a link), appearing by enlarging with a bounce-back from a smaller, slightly lower position; click again or click the overlay to retract them in the reverse order. (CSS: when .open, the main button uses rotate(135deg); each action item is given a --i, transitions transform: translateY + scale, with transition-delay computed by index, in the reverse order when collapsing)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Speed Dial FAB" motion effect: A round floating action button (+) at the bottom right of the screen: tapping rotates it 135° into ×, lays a semi-transparent overlay over the background, and pops up three small round action buttons above it from bottom to top, each with a text label on its left (e.g. New note, Take photo, Share link), springing up from small and slightly low; tapping again or tapping the overlay retracts them in reverse order. (CSS: when .open the main button rotate(135deg); each action sets --i and transitions transform: translateY + scale, with transition-delay by index, reversed when closing)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 319 · Infinite Scroll — 無限捲動載入
+### 315 · Infinite Scroll — 無限捲動載入
 
-When you scroll to the bottom, a spinning "loading more" appears, and new content then floats up one item after another
+Reaching the bottom shows a “Load more” spinner, then new content rises in card by card
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: UI Interaction, App Interface, Scroll Effects
-- Style / keywords: Infinite Scroll Load More Pagination Feed Wall Infinite Scroll Load More Feed Pagination Layout Page
+- Uses: UI interaction, App UI, Scroll effect
+- Style / keywords: 無限捲動 載入更多 分頁 動態牆 Infinite Scroll Load More Feed Pagination 版面 頁面
 - Tag: GSAP
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/319-infinite-scroll.md](examples_en/layout/319-infinite-scroll.md)
+- Full example: [examples_en/layout/315-infinite-scroll.md](examples_en/layout/315-infinite-scroll.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Infinite Scroll (無限捲動載入)" motion effect: Infinite scrolling on a social feed wall or article list: when the user scrolls to the bottom of the list, a spinning loading indicator and "Loading more…" appear at the bottom; after about a second, a new batch of cards is appended after the list, fading in and floating up from below in sequence (about 0.12 seconds apart), and the user can keep scrolling down. (Implementation: use IntersectionObserver to watch a sentinel element at the bottom of the list; when it enters the viewport, show the loading indicator and request the next page; after the new cards are inserted, use GSAP from y:24, opacity:0, with stagger for the entrance)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Infinite Scroll" motion effect: Infinite scroll for a social feed or article list: when the user reaches the bottom of the list, a spinning loader and “Loading more…” appear; after about a second a new batch of cards is appended and fades up from below in turn (about 0.12 s apart), and the user can keep scrolling. (Implementation: an IntersectionObserver watches a sentinel element at the bottom of the list, showing the loader and requesting the next page when it enters view; new cards enter with GSAP from y:24, opacity:0, stagger)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 320 · Collapsible Sidebar — 側欄收合
+### 316 · Collapsible Sidebar — 側欄收合
 
-Click to collapse an admin sidebar to just icons, the text fades out, and the main content area widens in sync
+An admin sidebar collapses to icons with one tap as text fades and the main area widens
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: CSS
-- Uses: UI Interaction, App Interface
-- Style / keywords: Sidebar Collapse Expand Admin Dashboard Collapsible Sidebar Nav Dashboard Admin Layout Page
+- Uses: UI interaction, App UI
+- Style / keywords: 側邊欄 收合 展開 後台 儀表板 Collapsible Sidebar Nav Dashboard Admin 版面 頁面
 - Tag: CSS transition
-- Example text: "Home Reports Messages Settings" (stage background: dark)
+- Example text: "HOME REPORTS MESSAGES SETTINGS" (stage background: dark)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/320-collapsible-sidebar.md](examples_en/layout/320-collapsible-sidebar.md)
+- Full example: [examples_en/layout/316-collapsible-sidebar.md](examples_en/layout/316-collapsible-sidebar.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Collapsible Sidebar (側欄收合)" motion effect: The sidebar on the left of an admin interface: when you click the collapse button at the top of the sidebar, the sidebar's width smoothly narrows to fit only the icons (about 0.45 seconds), the text of each item simultaneously fades out to the left, and the main content area on the right widens in sync; click again to expand and the text fades back in; the currently active item has a faint accent background color. (CSS: the sidebar uses a width transition, cubic-bezier(.6,0,.2,1); item text transitions opacity and translateX, with white-space:nowrap + overflow:hidden to prevent wrapping; the main content uses flex:1 to fill automatically)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Collapsible Sidebar" motion effect: A sidebar on the left of an admin interface: tapping the collapse button at its top smoothly narrows it to fit just the icons (about 0.45 s) while each item's text fades out to the left and the main content area on the right widens in sync; expanding again fades the text back in; the current item has a faint accent background. (CSS: sidebar width transition with cubic-bezier(.6,0,.2,1); item text transitions opacity and translateX, with white-space:nowrap + overflow:hidden to avoid wrapping; main content flex:1 fills the space)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 321 · Command Palette — 指令面板
+### 317 · Command Palette — 指令面板
 
-Press ⌘K and a search panel pops up; as you type it filters the commands, the selected item lights up, and pressing Enter runs it
+⌘K opens a search panel that filters commands as you type; the selected one lights up and Enter runs it
 
-- Component: Layout · Pages (`layout`)
+- Component: Layout & page (`layout`)
 - Timing: Switch
 - Tech: GSAP
-- Uses: UI Interaction, App Interface
-- Style / keywords: Command Palette Shortcut Search Cmd K Command Palette Spotlight Quick Search Layout Page
+- Uses: UI interaction, App UI
+- Style / keywords: 指令面板 快捷鍵 搜尋 Cmd K Command Palette Spotlight Quick Search 版面 頁面
 - Tag: GSAP timeline
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-21
-- Full example: [examples_en/layout/321-command-palette.md](examples_en/layout/321-command-palette.md)
+- Full example: [examples_en/layout/317-command-palette.md](examples_en/layout/317-command-palette.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Command Palette (指令面板)" motion effect: A command palette like ⌘K: when the shortcut is pressed, the background blurs and darkens, and a search panel pops up at the top center of the screen (appearing by enlarging from a slightly smaller, slightly higher position); the input field has a blinking cursor, and all the commands are listed below; as the user types, the list filters in real time to keep only the matching items, and the first matching item lights up with an accent background color and shows a ↵ hint; pressing Enter makes that item flash once and closes the panel. (JS: a keydown listener for Meta/Ctrl + K opens it; an input event filters the list; CSS transitions the panel from opacity + scale(.95) → 1, and the background uses backdrop-filter:blur)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Command Palette" motion effect: A ⌘K-style command palette: pressing the shortcut blurs and dims the background and pops a search panel up at the top center (growing from slightly smaller and higher), with a blinking caret in the input and all commands listed below; as the user types, the list filters live to matching items, the first match lights up with an accent background and shows a ↵ hint; pressing Enter flashes that item and closes the panel. (JS: listen for Meta/Ctrl + K on keydown to open; filter the list on input; CSS panel transitions opacity + scale(.95) → 1, background backdrop-filter:blur)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 340 · Blinds Menu — 百葉簾選單
+
+Click the hamburger and vertical strips drop down one after another to cover the page, then large menu items slide up out of their masks; closing reverses it
+
+- Component: Layout & page (`layout`)
+- Timing: Switch
+- Tech: GSAP
+- Uses: Transition, UI interaction
+- Style / keywords: 漢堡選單 全螢幕選單 百葉簾 直條 遮罩 轉場 大字選單 導覽 Hamburger Fullscreen Menu Blinds Stripes Staggered Overlay Reveal Navigation
+- Tag: Hamburger · Blinds
+- Example text: "Work About Services Contact" (stage background: dark)
+- Added: 2026-11-23
+- Full example: [examples_en/layout/340-blinds-menu.md](examples_en/layout/340-blinds-menu.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Blinds Menu" motion effect: A hamburger menu button in the top-right corner of a web page: on click, five equal-width vertical strips grow downward from the top one after another from left to right (about 0.06 s apart) until they cover the whole page, each strip a slightly different shade; as the strips finish, the large menu items (each with a small number in front) slide up out of their own masks from top to bottom. The hamburger's three lines turn into an × at the same time, and the lines and logo switch to a dark tone so they stay readable on the new background. Hovering a menu item nudges the text right and slides in an arrow. Clicking again closes it: the menu text slides up out of its masks in turn, then the strips retract upward one after another from right to left, revealing the original page. When idle it opens and closes on its own. (GSAP: strips scaleY 0→1 with transform-origin at the top, stagger 0.06, power3.inOut; the text sits in overflow:hidden wrappers and tweens yPercent 110→0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 341 · Morphing Pill Nav — 膠囊導覽變形
+
+Press the hamburger on a floating pill navbar and it morphs into a menu panel like a Dynamic Island, links rising in turn as the page dims
+
+- Component: Layout & page (`layout`)
+- Timing: Switch
+- Tech: GSAP
+- Uses: UI interaction, App UI
+- Style / keywords: 漢堡選單 膠囊導覽 浮動導覽列 動態島 變形 展開 選單面板 Hamburger Pill Navbar Floating Nav Dynamic Island Morph Expand Menu Panel
+- Tag: Hamburger · Pill
+- Example text: "Studio" (stage background: cream)
+- Added: 2026-11-23
+- Full example: [examples_en/layout/341-morphing-pill-nav.md](examples_en/layout/341-morphing-pill-nav.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Morphing Pill Nav" motion effect: A dark pill-shaped navbar floats at the top center of the page: an accent-colored dot and the brand name on the left, a round two-line hamburger button on the right. Pressing the hamburger: the pill first shrinks slightly to wind up, then its width and height expand together into a rounded menu panel (the corner radius stays the same, morphing like a Dynamic Island) while a translucent dark layer covers the page behind; inside the panel, four large text links (each with ↗ on the right and thin dividers between rows) followed by an accent call-to-action button and small social dots fade in from below one after another. The two lines turn into an × at the same time. Hovering a link nudges the text right and pops the arrow up-right. Pressing again (or clicking the dark background): the content fades out in reverse order, the panel shrinks back into the pill and the dark layer fades away. When idle it opens and closes on its own. (GSAP: the timeline first scales to 0.95 for about 0.12 s, then tweens width and height together with expo.out over about 0.75 s; the panel content is laid out at the expanded width so text doesn't reflow during the morph)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 347 · Jiggle Edit Mode — 圖示抖動編輯模式
+
+Long-press an app icon to enter edit mode: every icon jiggles with a delete badge, and you can drag icons to new spots while others make room
+
+- Component: Layout & page (`layout`)
+- Timing: Drag & gesture, Hover & click, Switch
+- Tech: GSAP
+- Uses: App UI, UI interaction
+- Style / keywords: 抖動 編輯模式 主畫面 App 圖示 長按 拖曳排序 刪除 讓位 iOS Jiggle Mode Wiggle Edit Home Screen App Icons Long Press Drag Reorder Delete
+- Tag: App · Edit mode
+- Example text: "主畫面" (stage background: dark — fixed text)
+- Added: 2026-11-24
+- Full example: [examples_en/layout/347-jiggle-edit-mode.md](examples_en/layout/347-jiggle-edit-mode.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Jiggle Edit Mode" motion effect: A phone home screen with app icons in a 4×3 grid (rounded squares with names). Long-pressing any icon for about 0.5 s (it shrinks slightly while held) enters edit mode: every icon starts a small side-to-side jiggle (about ±2°, 0.26 s per cycle, neighbors in opposite directions with staggered start times), a '−' delete badge pops up at each icon's top left and a 'Done' button appears at the top right. In edit mode, holding an icon lets you drag it: it stops jiggling, grows to 1.15 and follows the finger; whichever cell the finger is over, it inserts itself there and the other icons glide over to make room; on release it settles into its cell. Tapping '−' shrinks that icon away and the ones after it shift forward to fill the gap. Pressing 'Done' or tapping empty space ends edit mode: the jiggling stops and the badges shrink away. When idle it demonstrates on its own: long-press → jiggle → drag to a new spot → delete one → done (the deleted icon pops back afterwards). (CSS: the jiggle is a rotate keyframes animation, with animation-direction:reverse on odd icons and a random negative animation-delay; GSAP: each icon is placed in cell i using left and top percentages and tweens to its new cell whenever the order array changes)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Cursor (cursor) — 16
 
 ### 096 · Cursor Follower — 游標跟隨
 
-Trailing dots and an inverted-color circle
+Trailing dots and an inverting circle
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction
+- Uses: UI interaction
 - Style / keywords: 
 - Tag: quickTo
-- Example text: "Follow the Cursor" (stage background: dark)
+- Example text: "FOLLOW ME" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/096-cursor-follower.md](examples_en/cursor/096-cursor-follower.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Cursor Follower (游標跟隨)" motion effect: Behind the cursor follows a string of trailing dots, from fast to slow, plus a larger circle laid over the text in an inverted-color blend mode, so the text turns inverted in color as it passes over. (GSAP: multiple gsap.quickTo with different durations, the large circle uses mix-blend-mode:difference)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Cursor Follower" motion effect: A trail of dots follows the cursor, from fast to slow, plus a larger circle in an inverting blend mode that inverts the text as it passes over it. (GSAP: several gsap.quickTo with different durations; the big circle uses mix-blend-mode:difference)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 119 · Hover Expand Cursor — 懸停放大游標
 
-A small dot cursor expands into a circle with text in it when moved over a work
+A small dot cursor grows into a labeled circle over work
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Cursor Custom Cursor Enlarge Hover VIEW View Custom Cursor Hover Expand Portfolio
+- Uses: UI interaction
+- Style / keywords: 游標 自訂游標 放大 懸停 VIEW 查看 Custom Cursor Hover Expand Portfolio
 - Tag: Custom cursor
 - Example text: "VIEW" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/119-hover-expand-cursor.md](examples_en/cursor/119-hover-expand-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Expand Cursor (懸停放大游標)" motion effect: Hide the system cursor and use a small dot that follows the mouse instead (with a slight lag); when the cursor moves over a work thumbnail, the small dot smoothly expands into a circle about 3× larger, with prompt text such as "VIEW" appearing in the center of the circle, and the work itself shrinks slightly in response; when leaving the work, it shrinks back to a small dot and the text fades out. The expansion takes about 0.35 seconds, ease-out. (How it works: the container is set to cursor:none; the custom cursor uses position:fixed + transform to follow mousemove; when hovering a target, add a class so the inner circle goes scale(0.16→1) and the text opacity 0→1; this effect should be disabled on touch devices)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Expand Cursor" motion effect: The system cursor is hidden and a small dot follows the mouse instead (with a slight lag); when the cursor moves over a portfolio thumbnail, the dot smoothly grows into a circle about 3× larger with hint text such as “VIEW” in the middle, and the work itself scales down slightly in response; leaving the work shrinks it back to a dot and fades the text. The grow takes about 0.35 s, ease-out. (How: cursor:none on the container; the custom cursor is position:fixed and follows mousemove with transform; add a class on hover targets so the inner circle scales 0.16→1 and the text opacity 0→1; disable this on touch devices)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 120 · Hover Image Reveal — 清單懸停預覽圖
 
-When skimming a work list, a preview image floats out following the cursor and tilts as it moves
+Hovering a work list floats a preview image by the cursor that tilts with movement
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Cursor List List Preview Image Emerge Follow Hover Image Reveal List Preview Follow Cursor Portfolio
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 游標 清單 列表 預覽 圖片 浮出 跟隨 Hover Image Reveal List Preview Follow Cursor Portfolio
 - Tag: Hover preview
-- Example text: "Brand Identity Website Design Packaging Illustration" (stage background: dark)
+- Example text: "BRANDING WEBSITES PACKAGING ILLUSTRATION" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/120-hover-image-reveal.md](examples_en/cursor/120-hover-image-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Hover Image Reveal (清單懸停預覽圖)" motion effect: A large-text work list (each row has the work's name on the left and its number on the right, with thin divider lines between rows), with unselected rows in fainter text; when the cursor slides onto a row, that row's text becomes clear and pushes slightly to the right, while a preview image of that work scales up from small and floats beside the cursor, following its movement — the faster it moves left or right, the more the image tilts in the direction of movement; when moving to another row, the preview image changes to another one, and when leaving the list, the image shrinks and fades out. (How it works: the preview image uses position:absolute + pointer-events:none, on mousemove it is translated to the cursor position, its rotate is calculated from the horizontal velocity with an upper limit; image switching uses opacity / scale transitions)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Hover Image Reveal" motion effect: A list of works in large type (work name on the left, number on the right, thin dividers between rows), with unselected rows faded. When the cursor moves onto a row, its text sharpens and nudges right, while a preview image of that work grows in next to the cursor and follows it; the faster you move sideways, the more the image tilts in that direction. Moving to another row swaps the image, and leaving the list shrinks it away. (How: the preview is position:absolute + pointer-events:none, translated to the cursor on mousemove, rotation computed from horizontal speed with a cap; image swaps use opacity / scale transitions)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 121 · Cursor Trail — 游標拖尾軌跡
 
-A line trails behind the cursor, growing thinner and fainter
+A line trails behind the cursor, thinning and fading
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: Canvas
-- Uses: UI Interaction, Background Decoration
-- Style / keywords: Cursor Trail Trajectory Line Afterimage Cursor Trail Line Comet Canvas
+- Uses: UI interaction, Background decor
+- Style / keywords: 游標 拖尾 軌跡 線條 殘影 Cursor Trail Line Comet Canvas
 - Tag: Canvas trail
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/121-cursor-trail.md](examples_en/cursor/121-cursor-trail.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Cursor Trail (游標拖尾軌跡)" motion effect: When the cursor moves, a smooth line trails behind it — thicker and clearer the closer it is to the cursor, thinner and more transparent toward the tail, like a comet's tail; when the cursor stops, the tail gradually retracts to the cursor's position; the cursor itself is a small dot. (Canvas 2D: each frame, push the cursor coordinates into an array and keep only the most recent ~28 points, draw line segments in sequence, with line width and opacity increasing with the index; set the canvas size according to devicePixelRatio; the container uses cursor:none)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Cursor Trail" motion effect: As the cursor moves, a smooth line trails behind it, thicker and clearer near the cursor and thinner and more transparent toward the tail, like a comet's tail; when the cursor stops, the tail gradually retracts into it. The cursor itself is a small dot. (Canvas 2D: each frame push the cursor position into an array keeping only the last ~28 points, draw the segments in order with line width and opacity increasing by index; size the canvas for devicePixelRatio; cursor:none on the container)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 122 · Click Ripple — 點擊漣漪
 
-Clicking anywhere on screen spreads a ripple from the click point
+Click anywhere and a ripple spreads from that spot
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Cursor Click Ripple Wave Feedback Click Ripple Wave Feedback Material
+- Uses: UI interaction
+- Style / keywords: 游標 點擊 漣漪 波紋 回饋 Click Ripple Wave Feedback Material
 - Tag: Click ripple
-- Example text: "Click Anywhere" (stage background: dark)
+- Example text: "CLICK ANYWHERE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/122-click-ripple.md](examples_en/cursor/122-click-ripple.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Click Ripple (點擊漣漪)" motion effect: When clicking anywhere inside the section, a translucent solid circle and an outline ring spread out from the click point at the same time (the outline ring slightly later, by 0.12 seconds), both scaling from 0 up to several times the size of a thumb and fading out, in about 0.85 seconds with strong deceleration, giving the user clear click feedback; rapid repeated clicks are possible, and the ripples overlap. (How it works: on pointerdown, create circular elements at the click coordinates, CSS keyframes do scale(0→1) + opacity(1→0), and the elements are removed when the animation ends)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Click Ripple" motion effect: Clicking anywhere in the area sends out a semi-transparent filled circle and an outline ring (the ring 0.12 s later) from the click point, both growing from 0 to several times a thumb's size and fading, about 0.85 s with a strong ease-out, giving clear click feedback; rapid clicks overlap their ripples. (How: on pointerdown create a circle at the click coordinates, animate scale(0→1) + opacity(1→0) with CSS keyframes, remove the element when done)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 123 · Rotating Text Cursor — 旋轉文字環游標
 
-A ring of text keeps rotating around the cursor
+A ring of text keeps spinning around the cursor
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Logo · Brand
-- Style / keywords: Cursor Text Ring Circular Text Rotation Circular Text Rotating Text Ring Circular Text Cursor Badge SCROLL
+- Uses: UI interaction, Logo & brand
+- Style / keywords: 游標 文字環 環狀文字 旋轉 圓形文字 Rotating Text Ring Circular Text Cursor Badge SCROLL
 - Tag: SVG textPath
 - Example text: "SCROLL · EXPLORE" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/123-rotating-text-cursor.md](examples_en/cursor/123-rotating-text-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rotating Text Cursor (旋轉文字環游標)" motion effect: Hide the system cursor and replace it with a small dot, surrounded by a ring of text arranged along a circle (for example "SCROLL · EXPLORE ·" repeated); the text ring keeps rotating slowly (about 8 seconds per revolution), and the whole assembly follows the cursor with a slight lag; the large background heading stays very faint, making the cursor the focus. (How it works: an SVG circular path + textPath, using textLength so the text exactly fills one revolution; the outer layer's transform follows the cursor, and the inner svg uses a CSS rotation animation)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rotating Text Cursor" motion effect: The system cursor is hidden and replaced with a small dot surrounded by a ring of text (e.g. “SCROLL · EXPLORE ·” repeated) that keeps slowly rotating (about 8 s per turn), the whole thing following the cursor with a slight lag; the big background headline stays very faint so the cursor is the focus. (How: an SVG circle path + textPath with textLength so the text exactly fills the circle; the outer layer's transform follows the cursor, the inner svg rotates with a CSS animation)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ### 124 · Flashlight Reveal — 手電筒探照
 
-The screen is dark, with hidden content lit up only near the cursor, like a flashlight
+The screen is dark except where the cursor shines like a flashlight
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Cursor Flashlight Searchlight Spotlight Reveal Mask Flashlight Spotlight Reveal Mask Cursor Hidden
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 游標 手電筒 探照 聚光燈 揭示 遮罩 Flashlight Spotlight Reveal Mask Cursor Hidden
 - Tag: CSS mask
-- Example text: "You found me" (stage background: dark)
+- Example text: "FOUND ME" (stage background: dark)
 - Added: 2026-10-16
 - Full example: [examples_en/cursor/124-flashlight-reveal.md](examples_en/cursor/124-flashlight-reveal.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flashlight Reveal (手電筒探照)" motion effect: The whole section is almost dark, with the big headline only faintly visible; wherever the cursor is, it lights up a soft-edged circular area like a flashlight, and inside that area a brighter version hidden underneath is revealed (a clear headline and gradient background). The flashlight follows the cursor, revealing wherever it shines. (How to: two stacked layers with the same layout; the top layer is the vivid version, using mask: radial-gradient(circle at var(--mx) var(--my), #000 55%, transparent) to show only the area near the cursor; update --mx and --my on mousemove)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flashlight Reveal" motion effect: The whole area is almost dark with the headline barely visible; around the cursor a soft-edged circle lights up like a flashlight, revealing a vivid version hidden underneath (a clear headline and gradient background), and the reveal follows wherever the cursor shines. (How: two identical layouts stacked, the top one vivid, masked with mask:radial-gradient(circle at var(--mx) var(--my), #000 55%, transparent) so only the area near the cursor shows; update --mx, --my on mousemove)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 252 · Blend Difference Cursor — 反色混合游標
+### 251 · Blend Difference Cursor — 反色混合游標
 
-A circular cursor that enlarges when passing over text, with colors inverting where it overlaps
+A round cursor grows over text and inverts colors where it overlaps
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: Inverted Colors Inversion Blend Mode difference Cursor Circle Blend Mode Invert Cursor Hero Cursor Mouse
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 反色 反轉 混合模式 difference 游標 圓形 Blend Mode Invert Cursor Hero 游標 滑鼠
 - Tag: mix-blend-mode
 - Example text: "INVERT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/252-blend-difference-cursor.md](examples_en/cursor/252-blend-difference-cursor.md)
+- Full example: [examples_en/cursor/251-blend-difference-cursor.md](examples_en/cursor/251-blend-difference-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Blend Difference Cursor (反色混合游標)" motion effect: The cursor is replaced with a solid circle that follows the mouse with a smooth delay; the circle uses the “difference” blend mode, and when it overlaps the text below, the colors of the text and background invert each other; when the cursor moves onto a large heading, the circle smoothly enlarges about three times so the inverted area covers more text, and shrinks back after leaving the heading. (CSS: the circle element has mix-blend-mode: difference, pointer-events: none; JS lerps toward the mouse coordinates every frame and detects whether it is within a heading's range to interpolate the scale; the container uses cursor: none to hide the native cursor)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Blend Difference Cursor" motion effect: The cursor is replaced by a solid circle that follows the mouse with a smooth lag; the circle uses a “difference” blend mode, so where it overlaps the text, text and background colors invert; when the cursor moves over the big headline, the circle smoothly grows about 3× so the inversion covers more text, shrinking back after leaving the headline. (CSS: the circle mix-blend-mode:difference, pointer-events:none; JS lerps toward the mouse each frame and checks whether it's within the headline to interpolate scale; cursor:none on the container hides the native cursor)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 253 · Sticky Cursor — 黏性游標
+### 252 · Sticky Cursor — 黏性游標
 
-When the cursor approaches a button it is attracted to it, deforms to wrap the whole button, and the button is also pulled slightly
+The cursor snaps to a button and wraps around it while gently pulling the button
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Sticky Attraction Magnetic Deformation Wrap Navigation Sticky Cursor Magnetic Morph Nav Cursor Mouse
+- Uses: UI interaction, Emphasis
+- Style / keywords: 黏性 吸附 磁吸 變形 包覆 導覽 Sticky Cursor Magnetic Morph Nav 游標 滑鼠
 - Tag: GSAP
-- Example text: "Work About Contact" (stage background: dark)
+- Example text: "WORK ABOUT CONTACT" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/253-sticky-cursor.md](examples_en/cursor/253-sticky-cursor.md)
+- Full example: [examples_en/cursor/252-sticky-cursor.md](examples_en/cursor/252-sticky-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Sticky Cursor (黏性游標)" motion effect: A row of buttons in a navigation bar, with the cursor as a small circle: when the cursor approaches a button, the small circle is “sucked” over, deforms into a rounded rectangle that wraps the whole button, and its position still shifts slightly with the mouse inside the button; the button itself is also pulled slightly toward the mouse direction, and its text and background colors invert; when moving away from the button, the small circle shrinks back and the button bounces back to its original position. (GSAP: mousemove determines whether the cursor is within a button's range (with a little expansion), and if inside, tweens the cursor's x/y/width/height to the button's center and size + offset × 0.12, otherwise tweens back to a small circle; the button's x/y = offset × 0.15, power3.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Sticky Cursor" motion effect: A row of buttons in a nav bar with a small round cursor: when the cursor approaches a button, the dot is “pulled” onto it and morphs into a rounded rectangle wrapping the whole button, still shifting slightly with the mouse inside the button; the button itself is gently pulled toward the mouse and its text and background invert; moving off the button shrinks the dot back and the button springs into place. (GSAP: on mousemove check whether the cursor is within a button (with a little padding); if so tween the cursor's x/y/width/height to the button's center and size + offset × 0.12, otherwise tween back to a dot; button x/y = offset × 0.15, power3.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 254 · Velocity Stretch Cursor — 速度拉伸游標
+### 253 · Velocity Stretch Cursor — 速度拉伸游標
 
-A circular cursor stretches along its direction according to movement speed, and returns to a circle when it stops
+A round cursor stretches along its direction with speed and returns to a circle when still
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Velocity Stretch Elongation Elastic Direction Velocity Stretch Squash Cursor Elastic Cursor Mouse
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 速度 拉伸 拉長 彈性 方向 Velocity Stretch Squash Cursor Elastic 游標 滑鼠
 - Tag: JS rAF
 - Example text: "Stretch" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/254-velocity-stretch-cursor.md](examples_en/cursor/254-velocity-stretch-cursor.md)
+- Full example: [examples_en/cursor/253-velocity-stretch-cursor.md](examples_en/cursor/253-velocity-stretch-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Velocity Stretch Cursor (速度拉伸游標)" motion effect: A circular cursor follows the mouse with a smooth delay, calculating movement speed every frame: the faster it moves, the more the circle is stretched along the movement direction and flattened vertically, like elastic jelly; when the mouse stops, it slowly recovers into a perfect circle. (JS requestAnimationFrame: position lerps toward the target; speed = the length of this frame's displacement, angle = atan2(dy,dx); transform = translate → rotate(angle) → scale(1 + speed coefficient, 1 − speed coefficient × 0.45), and the speed coefficient itself is also lerped to avoid jitter)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Velocity Stretch Cursor" motion effect: A round cursor follows the mouse with a smooth lag, computing its speed each frame: the faster it moves, the more the circle stretches along its direction of travel and flattens perpendicular to it, like springy jelly; when the mouse stops it slowly returns to a perfect circle. (JS requestAnimationFrame: lerp the position toward the target; speed = this frame's displacement length, angle = atan2(dy,dx); transform = translate → rotate(angle) → scale(1 + speed factor, 1 − speed factor × 0.45), with the speed factor itself lerped to avoid jitter)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 255 · Contextual Cursor — 情境標籤游標
+### 254 · Contextual Cursor — 情境標籤游標
 
-When the cursor moves onto different content, it becomes a large circle with text for the corresponding action, such as play, view, or drag
+Over different content the cursor becomes a big labeled circle for that action, like Play, View or Drag
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Context Label Cursor Play View Drag Portfolio Contextual Label Cursor View Play Drag Portfolio Cursor Mouse
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 情境 標籤 游標 播放 查看 拖曳 作品集 Contextual Label Cursor View Play Drag Portfolio 游標 滑鼠
 - Tag: JS + CSS
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/255-contextual-cursor.md](examples_en/cursor/255-contextual-cursor.md)
+- Full example: [examples_en/cursor/254-contextual-cursor.md](examples_en/cursor/254-contextual-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Contextual Cursor (情境標籤游標)" motion effect: A card area in a portfolio, where the cursor is normally a small dot; when moving onto different types of content, the small dot elastically enlarges into a solid large circle, displaying the corresponding icon in the middle, with action text floating out below, for example a video shows “▶ Play”, a work shows “↗ View”, and a carousel shows “⇆ Drag”; when leaving the content it shrinks back to a small dot. (JS: each area sets its text and icon with a data-cursor attribute, mousemove detects the current area and updates the cursor content; CSS: the large circle scale 0 → 1 uses cubic-bezier(.3,1.5,.5,1), and the text fades in and moves up)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Contextual Cursor" motion effect: A portfolio card area where the cursor is normally a small dot; over different types of content it springs up into a large solid circle with a matching icon in the middle and an action label floating below, e.g. “▶ Play” on videos, “↗ View” on work, “⇆ Drag” on carousels; leaving the content shrinks it back to a dot. (JS: each block sets its text and icon with a data-cursor attribute, mousemove detects the current block and updates the cursor; CSS: the big circle scales 0 → 1 with cubic-bezier(.3,1.5,.5,1), the label fades in moving up)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 256 · Crosshair Cursor — 十字準星座標
+### 255 · Crosshair Cursor — 十字準星座標
 
-Two thin lines, horizontal and vertical, follow the cursor, with coordinate numbers displayed in real time beside it
+Horizontal and vertical lines follow the cursor with live coordinates beside it
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Numbers & Data, Headline · Hero
-- Style / keywords: Cross Crosshair Coordinates Aiming Technology Blueprint Crosshair Coordinates Cursor Blueprint Tech Cursor Mouse
+- Uses: UI interaction, Numbers & data, Headline & hero
+- Style / keywords: 十字 準星 座標 瞄準 科技 藍圖 Crosshair Coordinates Cursor Blueprint Tech 游標 滑鼠
 - Tag: JS + CSS
 - Example text: "Precision" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/256-crosshair-cursor.md](examples_en/cursor/256-crosshair-cursor.md)
+- Full example: [examples_en/cursor/255-crosshair-cursor.md](examples_en/cursor/255-crosshair-cursor.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Crosshair Cursor (十字準星座標)" motion effect: On a background with faint grid lines, a horizontal line and a vertical line span the whole area and intersect at the cursor position, with a small circle at the intersection; at the lower right of the cursor there is a small label that displays the current X and Y coordinate numbers in real time in a monospace font (converted to 1920 × 1080), and near the edges the label automatically tucks inward so it does not go off screen. Suitable for technology, design tools, or portfolio homepages. (JS: on mousemove, transform moves the two lines and the label, coordinates = cursor position / container width and height × 1920, 1080, padded with zeros using padStart)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Crosshair Cursor" motion effect: On a background with a faint grid, a horizontal line and a vertical line span the whole area and cross at the cursor, with a small circle at the intersection; a small label at the cursor's lower right shows the current X and Y coordinates live in a monospace font (scaled to 1920 × 1080), tucking itself inward near the edges so it never goes off-screen. Good for tech, design tools or portfolio homepages. (JS: move both lines and the label with transform on mousemove, coordinates = cursor position / container size × 1920, 1080, padded with padStart)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 257 · Following Eyes — 眼睛跟隨
+### 256 · Following Eyes — 眼睛跟隨
 
-A pair of large eyes whose pupils keep staring and turning toward the cursor, blinking occasionally
+A pair of big eyes keeps following the cursor and blinks now and then
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click, Loop · Idle
+- Timing: Hover & click, Idle loop
 - Tech: CSS
-- Uses: UI Interaction, Logo · Brand
-- Style / keywords: Eyes Pupils Following Staring Cute Mascot 404 Googly Eyes Follow Cursor Mascot Cursor Mouse
+- Uses: UI interaction, Logo & brand
+- Style / keywords: 眼睛 眼珠 跟隨 盯著 可愛 吉祥物 404 Googly Eyes Follow Cursor Mascot 游標 滑鼠
 - Tag: JS atan2
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/257-following-eyes.md](examples_en/cursor/257-following-eyes.md)
+- Full example: [examples_en/cursor/256-following-eyes.md](examples_en/cursor/256-following-eyes.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Following Eyes (眼睛跟隨)" motion effect: A pair of large eyes (eye whites + pupils, with a small highlight dot on each pupil), whose pupils keep turning toward the cursor direction: the farther the cursor, the closer the pupils get to the edge of the eye socket, and when the cursor is directly in front of the eyes the pupils return to the center; every few seconds both eyes blink quickly together once (the eyes flatten vertically and recover, about 0.15 seconds). Suitable for a mascot, a 404 page, or playful interaction. (JS: each eye calculates the atan2 angle from its center point, the distance is min(1, distance / range) × maximum offset, and the pupils are moved with transform; blinking toggles a class on scaleY)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Following Eyes" motion effect: A pair of big eyes (whites + pupils, each pupil with a small highlight) whose pupils keep turning toward the cursor: the farther the cursor, the closer the pupils get to the edge, returning to the middle when the cursor is right in front; every few seconds both eyes blink quickly together (squashing vertically and restoring, about 0.15 s). Good for mascots, 404 pages or playful interactions. (JS: compute an atan2 angle from each eye's center, distance = min(1, distance / range) × max offset, move the pupils with transform; blink by toggling a scaleY class)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 258 · Magnifier Lens — 放大鏡游標
+### 257 · Magnifier Lens — 放大鏡游標
 
-The cursor becomes a round magnifying glass, and the content inside the lens is shown enlarged
+The cursor becomes a round magnifier that enlarges the content inside the lens
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Magnifying Glass Magnify Lens Details Product Magnifier Lens Zoom Loupe Cursor Product Cursor Mouse
+- Uses: UI interaction
+- Style / keywords: 放大鏡 放大 鏡片 細節 商品 Magnifier Lens Zoom Loupe Cursor Product 游標 滑鼠
 - Tag: JS + CSS
-- Example text: "Magnified View" (stage background: dark)
+- Example text: "ZOOM IN" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/258-magnifier-lens.md](examples_en/cursor/258-magnifier-lens.md)
+- Full example: [examples_en/cursor/257-magnifier-lens.md](examples_en/cursor/257-magnifier-lens.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnifier Lens (放大鏡游標)" motion effect: The cursor becomes a round magnifying glass with a border and shadow, and inside the lens the content below the cursor is displayed enlarged about 2.2 times; when moving, the lens content shifts in sync so small text or product details can be seen clearly. (JS + CSS: place a copy of the content inside the lens, set to the same width and height as the original content, transform-origin: 0 0, transform = translate(radius − cursor x × magnification, radius − cursor y × magnification) scale(magnification); the lens has border-radius: 50%, overflow: hidden, pointer-events: none)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnifier Lens" motion effect: The cursor becomes a round magnifying glass with a border and shadow, showing the content under it magnified about 2.2× inside the lens; as it moves, the lens content pans in sync, making small text or product details easy to see. (JS + CSS: put a copy of the content inside the lens with the same width and height as the original and transform-origin:0 0, transform = translate(radius − cursorX × zoom, radius − cursorY × zoom) scale(zoom); the lens border-radius:50%, overflow:hidden, pointer-events:none)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 260 · Gooey Trail — 黏液拖尾
+### 258 · Gooey Trail — 黏液拖尾
 
-A trail of balls follows the cursor, merging and stretching like goo between each other
+A string of blobs follows the cursor, merging and stretching like slime
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Headline · Hero, Background Decoration
-- Style / keywords: Goo Fusion Trail Liquid Gooey Blob Trail Cursor SVG Filter Liquid Cursor Mouse
+- Uses: Headline & hero, Background decor
+- Style / keywords: 黏液 融合 拖尾 液態 Gooey Blob Trail Cursor SVG Filter Liquid 游標 滑鼠
 - Tag: SVG goo filter
 - Example text: "Gooey" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/260-gooey-trail.md](examples_en/cursor/260-gooey-trail.md)
+- Full example: [examples_en/cursor/258-gooey-trail.md](examples_en/cursor/258-gooey-trail.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Gooey Trail (黏液拖尾)" motion effect: Behind the cursor follows a string of balls decreasing in size, the first tightly following the mouse and each subsequent one following the one before it, forming a tail; through a blur-plus-contrast filter the balls fuse together, looking like a blob of goo being stretched long and pulling into thin strands, and shrinking back into a blob when it stops. Foreground text uses a blend mode, and the parts covered by the goo are inverted. (SVG filter: feGaussianBlur with stdDeviation about 6 + feColorMatrix amplifying alpha (for example 0 0 0 22 −9) creates the goo effect, applied to the container wrapping all the balls; JS makes each ball lerp toward the previous one every frame)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Gooey Trail" motion effect: A string of blobs of decreasing size follows the cursor, the first close behind the mouse and each following the one before it, forming a tail; a blur-plus-contrast filter merges the blobs so they look like a lump of slime being stretched into thin strands, pulling back into a blob when stopped. The foreground text uses a blend mode so the parts covered by the slime invert. (SVG filter: feGaussianBlur stdDeviation about 6 + feColorMatrix boosting alpha (e.g. 0 0 0 22 −9) for the goo effect, applied to the container holding all the blobs; JS lerps each blob toward the previous one each frame)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-### 261 · Click Confetti Pop — 點擊噴出小物
+### 259 · Click Confetti Pop — 點擊噴出小物
 
-Click anywhere on the screen and small patterns such as hearts and stars spray out from there and fall down
+Click anywhere to burst hearts, stars and more from that spot, then they fall
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: Emphasis, UI Interaction
-- Style / keywords: Click Spray Hearts Stars Confetti Feedback Cute Click Burst Hearts Confetti Pop Particles Cursor Mouse
+- Uses: Emphasis, UI interaction
+- Style / keywords: 點擊 噴出 愛心 星星 彩紙 回饋 可愛 Click Burst Hearts Confetti Pop Particles 游標 滑鼠
 - Tag: GSAP keyframes
 - Example text: "Click!" (stage background: dark)
 - Added: 2026-10-19
-- Full example: [examples_en/cursor/261-click-confetti-pop.md](examples_en/cursor/261-click-confetti-pop.md)
+- Full example: [examples_en/cursor/259-click-confetti-pop.md](examples_en/cursor/259-click-confetti-pop.md)
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Click Confetti Pop (點擊噴出小物)" motion effect: When clicking anywhere inside the area, about 7 small patterns (hearts, stars, small flowers) spray out from the click position, each flying out into a fan-shaped range above with random size and angle, and after reaching the highest point they fall while fading out; at the same time there is a thin ring at the click point that expands and disappears. Suitable for cute-style websites or like feedback. (GSAP: each small pattern uses fromTo starting at scale 0 at the click point, the first keyframe segment flies out to a random angle and distance with power3.out, the second segment goes down and opacity 0; the element is removed when the animation ends)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Click Confetti Pop" motion effect: Clicking anywhere in the area bursts about 7 small shapes (hearts, stars, little flowers) from the click point, each flying out in an upward fan with random size and angle, then falling and fading after reaching its peak, while a thin ring expands and vanishes at the click point. Good for cute websites or like feedback. (GSAP: each shape fromTo from the click point at scale 0, keyframes flying out to a random angle and distance with power3.out, then down with opacity 0; remove the elements when done)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```

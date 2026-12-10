@@ -5,22 +5,22 @@ Text crumbles and falls
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
+- Uses: Transition
+- Style / keywords: 消散退場
 - Tag: Ending · Twist
-- Example text: "Crumble" (stage background: cream)
+- Example text: "CRUMBLE" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Crumble Down (崩落)" motion effect: Each character first tilts slightly, then falls downward in sequence as if crumbling, accelerating under gravity, rotating and fading out, then drops back from above into its original place to reassemble. About 3.4 seconds per cycle, with an ending feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Crumble Down" motion effect: Each letter first tilts slightly, then one after another they collapse, accelerating downward under gravity while spinning and fading out, and later drop back into place from above to reassemble. About 3.4 s per loop, an ending feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx39">`, preview text "Crumble". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Crumble Down".
+Preview stage: `<div class="stage cream fx39">`, preview text "CRUMBLE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Crumble Down".
 
 ### JavaScript — `FX[39]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes crm{0%,22%{transform:none;opacity:1}27%{transform:rotate(var(--r0))}30%{transform:rotate(var(--r0));animation-timing-function:cubic-bezier(.5,0,1,.5)}62%{transform:translateY(170%) rotate(var(--r));opacity:0}80%{transform:translateY(-50%);opacity:0;animation-timing-function:ease-out}92%,100%{transform:none;opacity:1}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #39
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #39

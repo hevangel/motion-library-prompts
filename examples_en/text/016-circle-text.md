@@ -1,26 +1,26 @@
 # 016 · Circle Text — 圓環文字
 
-Rings of text rotate in opposite directions
+Rings of text spin in opposite directions
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Logo · Brand, Background Decoration
-- Style / keywords: 3D Spatial Rotation
+- Uses: Logo & brand, Background decor
+- Style / keywords: 3D 空間旋轉
 - Tag: Logo · Hypnotic
-- Example text: "CIRCLE TEXT ✦ " (stage background: dark, fixed text)
+- Example text: "CIRCLE TEXT ✦ " (stage background: dark — fixed text)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Circle Text (圓環文字)" motion effect: Two rings of circularly arranged text: the outer ring rotates slowly clockwise and the inner ring rotates faster counterclockwise, with the inner and outer rings distinguished by different tones. The outer ring takes about 9 seconds per revolution and the inner ring about 6 seconds, with a hypnotic logo feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Circle Text" motion effect: Two rings of text: the outer ring turns slowly clockwise and the inner ring faster counterclockwise, each in a different tone. About 9 s per turn for the outer ring and 6 s for the inner, a hypnotic logo feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx16">`, preview text "CIRCLE TEXT ✦ ". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Circle Text".
+Preview stage: `<div class="stage dark fx16">`, preview text "CIRCLE TEXT ✦ ". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Circle Text".
 
 ### JavaScript — `FX[16]` from `site/fx.js`
 
@@ -36,4 +36,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx16 .ring2.ccw span{color:var(--a)}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #16
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #16

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>商品圖切換（Image Swap on Hover）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換。CSS 製作，適合介面互動；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/263/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/263/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/263/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/263/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="商品圖切換（Image Swap on Hover）｜網頁動態效果">
+<meta property="og:description" content="電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換。CSS 製作，適合介面互動；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/263/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/263/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="商品圖切換（Image Swap on Hover）｜網頁動態效果">
+<meta name="twitter:description" content="電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換。CSS 製作，適合介面互動；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/263/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"商品圖切換 Image Swap on Hover","description":"電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換","url":"https://motion.kittenjam.com/fx/263/","image":"https://motion.kittenjam.com/fx/263/og.jpg","inLanguage":"zh-Hant","keywords":"商品圖切換, Image Swap on Hover, CSS, 圖片・媒體, 懸停・點擊, 切換, 介面互動","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#74afc4">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">圖片・媒體</span><span>/</span><span>263</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/263/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">263</span><h1>商品圖切換<small>Image Swap on Hover</small></h1></div>
+  <p class="desc">電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換</p>
+  <div class="tags"><span class="w">圖片・媒體</span><span class="w">懸停・點擊</span><span class="w">切換</span><span>介面互動</span><span>CSS</span><span>CSS hover</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx263" role="img" aria-label="商品圖切換 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字">
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>電商商品卡片：上方是商品主圖，滑鼠滑過卡片時，第二張（例如穿搭或背面角度）的照片淡入並從 1.08 倍縮回原尺寸，主圖同時淡出並微微放大，形成柔和的換圖；圖片下方的兩個小圓點指示器跟著切換目前是第幾張；卡片下方顯示商品名稱與價格。（CSS：兩張圖疊在同一個框內絕對定位，:hover 時交換 opacity 與 scale，transition 約 0.5–0.7 秒）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多圖片・媒體效果</h2>
+    <div class="rel"><a href="../../fx/262/"><div class="stage dark fx262" data-fx="262" aria-hidden="true"></div><b><em>262</em>低飽和喚醒</b></a><a href="../../fx/264/"><div class="stage dark fx264" data-fx="264" aria-hidden="true"></div><b><em>264</em>滑過預覽影片</b></a><a href="../../fx/261/"><div class="stage dark fx261" data-fx="261" aria-hidden="true"></div><b><em>261</em>滑過放大檢視</b></a><a href="../../fx/265/"><div class="stage dark fx265" data-fx="265" aria-hidden="true"></div><b><em>265</em>點圖放大燈箱</b></a><a href="../../fx/260/"><div class="stage dark fx260" data-fx="260" aria-hidden="true"></div><b><em>260</em>框內微放大</b></a><a href="../../fx/266/"><div class="stage dark fx266" data-fx="266" aria-hidden="true"></div><b><em>266</em>縮圖列相簿</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#263">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":263,"tech":"CSS","tag":"CSS hover","txt":"亞麻襯衫","fixed":false,"zh":"商品圖切換","en":"Image Swap on Hover","desc":"電商商品卡片滑過時，換成第二張角度的照片，下方圓點跟著切換","prompt":"電商商品卡片：上方是商品主圖，滑鼠滑過卡片時，第二張（例如穿搭或背面角度）的照片淡入並從 1.08 倍縮回原尺寸，主圖同時淡出並微微放大，形成柔和的換圖；圖片下方的兩個小圓點指示器跟著切換目前是第幾張；卡片下方顯示商品名稱與價格。（CSS：兩張圖疊在同一個框內絕對定位，:hover 時交換 opacity 與 scale，transition 約 0.5–0.7 秒）","rel":[{"id":262,"tech":"CSS","tag":"CSS filter","txt":"春 夏 秋","fixed":false},{"id":264,"tech":"CSS","tag":"CSS hover","txt":"旅行紀錄","fixed":false},{"id":261,"tech":"CSS","tag":"transform-origin","txt":"","fixed":true},{"id":265,"tech":"GSAP","tag":"Flip","txt":"","fixed":true},{"id":260,"tech":"CSS","tag":"CSS hover","txt":"海邊 山林 城市","fixed":false},{"id":266,"tech":"GSAP","tag":"GSAP","txt":"","fixed":true}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

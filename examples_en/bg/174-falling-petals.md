@@ -1,26 +1,26 @@
 # 174 · Falling Petals — 飄落花瓣
 
-Petals drift down slowly while rotating; the cursor passing by blows them away
+Petals drift down spinning, and the cursor blows them away
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Background (`bg`)
+- Timing: Idle loop, Hover & click
 - Tech: Canvas
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: petals sakura falling snow weather season Petals Sakura Snow Weather Falling Particles Canvas particles particles requestAnimationFrame interactive background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 花瓣 櫻花 飄落 下雪 天氣 季節 Petals Sakura Snow Weather Falling Particles Canvas 粒子 particles requestAnimationFrame 互動背景
 - Tag: Canvas particles
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Falling Petals (飄落花瓣)" motion effect: Dozens of petals drift slowly down from the top of the background. Each sways side to side, flips over (simulating a flip with scaling) and rotates individually, with slightly different speeds and sizes; when the cursor passes by, it blows nearby petals away according to its movement direction and speed, after which the petals slowly return to their natural falling. It can also be swapped for weather particles such as snowflakes or raindrops. (Canvas 2D: each petal has a position, velocity, angle and sway phase; cursor velocity = the difference between this frame's and the previous frame's coordinates, petals within range receive a push according to distance, which then decays gradually; when a petal falls past the bottom of the screen it returns to the top and respawns)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Falling Petals" motion effect: Dozens of petals drift slowly down from the top of the background, each swaying side to side, flipping (scale is used to fake turning over) and spinning, with slightly varied speeds and sizes; when the cursor passes, nearby petals are blown away according to its direction and speed, then gradually return to falling naturally. Can be swapped for snowflakes, raindrops or other weather particles. (Canvas 2D: each petal has a position, velocity, angle and sway phase; cursor velocity = the difference between this frame's and last frame's position, petals within range get a push based on distance that decays over time; petals that fall off the bottom respawn at the top)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx174">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Falling Petals".
+Preview stage: `<div class="stage dark fx174">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Falling Petals".
 
 ### JavaScript — `FX[174]` from `site/fx.js`
 
@@ -36,6 +36,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx174` rules from `site/fx.css`
 
-_No dedicated `.fx174` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx174` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #174
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #174

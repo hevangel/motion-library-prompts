@@ -8,7 +8,7 @@
 - 情境 Uses: 轉場切換
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 驚奇・SF
-- 範例文字 Example text: 「重力反転」（預覽底色：dark）
+- 範例文字 Example text: 「重力反轉」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx20">`, preview text 「重力反転」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「重力反轉」.
+Preview stage: `<div class="stage dark fx20">`, preview text 「重力反轉」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「重力反轉」。
 
 ### JavaScript — `FX[20]` from `site/fx.js`
 

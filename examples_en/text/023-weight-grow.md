@@ -1,26 +1,26 @@
 # 023 · Weight Grow — 字重變粗
 
-Thin text gradually grows bolder
+Thin text grows bold
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
+- Style / keywords: 質感填色
 - Tag: Emphasis · Change
-- Example text: "Bolder" (stage background: cream)
+- Example text: "BOLDER" (stage background: cream)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Weight Grow (字重變粗)" motion effect: The text slowly changes from an extremely thin font weight to the heaviest font weight, pauses, then returns to thin again (a variable-weight font is required). About 3 seconds per cycle, emphasizing the sense of transformation.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Weight Grow" motion effect: The text slowly goes from the thinnest font weight to the heaviest, holds, then thins back out (requires a variable font). About 3 s per loop, emphasizing change.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx23">`, preview text "Bolder". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Weight Grow".
+Preview stage: `<div class="stage cream fx23">`, preview text "BOLDER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Weight Grow".
 
 ### JavaScript — `FX[23]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes wg{0%,12%{font-weight:100}55%,82%{font-weight:900}100%{font-weight:100}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #23
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #23

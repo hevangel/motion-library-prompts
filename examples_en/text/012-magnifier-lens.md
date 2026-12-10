@@ -1,26 +1,26 @@
 # 012 · Magnifier Lens — 放大鏡
 
-Magnifies text with a magnifying glass
+A magnifying glass enlarges the text
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
+- Style / keywords: 質感填色
 - Tag: Explainer · Discovery
-- Example text: "Magnified" (stage background: dark)
+- Example text: "LOOK CLOSER" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Magnifier Lens (放大鏡)" motion effect: A circular magnifying glass moves back and forth, left and right, across the text; the text inside the lens is enlarged about 1.5x and switches to an accent color, while the text outside the lens is fainter; the magnifying glass has a handle. About 6 seconds per round trip, with an explanatory / discovery feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Magnifier Lens" motion effect: A round magnifying glass with a handle moves back and forth over the text; inside the lens the text is enlarged about 1.5× and switches to the accent color, while text outside the lens is faded. About 6 s back and forth, an explainer / discovery feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx12">`, preview text "Magnified". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Magnifier Lens".
+Preview stage: `<div class="stage dark fx12">`, preview text "LOOK CLOSER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Magnifier Lens".
 
 ### JavaScript — `FX[12]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx12 .lens::after{content:"";position:absolute;width:.9cqw;height:7cqw;background:#fff;border-radius:4px;right:-3.3cqw;bottom:-6.2cqw;transform:rotate(-45deg)}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #12
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #12

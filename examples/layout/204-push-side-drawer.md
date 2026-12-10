@@ -20,13 +20,13 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx204">`, preview text 「首頁 作品 服務 聯絡」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「側邊抽屜推移」.
+Preview stage: `<div class="stage dark fx204">`, preview text 「首頁 作品 服務 聯絡」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「側邊抽屜推移」。
 
 ### JavaScript — `FX[204]` from `site/fx.js`
 
 ```js
 204(s,x,card){const w=el('div','ly-dw');w.innerHTML='<nav class="ly-dr"><b>MENU</b></nav><div class="ly-ct"><div class="ly-cb"><i class="ly-hm"></i></div><b></b><i class="ly-bl"></i><i class="ly-bl s"></i><div class="ly-gr"><i></i><i></i></div></div>';const dr=w.querySelector('.ly-dr');words(x).slice(0,4).forEach(v=>{const a=el('span');a.textContent=v;dr.append(a)});
-  w.querySelector('.ly-ct b').textContent='首頁';w.querySelectorAll('.ly-gr i').forEach((e,i)=>e.style.background=GC[i+1]);s.append(w);let real=0;w.querySelector('.ly-hm').onclick=()=>{real=Date.now();w.classList.toggle('ly-open')};
+  w.querySelector('.ly-ct b').textContent=TL('首頁','Home');w.querySelectorAll('.ly-gr i').forEach((e,i)=>e.style.background=GC[i+1]);s.append(w);let real=0;w.querySelector('.ly-hm').onclick=()=>{real=Date.now();w.classList.toggle('ly-open')};
   card._timers.push(setInterval(()=>{if(Date.now()-real>4000)w.classList.toggle('ly-open')},2000))}
 ```
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx204` rules from `site/fx.css`
 
-_No dedicated `.fx204` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx204` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #204

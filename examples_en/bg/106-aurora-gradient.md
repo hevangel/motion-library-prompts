@@ -1,26 +1,26 @@
 # 106 · Aurora Gradient — 流動光暈漸層
 
-Several blurred glows drift and blend slowly, flowing like an aurora
+Blurry glows drift and blend like an aurora
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Headline · Hero
-- Style / keywords: Background Aurora Gradient Glow Aurora Mesh Gradient Blob Glow Hero Background
+- Uses: Background decor, Headline & hero
+- Style / keywords: 背景 極光 漸層 光暈 Aurora Mesh Gradient Blob Glow Hero 背景
 - Tag: CSS blur
 - Example text: "Aurora" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Aurora Gradient (流動光暈漸層)" motion effect: In a Hero section background, place 3–4 large circular glows that overlap and blend into each other after heavy blurring, each slowly drifting, scaling up and down and swaying back and forth at a different speed (about 9–16 seconds), forming a gradient that keeps flowing like an aurora; the foreground title stays clear and readable. (CSS: each glow is a large circle + filter:blur + mix-blend-mode:screen, each set to a different animation-duration and a negative animation-delay, with animation-direction:alternate)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Aurora Gradient" motion effect: The hero background has 3–4 large round glows, heavily blurred so they overlap and blend; each drifts slowly at its own speed (about 9–16 s), growing, shrinking and swaying back and forth, forming a gradient that keeps flowing like an aurora, while the headline in front stays clear and readable. (CSS: each glow is a large circle with filter:blur + mix-blend-mode:screen, each with its own animation-duration and a negative animation-delay, animation-direction:alternate)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx106">`, preview text "Aurora". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Aurora Gradient".
+Preview stage: `<div class="stage dark fx106">`, preview text "Aurora". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Aurora Gradient".
 
 ### JavaScript — `FX[106]` from `site/fx.js`
 
@@ -36,4 +36,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx106 .t{color:#fff;mix-blend-mode:overlay;z-index:1}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #106
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #106

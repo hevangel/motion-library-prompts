@@ -1,26 +1,26 @@
 # 105 · Tilt Parallax Image — 3D 傾斜視差圖片
 
-On hover the image tilts in 3D following the cursor, with layered parallax scenery, a glare, and a caption sliding out
+On hover the image tilts in 3D with layered parallax, a glare and a sliding caption
 
-- Component: Images · Media (`media`)
-- Timing: Hover · Click
+- Component: Image & media (`media`)
+- Timing: Hover & click
 - Tech: GSAP
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Image Photo hover Hover 3D Tilt Parallax Glare Tilt Parallax Glare Image Hover Card
-- Tag: quickTo·3D
-- Example text: "Mountain Mist Sunset" (stage background: dark)
+- Uses: UI interaction, Emphasis
+- Style / keywords: 圖片 照片 hover 懸停 3D 傾斜 視差 反光 Tilt Parallax Glare Image Hover Card
+- Tag: quickTo · 3D
+- Example text: "MIST SUNSET" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Tilt Parallax Image (3D 傾斜視差圖片)" motion effect: An image card: when the mouse moves over the image, the whole image tilts in 3D in the direction of the cursor position (up to about ±10 degrees) and scales up slightly; the far, middle and near scenery inside the image shift in the opposite direction at different rates, forming parallax depth; a soft glare follows the cursor; at the same time, the caption text at the bottom (a small label + a title) slides up from below. When the mouse leaves, everything smoothly returns upright and the caption retracts. (GSAP: gsap.quickTo controls rotationX / rotationY / scale, the parent layer has perspective set; each layer is displaced with quickTo at a different coefficient; the glare uses a radial-gradient positioned with the CSS variables --gx and --gy; the caption uses a transform transition)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Tilt Parallax Image" motion effect: An image card that tilts in 3D toward the cursor as the mouse moves over it (up to about ±10°) and scales up slightly; the background, mid-ground and foreground layers inside the image shift in the opposite direction for parallax depth; a soft glare follows the cursor; and a caption at the bottom (small label + title) slides up from below. On leaving, everything eases back flat and the caption retracts. (GSAP: gsap.quickTo for rotationX / rotationY / scale with perspective on the parent; each layer offset by quickTo with a different factor; the glare is a radial-gradient positioned with CSS variables --gx, --gy; the caption uses a transform transition)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx105">`, preview text "Mountain Mist Sunset". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Tilt Parallax Image".
+Preview stage: `<div class="stage dark fx105">`, preview text "MIST SUNSET". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Tilt Parallax Image".
 
 ### JavaScript — `FX[105]` from `site/fx.js`
 
@@ -39,6 +39,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx105` rules from `site/fx.css`
 
-_No dedicated `.fx105` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx105` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #105
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #105

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Folding Card: Web Motion Effect &amp; AI Prompt | Motion Library</title>
+<meta name="description" content="Like a real card, the cover opens in 3D from the left to reveal an image and text inside. Built with GSAP, good for ui interaction, headline &amp; hero. Includes a ready-to-copy AI prompt and how it's built.">
+<link rel="canonical" href="https://motion.kittenjam.com/en/fx/307/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/307/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/307/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/307/">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Folding Card | Web Motion Effect">
+<meta property="og:description" content="Like a real card, the cover opens in 3D from the left to reveal an image and text inside. Built with GSAP, good for ui interaction, headline &amp; hero. Includes a ready-to-copy AI prompt and how it's built.">
+<meta property="og:url" content="https://motion.kittenjam.com/en/fx/307/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/307/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Folding Card | Web Motion Effect">
+<meta name="twitter:description" content="Like a real card, the cover opens in 3D from the left to reveal an image and text inside. Built with GSAP, good for ui interaction, headline &amp; hero. Includes a ready-to-copy AI prompt and how it's built.">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/307/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../fx.css">
+<link rel="stylesheet" href="../../../page.css">
+<link rel="stylesheet" href="../../../switch.css">
+<link rel="stylesheet" href="../../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Folding Card","description":"Like a real card, the cover opens in 3D from the left to reveal an image and text inside","url":"https://motion.kittenjam.com/en/fx/307/","image":"https://motion.kittenjam.com/fx/307/og.jpg","inLanguage":"en","keywords":"Folding Card, GSAP, Card & group, Switch, UI interaction, Headline & hero","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library","url":"https://motion.kittenjam.com/en/"}}</script>
+<script src="../../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#9db57f">
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../../en/">Motion Library</a><span class="cat">/</span><span class="cat">Card &amp; group</span><span>/</span><span>307</span><a class="qa-link" href="../../../en/faq/">Q&amp;A</a><a class="lang" href="../../../fx/307/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換成中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>中文</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch light / dark"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">307</span><h1>Folding Card</h1></div>
+  <p class="desc">Like a real card, the cover opens in 3D from the left to reveal an image and text inside</p>
+  <div class="tags"><span class="w">Card &amp; group</span><span class="w">Switch</span><span>UI interaction</span><span>Headline &amp; hero</span><span>GSAP</span><span>GSAP 3D</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx307" role="img" aria-label="Folding Card motion effect preview"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="Custom preview text (blank = default)" aria-label="Custom preview text">
+      <button class="btn" id="replay" type="button">Replay</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">This effect uses fixed demo content, so custom text isn’t applied.</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>Web motion effects × AI prompts</p>
+  <section>
+    <h2>AI prompt</h2>
+    <div class="prompt">
+      <p>A folded invitation card: at first only the cover shows (accent background, big title and “Tap to open”); tapping opens the cover 180° to the left around its left edge in 3D (about 0.9 s); the inside of the cover is an image and the right side reveals the invitation text and date; the whole card shifts right at the same time so it stays centered once open; tapping again closes it. (CSS 3D: perspective on the container; the cover transform-origin:left, preserve-3d, front and back backface-visibility:hidden with the back rotateY(180deg); a GSAP timeline tweens the cover rotationY 0 → −180 and the card xPercent 0 → 50 together, toggling play / reverse)</p>
+      <p class="note">When you copy it, a note to “match the site’s existing theme colors” is added automatically, so you don’t need to specify colors.</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>Copy AI prompt</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>Add to favorites</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share this effect</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to use it</h2>
+    <ol class="how">
+      <li>Tap “Copy AI prompt”.</li>
+      <li>Paste it into an AI such as ChatGPT or Claude, and tell it which element on your site to apply it to (for example, the homepage headline or a buy button).</li>
+      <li>The AI writes code that matches your site’s colors. Paste it into your project, then fine-tune the timing and distances.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>More card &amp; group effects</h2>
+    <div class="rel"><a href="../../../en/fx/306/"><div class="stage dark fx306" data-fx="306" aria-hidden="true"></div><b><em>306</em>Stack to Grid</b></a><a href="../../../en/fx/305/"><div class="stage dark fx305" data-fx="305" aria-hidden="true"></div><b><em>305</em>Page Flip Book</b></a><a href="../../../en/fx/304/"><div class="stage dark fx304" data-fx="304" aria-hidden="true"></div><b><em>304</em>Stat Cards</b></a><a href="../../../en/fx/303/"><div class="stage dark fx303" data-fx="303" aria-hidden="true"></div><b><em>303</em>Memory Match</b></a><a href="../../../en/fx/302/"><div class="stage dark fx302" data-fx="302" aria-hidden="true"></div><b><em>302</em>3D Ring Carousel</b></a><a href="../../../en/fx/301/"><div class="stage dark fx301" data-fx="301" aria-hidden="true"></div><b><em>301</em>Border Spotlight Grid</b></a></div>
+  </section>
+  <div class="back"><p>346 more motion effects<small>Text, buttons, cards, backgrounds, cursors… preview them all and copy AI prompts</small></p><a class="btn pri" href="../../../en/#307">Browse all effects →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">See my portfolio →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../../i18n.js"></script>
+<script src="../../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":307,"tech":"GSAP","tag":"GSAP 3D","txt":"YOU ARE INVITED","fixed":false,"zh":"對折邀請卡","en":"Folding Card","desc":"Like a real card, the cover opens in 3D from the left to reveal an image and text inside","prompt":"A folded invitation card: at first only the cover shows (accent background, big title and “Tap to open”); tapping opens the cover 180° to the left around its left edge in 3D (about 0.9 s); the inside of the cover is an image and the right side reveals the invitation text and date; the whole card shifts right at the same time so it stays centered once open; tapping again closes it. (CSS 3D: perspective on the container; the cover transform-origin:left, preserve-3d, front and back backface-visibility:hidden with the back rotateY(180deg); a GSAP timeline tweens the cover rotationY 0 → −180 and the card xPercent 0 → 50 together, toggling play / reverse)","rel":[{"id":306,"tech":"GSAP","tag":"Flip","txt":"","fixed":true},{"id":305,"tech":"GSAP","tag":"GSAP 3D","txt":"PROLOGUE JOURNEY MEETING EPILOGUE","fixed":false},{"id":304,"tech":"GSAP","tag":"GSAP timeline","txt":"","fixed":true},{"id":303,"tech":"CSS","tag":"JS + CSS","txt":"","fixed":true},{"id":302,"tech":"GSAP","tag":"GSAP 3D","txt":"BEACH FOREST NIGHT AFTERNOON CITY WOODS LAKE DESERT","fixed":false},{"id":301,"tech":"CSS","tag":"radial-gradient","txt":"SPEED SECURITY TEAMWORK INTEGRATIONS ANALYTICS SUPPORT","fixed":false}]}</script>
+<script src="../../../fav.js"></script>
+<script src="../../../fx-page.js"></script>
+<script src="../../../switch.js"></script>
+</body>
+</html>

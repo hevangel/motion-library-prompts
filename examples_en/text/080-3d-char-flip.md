@@ -1,26 +1,26 @@
 # 080 · 3D Char Flip — 3D 翻字
 
-Each character enters flipping around the X axis
+Each letter flips in on the X axis
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: GSAP
-- Uses: Transitions, Headline · Hero
+- Uses: Transition, Headline & hero
 - Style / keywords: 
-- Tag: SplitText·3D
-- Example text: "Flipping In" (stage background: dark)
+- Tag: SplitText · 3D
+- Example text: "FLIP IN" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"3D Char Flip (3D 翻字)" motion effect: Each character enters with a 3D flip around the X axis (flipping from the back to the front, with a slight rebound), spaced 0.07 seconds apart in sequence; after lingering, it flips forward and disappears. (GSAP: SplitText chars, rotationX, transformOrigin with Z depth, ease back.out)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"3D Char Flip" motion effect: Each letter flips in around the X axis in 3D (from back to front with a slight bounce), 0.07 s apart; after a pause they flip forward and disappear. (GSAP: SplitText chars, rotationX, transformOrigin with Z depth, ease back.out)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx80">`, preview text "Flipping In". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "3D Char Flip".
+Preview stage: `<div class="stage dark fx80">`, preview text "FLIP IN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "3D Char Flip".
 
 ### JavaScript — `FX[80]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx80` rules from `site/fx.css`
 
-_No dedicated `.fx80` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx80` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #80
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #80

@@ -1,26 +1,26 @@
 # 074 · Highlight Text — 螢光筆
 
-A highlighter sweeps across behind the text
+A highlighter sweeps behind the text
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Textured Fill
-- Tag: Emphasis·Commentary
-- Example text: "Power of Words" (stage background: acc)
+- Style / keywords: 質感填色
+- Tag: Emphasis · Explainer
+- Example text: "ONE KEY LINE" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Highlight Text (螢光筆)" motion effect: For text on a card, a highlighter line sweeps from left to right behind the lower half of the letters, lingers, then fades out. The sweep takes about 1 second, the whole cycle about 3 seconds, with an emphasis-and-commentary feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Highlight Text" motion effect: Text on a card; a highlighter stroke sweeps from left to right behind the lower half of the text, holds, then fades out. About 1 s to sweep, about 3 s per loop, for emphasis in explainers.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx74">`, preview text "Power of Words". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Highlight Text".
+Preview stage: `<div class="stage acc fx74">`, preview text "ONE KEY LINE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Highlight Text".
 
 ### JavaScript — `FX[74]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes hlt{0%,10%{width:0}45%,85%{width:102%}100%{width:102%;opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #74
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #74

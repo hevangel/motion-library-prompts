@@ -5,22 +5,22 @@ A laser slices the text in two
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions, Headline · Hero
-- Style / keywords: Dissipating Exit
-- Tag: SF · Severed
-- Example text: "Sliced" (stage background: acc)
+- Uses: Transition, Headline & hero
+- Style / keywords: 消散退場
+- Tag: Sci-fi · Cut
+- Example text: "SLICE" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Laser Cut (雷射切斷)" motion effect: A glowing laser line cuts rapidly from left to right across the middle of the text; after it passes, the top half of the text shifts up-left and the bottom half shifts down-right, tilting slightly, pauses for a moment, then comes back together. About 2.6 seconds per cycle, with a crisp sci-fi feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Laser Cut" motion effect: A glowing laser line sweeps quickly from left to right across the middle of the text; once it passes, the top half shifts up-left and the bottom half down-right with a slight tilt, holds for a moment, then rejoins. About 2.6 s per loop, crisp and sci-fi.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx2">`, preview text "Sliced". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Laser Cut".
+Preview stage: `<div class="stage acc fx2">`, preview text "SLICE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Laser Cut".
 
 ### JavaScript — `FX[2]` from `site/fx.js`
 
@@ -42,4 +42,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes lzT{0%,38%{transform:none}48%,85%{transform:translate(-5%,-10%) rotate(-3deg)}100%{transform:none}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #2
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #2

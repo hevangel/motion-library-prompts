@@ -1,26 +1,26 @@
 # 107 · Spotlight Grid — 聚光網格
 
-A fine grid-line background, with the grid lines near the cursor lit up with a soft glow
+A faint grid lights up with a soft glow near the cursor
 
-- Component: Background · Ambience (`bg`)
-- Timing: Hover · Click
+- Component: Background (`bg`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: Background Decoration, UI Interaction
-- Style / keywords: Background Grid Grid Lines Spotlight Cursor Glow Spotlight Grid Pattern Cursor Glow SaaS
+- Uses: Background decor, UI interaction
+- Style / keywords: 背景 網格 格線 聚光 游標 光暈 Spotlight Grid Pattern Cursor Glow SaaS
 - Tag: CSS mask
 - Example text: "Spotlight" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Spotlight Grid (聚光網格)" motion effect: The background of the whole section is a faint fine grid; the ring of grid lines around the cursor's position lights up in the accent color, with a soft glow, the lit area following the cursor and fading out naturally at the edges; when the cursor leaves, the lit area disappears. (How it works: two identical grid-line background layers, the upper layer in the accent color, then mask:radial-gradient(circle at var(--mx) var(--my)) reveals only the area near the cursor; --mx and --my are updated on mousemove)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Spotlight Grid" motion effect: The whole section's background is a faint thin grid; the grid lines in a circle around the cursor light up in the accent color with a soft glow, the lit area following the cursor and fading out naturally at the edges; it disappears when the cursor leaves. (How: two identical grid backgrounds, the top one in the accent color, masked with mask:radial-gradient(circle at var(--mx) var(--my)) so only the area near the cursor shows; update CSS variables --mx, --my on mousemove)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx107">`, preview text "Spotlight". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Spotlight Grid".
+Preview stage: `<div class="stage dark fx107">`, preview text "Spotlight". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Spotlight Grid".
 
 ### JavaScript — `FX[107]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx107` rules from `site/fx.css`
 
-_No dedicated `.fx107` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx107` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #107
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #107

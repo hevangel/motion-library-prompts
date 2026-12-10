@@ -1,26 +1,26 @@
 # 017 · Water Reflection — 水面倒影
 
-A reflection swaying on the water's surface
+A reflection rippling on water
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Textured Fill
-- Tag: Nightscape · Calm
-- Example text: "Water" (stage background: dark)
+- Uses: Headline & hero
+- Style / keywords: 質感填色
+- Tag: Night · Calm
+- Example text: "WATER" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Water Reflection (水面倒影)" motion effect: Below the text is a thin horizontal line; beneath the line is an upside-down reflection that is semi-transparent and fades out as it goes down, continually tilting and swaying side to side like ripples on water, while the text above also floats slightly. A calm night-scene feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Water Reflection" motion effect: A thin horizontal line sits under the text, with an upside-down reflection below it; the reflection is semi-transparent, fades downward and keeps skewing side to side like ripples, while the text above floats gently. A calm night-scene feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx17">`, preview text "Water". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Water Reflection".
+Preview stage: `<div class="stage dark fx17">`, preview text "WATER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Water Reflection".
 
 ### JavaScript — `FX[17]` from `site/fx.js`
 
@@ -41,4 +41,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes rip{0%,100%{transform:scaleY(-1) skewX(0)}25%{transform:scaleY(-.92) skewX(7deg) translateX(1%)}75%{transform:scaleY(-1.04) skewX(-7deg) translateX(-1%)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #17
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #17

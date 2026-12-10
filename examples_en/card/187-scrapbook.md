@@ -1,26 +1,26 @@
 # 187 · Scrapbook — 剪貼簿
 
-Photos, tape, stickers and a title are pasted on one by one at slight angles
+Photos, tape, stickers and a title are stuck on one by one at an angle
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: scrapbook collage journal photo sticker tape Scrapbook Collage Sticker Photo Journal Canva style Canva Scrapbook scrapbook presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 剪貼簿 拼貼 手帳 照片 貼紙 膠帶 Scrapbook Collage Sticker Photo Journal Canva 風格 Canva Scrapbook 剪貼簿 簡報 社群貼文 動畫
 - Tag: CSS keyframes
-- Example text: "My Summer" (stage background: cream)
+- Example text: "MY SUMMER" (stage background: cream)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Scrapbook (剪貼簿)" motion effect: A layout like a journal collage: two Polaroid photos, a strip of washi tape, a round sticker and a hand-lettered-style title are 'pasted' on one by one in sequence — each element drops quickly from a slightly larger, somewhat higher position, with its own small tilt angle, and bounces slightly when it lands (about 0.5 seconds, at intervals of about 0.28 seconds), then after a pause they all fade out together. Warm, handmade feel. (CSS: each element sets its own rotation angle and delay with CSS variables, keyframes translateY(-30%) scale(1.25) to scale(.95) to 1, keeping rotate(var(--r)))
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Scrapbook" motion effect: A scrapbook-style layout: two instant photos, a strip of washi tape, a round sticker and a handwritten-style title are “stuck on” one at a time; each drops quickly from slightly larger and higher, each tilted at its own small angle, with a small bounce when it lands (about 0.5 s, about 0.28 s apart); after a pause they fade out together. Warm and handmade. (CSS: each element sets its own rotation and delay with CSS variables, keyframes translateY(-30%) scale(1.25) → scale(.95) → 1 while keeping rotate(var(--r)))
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx187">`, preview text "My Summer". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Scrapbook".
+Preview stage: `<div class="stage cream fx187">`, preview text "MY SUMMER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Scrapbook".
 
 ### JavaScript — `FX[187]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx187` rules from `site/fx.css`
 
-_No dedicated `.fx187` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx187` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #187
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #187

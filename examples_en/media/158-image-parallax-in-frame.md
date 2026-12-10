@@ -1,26 +1,26 @@
 # 158 · Image Parallax in Frame — 圖框內視差
 
-An image moves inside its frame more slowly than the scroll, creating depth
+Images move slower than the scroll inside their frames, adding depth
 
-- Component: Images · Media (`media`)
-- Timing: Scroll-triggered
+- Component: Image & media (`media`)
+- Timing: On scroll
 - Tech: GSAP
-- Uses: Scroll Effects, Headline · Hero
-- Style / keywords: Image Parallax Frame Photo Depth Image Parallax Frame Inner Parallax Gallery Scroll Scroll scroll ScrollTrigger scrub Scroll-triggered
+- Uses: Scroll effect, Headline & hero
+- Style / keywords: 圖片 視差 圖框 照片 景深 Image Parallax Frame Inner Parallax Gallery 捲動 滾動 scroll ScrollTrigger scrub 捲動觸發
 - Tag: ScrollTrigger scrub
-- Example text: "Morning Afternoon Night" (stage background: dark)
+- Example text: "DAWN AFTERNOON NIGHT" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Image Parallax in Frame (圖框內視差)" motion effect: A column of images arranged top to bottom, each image in a fixed frame that crops the overflow, with the image itself somewhat taller than the frame; when scrolling, the image displaces in reverse inside the frame at a slower speed (from about +12% to −12%), looking like scenery outside a window and giving more depth than scrolling as one whole block; there is a short caption below each image. (GSAP: the frame has overflow:hidden, the inner image is about 128% tall; each image gets its own ScrollTrigger, start "top bottom", end "bottom top", scrubbing yPercent -12→12)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Image Parallax in Frame" motion effect: A column of images, each in a fixed frame that crops the overflow, with the image a bit taller than the frame; while scrolling, each image shifts the opposite way inside its frame at a slower speed (from about −12% to +12%), like scenery outside a window, adding more depth than scrolling as one block; a short caption sits under each image. (GSAP: frame overflow:hidden, inner image about 128% tall, one ScrollTrigger per image with start "top bottom", end "bottom top", scrub yPercent -12→12)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx158">`, preview text "Morning Afternoon Night". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Image Parallax in Frame".
+Preview stage: `<div class="stage dark fx158">`, preview text "DAWN AFTERNOON NIGHT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Image Parallax in Frame".
 
 ### JavaScript — `FX[158]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx158` rules from `site/fx.css`
 
-_No dedicated `.fx158` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx158` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #158
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #158

@@ -5,22 +5,22 @@ Text dissolves into particles
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
-- Uses: Transitions
-- Style / keywords: Dissipating Exit
-- Tag: Annihilation · Drama
-- Example text: "Vanish" (stage background: dark)
+- Uses: Transition
+- Style / keywords: 消散退場
+- Tag: Vanish · Drama
+- Example text: "VANISH" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Disintegrate (粒子消散)" motion effect: From left to right, each character blurs in turn, drifts up and to the right, and fades out, while many small square particles appear around it and float away; after disappearing, the text re-emerges. About 3 seconds per cycle, dramatic.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Disintegrate" motion effect: Letter by letter from left to right, the text blurs, drifts up and to the right and fades out, while lots of small square particles float away around it; after it disappears it fades back in. About 3 s per loop, dramatic.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx5">`, preview text "Vanish". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Disintegrate".
+Preview stage: `<div class="stage dark fx5">`, preview text "VANISH". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Disintegrate".
 
 ### JavaScript — `FX[5]` from `site/fx.js`
 
@@ -40,4 +40,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes prt{0%,25%{opacity:0;transform:none}35%{opacity:1}70%{opacity:0;transform:translate(var(--dx),var(--dy))}100%{opacity:0}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #5
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #5

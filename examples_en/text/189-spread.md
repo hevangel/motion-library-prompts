@@ -1,26 +1,26 @@
 # 189 · Spread — 展開
 
-Characters stacked together spread out from a blur into normal letter spacing
+Stacked letters spread out from a blur to normal spacing
 
 - Component: Text (`text`)
-- Timing: Entrance
+- Timing: Enter
 - Tech: CSS
-- Uses: Headline · Hero, Emphasis
-- Style / keywords: spread letter spacing expand blur focus Spread Letter Spacing Tracking Expand Canva style Canva Spread spread presentation social post animation
+- Uses: Headline & hero, Emphasis
+- Style / keywords: 展開 字距 擴散 模糊 聚焦 Spread Letter Spacing Tracking Expand Canva 風格 Canva Spread 展開 簡報 社群貼文 動畫
 - Tag: letter-spacing
-- Example text: "Spread Out" (stage background: cream)
+- Example text: "SPREAD" (stage background: cream)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Spread (展開)" motion effect: The text starts with extremely tight letter spacing, all characters stacked together and blurred and transparent. Then the letter spacing smoothly expands to normal width while it becomes clear and fades in (about 1.1 seconds, ease-out), as if spreading out and taking shape from the center; it fades out after a pause. (CSS: keyframes letter-spacing:-0.55em to 0.06em, with filter:blur(6px) to 0 and opacity)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Spread" motion effect: The text starts with extremely tight letter spacing, all letters stacked on top of each other, blurred and transparent; then the spacing smoothly opens to normal width while sharpening and fading in (about 1.1 s, ease-out), as if spreading out from the center into shape; after a pause it fades out. (CSS: keyframes letter-spacing:-0.55em → 0.06em, with filter:blur(6px)→0 and opacity)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx189">`, preview text "Spread Out". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Spread".
+Preview stage: `<div class="stage cream fx189">`, preview text "SPREAD". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Spread".
 
 ### JavaScript — `FX[189]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx189` rules from `site/fx.css`
 
-_No dedicated `.fx189` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx189` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #189
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #189

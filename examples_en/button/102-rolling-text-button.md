@@ -1,26 +1,26 @@
 # 102 · Rolling Text Button — 文字翻滾按鈕
 
-On hover the letters roll up one by one, the button inverts, and the arrow turns
+On hover, letters roll up, the button inverts and the arrow turns
 
 - Component: Button (`button`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button hover Hover Rolling Text Roll Text Button Hover Stagger CTA
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 hover 懸停 文字翻滾 Roll Text Button Hover Stagger CTA
 - Tag: CSS hover
-- Example text: "View Works" (stage background: cream)
+- Example text: "VIEW WORK" (stage background: cream)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rolling Text Button (文字翻滾按鈕)" motion effect: A pill-shaped button, with text on the left and a circular arrow on the right. When the mouse moves over it, each letter of the button text rolls upward in sequence (each letter delayed by about 0.035 seconds), with an identical copy of the text filling in from below; at the same time, the button's background and text colors swap to the accent scheme, the circle on the right also inverts its colors, and the arrow rotates to point up-right at 45 degrees; when the mouse leaves, everything rolls back in reverse. The whole thing takes about 0.55 seconds, with ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: each letter wrapped in a span, ::after{content:attr(data-t);top:100%} creates the second copy of the text, the outer layer has overflow:hidden, on :hover translateY(-100%), and transition-delay uses calc(var(--i)*.035s) to stagger the letters)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rolling Text Button" motion effect: A pill button with text on the left and a round arrow on the right. On hover, each letter of the label rolls upward in turn (about 0.035 s delay per letter) while an identical copy rolls in from below; at the same time the button's background and text colors swap to the accent scheme, the circle on the right inverts too, and the arrow turns 45° to point up-right. On leaving, everything rolls back. About 0.55 s with ease-in-out (cubic-bezier(.7,0,.2,1)). (CSS: wrap each letter in a span and use ::after{content:attr(data-t);top:100%} for the second copy, outer overflow:hidden, translateY(-100%) on :hover, transition-delay calc(var(--i)*.035s) for the stagger)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx102">`, preview text "View Works". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Rolling Text Button".
+Preview stage: `<div class="stage cream fx102">`, preview text "VIEW WORK". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Rolling Text Button".
 
 ### JavaScript — `FX[102]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx102` rules from `site/fx.css`
 
-_No dedicated `.fx102` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx102` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #102
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #102

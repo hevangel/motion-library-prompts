@@ -1,26 +1,26 @@
 # 219 · Masonry Cascade — 瀑布流依序落下
 
-Masonry cards of varying heights fall into place row by row with a slight rotation
+Masonry cards of varying heights drop into place row by row with a slight tilt
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance
+- Component: Card & group (`card`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Masonry masonry Pinterest Gallery Entrance Fall Masonry Grid Cascade Gallery Cards Group
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 瀑布流 masonry Pinterest 圖庫 進場 落下 Masonry Grid Cascade Gallery 卡片 群組
 - Tag: Stagger
-- Example text: "" (stage background: dark, fixed text)
+- Example text: "" (stage background: dark — fixed text)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Masonry Cascade (瀑布流依序落下)" motion effect: A Masonry gallery entrance: cards in three columns of varying heights, in reading order from top to bottom and left to right, fall one by one from about 30px above with a slight random rotation and fade in, with a slight rebound as they settle (interval about 0.09 seconds), so the whole gallery looks as if it is being placed piece by piece. (GSAP: after sorting by each card's row and column index, stagger 0.09, fromTo y:-30 / opacity:0 / rotation:random(-6,6) back to zero, ease back.out(1.4); on a real site, layout can be done with CSS columns or a masonry library)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Masonry Cascade" motion effect: A masonry gallery entrance: three columns of cards with varying heights drop one by one from about 30px above in reading order (top to bottom, left to right), each with a slight random rotation and fading in, bouncing a little as it lands (about 0.09 s apart), as if the gallery were laid out piece by piece. (GSAP: sort cards by row and column index, then stagger 0.09, fromTo y:-30 / opacity:0 / rotation:random(-6,6) → 0, ease back.out(1.4); on a real site lay it out with CSS columns or a masonry library)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx219">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Masonry Cascade".
+Preview stage: `<div class="stage dark fx219">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Masonry Cascade".
 
 ### JavaScript — `FX[219]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx219` rules from `site/fx.css`
 
-_No dedicated `.fx219` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx219` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #219
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #219

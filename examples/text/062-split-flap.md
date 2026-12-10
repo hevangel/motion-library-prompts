@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx62">`, preview text 「準時」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「翻牌」.
+Preview stage: `<div class="stage dark fx62">`, preview text 「準時」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「翻牌」。
 
 ### JavaScript — `FX[62]` from `site/fx.js`
 
 ```js
-62(s,x,card){const tg=chars(x).slice(0,6);const w=el('div','w');const cells=tg.map(()=>{const c=el('div','fl');c.innerHTML='<span></span>';w.append(c);return c});s.append(w);const pool=[...'準時延誤出發抵達東西南北甲乙丙丁一二三四五ABC0123'];let f=0;
+62(s,x,card){const tg=chars(x).slice(0,6);const w=el('div','w');const cells=tg.map(()=>{const c=el('div','fl');c.innerHTML='<span></span>';w.append(c);return c});s.append(w);const pool=[...TL('準時延誤出發抵達東西南北甲乙丙丁一二三四五ABC0123','ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789')];let f=0;
   card._timers.push(setInterval(()=>{f=(f+1)%70;cells.forEach((c,i)=>{const stop=12+i*7;if(f<stop){c.firstChild.textContent=pool[Math.floor(Math.random()*pool.length)];c.classList.remove('f');void c.offsetWidth;c.classList.add('f')}else c.firstChild.textContent=tg[i]})},85))}
 ```
 

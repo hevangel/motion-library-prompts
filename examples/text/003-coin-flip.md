@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 碰運氣・遊戲
-- 範例文字 Example text: 「表か裏か」（預覽底色：cream）
+- 範例文字 Example text: 「正面或反面」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx3">`, preview text 「表か裏か」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「硬幣翻轉」.
+Preview stage: `<div class="stage cream fx3">`, preview text 「正面或反面」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「硬幣翻轉」。
 
 ### JavaScript — `FX[3]` from `site/fx.js`
 

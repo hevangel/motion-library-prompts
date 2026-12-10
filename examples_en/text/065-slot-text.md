@@ -1,31 +1,31 @@
 # 065 · Slot Text — 拉霸
 
-Reels spin and come to a stop
+Reels spin and stop
 
 - Component: Text (`text`)
 - Timing: Switch
 - Tech: CSS
-- Uses: Numbers & Data
-- Style / keywords: Text Switching
-- Tag: Result Reveal
-- Example text: "Great Fortune" (stage background: dark)
+- Uses: Numbers & data
+- Style / keywords: 文字切換
+- Tag: Reveal
+- Example text: "WIN" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Slot Text (拉霸)" motion effect: Each character sits in a slot-machine reel window (the windows have inner shadows at the top and bottom); the reels rapidly scroll upward through many random characters, then slow down and stop in sequence from left to right on the result characters (with a slight rebound); after lingering, they spin again. About 4 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Slot Text" motion effect: Each character sits in a slot-machine reel window (with inner shadows top and bottom); the reels scroll quickly upward through random characters, then slow down from left to right and stop on the result (with a slight bounce), hold, and spin again. About 4 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx65">`, preview text "Great Fortune". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Slot Text".
+Preview stage: `<div class="stage dark fx65">`, preview text "WIN". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Slot Text".
 
 ### JavaScript — `FX[65]` from `site/fx.js`
 
 ```js
-65(s,x,card){const w=el('div','w');s.append(w);const tg=chars(x).slice(0,4);const pool=[...'大吉利福壽財中凶7★♥'];const spin=()=>{w.innerHTML='';tg.forEach((t,i)=>{const r=el('div','reel');const st=el('div','strip');const n=18+i*6;for(let k=0;k<n;k++){const e=el('span');e.textContent=k===n-1?t:pool[Math.floor(Math.random()*pool.length)];st.append(e)}r.append(st);w.append(r);st.animate([{transform:'translateY(0)'},{transform:`translateY(calc(${-(n-1)} * 20cqw))`}],{duration:1400+i*500,easing:'cubic-bezier(.2,.75,.25,1.04)',fill:'forwards'})})};spin();card._timers.push(setInterval(spin,4200))}
+65(s,x,card){const w=el('div','w');s.append(w);const tg=chars(x).slice(0,4);const pool=[...TL('大吉利福壽財中凶7★♥','WINLUCKJACKPOT7★♥')];const spin=()=>{w.innerHTML='';tg.forEach((t,i)=>{const r=el('div','reel');const st=el('div','strip');const n=18+i*6;for(let k=0;k<n;k++){const e=el('span');e.textContent=k===n-1?t:pool[Math.floor(Math.random()*pool.length)];st.append(e)}r.append(st);w.append(r);st.animate([{transform:'translateY(0)'},{transform:`translateY(calc(${-(n-1)} * 20cqw))`}],{duration:1400+i*500,easing:'cubic-bezier(.2,.75,.25,1.04)',fill:'forwards'})})};spin();card._timers.push(setInterval(spin,4200))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 .fx65 .strip span{height:20cqw;display:grid;place-items:center;font-weight:900;font-size:13cqw;color:var(--a)}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #65
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #65

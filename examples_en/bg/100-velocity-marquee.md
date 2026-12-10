@@ -1,26 +1,26 @@
 # 100 · Velocity Marquee — 滾輪加速跑馬燈
 
-The wheel or dragging speeds up the marquee and tilts it
+Scroll or drag to speed up and skew the marquee
 
-- Component: Background · Ambience (`bg`)
-- Timing: Scroll-triggered, Drag Gesture
+- Component: Background (`bg`)
+- Timing: On scroll, Drag & gesture
 - Tech: GSAP
-- Uses: Background Decoration, UI Interaction
+- Uses: Background decor, UI interaction
 - Style / keywords: 
 - Tag: Observer
-- Example text: "Scroll to Speed Up" (stage background: acc)
+- Example text: "SCROLL FASTER" (stage background: acc)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Velocity Marquee (滾輪加速跑馬燈)" motion effect: Two lines of infinite marquee (one solid, one hollow outline, running in opposite directions); when the user scrolls the wheel or drags, they speed up and tilt according to the direction, and after stopping they slowly return to their original speed. (GSAP: Observer obtains velocityY, adjusting tween.timeScale and skewX)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Velocity Marquee" motion effect: Two infinite marquee rows (one solid, one outlined, moving in opposite directions) speed up and skew in the scroll direction when the user scrolls the wheel or drags, then slowly return to normal speed. (GSAP: Observer for velocityY, adjusting tween.timeScale and skewX)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx100">`, preview text "Scroll to Speed Up". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Velocity Marquee".
+Preview stage: `<div class="stage acc fx100">`, preview text "SCROLL FASTER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Velocity Marquee".
 
 ### JavaScript — `FX[100]` from `site/fx.js`
 
@@ -37,6 +37,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx100` rules from `site/fx.css`
 
-_No dedicated `.fx100` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx100` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #100
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #100

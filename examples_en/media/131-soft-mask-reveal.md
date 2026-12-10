@@ -1,26 +1,26 @@
 # 131 · Soft Mask Reveal — 柔邊遮罩揭示
 
-An image is revealed from left to right by a soft gradient edge
+An image is revealed left to right by a soft gradient edge
 
-- Component: Images · Media (`media`)
-- Timing: Entrance
+- Component: Image & media (`media`)
+- Timing: Enter
 - Tech: GSAP
-- Uses: Headline · Hero, Transitions
-- Style / keywords: Image Photo Mask Soft Edge Gradient Reveal Feather Gentle Soft Light Guidance Flow Gaze Reading Order Low-key Subtle Gentle Soft Entrance Visual Flow Hierarchy
+- Uses: Headline & hero, Transition
+- Style / keywords: 圖片 照片 遮罩 柔邊 漸層 揭示 羽化 溫和 柔和 輕柔 引導 動線 視線 閱讀順序 低調 Subtle Gentle Soft Entrance Visual Flow Hierarchy
 - Tag: Soft mask
-- Example text: "" (stage background: cream, fixed text)
+- Example text: "" (stage background: cream — fixed text)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Soft Mask Reveal (柔邊遮罩揭示)" motion effect: When an image enters, a gradient mask with a feathered edge slowly sweeps from left to right, softly revealing the image (not a hard straight cut), while the image slowly settles back to its original size and position from 1.08x, slightly left of place, over about 1.9–2.3 seconds, easing out smoothly — quieter and more refined than a hard-edged mask. (CSS + GSAP: the outer frame uses mask:linear-gradient(90deg, #000 var(--p), transparent calc(var(--p) + 25%)); use GSAP to tween --p from -25 to 100; the inner image scale 1.08→1, x -8→0)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Soft Mask Reveal" motion effect: On entrance, a gradient mask with a feathered edge slowly sweeps from left to right, revealing the image softly (not a hard straight cut), while the image eases from 1.08× and slightly left back to its normal size and position, about 1.9–2.3 s with a smooth ease-out; quieter and more refined than a hard-edged mask. (CSS + GSAP: the frame uses mask:linear-gradient(90deg, #000 var(--p), transparent calc(var(--p) + 25%)), with GSAP tweening --p from -25 to 100; the inner image scale 1.08→1, x -8→0)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage cream fx131">`, preview text "". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Soft Mask Reveal".
+Preview stage: `<div class="stage cream fx131">`, preview text "". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Soft Mask Reveal".
 
 ### JavaScript — `FX[131]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx131` rules from `site/fx.css`
 
-_No dedicated `.fx131` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx131` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #131
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #131

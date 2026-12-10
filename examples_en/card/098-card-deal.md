@@ -1,26 +1,26 @@
 # 098 · Card Deal — 發牌展開
 
-Cards are dealt from the bottom and unfold into a fan
+Cards are dealt from the bottom into a fan
 
-- Component: Cards · Groups (`card`)
-- Timing: Entrance, Exit
+- Component: Card & group (`card`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: Transitions, UI Interaction
+- Uses: Transition, UI interaction
 - Style / keywords: 
-- Tag: Timeline·Stagger
-- Example text: "Spring Summer Autumn Winter Snow" (stage background: dark)
+- Tag: Timeline · Stagger
+- Example text: "ABCDE" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Card Deal (發牌展開)" motion effect: 5 cards are dealt in sequence from the bottom of the screen, unfolding into an angled fan with a slight rebound, and after a pause they are gathered back to the bottom, starting from the last card. (GSAP: timeline + stagger, xPercent / rotation use function values (i)=>(i-2)*115)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Card Deal" motion effect: 5 cards are dealt one after another from the bottom of the screen, spreading into an angled fan with a slight bounce; after a pause they retract to the bottom starting from the last card. (GSAP: timeline + stagger, xPercent / rotation as function values (i)=>(i-2)*115)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx98">`, preview text "Spring Summer Autumn Winter Snow". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Card Deal".
+Preview stage: `<div class="stage dark fx98">`, preview text "ABCDE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Card Deal".
 
 ### JavaScript — `FX[98]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx98` rules from `site/fx.css`
 
-_No dedicated `.fx98` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx98` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #98
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #98

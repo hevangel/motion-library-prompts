@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx28">`, preview text 「春夏秋冬」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓環換字」.
+Preview stage: `<div class="stage dark fx28">`, preview text 「春夏秋冬」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「圓環換字」。
 
 ### JavaScript — `FX[28]` from `site/fx.js`
 
 ```js
-28(s,x,card){s.append(ringOf('はる・なつ・あき・ふゆ・','17','3.6','cw'));const c=el('div','center');s.append(c);const cs=chars(x);let i=0;const show=()=>{c.textContent=cs[i];c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip');i=(i+1)%cs.length};show();card._timers.push(setInterval(show,1300))}
+28(s,x,card){s.append(ringOf(TL('春天・夏天・秋天・冬天・','SPRING・SUMMER・FALL・WINTER・'),'17','3.6','cw'));const c=el('div','center');s.append(c);const cs=chars(x);let i=0;const show=()=>{c.textContent=cs[i];c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip');i=(i+1)%cs.length};show();card._timers.push(setInterval(show,1300))}
 ```
 
 Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GSAP helpers, …) are defined at the top of `site/fx.js`.

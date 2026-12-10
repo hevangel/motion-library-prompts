@@ -1,26 +1,26 @@
 # 097 · Drag & Toss — 拖曳甩動
 
-Cards can be dragged and tossed with inertia
+Cards you can drag and toss with inertia
 
-- Component: Cards · Groups (`card`)
-- Timing: Drag Gesture
+- Component: Card & group (`card`)
+- Timing: Drag & gesture
 - Tech: GSAP
-- Uses: UI Interaction
+- Uses: UI interaction
 - Style / keywords: 
-- Tag: Draggable·Inertia
-- Example text: "Try Dragging" (stage background: acc)
+- Tag: Draggable · Inertia
+- Example text: "DRAG ME" (stage background: acc)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Drag & Toss (拖曳甩動)" motion effect: Several cards can be dragged with the mouse or a finger; on release they glide with inertia according to the toss velocity, decelerating and bouncing back at the boundaries, and the card being dragged floats to the top layer. (GSAP: Draggable.create { bounds, inertia:true, edgeResistance }, requires InertiaPlugin)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Drag & Toss" motion effect: A few cards can be dragged with a mouse or finger; on release they glide with inertia based on throw speed, slowing and bouncing back at the edges, and the card being dragged comes to the top. (GSAP: Draggable.create { bounds, inertia:true, edgeResistance }, requires InertiaPlugin)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx97">`, preview text "Try Dragging". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Drag & Toss".
+Preview stage: `<div class="stage acc fx97">`, preview text "DRAG ME". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Drag & Toss".
 
 ### JavaScript — `FX[97]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx97` rules from `site/fx.css`
 
-_No dedicated `.fx97` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx97` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #97
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #97

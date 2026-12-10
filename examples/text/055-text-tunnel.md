@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx55">`, preview text 「穿越」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字隧道」.
+Preview stage: `<div class="stage dark fx55">`, preview text 「穿越」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字隧道」。
 
 ### JavaScript — `FX[55]` from `site/fx.js`
 

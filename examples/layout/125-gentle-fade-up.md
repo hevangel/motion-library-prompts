@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx125">`, preview text 「讓設計說故事」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「柔和上浮」.
+Preview stage: `<div class="stage dark fx125">`, preview text 「讓設計說故事」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「柔和上浮」。
 
 ### JavaScript — `FX[125]` from `site/fx.js`
 
 ```js
-125(s,x){const w=el('div','gs');w.innerHTML='<small>NEW · 2026</small><b></b><i class="ln"></i><i class="ln s"></i><span class="bt">了解更多</span>';w.querySelector('b').textContent=x;s.append(w);const it=w.children;
+125(s,x){const w=el('div','gs');w.innerHTML=TL('<small>NEW · 2026</small><b></b><i class="ln"></i><i class="ln s"></i><span class="bt">了解更多</span>','<small>NEW · 2026</small><b></b><i class="ln"></i><i class="ln s"></i><span class="bt">Learn more</span>');w.querySelector('b').textContent=x;s.append(w);const it=w.children;
   gsap.timeline({repeat:-1,repeatDelay:.3}).fromTo(it,{y:18,opacity:0},{y:0,opacity:1,duration:.9,ease:'power2.out',stagger:.14}).to(it,{opacity:0,duration:.5,ease:'power1.in'},'+=1.8')}
 ```
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx125` rules from `site/fx.css`
 
-_No dedicated `.fx125` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx125` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #125

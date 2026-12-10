@@ -8,7 +8,7 @@
 - 情境 Uses: 背景裝飾
 - 風格／關鍵字 Style: 流動背景
 - 標籤 Tag: 奇幻・背景
-- 範例文字 Example text: 「あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ」（預覽底色：cream，固定文字）
+- 範例文字 Example text: 「天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜」（預覽底色：cream，固定文字）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx11">`, preview text 「あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろ」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字雨」.
+Preview stage: `<div class="stage cream fx11">`, preview text 「天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「文字雨」。
 
 ### JavaScript — `FX[11]` from `site/fx.js`
 

@@ -2,25 +2,25 @@
 
 A burst of confetti affected by gravity
 
-- Component: Background · Ambience (`bg`)
-- Timing: Entrance
+- Component: Background (`bg`)
+- Timing: Enter
 - Tech: GSAP
 - Uses: Emphasis
 - Style / keywords: 
 - Tag: Physics2D
-- Example text: "Congrats" (stage background: dark)
+- Example text: "YAY!" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Confetti Burst (彩紙爆發)" motion effect: As the text elastically scales up, a large handful of paper pieces bursts out from below; the pieces fall in gravity-driven parabolas, rotating and fading out toward the end, once every 2 seconds. (GSAP: Physics2DPlugin velocity / angle / gravity, randomized with random)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Confetti Burst" motion effect: As the text pops up elastically, a big handful of confetti bursts out from below, falling in parabolic arcs under gravity, spinning and fading out at the end, every 2 seconds. (GSAP: Physics2DPlugin velocity / angle / gravity, with random values)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx99">`, preview text "Congrats". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Confetti Burst".
+Preview stage: `<div class="stage dark fx99">`, preview text "YAY!". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Confetti Burst".
 
 ### JavaScript — `FX[99]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx99` rules from `site/fx.css`
 
-_No dedicated `.fx99` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx99` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #99
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #99

@@ -1,26 +1,26 @@
 # 010 · Stop Motion — 定格晃動
 
-Shakes frame by frame, like stop-motion animation
+Jerky stop-motion wobble
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Letter-by-Letter Motion
+- Style / keywords: 逐字律動
 - Tag: Handmade · Toy
-- Example text: "Stop Motion" (stage background: acc)
+- Example text: "STOP MOTION" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Stop Motion (定格晃動)" motion effect: Each character trembles and rotates slightly at random in a discontinuous, frame-by-frame jumping manner (like stop-motion animation, with no smooth transitions), with each character offset in rhythm from the others. About a 0.9-second loop, with a handmade toy feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Stop Motion" motion effect: Each letter jitters and rotates slightly at random in discrete frame-by-frame jumps (like stop-motion, no smooth transitions), each on its own rhythm. About a 0.9 s loop, handmade and toy-like.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx10">`, preview text "Stop Motion". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Stop Motion".
+Preview stage: `<div class="stage acc fx10">`, preview text "STOP MOTION". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Stop Motion".
 
 ### JavaScript — `FX[10]` from `site/fx.js`
 
@@ -37,4 +37,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes stp{0%{transform:rotate(-6deg) translate(2%,-4%)}25%{transform:rotate(4deg) translate(-3%,3%)}50%{transform:rotate(-2deg) translate(2%,5%)}75%{transform:rotate(7deg) translate(-2%,-2%)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #10
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #10

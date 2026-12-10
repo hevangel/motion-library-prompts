@@ -1,26 +1,26 @@
 # 117 · Shrinking Sticky Header — 導覽列捲動縮小
 
-When scrolling down, the navigation bar gets shorter, the Logo shrinks, and a frosted-glass background is added
+On scroll, the nav bar shrinks, the logo gets smaller and frosted glass appears
 
-- Component: Layout · Pages (`layout`)
-- Timing: Scroll-triggered
+- Component: Layout & page (`layout`)
+- Timing: On scroll
 - Tech: CSS
-- Uses: Scroll Effects, UI Interaction
-- Style / keywords: Navigation Bar Header Menu header navbar Scroll Shrink Sticky Frosted Glass Sticky Shrink Header On Scroll
+- Uses: Scroll effect, UI interaction
+- Style / keywords: 導覽列 頁首 選單 header navbar 捲動 縮小 黏著 毛玻璃 Sticky Shrink Header On Scroll
 - Tag: Sticky
 - Example text: "LOGO" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Shrinking Sticky Header (導覽列捲動縮小)" motion effect: The header navigation bar is fixed at the very top (sticky). At the top of the page the navigation bar is taller, the Logo is larger and the background is transparent; as soon as you scroll down past a certain distance, the navigation bar smoothly becomes shorter, the Logo shrinks, and a translucent frosted-glass background and a faint shadow appear; scrolling back to the top restores the original state. About a 0.35-second transition. (How it works: listen to scroll, and add a .shrink class when scrollY exceeds a certain value; CSS transitions padding, font-size, background and box-shadow, with the background using backdrop-filter:blur)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Shrinking Sticky Header" motion effect: The header nav is fixed at the top (sticky). At the top of the page it is taller with a larger logo and a transparent background; once you scroll down a little, it smoothly gets shorter, the logo shrinks, and a semi-transparent frosted-glass background with a faint shadow appears, restoring when you scroll back to the top. About a 0.35 s transition. (How: listen to scroll and add a .shrink class when scrollY passes a threshold; CSS transitions padding, font-size, background and box-shadow, with backdrop-filter:blur for the background)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx117">`, preview text "LOGO". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Shrinking Sticky Header".
+Preview stage: `<div class="stage dark fx117">`, preview text "LOGO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Shrinking Sticky Header".
 
 ### JavaScript — `FX[117]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx117` rules from `site/fx.css`
 
-_No dedicated `.fx117` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx117` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #117
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #117

@@ -1,26 +1,26 @@
 # 220 · Focus Dim Siblings — 聚焦淡化其他
 
-When hovering over a card it lifts up, while the other cards fade and shrink
+Hovering a card lifts it while the others fade and shrink
 
-- Component: Cards · Groups (`card`)
-- Timing: Hover · Click
+- Component: Card & group (`card`)
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction
-- Style / keywords: Focus Dim Other Cards hover Highlight Focus Dim Siblings Highlight Spotlight Cards Group
+- Uses: UI interaction
+- Style / keywords: 聚焦 淡化 其他卡片 hover 突顯 Focus Dim Siblings Highlight Spotlight 卡片 群組
 - Tag: :has()
-- Example text: "Beginner Advanced Master Team" (stage background: dark)
+- Example text: "STARTER PRO MASTER TEAM" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Focus Dim Siblings (聚焦淡化其他)" motion effect: A row of cards; when the mouse moves over one card, it lifts slightly and enlarges to 1.04x, while the other cards simultaneously fade, blur slightly, desaturate and shrink to 95%, focusing attention on the current card; when the mouse leaves the whole row, everything returns to normal. About 0.45 seconds, decelerating. (CSS: when the container is :hover, .card:not(:hover) gets reduced opacity, filter:blur(1px) saturate(.6) and scale(.95); the hovered card gets translateY + scale; :has() can be used to support keyboard focus)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Focus Dim Siblings" motion effect: A row of cards; when the mouse moves onto one, it lifts slightly and scales to 1.04× while the other cards fade, blur slightly, desaturate and shrink to 95%, focusing attention on the current one; leaving the row restores everything. About 0.45 s, ease-out. (CSS: on container :hover, lower opacity on .card:not(:hover) and add filter:blur(1px) saturate(.6) and scale(.95); the hovered card gets translateY + scale; :has() can support keyboard focus)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx220">`, preview text "Beginner Advanced Master Team". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Focus Dim Siblings".
+Preview stage: `<div class="stage dark fx220">`, preview text "STARTER PRO MASTER TEAM". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Focus Dim Siblings".
 
 ### JavaScript — `FX[220]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx220` rules from `site/fx.css`
 
-_No dedicated `.fx220` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx220` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #220
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #220

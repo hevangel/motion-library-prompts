@@ -1,26 +1,26 @@
 # 217 · Infinite Card Wall — 無限捲動卡片牆
 
-Two rows of cards move infinitely in opposite directions, and pause when the mouse moves over them
+Two rows of cards move endlessly in opposite directions and pause on hover
 
-- Component: Cards · Groups (`card`)
-- Timing: Loop · Idle, Hover · Click
+- Component: Card & group (`card`)
+- Timing: Idle loop, Hover & click
 - Tech: CSS
-- Uses: Background Decoration, Numbers & Data
-- Style / keywords: Marquee Card Wall Testimonials Clients Logo Wall Infinite Infinite Marquee Testimonials Logo Wall Cards Group
+- Uses: Background decor, Numbers & data
+- Style / keywords: 跑馬燈 卡片牆 評價 客戶 Logo 牆 無限 Infinite Marquee Testimonials Logo Wall 卡片 群組
 - Tag: CSS marquee
-- Example text: "Designer Engineer Marketer Founder" (stage background: dark)
+- Example text: "DESIGNER ENGINEER MARKETER FOUNDER" (stage background: dark)
 - Added: 2026-10-17
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Infinite Card Wall (無限捲動卡片牆)" motion effect: Two rows of testimonial or client cards move horizontally in an infinite loop, the top row to the left and the bottom row to the right, at a slow, steady speed; when the mouse moves over the card wall both rows pause for easy reading, and continue when it moves away. Suitable for client testimonials and partner logo walls. (CSS: each row's content is duplicated twice on the same track, and keyframes translateX(0 to -50%) linear infinite achieves a seamless loop; the reverse row uses animation-direction:reverse; on :hover, animation-play-state:paused)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Infinite Card Wall" motion effect: Two rows of testimonial or client cards loop endlessly sideways, the top row left and the bottom row right, at a slow, steady speed; hovering the card wall pauses both rows for easy reading and they resume on leaving. Good for testimonials or partner logo walls. (CSS: duplicate each row's content on one track and animate translateX(0 → -50%) linear infinite for a seamless loop, with animation-direction:reverse for the opposite row; animation-play-state:paused on :hover)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx217">`, preview text "Designer Engineer Marketer Founder". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Infinite Card Wall".
+Preview stage: `<div class="stage dark fx217">`, preview text "DESIGNER ENGINEER MARKETER FOUNDER". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Infinite Card Wall".
 
 ### JavaScript — `FX[217]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx217` rules from `site/fx.css`
 
-_No dedicated `.fx217` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx217` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #217
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #217

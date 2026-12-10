@@ -1,26 +1,26 @@
 # 040 · Float Drift — 漂浮
 
-Floats light and airy
+Drifts lightly like a feather
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Background Decoration, Logo · Brand
-- Style / keywords: Letter-by-Letter Motion
-- Tag: Healing · Dreamy
-- Example text: "Fluffy" (stage background: dark)
+- Uses: Background decor, Logo & brand
+- Style / keywords: 逐字律動
+- Tag: Soothing · Dreamy
+- Example text: "FLOAT" (stage background: dark)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Float Drift (漂浮)" motion effect: Each character floats slowly up, down, left and right at a different speed and rotates slightly, with a soft glow, like a feather drifting lightly. About 3–4.5 seconds per cycle for each character, with a soothing, dreamy feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Float Drift" motion effect: Each letter drifts slowly up, down and sideways at its own speed with a slight rotation and a soft glow, light as a feather. About 3–4.5 s per loop per letter, soothing and dreamy.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx40">`, preview text "Fluffy". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Float Drift".
+Preview stage: `<div class="stage dark fx40">`, preview text "FLOAT". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Float Drift".
 
 ### JavaScript — `FX[40]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes flo{0%,100%{transform:translate(0,0) rotate(-4deg)}33%{transform:translate(4%,-14%) rotate(4deg)}66%{transform:translate(-3%,-5%) rotate(-1deg)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #40
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #40

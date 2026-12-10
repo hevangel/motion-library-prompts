@@ -20,12 +20,12 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx218">`, preview text 「王小姐 陳先生 林設計師」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「評論輪播」.
+Preview stage: `<div class="stage dark fx218">`, preview text 「王小姐 陳先生 林設計師」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「評論輪播」。
 
 ### JavaScript — `FX[218]` from `site/fx.js`
 
 ```js
-218(s,x,card){const Q=['用了之後，整個團隊的溝通效率都提升了。','介面直覺又好看，客戶一看就懂。','終於找到一個不用教就會用的工具！'];const ws=words(x);const w=el('div','kd-ts');w.innerHTML='<div class="kd-q"></div><div class="kd-av"></div><div class="kd-pb"><i></i></div>';const q=w.querySelector('.kd-q'),av=w.querySelector('.kd-av'),pb=w.querySelector('.kd-pb i');
+218(s,x,card){const Q=[TL('用了之後，整個團隊的溝通效率都提升了。','Our whole team communicates better since we started using it.'),TL('介面直覺又好看，客戶一看就懂。','Intuitive and beautiful. Clients get it at a glance.'),TL('終於找到一個不用教就會用的工具！','Finally, a tool nobody needs training for!')];const ws=words(x);const w=el('div','kd-ts');w.innerHTML='<div class="kd-q"></div><div class="kd-av"></div><div class="kd-pb"><i></i></div>';const q=w.querySelector('.kd-q'),av=w.querySelector('.kd-av'),pb=w.querySelector('.kd-pb i');
   const as=Q.map((_,i)=>{const a=el('button','kd-a');a.style.background=GC[i+1];a.setAttribute('aria-label',ws[i%ws.length]);av.append(a);return a});s.append(w);let cur=-1,real=0;
   const go=i=>{cur=i;const old=q.firstChild;const n=el('div','kd-qi');n.innerHTML='<p></p><b></b>';n.querySelector('p').textContent='「'+Q[i]+'」';n.querySelector('b').textContent='— '+ws[i%ws.length];q.append(n);if(old)gsap.to(old,{y:-14,opacity:0,duration:.35,onComplete:()=>old.remove()});gsap.fromTo(n,{y:14,opacity:0},{y:0,opacity:1,duration:.5,delay:.15,ease:'power3.out'});as.forEach((a,j)=>a.classList.toggle('on',j===i));gsap.fromTo(pb,{scaleX:0},{scaleX:1,duration:2.6,ease:'none',overwrite:true})};
   as.forEach((a,i)=>a.onclick=()=>{real=Date.now();go(i)});go(0);card._timers.push(setInterval(()=>{if(Date.now()-real>4000)go((cur+1)%Q.length)},2600))}
@@ -35,6 +35,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx218` rules from `site/fx.css`
 
-_No dedicated `.fx218` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx218` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
 Source: https://kittenjam-motion-library.vercel.app/ — item #218

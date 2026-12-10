@@ -1,26 +1,26 @@
 # 124 · Flashlight Reveal — 手電筒探照
 
-The screen is dark, with hidden content lit up only near the cursor, like a flashlight
+The screen is dark except where the cursor shines like a flashlight
 
 - Component: Cursor (`cursor`)
-- Timing: Hover · Click
+- Timing: Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Headline · Hero
-- Style / keywords: Cursor Flashlight Searchlight Spotlight Reveal Mask Flashlight Spotlight Reveal Mask Cursor Hidden
+- Uses: UI interaction, Headline & hero
+- Style / keywords: 游標 手電筒 探照 聚光燈 揭示 遮罩 Flashlight Spotlight Reveal Mask Cursor Hidden
 - Tag: CSS mask
-- Example text: "You found me" (stage background: dark)
+- Example text: "FOUND ME" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Flashlight Reveal (手電筒探照)" motion effect: The whole section is almost dark, with the big headline only faintly visible; wherever the cursor is, it lights up a soft-edged circular area like a flashlight, and inside that area a brighter version hidden underneath is revealed (a clear headline and gradient background). The flashlight follows the cursor, revealing wherever it shines. (How to: two stacked layers with the same layout; the top layer is the vivid version, using mask: radial-gradient(circle at var(--mx) var(--my), #000 55%, transparent) to show only the area near the cursor; update --mx and --my on mousemove)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Flashlight Reveal" motion effect: The whole area is almost dark with the headline barely visible; around the cursor a soft-edged circle lights up like a flashlight, revealing a vivid version hidden underneath (a clear headline and gradient background), and the reveal follows wherever the cursor shines. (How: two identical layouts stacked, the top one vivid, masked with mask:radial-gradient(circle at var(--mx) var(--my), #000 55%, transparent) so only the area near the cursor shows; update --mx, --my on mousemove)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx124">`, preview text "You found me". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Flashlight Reveal".
+Preview stage: `<div class="stage dark fx124">`, preview text "FOUND ME". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Flashlight Reveal".
 
 ### JavaScript — `FX[124]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx124` rules from `site/fx.css`
 
-_No dedicated `.fx124` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx124` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #124
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #124

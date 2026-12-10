@@ -1,26 +1,26 @@
 # 014 · Domino Letters — 骨牌倒下
 
-Text topples like dominoes
+Letters topple like dominoes
 
 - Component: Text (`text`)
 - Timing: Exit
 - Tech: CSS
 - Uses: Emphasis
-- Style / keywords: Dissipating Exit
-- Tag: Humor · Chain Reaction
-- Example text: "Dominoes" (stage background: acc)
+- Style / keywords: 消散退場
+- Tag: Humor · Chain
+- Example text: "DOMINO" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Domino Letters (骨牌倒下)" motion effect: Each character pivots on its bottom-right corner and topples to the right in sequence by about 72 degrees, falling in a chain like dominoes, then all stand back up together after a pause. There is a floor line beneath the text. About 3.2 seconds per cycle.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Domino Letters" motion effect: Pivoting on their bottom-right corner, letters fall to the right one after another by about 72°, toppling like dominoes, then stand back up together after a pause. A floor line sits under the text. About 3.2 s per loop.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx14">`, preview text "Dominoes". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Domino Letters".
+Preview stage: `<div class="stage acc fx14">`, preview text "DOMINO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Domino Letters".
 
 ### JavaScript — `FX[14]` from `site/fx.js`
 
@@ -39,4 +39,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes dom{0%,8%{transform:none}24%,74%{transform:rotate(72deg)}86%,100%{transform:none}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #14
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #14

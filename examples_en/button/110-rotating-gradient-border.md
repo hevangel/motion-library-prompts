@@ -1,26 +1,26 @@
 # 110 · Rotating Gradient Border — 旋轉光邊按鈕
 
-The gradient light on the button's border keeps rotating around it, with a soft outer glow
+A gradient glow circles the button's border
 
 - Component: Button (`button`)
-- Timing: Loop · Idle, Hover · Click
+- Timing: Idle loop, Hover & click
 - Tech: CSS
-- Uses: UI Interaction, Emphasis
-- Style / keywords: Button Border Gradient Rotation Glow Glow Border Conic Gradient Animated Border Button
+- Uses: UI interaction, Emphasis
+- Style / keywords: 按鈕 邊框 漸層 旋轉 發光 Glow Border Conic Gradient Animated Border Button
 - Tag: @property
-- Example text: "Get Started" (stage background: dark)
+- Example text: "GET STARTED" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Rotating Gradient Border (旋轉光邊按鈕)" motion effect: The border of a pill button is a ring of multicolored gradient light, and the gradient keeps rotating around the border (about 3 seconds per revolution), with a layer of blurred soft glow behind the border; inside the button are a solid background and text; when the mouse moves over it, the rotation speeds up. (CSS: @property registers the angle variable --ang, the background uses conic-gradient(from var(--ang)), and keyframes rotate --ang to 360deg; an inner span covers the middle so only the border shows; ::before duplicates the background and blurs it for the outer glow)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Rotating Gradient Border" motion effect: A pill button whose border is a ring of multi-color gradient light that keeps circling around the edge (about 3 s per turn), with a blurred soft glow behind the border; the inside is a solid fill with text, and the rotation speeds up on hover. (CSS: register an angle variable --ang with @property, background conic-gradient(from var(--ang)), keyframes turn --ang to 360deg; an inner span covers the middle so only the border shows; ::before copies the background and blurs it for the glow)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx110">`, preview text "Get Started". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Rotating Gradient Border".
+Preview stage: `<div class="stage dark fx110">`, preview text "GET STARTED". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Rotating Gradient Border".
 
 ### JavaScript — `FX[110]` from `site/fx.js`
 
@@ -32,6 +32,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx110` rules from `site/fx.css`
 
-_No dedicated `.fx110` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx110` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #110
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #110

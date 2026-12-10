@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雷達掃描（Radar Sweep）網頁動態效果與 AI 提示詞｜Motion Library</title>
+<meta name="description" content="掃描扇形持續繞圈，掃過的位置亮起光點。CSS 製作，適合數字資訊、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<link rel="canonical" href="https://motion.kittenjam.com/fx/196/">
+<link rel="alternate" hreflang="zh-Hant" href="https://motion.kittenjam.com/fx/196/">
+<link rel="alternate" hreflang="en" href="https://motion.kittenjam.com/en/fx/196/">
+<link rel="alternate" hreflang="x-default" href="https://motion.kittenjam.com/fx/196/">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#fffaef">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(/[?&]og\b/.test(location.search))t='light';else if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#151a23':'#fffaef'})()</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Library 動態收藏">
+<meta property="og:title" content="雷達掃描（Radar Sweep）｜網頁動態效果">
+<meta property="og:description" content="掃描扇形持續繞圈，掃過的位置亮起光點。CSS 製作，適合數字資訊、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<meta property="og:url" content="https://motion.kittenjam.com/fx/196/">
+<meta property="og:image" content="https://motion.kittenjam.com/fx/196/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="雷達掃描（Radar Sweep）｜網頁動態效果">
+<meta name="twitter:description" content="掃描扇形持續繞圈，掃過的位置亮起光點。CSS 製作，適合數字資訊、背景裝飾；附可直接複製給 AI 的提示詞與做法。">
+<meta name="twitter:image" content="https://motion.kittenjam.com/fx/196/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@400;900&family=DotGothic16&family=Huninn&family=LXGW+WenKai+TC:wght@400;700&family=Rampart+One&family=Reggae+One&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../fx.css">
+<link rel="stylesheet" href="../../page.css">
+<link rel="stylesheet" href="../../switch.css">
+<link rel="stylesheet" href="../../fav.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"雷達掃描 Radar Sweep","description":"掃描扇形持續繞圈，掃過的位置亮起光點","url":"https://motion.kittenjam.com/fx/196/","image":"https://motion.kittenjam.com/fx/196/og.jpg","inLanguage":"zh-Hant","keywords":"雷達掃描, Radar Sweep, CSS, 圖形・SVG, 循環待機, 數字資訊, 背景裝飾","author":{"@type":"Person","name":"Hannah Chao","url":"https://portfolio.kittenjam.com/"},"isPartOf":{"@type":"WebSite","name":"Motion Library 動態收藏","url":"https://motion.kittenjam.com/"}}</script>
+<script src="../../tracking.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body style="--a:#a893c8">
+<main class="wrap">
+  <nav class="crumb" aria-label="導覽"><a href="../../">Motion Library</a><span class="cat">/</span><span class="cat">圖形・SVG</span><span>/</span><span>196</span><a class="qa-link" href="../../faq/">Q&amp;A</a><a class="lang" href="../../en/fx/196/" hreflang="en" lang="en" aria-label="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>EN</span></a><button class="thm" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="切換淺色／夜間"><span class="thm-track"><i class="cl"></i><i class="st s1"></i><i class="st s2"></i><i class="st s3"></i></span><span class="thm-knob"><i class="c1"></i><i class="c2"></i><i class="c3"></i></span></button></nav>
+  <div class="head"><span class="no">196</span><h1>雷達掃描<small>Radar Sweep</small></h1></div>
+  <p class="desc">掃描扇形持續繞圈，掃過的位置亮起光點</p>
+  <div class="tags"><span class="w">圖形・SVG</span><span class="w">循環待機</span><span>數字資訊</span><span>背景裝飾</span><span>CSS</span><span>SVG radar</span></div>
+  <div class="preview">
+    <div id="stage" class="stage dark fx196" role="img" aria-label="雷達掃描 動態效果預覽"></div>
+    <div class="ptools">
+      <input id="custom" placeholder="自訂預覽文字（留空用原範例）" aria-label="自訂預覽文字" disabled>
+      <button class="btn" id="replay" type="button">重播</button>
+      <p class="hint" hidden style="width:100%;font-size:12px;color:var(--mut)">這個效果的示範內容是固定的，不套用自訂文字。</p>
+    </div>
+  </div>
+  <p class="ogbrand">Hannah's Motion Library<br>網頁動態效果 × AI 提示詞</p>
+  <section>
+    <h2>AI 提示詞</h2>
+    <div class="prompt">
+      <p>雷達畫面：幾圈同心圓與十字準線，一個半透明的扇形掃描區持續順時針繞圈（約 3 秒一圈），掃描線經過的位置會亮起光點並短暫放大，接著逐漸淡出，等下一圈掃過再亮。適合搜尋中、定位、科技風儀表板。（SVG + CSS：扇形 path 放在 g 中以中心旋轉；每個光點的 animation-delay 依照它的角度換算成掃描線抵達的時間）</p>
+      <p class="note">複製時會自動加上「依照網站既有主題色搭配」的說明，不用另外指定顏色。</p>
+      <div class="row"><button class="btn pri" type="button" data-copy><span>複製 AI 提示詞</span></button><button class="btn fav-btn" type="button" data-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.2-9.1C1.5 7.9 3.5 4.6 6.9 4.6c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.4 0 5.4 3.3 4.1 6.6-1.8 4.6-9.2 9.1-9.2 9.1z"/></svg><span>加入我的最愛</span></button><button class="btn" type="button" data-share><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>分享這個效果</span></button></div>
+    </div>
+  </section>
+  <section>
+    <h2>怎麼使用</h2>
+    <ol class="how">
+      <li>按「複製 AI 提示詞」。</li>
+      <li>貼給 ChatGPT、Claude 等 AI，告訴它要套用在網站的哪個元素（例如首頁標題、購買按鈕）。</li>
+      <li>AI 會依照你網站的配色產出程式碼，貼進專案後再微調時間與距離。</li>
+    </ol>
+  </section>
+  <section>
+    <h2>更多圖形・SVG效果</h2>
+    <div class="rel"><a href="../../fx/195/"><div class="stage dark fx195" data-fx="195" aria-hidden="true"></div><b><em>195</em>液體填充圖示</b></a><a href="../../fx/197/"><div class="stage dark fx197" data-fx="197" aria-hidden="true"></div><b><em>197</em>折線圖繪製</b></a><a href="../../fx/194/"><div class="stage dark fx194" data-fx="194" aria-hidden="true"></div><b><em>194</em>漸層光流線條</b></a><a href="../../fx/198/"><div class="stage dark fx198" data-fx="198" aria-hidden="true"></div><b><em>198</em>長條圖成長</b></a><a href="../../fx/193/"><div class="stage dark fx193" data-fx="193" aria-hidden="true"></div><b><em>193</em>音訊波形</b></a><a href="../../fx/199/"><div class="stage dark fx199" data-fx="199" aria-hidden="true"></div><b><em>199</em>圓餅圖分段</b></a></div>
+  </section>
+  <div class="back"><p>還有 346 種動態效果<small>文字、按鈕、卡片、背景、游標…都能預覽並複製 AI 提示詞</small></p><a class="btn pri" href="../../#196">逛全部效果 →</a></div>
+</main>
+<footer>Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomBounce.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Physics2DPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+<script src="../../i18n.js"></script>
+<script src="../../fx.js"></script>
+<script type="application/json" id="fx-data">{"id":196,"tech":"CSS","tag":"SVG radar","txt":"","fixed":true,"zh":"雷達掃描","en":"Radar Sweep","desc":"掃描扇形持續繞圈，掃過的位置亮起光點","prompt":"雷達畫面：幾圈同心圓與十字準線，一個半透明的扇形掃描區持續順時針繞圈（約 3 秒一圈），掃描線經過的位置會亮起光點並短暫放大，接著逐漸淡出，等下一圈掃過再亮。適合搜尋中、定位、科技風儀表板。（SVG + CSS：扇形 path 放在 g 中以中心旋轉；每個光點的 animation-delay 依照它的角度換算成掃描線抵達的時間）","rel":[{"id":195,"tech":"GSAP","tag":"SVG clipPath","txt":"","fixed":true},{"id":197,"tech":"GSAP","tag":"DrawSVG","txt":"月營收成長","fixed":false},{"id":194,"tech":"CSS","tag":"SVG gradient","txt":"","fixed":true},{"id":198,"tech":"GSAP","tag":"Stagger","txt":"每月瀏覽次數","fixed":false},{"id":193,"tech":"GSAP","tag":"SVG bars","txt":"","fixed":true},{"id":199,"tech":"GSAP","tag":"DrawSVG","txt":"流量來源","fixed":false}]}</script>
+<script src="../../fav.js"></script>
+<script src="../../fx-page.js"></script>
+<script src="../../switch.js"></script>
+</body>
+</html>

@@ -1,26 +1,26 @@
 # 143 · Bottom Sheet — 底部抽屜
 
-The background dims and a menu slides up from the bottom with a little spring
+The background dims and a sheet slides up from the bottom with a little spring
 
-- Component: Layout · Pages (`layout`)
-- Timing: Entrance, Exit
+- Component: Layout & page (`layout`)
+- Timing: Enter, Exit
 - Tech: GSAP
-- Uses: App Interface, UI Interaction
-- Style / keywords: Bottom Sheet Bottom Menu Popup Share Action Menu Bottom Sheet Action Sheet Drawer Modal App Mobile Mobile Device Micro-interaction Mobile App Micro-interaction
+- Uses: App UI, UI interaction
+- Style / keywords: 底部抽屜 底部選單 彈出 分享 動作選單 Bottom Sheet Action Sheet Drawer Modal App 手機 行動裝置 微互動 Mobile App Micro-interaction
 - Tag: Bottom sheet
-- Example text: "Share to" (stage background: dark)
+- Example text: "SHARE TO" (stage background: dark)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Bottom Sheet (底部抽屜)" motion effect: After tapping an action such as 'Share,' the screen gets a translucent overlay that gradually darkens, and a menu panel slides up from the bottom of the screen with a slight bounce (about 0.6 seconds). The panel has a small handle at its top, and the options inside fade in in sequence from 8px below; on close, the panel slides quickly down and out (about 0.35 seconds, accelerating) and the overlay fades out. (GSAP: panel yPercent 100→0, ease back.out(1.1); options stagger 0.06; closing uses power2.in; in a real app, the user can drag the handle down to close it)
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Bottom Sheet" motion effect: After an action such as “Share”, a semi-transparent overlay gradually dims the screen and a menu panel slides up from the bottom with a slight bounce (about 0.6 s); a small grab handle sits at the top of the panel, and the options inside fade in from 8px below one after another. On close, the panel slides down quickly (about 0.35 s, accelerating) and the overlay fades out. (GSAP: panel yPercent 100→0, ease back.out(1.1); options stagger 0.06; close with power2.in; a real app can let users drag the handle down to close)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage dark fx143">`, preview text "Share to". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Bottom Sheet".
+Preview stage: `<div class="stage dark fx143">`, preview text "SHARE TO". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Bottom Sheet".
 
 ### JavaScript — `FX[143]` from `site/fx.js`
 
@@ -34,6 +34,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx143` rules from `site/fx.css`
 
-_No dedicated `.fx143` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx143` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #143
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #143

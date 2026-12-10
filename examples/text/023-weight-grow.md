@@ -8,7 +8,7 @@
 - 情境 Uses: 強調重點
 - 風格／關鍵字 Style: 質感填色
 - 標籤 Tag: 強調・變化
-- 範例文字 Example text: 「太くなる」（預覽底色：cream）
+- 範例文字 Example text: 「越來越粗」（預覽底色：cream）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage cream fx23">`, preview text 「太くなる」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「字重變粗」.
+Preview stage: `<div class="stage cream fx23">`, preview text 「越來越粗」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「字重變粗」。
 
 ### JavaScript — `FX[23]` from `site/fx.js`
 

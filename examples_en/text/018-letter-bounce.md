@@ -1,26 +1,26 @@
 # 018 · Letter Bounce — 逐字彈跳
 
-Text bounces letter by letter
+Letters bounce one at a time
 
 - Component: Text (`text`)
-- Timing: Loop · Idle
+- Timing: Idle loop
 - Tech: CSS
-- Uses: Headline · Hero
-- Style / keywords: Letter-by-Letter Motion Canva Style Canva Bounce Bounce
+- Uses: Headline & hero
+- Style / keywords: 逐字律動 Canva 風格 Canva Bounce 彈跳
 - Tag: Cute · MV
-- Example text: "Bouncy Letters" (stage background: acc)
+- Example text: "BOUNCE" (stage background: acc)
 - Added: 2026-10-15
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Letter Bounce (逐字彈跳)" motion effect: Each character in sequence squashes flat, springs up, lands and squashes and rebounds again, with the squash-and-stretch elasticity of a small ball, only one character jumping at a time. About 2.2 seconds per cycle, with a cute MV feel.
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Letter Bounce" motion effect: One letter at a time squashes, springs up, lands and squashes again, with ball-like squash and stretch. About 2.2 s per loop, a cute music-video feel.
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx18">`, preview text "Bouncy Letters". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Letter Bounce".
+Preview stage: `<div class="stage acc fx18">`, preview text "BOUNCE". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Letter Bounce".
 
 ### JavaScript — `FX[18]` from `site/fx.js`
 
@@ -38,4 +38,4 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 @keyframes bnc{0%,40%,100%{transform:none}8%{transform:scale(1.2,.8)}18%{transform:translateY(-45%) scale(.9,1.1)}28%{transform:scale(1.15,.85)}34%{transform:scale(.97,1.03)}}
 ```
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #18
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #18

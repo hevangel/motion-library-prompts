@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx8">`, preview text 「3,2,1,GO!」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「倒數砸落」.
+Preview stage: `<div class="stage dark fx8">`, preview text 「3,2,1,GO!」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「倒數砸落」。
 
 ### JavaScript — `FX[8]` from `site/fx.js`
 

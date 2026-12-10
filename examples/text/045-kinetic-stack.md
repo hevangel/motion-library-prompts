@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx45">`, preview text 「穿過 黑夜 現在就走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「動態堆疊」.
+Preview stage: `<div class="stage dark fx45">`, preview text 「穿過 黑夜 現在就走」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「動態堆疊」。
 
 ### JavaScript — `FX[45]` from `site/fx.js`
 

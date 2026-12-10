@@ -8,7 +8,7 @@
 - 情境 Uses: 背景裝飾、Logo・品牌
 - 風格／關鍵字 Style: 逐字律動
 - 標籤 Tag: 療癒・夢幻
-- 範例文字 Example text: 「ふわふわ」（預覽底色：dark）
+- 範例文字 Example text: 「輕飄飄」（預覽底色：dark）
 - 收錄日期 Added: 2026-10-15
 
 **AI 提示詞（網站複製格式）:**
@@ -20,7 +20,7 @@
 
 ## 範例實作 Example implementation
 
-Preview stage: `<div class="stage dark fx40">`, preview text 「ふわふわ」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「漂浮」.
+Preview stage: `<div class="stage dark fx40">`, preview text 「輕飄飄」. Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching 「漂浮」。
 
 ### JavaScript — `FX[40]` from `site/fx.js`
 

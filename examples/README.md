@@ -1,8 +1,8 @@
 # Examples — animated example for every prompt
 
-327 effects. Each file holds the full AI prompt, the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/`.
+347 effects. Each file holds the full AI prompt, the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/`.
 
-## 文字 (text) — 105
+## 文字 (text) — 106
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -94,25 +94,26 @@
 | 188 | 合併 | Merge | 進場 | CSS | [md](text/188-merge.md) |
 | 189 | 展開 | Spread | 進場 | CSS | [md](text/189-spread.md) |
 | 190 | 滑行 | Skate | 進場、退場 | CSS | [md](text/190-skate.md) |
-| 274 | 穿越大字轉場 | Zoom Through Text | 捲動觸發 | GSAP | [md](text/274-zoom-through-text.md) |
-| 276 | 散落文字聚合 | Scattered Assemble | 捲動觸發 | GSAP | [md](text/276-scattered-assemble.md) |
-| 279 | 模糊對焦 | Blur to Focus | 捲動觸發 | GSAP | [md](text/279-blur-to-focus.md) |
-| 280 | 沿曲線跑的文字 | Text Along Path | 捲動觸發 | GSAP | [md](text/280-text-along-path.md) |
-| 282 | 上下切開文字 | Split Text Hover | 懸停・點擊 | CSS | [md](text/282-split-text-hover.md) |
-| 283 | 字距展開 | Letter Spacing Expand | 懸停・點擊 | CSS | [md](text/283-letter-spacing-expand.md) |
-| 288 | 螢光筆劃記 | Highlighter Hover | 懸停・點擊 | CSS | [md](text/288-highlighter-hover.md) |
-| 290 | 連結預覽卡 | Link Preview Popover | 懸停・點擊 | CSS | [md](text/290-link-preview-popover.md) |
-| 292 | 手寫描繪 | Handwriting Draw | 進場、循環待機 | GSAP | [md](text/292-handwriting-draw.md) |
-| 293 | 字重波浪 | Weight Wave | 循環待機 | CSS | [md](text/293-weight-wave.md) |
-| 294 | 光源投影字 | Light Source Shadow | 懸停・點擊 | CSS | [md](text/294-light-source-shadow.md) |
-| 295 | 圖片填字 | Image Filled Text | 循環待機 | CSS | [md](text/295-image-filled-text.md) |
-| 296 | 逐字模糊浮現 | Blur In Letters | 進場 | GSAP | [md](text/296-blur-in-letters.md) |
-| 297 | 劃掉改寫 | Strike & Rewrite | 切換 | GSAP | [md](text/297-strike-rewrite.md) |
-| 298 | 聊天訊息出現 | Chat Message Pop | 進場、循環待機 | GSAP | [md](text/298-chat-message-pop.md) |
-| 299 | 殘影堆疊 | Echo Stack | 循環待機 | CSS | [md](text/299-echo-stack.md) |
-| 301 | 多語問候切換 | Multilingual Greeting | 切換、循環待機 | GSAP | [md](text/301-multilingual-greeting.md) |
+| 272 | 穿越大字轉場 | Zoom Through Text | 捲動觸發 | GSAP | [md](text/272-zoom-through-text.md) |
+| 274 | 散落文字聚合 | Scattered Assemble | 捲動觸發 | GSAP | [md](text/274-scattered-assemble.md) |
+| 277 | 模糊對焦 | Blur to Focus | 捲動觸發 | GSAP | [md](text/277-blur-to-focus.md) |
+| 278 | 沿曲線跑的文字 | Text Along Path | 捲動觸發 | GSAP | [md](text/278-text-along-path.md) |
+| 280 | 上下切開文字 | Split Text Hover | 懸停・點擊 | CSS | [md](text/280-split-text-hover.md) |
+| 281 | 字距展開 | Letter Spacing Expand | 懸停・點擊 | CSS | [md](text/281-letter-spacing-expand.md) |
+| 286 | 螢光筆劃記 | Highlighter Hover | 懸停・點擊 | CSS | [md](text/286-highlighter-hover.md) |
+| 288 | 連結預覽卡 | Link Preview Popover | 懸停・點擊 | CSS | [md](text/288-link-preview-popover.md) |
+| 290 | 手寫描繪 | Handwriting Draw | 進場、循環待機 | GSAP | [md](text/290-handwriting-draw.md) |
+| 291 | 字重波浪 | Weight Wave | 循環待機 | CSS | [md](text/291-weight-wave.md) |
+| 292 | 光源投影字 | Light Source Shadow | 懸停・點擊 | CSS | [md](text/292-light-source-shadow.md) |
+| 293 | 圖片填字 | Image Filled Text | 循環待機 | CSS | [md](text/293-image-filled-text.md) |
+| 294 | 逐字模糊浮現 | Blur In Letters | 進場 | GSAP | [md](text/294-blur-in-letters.md) |
+| 295 | 劃掉改寫 | Strike & Rewrite | 切換 | GSAP | [md](text/295-strike-rewrite.md) |
+| 296 | 聊天訊息出現 | Chat Message Pop | 進場、循環待機 | GSAP | [md](text/296-chat-message-pop.md) |
+| 297 | 殘影堆疊 | Echo Stack | 循環待機 | CSS | [md](text/297-echo-stack.md) |
+| 298 | 多語問候切換 | Multilingual Greeting | 切換、循環待機 | GSAP | [md](text/298-multilingual-greeting.md) |
+| 328 | 重力標籤堆 | Gravity Tag Pile | 進場、拖曳手勢 | Canvas | [md](text/328-gravity-tag-pile.md) |
 
-## 按鈕 (button) — 21
+## 按鈕 (button) — 26
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -126,19 +127,24 @@
 | 146 | 按鈕載入成功 | Loading Button | 懸停・點擊、切換 | GSAP | [md](button/146-loading-button.md) |
 | 166 | Dock 放大選單 | Dock Magnify | 懸停・點擊 | CSS | [md](button/166-dock-magnify.md) |
 | 171 | 邊框描繪按鈕 | Border Draw Button | 懸停・點擊 | CSS | [md](button/171-border-draw-button.md) |
-| 232 | 立體按壓按鈕 | 3D Press Button | 懸停・點擊 | CSS | [md](button/232-3d-press-button.md) |
-| 233 | 果凍彈跳按鈕 | Jelly Button | 懸停・點擊 | CSS | [md](button/233-jelly-button.md) |
-| 234 | 按鈕漣漪回饋 | Ripple Click | 懸停・點擊 | CSS | [md](button/234-ripple-click.md) |
-| 235 | 滑動確認 | Slide to Confirm | 拖曳手勢 | GSAP | [md](button/235-slide-to-confirm.md) |
-| 236 | 長按確認 | Hold to Confirm | 懸停・點擊 | CSS | [md](button/236-hold-to-confirm.md) |
-| 237 | 箭頭接力按鈕 | Icon Slide Button | 懸停・點擊 | CSS | [md](button/237-icon-slide-button.md) |
-| 238 | 霓虹呼吸按鈕 | Neon Glow Button | 循環待機、懸停・點擊 | CSS | [md](button/238-neon-glow-button.md) |
-| 239 | 複製成功回饋 | Copy Feedback | 切換 | CSS | [md](button/239-copy-feedback.md) |
-| 240 | 展開文字按鈕 | Expanding Button | 懸停・點擊 | CSS | [md](button/240-expanding-button.md) |
-| 241 | 紙飛機送出 | Send Plane Button | 懸停・點擊、切換 | GSAP | [md](button/241-send-plane-button.md) |
-| 287 | 社群圖示填滿 | Social Icon Fill | 懸停・點擊 | CSS | [md](button/287-social-icon-fill.md) |
+| 231 | 立體按壓按鈕 | 3D Press Button | 懸停・點擊 | CSS | [md](button/231-3d-press-button.md) |
+| 232 | 果凍彈跳按鈕 | Jelly Button | 懸停・點擊 | CSS | [md](button/232-jelly-button.md) |
+| 233 | 按鈕漣漪回饋 | Ripple Click | 懸停・點擊 | CSS | [md](button/233-ripple-click.md) |
+| 234 | 滑動確認 | Slide to Confirm | 拖曳手勢 | GSAP | [md](button/234-slide-to-confirm.md) |
+| 235 | 長按確認 | Hold to Confirm | 懸停・點擊 | CSS | [md](button/235-hold-to-confirm.md) |
+| 236 | 箭頭接力按鈕 | Icon Slide Button | 懸停・點擊 | CSS | [md](button/236-icon-slide-button.md) |
+| 237 | 霓虹呼吸按鈕 | Neon Glow Button | 循環待機、懸停・點擊 | CSS | [md](button/237-neon-glow-button.md) |
+| 238 | 複製成功回饋 | Copy Feedback | 切換 | CSS | [md](button/238-copy-feedback.md) |
+| 239 | 展開文字按鈕 | Expanding Button | 懸停・點擊 | CSS | [md](button/239-expanding-button.md) |
+| 240 | 紙飛機送出 | Send Plane Button | 懸停・點擊、切換 | GSAP | [md](button/240-send-plane-button.md) |
+| 285 | 社群圖示填滿 | Social Icon Fill | 懸停・點擊 | CSS | [md](button/285-social-icon-fill.md) |
+| 335 | 跟隨眼睛按鈕 | Eye Follow Button | 懸停・點擊、循環待機 | GSAP | [md](button/335-eye-follow-button.md) |
+| 337 | 表情反應選單 | Reaction Picker | 懸停・點擊、切換 | GSAP | [md](button/337-reaction-picker.md) |
+| 339 | 漢堡圖示變形 | Hamburger Icon Morphs | 切換、懸停・點擊 | CSS | [md](button/339-hamburger-icon-morphs.md) |
+| 342 | 扇形選單 | Radial Arc Menu | 切換、懸停・點擊 | GSAP | [md](button/342-radial-arc-menu.md) |
+| 346 | 按住錄音 | Hold to Record | 拖曳手勢、懸停・點擊 | GSAP | [md](button/346-hold-to-record.md) |
 
-## 表單・控制項 (control) — 17
+## 表單・控制項 (control) — 19
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -148,19 +154,21 @@
 | 149 | 星星評分 | Star Rating | 懸停・點擊 | CSS | [md](control/149-star-rating.md) |
 | 151 | 錯誤震動提示 | Shake on Error | 懸停・點擊 | CSS | [md](control/151-shake-on-error.md) |
 | 169 | 提示框彈出 | Tooltip Pop | 懸停・點擊 | CSS | [md](control/169-tooltip-pop.md) |
-| 242 | 勾選框打勾 | Animated Checkbox | 切換 | CSS | [md](control/242-animated-checkbox.md) |
-| 243 | 分段控制器 | Segmented Control | 切換 | CSS | [md](control/243-segmented-control.md) |
-| 244 | 密碼強度條 | Password Strength | 切換 | CSS | [md](control/244-password-strength.md) |
-| 245 | 滑桿數值氣泡 | Range Slider Bubble | 拖曳手勢 | CSS | [md](control/245-range-slider-bubble.md) |
-| 246 | 驗證碼輸入 | OTP Input | 切換 | CSS | [md](control/246-otp-input.md) |
-| 247 | 展開搜尋框 | Expanding Search | 切換 | CSS | [md](control/247-expanding-search.md) |
-| 248 | 下拉選單展開 | Dropdown Reveal | 切換 | CSS | [md](control/248-dropdown-reveal.md) |
-| 249 | 標籤輸入 | Tag Input | 進場、退場 | CSS | [md](control/249-tag-input.md) |
-| 250 | 水滴單選 | Liquid Radio | 切換 | GSAP | [md](control/250-liquid-radio.md) |
-| 251 | 拖放上傳 | File Drop Upload | 拖曳手勢、切換 | GSAP | [md](control/251-file-drop-upload.md) |
-| 291 | 表格十字高亮 | Table Crosshair Highlight | 懸停・點擊 | CSS | [md](control/291-table-crosshair-highlight.md) |
+| 241 | 勾選框打勾 | Animated Checkbox | 切換 | CSS | [md](control/241-animated-checkbox.md) |
+| 242 | 分段控制器 | Segmented Control | 切換 | CSS | [md](control/242-segmented-control.md) |
+| 243 | 密碼強度條 | Password Strength | 切換 | CSS | [md](control/243-password-strength.md) |
+| 244 | 滑桿數值氣泡 | Range Slider Bubble | 拖曳手勢 | CSS | [md](control/244-range-slider-bubble.md) |
+| 245 | 驗證碼輸入 | OTP Input | 切換 | CSS | [md](control/245-otp-input.md) |
+| 246 | 展開搜尋框 | Expanding Search | 切換 | CSS | [md](control/246-expanding-search.md) |
+| 247 | 下拉選單展開 | Dropdown Reveal | 切換 | CSS | [md](control/247-dropdown-reveal.md) |
+| 248 | 標籤輸入 | Tag Input | 進場、退場 | CSS | [md](control/248-tag-input.md) |
+| 249 | 水滴單選 | Liquid Radio | 切換 | GSAP | [md](control/249-liquid-radio.md) |
+| 250 | 拖放上傳 | File Drop Upload | 拖曳手勢、切換 | GSAP | [md](control/250-file-drop-upload.md) |
+| 289 | 表格十字高亮 | Table Crosshair Highlight | 懸停・點擊 | CSS | [md](control/289-table-crosshair-highlight.md) |
+| 336 | 旋鈕調整 | Rotary Knob | 拖曳手勢、懸停・點擊 | CSS | [md](control/336-rotary-knob.md) |
+| 345 | 滾輪選擇器 | Picker Wheel | 拖曳手勢、切換 | GSAP | [md](control/345-picker-wheel.md) |
 
-## 卡片・群組 (card) — 39
+## 卡片・群組 (card) — 45
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -190,21 +198,27 @@
 | 219 | 瀑布流依序落下 | Masonry Cascade | 進場 | GSAP | [md](card/219-masonry-cascade.md) |
 | 220 | 聚焦淡化其他 | Focus Dim Siblings | 懸停・點擊 | CSS | [md](card/220-focus-dim-siblings.md) |
 | 221 | 加入購物車飛入 | Add to Cart Fly | 懸停・點擊 | GSAP | [md](card/221-add-to-cart-fly.md) |
-| 272 | 捲動翻轉卡片 | Scroll Flip Card | 捲動觸發 | GSAP | [md](card/272-scroll-flip-card.md) |
-| 278 | 捲動扇形展開 | Scroll Fan Out | 捲動觸發 | GSAP | [md](card/278-scroll-fan-out.md) |
-| 286 | 資訊面板滑上 | Card Info Slide Up | 懸停・點擊 | CSS | [md](card/286-card-info-slide-up.md) |
-| 289 | 全息閃卡 | Holographic Card | 懸停・點擊 | CSS | [md](card/289-holographic-card.md) |
-| 302 | 拖曳排序清單 | Drag to Reorder | 拖曳手勢 | GSAP | [md](card/302-drag-to-reorder.md) |
-| 304 | 多選卡片 | Selectable Cards | 切換 | CSS | [md](card/304-selectable-cards.md) |
-| 305 | 邊框聚光網格 | Border Spotlight Grid | 懸停・點擊 | CSS | [md](card/305-border-spotlight-grid.md) |
-| 306 | 3D 環形輪播 | 3D Ring Carousel | 循環待機、拖曳手勢 | GSAP | [md](card/306-3d-ring-carousel.md) |
-| 307 | 翻牌配對遊戲 | Memory Match | 切換 | CSS | [md](card/307-memory-match.md) |
-| 308 | 數據儀表卡片 | Stat Cards | 進場 | GSAP | [md](card/308-stat-cards.md) |
-| 309 | 翻頁書 | Page Flip Book | 切換 | GSAP | [md](card/309-page-flip-book.md) |
-| 310 | 照片堆展開 | Stack to Grid | 切換 | GSAP | [md](card/310-stack-to-grid.md) |
-| 311 | 對折邀請卡 | Folding Card | 切換 | GSAP | [md](card/311-folding-card.md) |
+| 270 | 捲動翻轉卡片 | Scroll Flip Card | 捲動觸發 | GSAP | [md](card/270-scroll-flip-card.md) |
+| 276 | 捲動扇形展開 | Scroll Fan Out | 捲動觸發 | GSAP | [md](card/276-scroll-fan-out.md) |
+| 284 | 資訊面板滑上 | Card Info Slide Up | 懸停・點擊 | CSS | [md](card/284-card-info-slide-up.md) |
+| 287 | 全息閃卡 | Holographic Card | 懸停・點擊 | CSS | [md](card/287-holographic-card.md) |
+| 299 | 拖曳排序清單 | Drag to Reorder | 拖曳手勢 | GSAP | [md](card/299-drag-to-reorder.md) |
+| 300 | 多選卡片 | Selectable Cards | 切換 | CSS | [md](card/300-selectable-cards.md) |
+| 301 | 邊框聚光網格 | Border Spotlight Grid | 懸停・點擊 | CSS | [md](card/301-border-spotlight-grid.md) |
+| 302 | 3D 環形輪播 | 3D Ring Carousel | 循環待機、拖曳手勢 | GSAP | [md](card/302-3d-ring-carousel.md) |
+| 303 | 翻牌配對遊戲 | Memory Match | 切換 | CSS | [md](card/303-memory-match.md) |
+| 304 | 數據儀表卡片 | Stat Cards | 進場 | GSAP | [md](card/304-stat-cards.md) |
+| 305 | 翻頁書 | Page Flip Book | 切換 | GSAP | [md](card/305-page-flip-book.md) |
+| 306 | 照片堆展開 | Stack to Grid | 切換 | GSAP | [md](card/306-stack-to-grid.md) |
+| 307 | 對折邀請卡 | Folding Card | 切換 | GSAP | [md](card/307-folding-card.md) |
+| 329 | 掛繩識別證 | Lanyard Badge | 進場、拖曳手勢 | Canvas | [md](card/329-lanyard-badge.md) |
+| 330 | 撕貼紙 | Sticker Peel | 懸停・點擊、循環待機 | GSAP | [md](card/330-sticker-peel.md) |
+| 332 | 液態玻璃翻牌 | Liquid Glass Flip Card | 懸停・點擊、切換 | GSAP | [md](card/332-liquid-glass-flip-card.md) |
+| 333 | 檔案抽屜推薦卡 | Card File Testimonials | 進場、切換、懸停・點擊、拖曳手勢 | GSAP | [md](card/333-card-file-testimonials.md) |
+| 334 | Bento 評價牆 | Bento Testimonial Wall | 切換、循環待機、懸停・點擊 | GSAP | [md](card/334-bento-testimonial-wall.md) |
+| 343 | 長按快速選單 | Long-press Quick Menu | 懸停・點擊、切換 | GSAP | [md](card/343-long-press-quick-menu.md) |
 
-## 圖片・媒體 (media) — 21
+## 圖片・媒體 (media) — 24
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -218,17 +232,20 @@
 | 168 | 展開式圖片面板 | Expanding Panels | 懸停・點擊 | CSS | [md](media/168-expanding-panels.md) |
 | 184 | 平移 | Pan | 進場、退場 | CSS | [md](media/184-pan.md) |
 | 191 | 緩慢推鏡 | Ken Burns | 循環待機 | CSS | [md](media/191-ken-burns.md) |
-| 262 | 框內微放大 | Hover Zoom in Frame | 懸停・點擊 | CSS | [md](media/262-hover-zoom-in-frame.md) |
-| 263 | 滑過放大檢視 | Hover Zoom & Pan | 懸停・點擊 | CSS | [md](media/263-hover-zoom-pan.md) |
-| 264 | 低飽和喚醒 | Saturate on Hover | 懸停・點擊 | CSS | [md](media/264-saturate-on-hover.md) |
-| 265 | 商品圖切換 | Image Swap on Hover | 懸停・點擊、切換 | CSS | [md](media/265-image-swap-on-hover.md) |
-| 266 | 滑過預覽影片 | Hover to Play Video | 懸停・點擊 | CSS | [md](media/266-hover-to-play-video.md) |
-| 267 | 點圖放大燈箱 | Lightbox Zoom | 切換 | GSAP | [md](media/267-lightbox-zoom.md) |
-| 268 | 縮圖列相簿 | Thumbnail Gallery | 切換、循環待機 | GSAP | [md](media/268-thumbnail-gallery.md) |
-| 269 | 切片轉場 | Slice Transition | 切換、循環待機 | GSAP | [md](media/269-slice-transition.md) |
-| 270 | 拍立得洗牌 | Photo Stack Shuffle | 切換 | GSAP | [md](media/270-photo-stack-shuffle.md) |
-| 271 | 故障錯位圖片 | Glitch Image | 懸停・點擊 | CSS | [md](media/271-glitch-image.md) |
-| 275 | 捲動速度傾斜 | Scroll Velocity Skew | 捲動觸發 | GSAP | [md](media/275-scroll-velocity-skew.md) |
+| 260 | 框內微放大 | Hover Zoom in Frame | 懸停・點擊 | CSS | [md](media/260-hover-zoom-in-frame.md) |
+| 261 | 滑過放大檢視 | Hover Zoom & Pan | 懸停・點擊 | CSS | [md](media/261-hover-zoom-pan.md) |
+| 262 | 低飽和喚醒 | Saturate on Hover | 懸停・點擊 | CSS | [md](media/262-saturate-on-hover.md) |
+| 263 | 商品圖切換 | Image Swap on Hover | 懸停・點擊、切換 | CSS | [md](media/263-image-swap-on-hover.md) |
+| 264 | 滑過預覽影片 | Hover to Play Video | 懸停・點擊 | CSS | [md](media/264-hover-to-play-video.md) |
+| 265 | 點圖放大燈箱 | Lightbox Zoom | 切換 | GSAP | [md](media/265-lightbox-zoom.md) |
+| 266 | 縮圖列相簿 | Thumbnail Gallery | 切換、循環待機 | GSAP | [md](media/266-thumbnail-gallery.md) |
+| 267 | 切片轉場 | Slice Transition | 切換、循環待機 | GSAP | [md](media/267-slice-transition.md) |
+| 268 | 拍立得洗牌 | Photo Stack Shuffle | 切換 | GSAP | [md](media/268-photo-stack-shuffle.md) |
+| 269 | 故障錯位圖片 | Glitch Image | 懸停・點擊 | CSS | [md](media/269-glitch-image.md) |
+| 273 | 捲動速度傾斜 | Scroll Velocity Skew | 捲動觸發 | GSAP | [md](media/273-scroll-velocity-skew.md) |
+| 331 | 揉紙攤開 | Crumpled Paper Reveal | 進場、循環待機 | Canvas | [md](media/331-crumpled-paper-reveal.md) |
+| 338 | 黑膠唱盤 | Vinyl Turntable | 切換、循環待機 | GSAP | [md](media/338-vinyl-turntable.md) |
+| 344 | 下滑關閉全螢幕檢視 | Swipe Down to Dismiss | 拖曳手勢、切換 | GSAP | [md](media/344-swipe-down-to-dismiss.md) |
 
 ## 圖形・SVG (shape) — 35
 
@@ -256,19 +273,19 @@
 | 199 | 圓餅圖分段 | Donut Chart Segments | 進場、捲動觸發 | GSAP | [md](shape/199-donut-chart-segments.md) |
 | 200 | 幾何載入動畫 | Geometric Loader | 循環待機 | CSS | [md](shape/200-geometric-loader.md) |
 | 201 | SVG 濾鏡水波扭曲 | Turbulence Distortion | 循環待機 | CSS | [md](shape/201-turbulence-distortion.md) |
-| 273 | 捲動旋轉立方體 | Scroll Rotating Cube | 捲動觸發 | GSAP | [md](shape/273-scroll-rotating-cube.md) |
-| 277 | 捲動形狀變形 | Scroll Shape Morph | 捲動觸發 | GSAP | [md](shape/277-scroll-shape-morph.md) |
-| 285 | 圖示微動畫 | Icon Micro-animations | 懸停・點擊 | CSS | [md](shape/285-icon-micro-animations.md) |
-| 322 | 地圖路線導航 | Map Route | 進場、循環待機 | GSAP | [md](shape/322-map-route.md) |
-| 323 | 即時時鐘 | Analog Clock | 循環待機 | CSS | [md](shape/323-analog-clock.md) |
-| 324 | 天氣圖示動畫 | Animated Weather Icons | 循環待機 | CSS | [md](shape/324-animated-weather-icons.md) |
-| 325 | 選取框螞蟻線 | Marching Ants Selection | 循環待機 | CSS | [md](shape/325-marching-ants-selection.md) |
-| 326 | 有機流動色塊 | Organic Blob | 循環待機 | CSS | [md](shape/326-organic-blob.md) |
-| 327 | 成就徽章解鎖 | Badge Unlock | 進場 | GSAP | [md](shape/327-badge-unlock.md) |
-| 328 | 心電圖線條 | ECG Heartbeat Line | 循環待機 | GSAP | [md](shape/328-ecg-heartbeat-line.md) |
-| 329 | 樹枝生長 | Growing Plant | 進場 | GSAP | [md](shape/329-growing-plant.md) |
-| 330 | 齒輪連動 | Gear Train | 循環待機 | GSAP | [md](shape/330-gear-train.md) |
-| 331 | 指紋掃描解鎖 | Fingerprint Scan | 進場、切換 | GSAP | [md](shape/331-fingerprint-scan.md) |
+| 271 | 捲動旋轉立方體 | Scroll Rotating Cube | 捲動觸發 | GSAP | [md](shape/271-scroll-rotating-cube.md) |
+| 275 | 捲動形狀變形 | Scroll Shape Morph | 捲動觸發 | GSAP | [md](shape/275-scroll-shape-morph.md) |
+| 283 | 圖示微動畫 | Icon Micro-animations | 懸停・點擊 | CSS | [md](shape/283-icon-micro-animations.md) |
+| 318 | 地圖路線導航 | Map Route | 進場、循環待機 | GSAP | [md](shape/318-map-route.md) |
+| 319 | 即時時鐘 | Analog Clock | 循環待機 | CSS | [md](shape/319-analog-clock.md) |
+| 320 | 天氣圖示動畫 | Animated Weather Icons | 循環待機 | CSS | [md](shape/320-animated-weather-icons.md) |
+| 321 | 選取框螞蟻線 | Marching Ants Selection | 循環待機 | CSS | [md](shape/321-marching-ants-selection.md) |
+| 322 | 有機流動色塊 | Organic Blob | 循環待機 | CSS | [md](shape/322-organic-blob.md) |
+| 323 | 成就徽章解鎖 | Badge Unlock | 進場 | GSAP | [md](shape/323-badge-unlock.md) |
+| 324 | 心電圖線條 | ECG Heartbeat Line | 循環待機 | GSAP | [md](shape/324-ecg-heartbeat-line.md) |
+| 325 | 樹枝生長 | Growing Plant | 進場 | GSAP | [md](shape/325-growing-plant.md) |
+| 326 | 齒輪連動 | Gear Train | 循環待機 | GSAP | [md](shape/326-gear-train.md) |
+| 327 | 指紋掃描解鎖 | Fingerprint Scan | 進場、切換 | GSAP | [md](shape/327-fingerprint-scan.md) |
 
 ## 背景・氛圍 (bg) — 36
 
@@ -304,14 +321,14 @@
 | 222 | 顆粒漸層 | Grain Gradient | 循環待機 | CSS | [md](bg/222-grain-gradient.md) |
 | 223 | 復古透視網格 | Retro Grid Horizon | 循環待機 | CSS | [md](bg/223-retro-grid-horizon.md) |
 | 224 | 散景光點 | Bokeh Lights | 循環待機 | CSS | [md](bg/224-bokeh-lights.md) |
-| 226 | 同心圓擴散 | Pulse Rings | 循環待機 | CSS | [md](bg/226-pulse-rings.md) |
-| 227 | 旋轉光芒 | Sunburst Rays | 循環待機 | CSS | [md](bg/227-sunburst-rays.md) |
-| 228 | 閃爍星空 | Twinkling Sky | 循環待機、懸停・點擊 | Canvas | [md](bg/228-twinkling-sky.md) |
-| 229 | 景深視差圖層 | Depth Parallax | 懸停・點擊 | CSS | [md](bg/229-depth-parallax.md) |
-| 230 | 起伏線條 | Wavy Lines | 循環待機、懸停・點擊 | Canvas | [md](bg/230-wavy-lines.md) |
-| 231 | 漂浮幾何 | Floating Shapes | 循環待機、進場 | GSAP | [md](bg/231-floating-shapes.md) |
+| 225 | 同心圓擴散 | Pulse Rings | 循環待機 | CSS | [md](bg/225-pulse-rings.md) |
+| 226 | 旋轉光芒 | Sunburst Rays | 循環待機 | CSS | [md](bg/226-sunburst-rays.md) |
+| 227 | 閃爍星空 | Twinkling Sky | 循環待機、懸停・點擊 | Canvas | [md](bg/227-twinkling-sky.md) |
+| 228 | 景深視差圖層 | Depth Parallax | 懸停・點擊 | CSS | [md](bg/228-depth-parallax.md) |
+| 229 | 起伏線條 | Wavy Lines | 循環待機、懸停・點擊 | Canvas | [md](bg/229-wavy-lines.md) |
+| 230 | 漂浮幾何 | Floating Shapes | 循環待機、進場 | GSAP | [md](bg/230-floating-shapes.md) |
 
-## 版面・頁面 (layout) — 37
+## 版面・頁面 (layout) — 40
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -340,18 +357,21 @@
 | 209 | Bento 格局展開 | Bento Grid Expand | 懸停・點擊 | CSS | [md](layout/209-bento-grid-expand.md) |
 | 210 | 左右分割捲動 | Split Screen Scroll | 捲動觸發 | GSAP | [md](layout/210-split-screen-scroll.md) |
 | 211 | 回到頂部進度環 | Back to Top Progress | 捲動觸發、懸停・點擊 | GSAP | [md](layout/211-back-to-top-progress.md) |
-| 281 | 對開門轉場 | Split Doors Reveal | 捲動觸發 | GSAP | [md](layout/281-split-doors-reveal.md) |
-| 284 | 清單列滑入填滿 | List Row Fill | 懸停・點擊 | CSS | [md](layout/284-list-row-fill.md) |
-| 312 | 頂部載入進度條 | Top Loading Bar | 進場、切換 | GSAP | [md](layout/312-top-loading-bar.md) |
-| 313 | 步驟進度條 | Step Progress | 切換 | CSS | [md](layout/313-step-progress.md) |
-| 314 | 大型下拉選單 | Mega Menu | 懸停・點擊 | CSS | [md](layout/314-mega-menu.md) |
-| 315 | 推入換頁 | Push Navigation | 切換 | GSAP | [md](layout/315-push-navigation.md) |
-| 316 | 空狀態插畫 | Empty State | 進場 | GSAP | [md](layout/316-empty-state.md) |
-| 317 | Cookie 同意橫幅 | Cookie Banner | 進場、退場 | GSAP | [md](layout/317-cookie-banner.md) |
-| 318 | 浮動按鈕展開選單 | Speed Dial FAB | 切換 | CSS | [md](layout/318-speed-dial-fab.md) |
-| 319 | 無限捲動載入 | Infinite Scroll | 捲動觸發 | GSAP | [md](layout/319-infinite-scroll.md) |
-| 320 | 側欄收合 | Collapsible Sidebar | 切換 | CSS | [md](layout/320-collapsible-sidebar.md) |
-| 321 | 指令面板 | Command Palette | 切換 | GSAP | [md](layout/321-command-palette.md) |
+| 279 | 對開門轉場 | Split Doors Reveal | 捲動觸發 | GSAP | [md](layout/279-split-doors-reveal.md) |
+| 282 | 清單列滑入填滿 | List Row Fill | 懸停・點擊 | CSS | [md](layout/282-list-row-fill.md) |
+| 308 | 頂部載入進度條 | Top Loading Bar | 進場、切換 | GSAP | [md](layout/308-top-loading-bar.md) |
+| 309 | 步驟進度條 | Step Progress | 切換 | CSS | [md](layout/309-step-progress.md) |
+| 310 | 大型下拉選單 | Mega Menu | 懸停・點擊 | CSS | [md](layout/310-mega-menu.md) |
+| 311 | 推入換頁 | Push Navigation | 切換 | GSAP | [md](layout/311-push-navigation.md) |
+| 312 | 空狀態插畫 | Empty State | 進場 | GSAP | [md](layout/312-empty-state.md) |
+| 313 | Cookie 同意橫幅 | Cookie Banner | 進場、退場 | GSAP | [md](layout/313-cookie-banner.md) |
+| 314 | 浮動按鈕展開選單 | Speed Dial FAB | 切換 | CSS | [md](layout/314-speed-dial-fab.md) |
+| 315 | 無限捲動載入 | Infinite Scroll | 捲動觸發 | GSAP | [md](layout/315-infinite-scroll.md) |
+| 316 | 側欄收合 | Collapsible Sidebar | 切換 | CSS | [md](layout/316-collapsible-sidebar.md) |
+| 317 | 指令面板 | Command Palette | 切換 | GSAP | [md](layout/317-command-palette.md) |
+| 340 | 百葉簾選單 | Blinds Menu | 切換 | GSAP | [md](layout/340-blinds-menu.md) |
+| 341 | 膠囊導覽變形 | Morphing Pill Nav | 切換 | GSAP | [md](layout/341-morphing-pill-nav.md) |
+| 347 | 圖示抖動編輯模式 | Jiggle Edit Mode | 拖曳手勢、懸停・點擊、切換 | GSAP | [md](layout/347-jiggle-edit-mode.md) |
 
 ## 游標 (cursor) — 16
 
@@ -364,12 +384,12 @@
 | 122 | 點擊漣漪 | Click Ripple | 懸停・點擊 | CSS | [md](cursor/122-click-ripple.md) |
 | 123 | 旋轉文字環游標 | Rotating Text Cursor | 懸停・點擊、循環待機 | CSS | [md](cursor/123-rotating-text-cursor.md) |
 | 124 | 手電筒探照 | Flashlight Reveal | 懸停・點擊 | CSS | [md](cursor/124-flashlight-reveal.md) |
-| 252 | 反色混合游標 | Blend Difference Cursor | 懸停・點擊 | CSS | [md](cursor/252-blend-difference-cursor.md) |
-| 253 | 黏性游標 | Sticky Cursor | 懸停・點擊 | GSAP | [md](cursor/253-sticky-cursor.md) |
-| 254 | 速度拉伸游標 | Velocity Stretch Cursor | 懸停・點擊 | CSS | [md](cursor/254-velocity-stretch-cursor.md) |
-| 255 | 情境標籤游標 | Contextual Cursor | 懸停・點擊 | CSS | [md](cursor/255-contextual-cursor.md) |
-| 256 | 十字準星座標 | Crosshair Cursor | 懸停・點擊 | CSS | [md](cursor/256-crosshair-cursor.md) |
-| 257 | 眼睛跟隨 | Following Eyes | 懸停・點擊、循環待機 | CSS | [md](cursor/257-following-eyes.md) |
-| 258 | 放大鏡游標 | Magnifier Lens | 懸停・點擊 | CSS | [md](cursor/258-magnifier-lens.md) |
-| 260 | 黏液拖尾 | Gooey Trail | 懸停・點擊 | CSS | [md](cursor/260-gooey-trail.md) |
-| 261 | 點擊噴出小物 | Click Confetti Pop | 懸停・點擊 | GSAP | [md](cursor/261-click-confetti-pop.md) |
+| 251 | 反色混合游標 | Blend Difference Cursor | 懸停・點擊 | CSS | [md](cursor/251-blend-difference-cursor.md) |
+| 252 | 黏性游標 | Sticky Cursor | 懸停・點擊 | GSAP | [md](cursor/252-sticky-cursor.md) |
+| 253 | 速度拉伸游標 | Velocity Stretch Cursor | 懸停・點擊 | CSS | [md](cursor/253-velocity-stretch-cursor.md) |
+| 254 | 情境標籤游標 | Contextual Cursor | 懸停・點擊 | CSS | [md](cursor/254-contextual-cursor.md) |
+| 255 | 十字準星座標 | Crosshair Cursor | 懸停・點擊 | CSS | [md](cursor/255-crosshair-cursor.md) |
+| 256 | 眼睛跟隨 | Following Eyes | 懸停・點擊、循環待機 | CSS | [md](cursor/256-following-eyes.md) |
+| 257 | 放大鏡游標 | Magnifier Lens | 懸停・點擊 | CSS | [md](cursor/257-magnifier-lens.md) |
+| 258 | 黏液拖尾 | Gooey Trail | 懸停・點擊 | CSS | [md](cursor/258-gooey-trail.md) |
+| 259 | 點擊噴出小物 | Click Confetti Pop | 懸停・點擊 | GSAP | [md](cursor/259-click-confetti-pop.md) |

@@ -1,26 +1,26 @@
 # 082 · Grid Stagger — 格狀擴散
 
-Cells scale in waves outward from the center
+A grid scales in waves from the center outward
 
-- Component: Background · Ambience (`bg`)
-- Timing: Loop · Idle
+- Component: Background (`bg`)
+- Timing: Idle loop
 - Tech: GSAP
-- Uses: Background Decoration
+- Uses: Background decor
 - Style / keywords: 
 - Tag: Grid stagger
-- Example text: "Motion" (stage background: acc)
+- Example text: "M" (stage background: acc)
 - Added: 2026-10-16
 
-**AI prompt (English copy format):**
+**AI prompt (site copy format):**
 
 ```text
-"Grid Stagger (格狀擴散)" motion effect: The same character is arranged in a 10×5 grid, shrinking, rotating, and fading in waves outward from the center, then enlarging and rotating back inward from the edges, forming a ripple. (GSAP: stagger { grid: [5,10], from: "center" / "edges", amount: 1 })
-Colors: please match the website's existing theme colors and style yourself; do not specify any additional colors.
+"Grid Stagger" motion effect: The same character fills a 10×5 grid; wave after wave from the center outward, the cells shrink, rotate and fade, then grow and rotate back in from the edges, forming ripples. (GSAP: stagger { grid:[5,10], from:"center" / "edges", amount:1 })
+Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
 ## Example implementation
 
-Preview stage: `<div class="stage acc fx82">`, preview text "Motion". Run it live by opening `site/index.html` (serve the folder, e.g. `python3 -m http.server`), switching to EN, and searching "Grid Stagger".
+Preview stage: `<div class="stage acc fx82">`, preview text "M". Run it live by opening `site/en/index.html` (serve the folder, e.g. `python3 -m http.server`) and searching "Grid Stagger".
 
 ### JavaScript — `FX[82]` from `site/fx.js`
 
@@ -33,6 +33,6 @@ Helpers used by these functions (`T`, `split`, `el`, `rnd`, `chars`, `ticks`, GS
 
 ### CSS — direct `.fx82` rules from `site/fx.css`
 
-_No dedicated `.fx82` rules — this effect is driven by its JavaScript above and/or the shared category CSS (class prefixes such as `ly-`, `kd-`, `bga-`, `bx-`, `fm-`, `cr-`, `md-`, `sx-`, `ho-`, `tx-`, `cg-`, `pg-`, `sv-`) in `site/fx.css`._
+_No dedicated `.fx82` rules — this effect is driven by its JavaScript above and/or the shared category CSS in `site/fx.css`._
 
-Source: https://kittenjam-motion-library.vercel.app/ — item #82
+Source: https://kittenjam-motion-library.vercel.app/en/ — item #82
