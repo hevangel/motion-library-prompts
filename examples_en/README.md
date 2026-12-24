@@ -1,6 +1,6 @@
 # Examples (English) — animated example for every prompt
 
-347 effects. Each file holds the full AI prompt (the site's official English), the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/en/`.
+348 effects. Each file holds the full AI prompt (the site's official English), the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/en/`.
 
 ## Text (text) — 106
 
@@ -218,7 +218,7 @@
 | 334 | Bento Testimonial Wall | Bento 評價牆 | Switch, Idle loop, Hover & click | GSAP | [md](card/334-bento-testimonial-wall.md) |
 | 343 | Long-press Quick Menu | 長按快速選單 | Hover & click, Switch | GSAP | [md](card/343-long-press-quick-menu.md) |
 
-## Image & media (media) — 24
+## Image & media (media) — 25
 
 | # | Name | 名稱 | Timing | Tech | Example |
 |---|------|------|------|------|------|
@@ -246,6 +246,7 @@
 | 331 | Crumpled Paper Reveal | 揉紙攤開 | Enter, Idle loop | Canvas | [md](media/331-crumpled-paper-reveal.md) |
 | 338 | Vinyl Turntable | 黑膠唱盤 | Switch, Idle loop | GSAP | [md](media/338-vinyl-turntable.md) |
 | 344 | Swipe Down to Dismiss | 下滑關閉全螢幕檢視 | Drag & gesture, Switch | GSAP | [md](media/344-swipe-down-to-dismiss.md) |
+| 348 | Running Lamb Headbutt | 跑跑羊頂字 | Idle loop, Hover & click | GSAP | [md](media/348-running-lamb-headbutt.md) |
 
 ## Shape & SVG (shape) — 35
 

@@ -132,18 +132,20 @@ fetch(BASEP+'/popularity.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).t
 // 新增、修改、調整順序都改這個陣列就好。href 以 / 開頭＝作品集內的頁面，完整網址（https://…）＝外部網站。pose＝人物姿勢（wave 舉手揮、present 手掌攤開介紹），act＝人物動作（CSS 動畫 kit-act-*），props＝動作前後手邊冒出的小道具
 const PORTFOLIO='https://portfolio.kittenjam.com';
 const KIT_TALKS=[
+  // 羊年商品：泡泡右上角跑出官網的跑跑羊（pet:'sheep'，破格衝出泡泡外框）
+  {id:'00',pose:'wave',lines:TL(['2027 羊年商品上線啦！','來 KittenJam 玩「咩力測字」，','把好運小羊帶回家！'],['Year of the Goat goods are here!','Play the fortune-word game at KittenJam','and take a lucky lamb home!']),cta:TL('去 KittenJam 逛逛 ↗','Visit KittenJam ↗'),href:'https://kittenjam.com/',act:'hop',props:['🧧','✨'],pet:'sheep'},
   // 常駐的新功能說明：CTA 不跳頁，改成在畫面上示範（demo:true）
-  {id:'00',pose:'present',lines:TL(['新功能上線 ✨','點效果名稱能看大預覽，','還能把單一效果分享給朋友！'],['New feature ✨','Tap an effect’s name for a big preview,','and share a single effect with friends!']),cta:TL('示範給我看 →','Show me →'),demo:true,act:'proud',props:['🎉','✨']},
+  {id:'01',pose:'present',lines:TL(['新功能上線 ✨','點效果名稱能看大預覽，','還能把單一效果分享給朋友！'],['New feature ✨','Tap an effect’s name for a big preview,','and share a single effect with friends!']),cta:TL('示範給我看 →','Show me →'),demo:true,act:'proud',props:['🎉','✨']},
   // 常駐的新功能說明：夜間模式。CTA 直接幫訪客按一下右上角的開關（demo:'theme'），文字依目前模式切換
-  {id:'01',pose:'wave',lines:TL(['新功能上線 🌙','右上角的開關可以切換夜間模式，','白天、晚上看都舒服！'],['New feature 🌙','The switch at the top right turns on dark mode,','easy on the eyes day or night!']),cta:TL('幫我切成夜間 🌙','Switch to dark 🌙'),ctaDark:TL('切回白天看看 ☀️','Back to light ☀️'),demo:'theme',act:'hop',props:['🌙','☀️']},
+  {id:'02',pose:'wave',lines:TL(['新功能上線 🌙','右上角的開關可以切換夜間模式，','白天、晚上看都舒服！'],['New feature 🌙','The switch at the top right turns on dark mode,','easy on the eyes day or night!']),cta:TL('幫我切成夜間 🌙','Switch to dark 🌙'),ctaDark:TL('切回白天看看 ☀️','Back to light ☀️'),demo:'theme',act:'hop',props:['🌙','☀️']},
   // 常駐的新功能說明：我的最愛。CTA 在畫面上示範卡片的 ♡（demo:'fav'）
-  {id:'02',pose:'present',lines:TL(['新功能上線 ♥','看到喜歡的效果，按卡片上的 ♡ 收藏，','之後在「我的最愛」一次找到！'],['New feature ♥','Like an effect? Tap the ♡ on its card,','then find them all in “My favorites”!']),note:TL('（不用登入，還能複製收藏連結帶著走）','(No sign-in needed, and you can copy a link to take them with you)'),cta:TL('示範給我看 →','Show me →'),demo:'fav',act:'proud',props:['💗','✨']},
-  {id:'03',pose:'wave',lines:TL(['Hi~我是Hannah，','UI / UX 設計師，','這裡收錄了300+個動態效果！'],['Hi~ I’m Hannah,','a UI / UX designer.','There are 300+ motion effects here!']),cta:TL('看 Hannah 的作品集 ↗','See Hannah’s portfolio ↗'),href:'/',act:'hop',props:['👋','🎨']},
-  {id:'04',pose:'present',lines:TL(['我這麼努力學 AI，','結果遭到資遣了🥹'],['I worked so hard learning AI,','and then got laid off 🥹']),note:TL('（默默掏出作品集）','(quietly pulls out portfolio)'),cta:TL('收留我 or 與我合作','Hire me or work with me'),href:'/#contact',act:'teary',props:['💧','📁']},
-  {id:'05',pose:'present',lines:TL(['這網站，其實是我自己要使用的。','但只給自己用太可惜，','就想分享UI/網頁設計師們～'],['I actually built this site for myself.','Keeping it to myself felt like a waste,','so I’m sharing it with UI & web designers~']),cta:TL('我也很會跨部門協作 ↗','I’m great at cross-team work too ↗'),href:'/how-i-work',act:'present',props:['🛠️','🎁']},
-  {id:'06',pose:'wave',lines:TL(['AI 可以幫大家省時間，','但沒幫我保住工作 🫠','其實我還做了不少 AI 工具哦！'],['AI saves everyone time,','but it didn’t save my job 🫠','I’ve built quite a few AI tools, too!']),cta:TL('看看我的 AI 超能力 ↗','See my AI superpowers ↗'),href:'/portfolio?filter=AI%20Workflow',act:'type',props:['💻','🪄']},
-  {id:'07',pose:'present',lines:TL(['我其實還有經營過年商品，','自己的年終自己賺。'],['I also run a Lunar New Year product line,','earning my own year-end bonus.']),cta:TL('羊年斗方搶先看 ↗','Preview Year of the Goat prints ↗'),href:'https://www.instagram.com/s/aGlnaGxpZ2h0OjE4NDM2MzA4MDczMTgyNjQx?cplk=MTdxcXc0NngydnE5cg==',act:'proud',props:['🧧','🏮']},
-  {id:'08',pose:'present',lines:TL(['恭喜你！全部都看完了～','我除了 UI / UX，也是一位平面設計師，','有興趣與我合作嗎？'],['Congrats! You’ve seen them all~','Besides UI / UX, I’m also a graphic designer.','Interested in working together?']),cta:TL('來看看我的豐富經歷','See my experience'),href:'/about',act:'cool',props:['🕶️','📄']},
+  {id:'03',pose:'present',lines:TL(['新功能上線 ♥','看到喜歡的效果，按卡片上的 ♡ 收藏，','之後在「我的最愛」一次找到！'],['New feature ♥','Like an effect? Tap the ♡ on its card,','then find them all in “My favorites”!']),note:TL('（不用登入，還能複製收藏連結帶著走）','(No sign-in needed, and you can copy a link to take them with you)'),cta:TL('示範給我看 →','Show me →'),demo:'fav',act:'proud',props:['💗','✨']},
+  {id:'04',pose:'wave',lines:TL(['Hi~我是Hannah，','UI / UX 設計師，','這裡收錄了300+個動態效果！'],['Hi~ I’m Hannah,','a UI / UX designer.','There are 300+ motion effects here!']),cta:TL('看 Hannah 的作品集 ↗','See Hannah’s portfolio ↗'),href:'/',act:'hop',props:['👋','🎨']},
+  {id:'05',pose:'present',lines:TL(['我這麼努力學 AI，','結果遭到資遣了🥹'],['I worked so hard learning AI,','and then got laid off 🥹']),note:TL('（默默掏出作品集）','(quietly pulls out portfolio)'),cta:TL('收留我 or 與我合作','Hire me or work with me'),href:'/#contact',act:'teary',props:['💧','📁']},
+  {id:'06',pose:'present',lines:TL(['這網站，其實是我自己要使用的。','但只給自己用太可惜，','就想分享UI/網頁設計師們～'],['I actually built this site for myself.','Keeping it to myself felt like a waste,','so I’m sharing it with UI & web designers~']),cta:TL('我也很會跨部門協作 ↗','I’m great at cross-team work too ↗'),href:'/how-i-work',act:'present',props:['🛠️','🎁']},
+  {id:'07',pose:'wave',lines:TL(['AI 可以幫大家省時間，','但沒幫我保住工作 🫠','其實我還做了不少 AI 工具哦！'],['AI saves everyone time,','but it didn’t save my job 🫠','I’ve built quite a few AI tools, too!']),cta:TL('看看我的 AI 超能力 ↗','See my AI superpowers ↗'),href:'/portfolio?filter=AI%20Workflow',act:'type',props:['💻','🪄']},
+  {id:'08',pose:'present',lines:TL(['我其實還有經營過年商品，','自己的年終自己賺。'],['I also run a Lunar New Year product line,','earning my own year-end bonus.']),cta:TL('羊年斗方搶先看 ↗','Preview Year of the Goat prints ↗'),href:'https://www.instagram.com/s/aGlnaGxpZ2h0OjE4NDM2MzA4MDczMTgyNjQx?cplk=MTdxcXc0NngydnE5cg==',act:'proud',props:['🧧','🏮']},
+  {id:'09',pose:'present',lines:TL(['恭喜你！全部都看完了～','我除了 UI / UX，也是一位平面設計師，','有興趣與我合作嗎？'],['Congrats! You’ve seen them all~','Besides UI / UX, I’m also a graphic designer.','Interested in working together?']),cta:TL('來看看我的豐富經歷','See my experience'),href:'/about',act:'cool',props:['🕶️','📄']},
 ];
 // 看情況插一句：訪客做了某些事時她短短回應，約 4 秒後回到原本那組對話（不換組、不改 CTA）
 const KIT_REACTS=TL({
@@ -167,7 +169,7 @@ const KIT_REACTS=TL({
 });
 let kitReact=()=>{};
 (()=>{const kit=$('kit');if(!kit)return;
-  const bub=kit.querySelector('.kit-say'),body=bub.querySelector('span'),cta=bub.querySelector('.kit-cta'),nxt=kit.querySelector('.kit-next'),fig=kit.querySelector('.kit-fig'),prop=kit.querySelector('.kit-prop');
+  const bub=kit.querySelector('.kit-say'),body=bub.querySelector('span'),cta=bub.querySelector('.kit-cta'),nxt=kit.querySelector('.kit-next'),fig=kit.querySelector('.kit-fig'),prop=kit.querySelector('.kit-prop'),pet=bub.querySelector('.kit-pet');
   const get=(k,s)=>{try{return (s?sessionStorage:localStorage).getItem(k)}catch(e){return null}},put=(k,v,s)=>{try{(s?sessionStorage:localStorage).setItem(k,v)}catch(e){}};
   const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   // 從哪一則開始：距離上次來不到 12 小時（重新整理、同一天再逛）都從 01 開始；隔了 12 小時以上的回訪才隨機挑一組
@@ -178,7 +180,7 @@ let kitReact=()=>{};
   const talkHTML=d=>d.lines.map(esc).join('<br>')+(d.note?`<em>${esc(d.note)}</em>`:'');
   const render=(n,anim)=>{const d=KIT_TALKS[n];cur=n;clearTimeout(reactT);bub.classList.remove('react');
     text(talkHTML(d),anim);cta.textContent=(d.ctaDark&&document.documentElement.dataset.theme==='dark')?d.ctaDark:d.cta;
-    if(d.demo){cta.removeAttribute('href');cta.removeAttribute('target');cta.setAttribute('role','button');cta.tabIndex=0}else{cta.href=/^https?:/.test(d.href)?d.href:PORTFOLIO+d.href;cta.target='_blank';cta.removeAttribute('role');cta.removeAttribute('tabindex')}bub.dataset.talk=d.id;nxt.querySelector('small').textContent=`${n+1}/${KIT_TALKS.length}`;
+    if(d.demo){cta.removeAttribute('href');cta.removeAttribute('target');cta.setAttribute('role','button');cta.tabIndex=0}else{cta.href=/^https?:/.test(d.href)?d.href:PORTFOLIO+d.href;cta.target='_blank';cta.removeAttribute('role');cta.removeAttribute('tabindex')}bub.dataset.talk=d.id;bub.classList.toggle('has-pet',!!d.pet);if(pet){if(d.pet){pet.classList.remove('on');void pet.offsetWidth;pet.classList.add('on')}else pet.classList.remove('on')}nxt.querySelector('small').textContent=`${n+1}/${KIT_TALKS.length}`;
     // 人物動作：先換姿勢（CSS），道具依序冒出第一個、再換第二個
     fig.className='kit-fig'+(d.pose==='present'?' present':'');void fig.offsetWidth;fig.classList.add('kit-act-'+d.act);
     prop.className='kit-prop';prop.textContent=d.props[0];void prop.offsetWidth;prop.classList.add('on');

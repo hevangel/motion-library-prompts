@@ -17,21 +17,22 @@ the source site's own official English version).
 > curation and the preview animations are recreations, provided for personal
 > reference and learning. This repo preserves that attribution.
 
-## What's inside — 347 effects
+## What's inside — 348 effects
 
-Refreshed 2026-12-09 (first extracted 2026-10-28 at 327 effects). The
-source now numbers its effects 1–347 with no gaps, and ships its own
+Refreshed 2026-12-24 (first extracted 2026-10-28 at 327 effects;
+full-shell refresh 2026-12-09 at 347). The source numbers its effects
+1–348 with no gaps, and ships its own
 English version, per-effect share pages, favorites and a FAQ — this clone
 mirrors all of it.
 
 | File / folder | Contents |
 |---|---|
-| [`prompts.md`](prompts.md) | The whole catalog in one readable document, grouped by component — names (中文 + English), description, timing, tech, uses, example text, and the full AI prompt for all 347 effects. |
+| [`prompts.md`](prompts.md) | The whole catalog in one readable document, grouped by component — names (中文 + English), description, timing, tech, uses, example text, and the full AI prompt for all 348 effects. |
 | [`prompts.json`](prompts.json) | The same catalog as structured data, including each effect's example JavaScript (`FX[id]`) and direct CSS. Start here for programmatic use. |
-| [`prompts.csv`](prompts.csv) | Flat table version (347 rows) for spreadsheets. |
+| [`prompts.csv`](prompts.csv) | Flat table version (348 rows) for spreadsheets. |
 | [`examples/`](examples/README.md) | One file per effect, grouped by component (e.g. [`examples/text/001-lightning-strike.md`](examples/text/001-lightning-strike.md)): full prompt + preview settings + its own animated-example code. |
 | [`prompts_en.md`](prompts_en.md) / [`prompts_en.json`](prompts_en.json) / [`prompts_en.csv`](prompts_en.csv) | The whole catalog in English, built from the source site's **official** English data (`data.en.js` in `site/`). |
-| [`examples_en/`](examples_en/README.md) | All 347 example files in English, mirroring `examples/`. |
+| [`examples_en/`](examples_en/README.md) | All 348 example files in English, mirroring `examples/`. |
 | [`site/`](site/README.md) | A runnable mirror of the whole site — both home pages, FAQ, and all 694 per-effect pages, with search, filters, favorites and the animated previews. |
 | [`tools/extract.py`](tools/extract.py) | The extractor that produced all of the above. Re-run it to refresh from the live site. |
 
@@ -60,11 +61,11 @@ By component （元件）:
 | 背景・氛圍 Background | 36 |
 | 圖形・SVG Shape / SVG | 35 |
 | 按鈕 Button | 26 |
-| 圖片・媒體 Media | 24 |
+| 圖片・媒體 Media | 25 |
 | 表單・控制項 Control | 19 |
 | 游標 Cursor | 16 |
 
-By technology: CSS 196 · GSAP 134 · Canvas 17
+By technology: CSS 196 · GSAP 135 · Canvas 17
 
 ## Run the examples
 

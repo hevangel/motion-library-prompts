@@ -225,6 +225,17 @@ html,body{overflow-x:clip}
 /* 關掉泡泡：只留人物，點人物再打開 */
 .kit.quiet .kit-say,.kit.quiet .kit-x{opacity:0;transform:translateY(8px) scale(.9);pointer-events:none;visibility:hidden;transition:opacity .25s,transform .25s,visibility 0s .25s}
 @media (max-width:760px){.kit{flex-direction:column-reverse;align-items:flex-start;gap:8px}.kit-say::before{left:22px;top:auto;bottom:-11px;border:8px solid transparent;border-top:12px solid #f7f3ea;border-bottom:0}.kit-fig{width:74px}.kit-prop{left:56px;top:auto;bottom:70px;font-size:20px}.kit-say{max-width:calc(100vw - 32px);padding:9px 11px;margin-top:0;border-radius:18px 18px 18px 6px}.kit-say span{font-size:12.5px;line-height:1.4}.kit-say em{font-size:11px}.kit-cta{font-size:11px;padding:3px 8px}.kit-next{font-size:11px;padding:2px 8px}.kit-row{margin-top:6px}.kit-x{top:-6px}}
+/* 羊年商品那則：官網的跑跑羊從左邊跑進來、衝出泡泡右上角（破格），兩格跑步圖每 110ms 換一次 */
+.kit-pet{position:absolute;right:26px;top:-60px;width:92px;aspect-ratio:240/172;pointer-events:none;opacity:0;visibility:hidden;filter:drop-shadow(0 4px 4px #0003)}
+.kit-pet img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.kit-pet img{animation:kit-run .44s steps(1) infinite}
+.kit-pet img+img{animation-delay:-.22s}
+@keyframes kit-run{0%{opacity:1}50%{opacity:0}}
+.kit-pet.on{visibility:visible;animation:kit-pet-in .75s cubic-bezier(.25,1.4,.5,1) .35s forwards,kit-pet-bob .88s ease-in-out 1.1s infinite}
+@keyframes kit-pet-in{0%{opacity:0;transform:translate(-120px,26px) rotate(-8deg) scale(.7)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes kit-pet-bob{0%{opacity:1;transform:none}50%{opacity:1;transform:translateY(-3px) rotate(-1.5deg)}100%{opacity:1;transform:none}}
+@media (max-width:760px){.kit-pet{width:70px;right:24px;top:-46px}}
+@media (prefers-reduced-motion:reduce){.kit-pet.on{animation:none;opacity:1}.kit-pet img{animation:none}.kit-pet img+img{opacity:0}}
 @media (prefers-reduced-motion:reduce){.kit,.kit-say,.kit-say span{transition:none}.kit-fig[class*="kit-act-"],.kit-prop.on,.kit-next.hint,.kit-say.react{animation:none}.kit-prop.on{opacity:1;transform:none}}
 /* ===== 品牌主題（2026-11 改版）：跟作品集同一套暖色。淺色＝米白、咖啡、麥黃螢光筆；深色＝深黑藍、麥黃。
    顏色都用下面的變數，深色只要換變數；頁首與精簡列的 ☀️/🌙 按鈕切換（記在 localStorage 'theme'，沒選過就跟系統） ===== */
@@ -400,7 +411,7 @@ html:lang(en) body,html:lang(en) .kick,html:lang(en) a.kick,html:lang(en) .mi-lo
 <div class="kit" id="kit">
   <button class="kit-fig" type="button" aria-label="迷你 Hannah：點我換下一句"><picture class="pose-wave"><source srcset="guide/kitten.webp" type="image/webp"><img src="guide/kitten.gif" alt="Hannah 的 Q 版人物" width="260" height="404"></picture><picture class="pose-present"><source srcset="guide/kitten-present.webp" type="image/webp"><img src="guide/kitten-present.gif" alt="" width="260" height="404"></picture></button>
   <span class="kit-prop" aria-hidden="true"></span>
-  <div class="kit-say" data-talk="01"><span aria-live="polite">我這麼努力學 AI，<br>結果遭到資遣了🥹<em>（默默掏出作品集）</em></span><div class="kit-row"><a class="kit-cta" href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">收留我 or 與我合作</a><button class="kit-next" type="button" aria-label="下一則">下一則 ›<small>1/9</small></button></div></div>
+  <div class="kit-say" data-talk="01"><i class="kit-pet" aria-hidden="true"><img src="guide/sheep-run1.webp" alt="" width="240" height="172" loading="lazy"><img src="guide/sheep-run2.webp" alt="" width="240" height="172" loading="lazy"></i><span aria-live="polite">我這麼努力學 AI，<br>結果遭到資遣了🥹<em>（默默掏出作品集）</em></span><div class="kit-row"><a class="kit-cta" href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">收留我 or 與我合作</a><button class="kit-next" type="button" aria-label="下一則">下一則 ›<small>1/9</small></button></div></div>
   <button class="kit-x" type="button" aria-label="關閉對話泡泡">×</button>
 </div>
 <footer><div class="by">Curated by <b>Hannah</b> ・ UI/UX Designer ・ <a href="https://portfolio.kittenjam.com/" target="_blank" rel="noopener">看我的作品集 →</a></div>參考來源：#001–040 參考 <a href="https://www.threads.com/@ai_yunon_ai/post/DeeJRUjkXlM" target="_blank" rel="noopener">@ai_yunon_ai「40 種文字動態效果」</a> ・ #041–075 參考 <a href="https://www.threads.com/@ai_tjb/post/DeeHoA3ktZ5" target="_blank" rel="noopener">@ai_tjb 的貼文</a>。這些效果的名稱與描述來自原作者整理，預覽動畫為重新製作的示意，僅供參考學習。GSAP 動畫以 GSAP 3.13 自行整理示範，官方文件：gsap.com/docs。</footer>

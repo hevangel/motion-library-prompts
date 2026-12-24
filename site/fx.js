@@ -1426,6 +1426,35 @@ Object.assign(FX,{
       .call(()=>{g=gr.getBoundingClientRect();const r=b.e.getBoundingClientRect();p.x=r.left+r.width/2;p.y=r.top+r.height*.35;grab(b,p.x,p.y)})
       .to(p,{x:()=>g.left+g.width*.625,y:()=>g.top+g.height*.5,duration:1.1,ease:'power1.inOut',onUpdate:()=>drag&&move(p.x,p.y)}).call(()=>drag&&drop()).to({},{duration:.7})
       .call(()=>del(order[order.length-2])).to({},{duration:1.2}).call(exit)})},
+// 跑跑羊頂字：兩格跑步圖輪流換，遠山與草地用不同速度往左捲（視差），預覽文字一個個從右邊飄來，小羊算好時間起跳、在最高點把字頂飛並冒星星；點舞台也能讓牠跳
+348(s,x,card){const w=el('div','rsh'),far=el('div','rsh-far'),gd=el('div','rsh-gd'),lay=el('div','rsh-cl'),sh=el('i','rsh-sh'),
+  sp=el('div','rsh-sp','<img src="/img/sheep-run1.webp" alt="" draggable="false"><img src="/img/sheep-run2.webp" alt="" draggable="false">'),
+  cr=el('a','rsh-cr');cr.href='https://kittenjam.com/';cr.target='_blank';cr.rel='noopener';cr.textContent=TL('這隻羊來自 KittenJam 羊年商品 ↗','This lamb is from KittenJam ↗');
+  cr.addEventListener('pointerdown',e=>e.stopPropagation());w.append(far,gd,lay,sh,sp,cr);s.append(w);
+  // 單位都是 cqw（舞台寬的百分比）：V 捲動速度、HX 小羊頭的位置、GAP 字與字的間距、UP 起跳到最高點的時間
+  const V=20,HX=33,GAP=30,UP=.3,cs=chars(x).filter(c=>c.trim());let off=0,last=0,next=0,k=0,air=false;const live=[];
+  const spawn=X=>{const e=el('span','rsh-ch');e.textContent=cs[k++%cs.length];lay.append(e);const o={e,X,hit:false};live.push(o);return o};
+  const stars=o=>{const u=w.clientWidth/100;for(let i=0;i<6;i++){const st=el('i','rsh-st');st.style.left=o.X+'cqw';lay.append(st);const a=-Math.PI*(.1+.8*i/5);
+    gsap.fromTo(st,{xPercent:-50,yPercent:-50,x:0,y:0,scale:0},{x:Math.cos(a)*10*u,y:Math.sin(a)*10*u,scale:1,rotation:140,duration:.55,ease:'power2.out',onComplete:()=>gsap.to(st,{autoAlpha:0,duration:.25,onComplete:()=>st.remove()})})}};
+  const hit=o=>{if(!o||o.hit)return;o.hit=true;stars(o);gsap.to(o.e,{yPercent:-260,rotation:gsap.utils.random(-40,40),scale:1.35,duration:.6,ease:'power2.out'});gsap.to(o.e,{autoAlpha:0,duration:.3,delay:.35})};
+  // 起跳：腳離地時固定成伸展那格、影子變小；最高點時頂到正上方的字
+  const jump=()=>{if(air)return;air=true;sp.classList.add('rsh-air');
+    gsap.timeline({onComplete:()=>{air=false;sp.classList.remove('rsh-air')}})
+      .to(sp,{scaleY:.9,scaleX:1.06,duration:.08,ease:'power1.out'})
+      .to(sp,{y:()=>-.075*w.clientWidth,scaleY:1.04,scaleX:.97,duration:UP,ease:'power2.out'},'>')
+      .to(sh,{scale:.6,opacity:.35,duration:UP,ease:'power2.out'},'<')
+      .call(()=>hit(live.find(o=>!o.hit&&Math.abs(o.X-HX)<6)))
+      .to(sp,{y:0,scaleY:1,scaleX:1,duration:.3,ease:'power2.in'})
+      .to(sh,{scale:1,opacity:1,duration:.3,ease:'power2.in'},'<')
+      .to(sp,{scaleY:.93,scaleX:1.04,duration:.07,yoyo:true,repeat:1})};
+  w.addEventListener('pointerdown',jump);
+  ticks.set(card,t=>{const dt=last?Math.min(.05,t-last):0;last=t;off+=V*dt;
+    gd.style.backgroundPositionX=-off+'cqw';far.style.backgroundPositionX=-off*.3+'cqw';
+    if(cs.length&&off>=next){spawn(106);next=off+GAP}
+    for(let i=live.length-1;i>=0;i--){const o=live[i];o.X-=V*dt;o.e.style.left=o.X+'cqw';
+      // 字飄到「小羊起跳後剛好在最高點碰到」的位置就起跳
+      if(!o.hit&&!air&&o.X-HX<=V*(UP+.08)&&o.X>HX)jump();
+      if(o.X<-12){o.e.remove();live.splice(i,1)}}})},
 });
 
 // ---------- 106–118 共用 ----------

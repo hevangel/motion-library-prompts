@@ -1,4 +1,4 @@
-# Motion Library — All 347 Prompts (English)
+# Motion Library — All 348 Prompts (English)
 
 Source: https://kittenjam-motion-library.vercel.app/en/ · Extracted with `tools/extract.py`. English text is the site's own official translation (`data.en.js`). Prompts are shown exactly as the site's "Copy AI prompt" button copies them (raw prompt + the site's palette line). Animated examples: see `examples_en/` and the runnable copy in `site/en/`.
 
@@ -4133,7 +4133,7 @@ Long-press a list row: it presses down, then lifts and grows as the background b
 Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 
-## Image & media (media) — 24
+## Image & media (media) — 25
 
 ### 105 · Tilt Parallax Image — 3D 傾斜視差圖片
 
@@ -4637,6 +4637,27 @@ Tap a thumbnail to open it full screen; drag down and the photo shrinks with you
 
 ```text
 "Swipe Down to Dismiss" motion effect: A phone photo album with three columns of square thumbnails. Tapping a thumbnail: it smoothly grows from its own position and size into a full-width photo centered vertically, its rounded corners squaring off, while the background turns solid black and a small handle with a 'Drag down to close' hint appears below. Holding the photo and dragging down: it follows the finger (with some sideways movement too), shrinking the farther it goes (down to about 0.6) while the black background grows transparent to reveal the album beneath; dragging up meets strong resistance. On release, if it moved more than about 15% of the screen height or was flicked down fast enough, the photo flies from its current position and size back to its original thumbnail spot with small rounded corners as the background fades out; otherwise it bounces back to full screen and the background returns to black. When idle it demonstrates on its own: open one, drag down, close. (GSAP: opening and closing both tween the photo's left, top, width and height between the thumbnail and the target; while dragging it follows with x, y and scale, and before closing the current on-screen rect is converted back into left, top, width and height before tweening)
+Colors: match the site's existing theme colors and style; don't introduce new colors.
+```
+
+### 348 · Running Lamb Headbutt — 跑跑羊頂字
+
+A lamb runs in place with a two-frame cycle, the background scrolls in parallax, and it times its jumps to headbutt each incoming letter away
+
+- Component: Image & media (`media`)
+- Timing: Idle loop, Hover & click
+- Tech: GSAP
+- Uses: Headline & hero, Emphasis, Logo & brand
+- Style / keywords: 跑步 逐格 兩格動畫 角色 吉祥物 小羊 羊年 跳躍 頂字 視差 橫向捲動 跑酷 遊戲 插畫 Sprite Frame Animation Running Character Mascot Jump Parallax Runner Game
+- Tag: Character · Illustration
+- Example text: "BAA" (stage background: cream)
+- Added: 2026-12-15
+- Full example: [examples_en/media/348-running-lamb-headbutt.md](examples_en/media/348-running-lamb-headbutt.md)
+
+**AI prompt (site copy format):**
+
+```text
+"Running Lamb Headbutt" motion effect: A ground strip runs along the bottom with a row of distant hills behind it. On the left an illustrated character runs in place: stack two running poses (stretched and tucked) and show them alternately every 0.22 s by toggling opacity, never both at once. The ground scrolls left at about 20% of the stage width per second and the hills at 30% of that speed for parallax. Letters drift in from off-screen right one at a time, above the character's head, moving left at ground speed. When a letter reaches the spot where a jump would meet it at the peak, the character jumps: squash for 0.08 s, rise for 0.3 s to about 7.5% of the stage width (power2.out), headbutt the letter at the peak: it flies up, spins randomly, scales to 1.35x and fades, while 6 small stars burst out in a fan from the impact point; then fall back in 0.3 s (power2.in) and squash once on landing. During the jump show only the stretched pose, and the shadow on the ground shrinks and fades. Tapping anywhere on the stage also makes it jump. (GSAP: compute scroll and letter positions each frame with requestAnimationFrame; one timeline for the jump, with a call at the peak that finds the letter overhead and knocks it away; the run cycle is CSS keyframes with steps(1), the second image delayed by half a cycle)
 Colors: match the site's existing theme colors and style; don't introduce new colors.
 ```
 

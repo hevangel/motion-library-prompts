@@ -2,21 +2,21 @@
 
 A complete, runnable mirror of <https://motion.kittenjam.com>
 (also served at <https://kittenjam-motion-library.vercel.app>),
-refreshed 2026-12-09 by `../tools/extract.py`. Everything is upstream's
+refreshed 2026-12-24 by `../tools/extract.py`. Everything is upstream's
 own code and data except the two clone patches listed at the bottom.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page （中文版） — all 347 effects, search + filters |
+| `index.html` | Home page （中文版） — all 348 effects, search + filters |
 | `en/index.html` | Home page (English) — upstream's official English version |
 | `faq/index.html`, `en/faq/index.html` | FAQ pages |
-| `fx/<id>/index.html` | Per-effect share page （中文）, 347 pages |
-| `en/fx/<id>/index.html` | Per-effect share page (English), 347 pages |
+| `fx/<id>/index.html` | Per-effect share page （中文）, 348 pages |
+| `en/fx/<id>/index.html` | Per-effect share page (English), 348 pages |
 | `data.js` | Taxonomies + `ITEMS` (all effect data, Chinese) |
 | `data.en.js` | Official English data (`EN_ITEMS` …), loaded by the /en/ pages |
-| `fx.js`, `fx.css` | The 347 animated previews (`FX[id]`) and their CSS |
+| `fx.js`, `fx.css` | The 348 animated previews (`FX[id]`) and their CSS |
 | `app.js` | Home-page logic (cards, filters, copy, favorites, sharing) |
 | `fx-page.js` | Per-effect page logic (reads the inline `#fx-data`) |
 | `i18n.js` | Language detection (`TL` / `LP`) — see patch 2 |

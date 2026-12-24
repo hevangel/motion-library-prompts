@@ -1,4 +1,4 @@
-# Motion Library 動態收藏 — All 347 Prompts
+# Motion Library 動態收藏 — All 348 Prompts
 
 Source: https://kittenjam-motion-library.vercel.app/ · Extracted with `tools/extract.py`. Prompts are shown exactly as the site's 「複製 AI 提示詞」 button copies them (raw prompt + the site's palette line). Animated examples: see `examples/` and the runnable copy in `site/`.
 
@@ -4133,7 +4133,7 @@ hover 時卡片上浮、陰影加深，縮圖在框內放大
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 
-## 圖片・媒體 (media) — 24
+## 圖片・媒體 (media) — 25
 
 ### 105 · 3D 傾斜視差圖片 — Tilt Parallax Image
 
@@ -4637,6 +4637,27 @@ hover 時圖片跟著游標 3D 傾斜，景物分層視差、反光與說明滑�
 
 ```text
 「下滑關閉全螢幕檢視（Swipe Down to Dismiss）」動態效果：手機的相簿畫面，三欄正方形縮圖。點一張縮圖：它從原本的位置和大小平滑放大成全螢幕寬的照片（垂直置中），圓角變直角，背景同時變成全黑，下方出現小把手與「向下拖曳關閉」提示。手指按住照片往下拖：照片跟著手指移動（也能左右偏移），拖得越遠縮得越小（最小約 0.6 倍），黑色背景也越來越透明、露出底下的相簿；往上拖則有很強的阻力。放開時如果拖超過畫面高度約 15% 或往下甩得夠快，照片就從目前的位置與大小飛回原本那張縮圖的位置並變回小圓角、背景淡出；不夠遠則帶回彈回到全螢幕原位、背景恢復全黑。沒有互動時自動示範：打開一張、往下拖、關閉。（GSAP：開啟與關閉都是把照片的 left、top、width、height 從縮圖的位置補間到目標位置；拖曳中用 x、y、scale 跟手，關閉前先把當下畫面上的位置換算回 left、top、width、height 再補間）
+配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
+```
+
+### 348 · 跑跑羊頂字 — Running Lamb Headbutt
+
+兩格跑步圖輪流換的小羊原地奔跑，背景視差捲動，文字一個個飄來，小羊算準時間跳起把字頂飛
+
+- 元件 Component: 圖片・媒體 (`media`)
+- 時機 Timing: 循環待機、懸停・點擊
+- 技術 Tech: GSAP
+- 情境 Uses: 標題・Hero、強調重點、Logo・品牌
+- 風格／關鍵字 Style: 跑步 逐格 兩格動畫 角色 吉祥物 小羊 羊年 跳躍 頂字 視差 橫向捲動 跑酷 遊戲 插畫 Sprite Frame Animation Running Character Mascot Jump Parallax Runner Game
+- 標籤 Tag: 角色・插畫
+- 範例文字 Example text: 「咩力無限」（預覽底色：cream）
+- 收錄日期 Added: 2026-12-15
+- 完整範例 Example: [examples/media/348-running-lamb-headbutt.md](examples/media/348-running-lamb-headbutt.md)
+
+**AI 提示詞（網站複製格式）:**
+
+```text
+「跑跑羊頂字（Running Lamb Headbutt）」動態效果：畫面下方是一條地面，後面有一排遠山。左側一隻插畫角色原地奔跑：準備兩張跑步姿勢的圖（伸展、收腳）疊在一起，每 0.22 秒輪流顯示一張，用不透明度切換、不要同時出現。地面約每秒捲動畫面寬的 20%，遠山用 30% 的速度捲，做出視差。文字一次一個字從右邊畫面外飄進來，高度在角色頭頂上方，跟地面同速往左移；字到達「角色起跳後剛好在最高點碰到」的位置時角色就起跳：先壓扁蓄力 0.08 秒，0.3 秒往上跳到約畫面寬 7.5% 的高度（power2.out），在最高點把字頂飛——字往上飛、隨機旋轉、放大 1.35 倍並淡出，同時從碰撞點噴出 6 顆小星星呈扇形散開；再用 0.3 秒落回地面（power2.in），落地時壓扁回彈一次。跳躍期間固定顯示伸展那張圖，地上的影子跟著縮小變淡。點畫面任何地方也能讓角色跳。（GSAP：捲動與字的位置用 requestAnimationFrame 每格計算，跳躍用一條 timeline，在最高點的 call 裡找正上方的字觸發頂飛；跑步換格用 CSS keyframes steps(1)，第二張圖 animation-delay 設半個週期）
 配色：請依照網站既有的主題色與風格自行搭配，不要另外指定顏色。
 ```
 

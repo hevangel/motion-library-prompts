@@ -1,6 +1,6 @@
 # Examples — animated example for every prompt
 
-347 effects. Each file holds the full AI prompt, the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/`.
+348 effects. Each file holds the full AI prompt, the preview settings, and the effect's own `FX[id]` JavaScript (+ its direct CSS) extracted from the site. The complete runnable demo stays in `../site/`.
 
 ## 文字 (text) — 106
 
@@ -218,7 +218,7 @@
 | 334 | Bento 評價牆 | Bento Testimonial Wall | 切換、循環待機、懸停・點擊 | GSAP | [md](card/334-bento-testimonial-wall.md) |
 | 343 | 長按快速選單 | Long-press Quick Menu | 懸停・點擊、切換 | GSAP | [md](card/343-long-press-quick-menu.md) |
 
-## 圖片・媒體 (media) — 24
+## 圖片・媒體 (media) — 25
 
 | # | 名稱 | Name | 時機 | 技術 | 範例 |
 |---|------|------|------|------|------|
@@ -246,6 +246,7 @@
 | 331 | 揉紙攤開 | Crumpled Paper Reveal | 進場、循環待機 | Canvas | [md](media/331-crumpled-paper-reveal.md) |
 | 338 | 黑膠唱盤 | Vinyl Turntable | 切換、循環待機 | GSAP | [md](media/338-vinyl-turntable.md) |
 | 344 | 下滑關閉全螢幕檢視 | Swipe Down to Dismiss | 拖曳手勢、切換 | GSAP | [md](media/344-swipe-down-to-dismiss.md) |
+| 348 | 跑跑羊頂字 | Running Lamb Headbutt | 循環待機、懸停・點擊 | GSAP | [md](media/348-running-lamb-headbutt.md) |
 
 ## 圖形・SVG (shape) — 35
 

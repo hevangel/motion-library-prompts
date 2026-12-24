@@ -87,6 +87,8 @@ CORE_FILES = {
     "guide/kitten.webp": "guide/kitten.webp",
     "guide/kitten-present.gif": "guide/kitten-present.gif",
     "guide/kitten-present.webp": "guide/kitten-present.webp",
+    "guide/sheep-run1.webp": "guide/sheep-run1.webp",
+    "guide/sheep-run2.webp": "guide/sheep-run2.webp",
 }
 
 
