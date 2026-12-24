@@ -89,6 +89,8 @@ CORE_FILES = {
     "guide/kitten-present.webp": "guide/kitten-present.webp",
     "guide/sheep-run1.webp": "guide/sheep-run1.webp",
     "guide/sheep-run2.webp": "guide/sheep-run2.webp",
+    "img/sheep-run1.webp": "img/sheep-run1.webp",
+    "img/sheep-run2.webp": "img/sheep-run2.webp",
 }
 
 
@@ -418,6 +420,15 @@ def patch_site(site_dir: Path) -> None:
     assert 'href="${LP}/?fav-mine"' in js
     js = js.replace('href="${LP}/?fav-mine"', 'href="${BASEP}${LP}/?fav-mine"')
     p.write_text(js, encoding="utf-8")
+
+    # fx.js: root-absolute asset paths inside preview markup (e.g.
+    # #348's /img/sheep-run*.webp) get the BASEP prefix
+    p = site_dir / "fx.js"
+    js = p.read_text(encoding="utf-8")
+    if 'src="/' in js:
+        js = js.replace('src="/', "src=\"'+BASEP+'/")
+        assert 'src="/' not in js
+        p.write_text(js, encoding="utf-8")
 
     # HTML pages: form removal on the two home pages + relative paths
     for html_path in sorted(site_dir.rglob("*.html")):

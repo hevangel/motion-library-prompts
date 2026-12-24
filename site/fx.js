@@ -1428,7 +1428,7 @@ Object.assign(FX,{
       .call(()=>del(order[order.length-2])).to({},{duration:1.2}).call(exit)})},
 // 跑跑羊頂字：兩格跑步圖輪流換，遠山與草地用不同速度往左捲（視差），預覽文字一個個從右邊飄來，小羊算好時間起跳、在最高點把字頂飛並冒星星；點舞台也能讓牠跳
 348(s,x,card){const w=el('div','rsh'),far=el('div','rsh-far'),gd=el('div','rsh-gd'),lay=el('div','rsh-cl'),sh=el('i','rsh-sh'),
-  sp=el('div','rsh-sp','<img src="/img/sheep-run1.webp" alt="" draggable="false"><img src="/img/sheep-run2.webp" alt="" draggable="false">'),
+  sp=el('div','rsh-sp','<img src="'+BASEP+'/img/sheep-run1.webp" alt="" draggable="false"><img src="'+BASEP+'/img/sheep-run2.webp" alt="" draggable="false">'),
   cr=el('a','rsh-cr');cr.href='https://kittenjam.com/';cr.target='_blank';cr.rel='noopener';cr.textContent=TL('這隻羊來自 KittenJam 羊年商品 ↗','This lamb is from KittenJam ↗');
   cr.addEventListener('pointerdown',e=>e.stopPropagation());w.append(far,gd,lay,sh,sp,cr);s.append(w);
   // 單位都是 cqw（舞台寬的百分比）：V 捲動速度、HX 小羊頭的位置、GAP 字與字的間距、UP 起跳到最高點的時間

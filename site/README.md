@@ -26,6 +26,7 @@ own code and data except the two clone patches listed at the bottom.
 | `popularity.json` | Popularity scores for the "hot" sort (upstream snapshot) |
 | `tracking.js` | Upstream's analytics plumbing (inert outside Vercel) |
 | `guide/` | The guide mascot images (bottom-left) |
+| `img/` | Images used inside effect previews (e.g. #348's lamb) |
 | `favicon.*`, `apple-touch-icon.png`, `og.png` | Icons / social image |
 
 Run it:
